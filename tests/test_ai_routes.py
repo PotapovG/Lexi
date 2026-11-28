@@ -230,5 +230,22 @@ class RoutesTests(unittest.TestCase):
             upload.assert_not_called()
 
 
+
+    def test_summary_retry_route_requires_current_owner_and_forwards_fresh_operation(self):
+        service=server._lexi_ai_engine
+        path="/api/ai/jobs/synthetic-summary-source/retry"
+        body={"operationId":"synthetic-summary-retry"}
+        with patch.object(service,"retry_summary",return_value={"id":"synthetic-retry-job"}) as retry:
+            self.assertEqual(self.request("POST",path,body,authorized=False)[0],401)
+            self.assertEqual(self.request("POST",path,body,
+                headers={"Origin":"https://foreign.invalid"})[0],403)
+            self.assertEqual(self.request("POST",path,body,
+                headers={"X-Lexi-Owner":"different-account"})[0],409)
+            retry.assert_not_called()
+            status,data,_=self.request("POST",path,body)
+            self.assertEqual(status,200)
+            self.assertEqual(json.loads(data)["id"],"synthetic-retry-job")
+            retry.assert_called_once_with(self.uid,"synthetic-summary-source","synthetic-summary-retry")
+
 if __name__=="__main__":
     unittest.main(verbosity=2)

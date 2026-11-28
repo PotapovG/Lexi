@@ -60,6 +60,47 @@ class CurriculumTests(unittest.TestCase):
                 if chapter==5:self.assertLessEqual(card["chapter"],4)
             self.assertFalse(context["claims"]["pronunciationValidated"])
             self.assertFalse(context["claims"]["textbookVocabularyFullyVerified"])
+    def test_questions_are_self_contained_and_distinct_in_early_scope(self):
+        context = curriculum.build(server, dict(self.snapshot, chapter=2), "ru")
+        self.assertEqual({q["id"]: q["text"] for q in context["questions"]}, {
+            "dlg001:0": "Πώς σε λένε;",
+            "dlg001:2": "Από πού είσαι;",
+            "dlg002:0": "Πώς είσαι;",
+            "dlg003:0": "Πού μένεις;",
+        })
+        # Four distinct early intents support a four-turn conversation; a
+        # duplicate wellbeing question must not manufacture a fifth turn.
+        self.assertEqual(len(context["questions"]), 4)
+        context = curriculum.build(server, dict(self.snapshot, chapter=3), "ru")
+        questions = {q["id"]: q["text"] for q in context["questions"]}
+        self.assertEqual(questions["dlg004:2"], "Από πού είναι ο φίλος σου;")
+        self.assertEqual(questions["dlg006:2"], "Τι δουλειά κάνει ο πατέρας σου;")
+        self.assertGreaterEqual(len(questions), 5)
+        for text in questions.values():
+            self.assertNotIn("Άννα", text)
+            self.assertNotIn("Εσύ", text)
+            self.assertNotIn("αυτός", text)
+            self.assertEqual(text.count(";"), 1)
+            self.assertFalse(set(curriculum.words(text)) -
+                             set(context["allowedGreekVocabulary"]))
+
+    def test_question_policy_preserves_sources_readings_and_two_word_prompts(self):
+        before = {cid: copy.deepcopy(server.book_or_audio_card(cid))
+                  for cid in curriculum.PILOT_IDS}
+        context = curriculum.build(server, dict(self.snapshot, chapter=20), "ru")
+        questions = {q["id"]: q["text"] for q in context["questions"]}
+        self.assertEqual(questions["dlg003:0"], "Πού μένεις;")
+        self.assertEqual(questions["dlg005:0"], "Έχεις αδέλφια;")
+        self.assertEqual(context["version"], "lexi-ai-scope-2")
+        self.assertEqual(context["questionPolicyVersion"], "lexi-ai-questions-2")
+        for reading in context["readings"]:
+            source = before[reading["sourceId"]]
+            lines = curriculum._filled(source).splitlines()
+            expected = " ".join(line.split(": ", 1)[-1].strip() for line in lines)
+            self.assertEqual(reading["text"], expected)
+        for cid, source in before.items():
+            self.assertEqual(server.book_or_audio_card(cid), source)
+
     def test_model_cannot_supply_future_question_or_sixth_turn(self):
         context=curriculum.build(server,dict(self.snapshot,chapter=7),"en")
         remaining={q["id"]:q for q in context["questions"]}

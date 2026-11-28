@@ -121,6 +121,8 @@ def post(handler,app,path):
                 jid,action=parts[3:]
                 if action=="cancel":
                     result=service.cancel_job(uid,jid)
+                elif action=="retry":
+                    result=service.retry_summary(uid,jid,body.get("operationId",""))
                 elif action=="transcript":
                     result=service.edit_transcript(uid,jid,body.get("transcript"),
                         int(body.get("revision",0)),body.get("operationId",""))

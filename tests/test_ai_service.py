@@ -27,6 +27,21 @@ import ai_service
 import lesson_evidence
 
 
+# Nonsecret billing shape observed on the first controlled live summary.
+OBSERVED_SUMMARY_USAGE = {
+    "input_tokens": 1348,
+    "input_tokens_details": {
+        "cache_write_tokens": 1345,
+        "cache_write_tokens_details": {"ttl_12h_tokens": 0, "ttl_30m_tokens": 1345},
+        "cached_tokens": 0,
+    },
+    "output_tokens": 158,
+    "output_tokens_details": {"reasoning_tokens": 0},
+    "total_tokens": 1506,
+    "providerModel": "gpt-6.1-terra",
+}
+
+
 class Clock:
     def __init__(self):
         self.value = time.time()
@@ -198,6 +213,74 @@ class AIServiceTests(unittest.TestCase):
         self.assertEqual(self.summary()["id"], original["id"])
         self.error("operation_conflict", self.service.summary,
                    self.uid, "another-run-001", "ru", "summary-operation")
+
+    def test_observed_live_summary_ttl_usage_settles_and_keeps_accounting_metadata(self):
+        self.provider.text_usage = copy.deepcopy(OBSERVED_SUMMARY_USAGE)
+        job = self.summary()
+        self.assertTrue(self.service.process_one())
+        row = self.row(job["id"])
+        self.assertEqual(row["status"], "succeeded")
+        self.assertEqual(row["actual"], 2475)
+        self.assertGreater(row["reserved"], row["actual"])
+        call = json.loads(row["usage"])["calls"][0]
+        self.assertEqual(call["usage"], OBSERVED_SUMMARY_USAGE)
+        self.assertEqual(call["cost"], 2475)
+        with self.service.db() as db:
+            charged = db.execute("SELECT SUM(COALESCE(actual,reserved)) FROM ai_jobs").fetchone()[0]
+        self.assertEqual(charged, 2475)
+
+    def test_malformed_ttl_usage_preserves_reservation_and_only_bounded_metadata(self):
+        self.provider.text_usage = copy.deepcopy(OBSERVED_SUMMARY_USAGE)
+        lifetimes = self.provider.text_usage["input_tokens_details"]["cache_write_tokens_details"]
+        lifetimes.update({"ttl_30m_tokens": 2**53, "ttl_12h_tokens": True,
+                          "provider_text": "DO NOT RETAIN THIS"})
+        job = self.summary()
+        self.assertTrue(self.service.process_one())
+        row = self.row(job["id"])
+        self.assertEqual(row["status"], "succeeded")
+        self.assertIsNone(row["actual"])
+        self.assertGreater(row["reserved"], 0)
+        call = json.loads(row["usage"])["calls"][0]
+        self.assertIsNone(call["cost"])
+        self.assertEqual(call["usage"]["input_tokens_details"]["cache_write_tokens_details"], {})
+        self.assertNotIn("DO NOT RETAIN", row["usage"])
+        self.assertEqual(ai_service._usage_metadata({"providerServiceTier": "default"}),
+                         {"providerServiceTier": "default"})
+        self.assertEqual(ai_service._usage_metadata({"providerServiceTier": "DO NOT RETAIN THIS"}),
+                         {"providerServiceTier": "unknown"})
+
+    def test_five_real_curriculum_turns_and_latest_edit_fit_existing_text_cap(self):
+        from catalog_v2 import BY_ID
+        catalog = SimpleNamespace(book_or_audio_card=BY_ID.get)
+        snapshot = {"chapter": 3, "sourceVersion": "real-catalog-fixture",
+                    "rubricVersion": "test-rubric", "evidenceComplete": True, "evidence": []}
+        self.context = ai_curriculum.build(catalog, snapshot, "ru")
+        self.assertGreaterEqual(len(self.context["questions"]), 5)
+        scenario = self.context["questions"][0]["sourceId"]
+        conversation = self.service.start_conversation(
+            self.uid, self.run_id, "ru", scenario, 5, "real-catalog-conversation")
+        # All 2,000 allowed Greek characters: the prior stored-state reservation
+        # rejected the third accepted turn because it counted both transcripts.
+        text = ("Με λένε Νίκο και μένω στη Λευκωσία. " * 100)[:2000]
+        for n in range(5):
+            job = self.service.text_turn(
+                self.uid, conversation["id"], conversation["revision"], text,
+                "real-catalog-turn-" + str(n))
+            self.assertLessEqual(self.row(job["id"])["reserved"], self.config.per_job_limit)
+            self.assertTrue(self.service.process_one())
+            self.assertEqual(self.row(job["id"])["status"], "succeeded")
+            conversation = self.service.get_conversation(self.uid, conversation["id"])
+            self.assertEqual(conversation["turnCount"], n + 1)
+        self.assertEqual(conversation["status"], "completed")
+        edit = self.service.edit_transcript(
+            self.uid, job["id"], text, conversation["revision"], "real-catalog-latest-edit")
+        self.assertLessEqual(self.row(edit["id"])["reserved"], self.config.per_job_limit)
+        self.assertTrue(self.service.process_one())
+        self.assertEqual(self.row(edit["id"])["status"], "succeeded")
+        self.assertEqual(self.provider.text_calls, 6)
+        self.assertEqual(self.provider.audio_calls, 0)
+        conversation = self.service.get_conversation(self.uid, conversation["id"])
+        self.assertEqual((conversation["status"], conversation["turnCount"]), ("completed", 5))
 
     def test_unknown_paid_usage_preserves_reservation_for_both_stages(self):
         self.provider.text_usage = {"input_tokens": 10, "output_tokens": 5,
@@ -767,7 +850,165 @@ class AIServiceTests(unittest.TestCase):
             self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs WHERE status!='deleted'").fetchone()[0],0)
 
 
+    def test_summary_retry_is_explicit_and_preserves_previous_receipt(self):
+        first=self.summary("summary-before-failure")
+        self.provider.text_error=ai_provider.ProviderError("provider_limit")
+        self.service.process_one()
+        self.assertEqual(self.service.get_job(self.uid,first["id"])["status"],"failed")
+        self.assertEqual(self.summary("summary-refresh")["id"],first["id"])
+        self.assertEqual(self.provider.text_calls,1)
+        self.provider.text_error=None
+        second=self.service.retry_summary(self.uid,first["id"],"summary-explicit-retry")
+        self.assertNotEqual(second["id"],first["id"])
+        self.assertEqual(self.service.retry_summary(
+            self.uid,first["id"],"summary-explicit-retry")["id"],second["id"])
+        self.assertEqual(self.service.options(
+            self.uid,self.run_id,"ru")["existingSummary"]["id"],second["id"])
+        self.service.process_one()
+        self.assertEqual(self.service.get_job(self.uid,second["id"])["status"],"succeeded")
+        self.assertEqual(self.provider.text_calls,2)
+        self.assertEqual(self.service.find_operation(
+            self.uid,"summary-before-failure")["status"],"failed")
+        self.assertEqual(self.service.find_operation(
+            self.uid,"summary-explicit-retry")["id"],second["id"])
+        self.assertEqual(self.summary("summary-after-retry")["id"],second["id"])
+
+    def test_summary_retry_keeps_unknown_spend_and_applies_new_budget(self):
+        first=self.summary("summary-before-timeout")
+        self.provider.text_error=ai_provider.ProviderError("provider_timeout",uncertain=True)
+        self.service.process_one()
+        original=self.row(first["id"])
+        self.assertEqual(original["status"],"unknown")
+        self.assertIsNone(original["actual"])
+        self.config.month_limit=original["reserved"]*2-1
+        self.error("ai_budget_limit",self.service.retry_summary,
+                   self.uid,first["id"],"summary-timeout-retry")
+        self.config.month_limit=10_000_000
+        second=self.service.retry_summary(self.uid,first["id"],"summary-timeout-retry")
+        with self.service.db() as db:
+            total=db.execute("SELECT SUM(COALESCE(actual,reserved)) FROM ai_jobs").fetchone()[0]
+        self.assertEqual(total,original["reserved"]+self.row(second["id"])["reserved"])
+        self.provider.text_error=None
+        self.service.process_one()
+        self.assertIsNone(self.row(first["id"])["actual"])
+        self.assertEqual(self.row(first["id"])["status"],"unknown")
+        self.assertEqual(self.row(second["id"])["status"],"succeeded")
+
+    def test_concurrent_summary_retries_share_one_successor_and_alias_receipts(self):
+        first=self.summary("summary-before-cancel")
+        self.service.cancel_job(self.uid,first["id"])
+        operations=["summary-retry-%02d"%n for n in range(6)]
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            results=list(pool.map(lambda op:self.service.retry_summary(self.uid,first["id"],op),
+                                  operations))
+        successor=results[0]["id"]
+        self.assertEqual({row["id"] for row in results},{successor})
+        with self.service.db() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs").fetchone()[0],2)
+        for op in operations:
+            self.assertEqual(self.service.find_operation(self.uid,op)["id"],successor)
+            self.assertEqual(self.service.retry_summary(self.uid,first["id"],op)["id"],successor)
+        self.service.process_one()
+        self.assertEqual(self.provider.text_calls,1)
+
+    def test_summary_retry_rejects_wrong_owner_kind_and_nonterminal_source(self):
+        first=self.summary("summary-not-retryable")
+        self.error("job_not_found",self.service.retry_summary,
+                   "other-owner",first["id"],"summary-wrong-owner")
+        self.error("job_not_retryable",self.service.retry_summary,
+                   self.uid,first["id"],"summary-still-queued")
+        self.service.process_one()
+        self.error("job_not_retryable",self.service.retry_summary,
+                   self.uid,first["id"],"summary-already-succeeded")
+        reading=self.reading("reading-not-summary")
+        self.service.cancel_job(self.uid,reading["id"])
+        self.error("job_not_retryable",self.service.retry_summary,
+                   self.uid,reading["id"],"reading-retry-as-summary")
+        self.clock.value+=ai_service.TEXT_RETENTION+1
+        self.error("operation_deleted",self.service.retry_summary,
+                   self.uid,first["id"],"summary-expired-source")
+
+    def test_stale_summary_retry_conflicts_and_latest_options_converge(self):
+        first=self.summary("summary-chain-first")
+        self.service.cancel_job(self.uid,first["id"])
+        second=self.service.retry_summary(self.uid,first["id"],"summary-chain-second")
+        self.service.cancel_job(self.uid,second["id"])
+        third=self.service.retry_summary(self.uid,second["id"],"summary-chain-third")
+        self.error("summary_retry_conflict",self.service.retry_summary,
+                   self.uid,first["id"],"summary-stale-view")
+        self.assertEqual(self.service.options(
+            self.uid,self.run_id,"ru")["existingSummary"]["id"],third["id"])
+        self.assertEqual(self.service.retry_summary(
+            self.uid,first["id"],"summary-chain-second")["id"],second["id"])
+        self.error("operation_conflict",self.service.retry_summary,
+                   self.uid,second["id"],"summary-chain-second")
+        with self.service.db() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs").fetchone()[0],3)
+
+    def test_summary_retry_generation_fences_erasure_during_context_build(self):
+        first=self.summary("summary-erasure-source")
+        self.service.cancel_job(self.uid,first["id"])
+        context=self.service._context
+        def erase_while_building(*args):
+            value=context(*args)
+            self.service.erase(self.uid)
+            return value
+        self.service._context=erase_while_building
+        self.error("operation_deleted",self.service.retry_summary,
+                   self.uid,first["id"],"summary-erased-retry")
+        with self.service.db() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs").fetchone()[0],1)
+        self.assertEqual(self.service.get_job(self.uid,first["id"])["status"],"deleted")
+
+
 class UsageParserTests(unittest.TestCase):
+    def test_observed_cache_write_lifetimes_use_exact_standard_tariffs(self):
+        self.assertEqual(ai_provider.text_cost(OBSERVED_SUMMARY_USAGE), 2475)
+        mixed = {
+            "input_tokens": 12000, "output_tokens": 10, "total_tokens": 12010,
+            "input_tokens_details": {
+                "cached_tokens": 4000, "cache_write_tokens": 7000,
+                "cache_write_tokens_details": {"ttl_30m_tokens": 3000, "ttl_12h_tokens": 4000}},
+            "providerServiceTier": "default",
+        }
+        self.assertEqual(ai_provider.text_cost(mixed), 15000)
+        del mixed["input_tokens_details"]["cache_write_tokens_details"]
+        self.assertEqual(ai_provider.text_cost(mixed), 18750)
+        self.assertEqual(ai_provider.text_cost({
+            "input_tokens": 1, "output_tokens": 0,
+            "input_tokens_details": {"cached_tokens": 1}}), 1)
+
+    def test_unknown_or_inconsistent_cache_write_lifetimes_remain_reserved(self):
+        cases = [
+            None, [], {}, {"ttl_30m_tokens": 1345},
+            {"ttl_30m_tokens": 1345, "ttl_12h_tokens": 0, "future_tier": 0},
+            {"ttl_30m_tokens": 1344, "ttl_12h_tokens": 0},
+            {"ttl_30m_tokens": 1345, "ttl_12h_tokens": 1},
+            {"ttl_30m_tokens": -1, "ttl_12h_tokens": 1346},
+            {"ttl_30m_tokens": "1345", "ttl_12h_tokens": 0},
+            {"ttl_30m_tokens": 1345.0, "ttl_12h_tokens": 0},
+            {"ttl_30m_tokens": 1344, "ttl_12h_tokens": True},
+            {"ttl_30m_tokens": 2**53, "ttl_12h_tokens": 0},
+        ]
+        for lifetimes in cases:
+            usage = copy.deepcopy(OBSERVED_SUMMARY_USAGE)
+            usage["input_tokens_details"]["cache_write_tokens_details"] = lifetimes
+            with self.subTest(lifetimes=lifetimes):
+                self.assertIsNone(ai_provider.text_cost(usage))
+
+    def test_inconsistent_totals_reasoning_and_unpriced_service_tiers_remain_reserved(self):
+        for extra in ({"total_tokens": 1505}, {"total_tokens": "1506"},
+                      {"total_tokens": True},
+                      {"output_tokens_details": {"reasoning_tokens": 159}},
+                      {"output_tokens_details": {"reasoning_tokens": -1}},
+                      {"output_tokens_details": {"reasoning_tokens": True}}):
+            with self.subTest(extra=extra):
+                self.assertIsNone(ai_provider.text_cost({**OBSERVED_SUMMARY_USAGE, **extra}))
+        for tier in ("priority", "fast", "flex", "scale", "auto", "unknown", None, []):
+            with self.subTest(tier=tier):
+                self.assertIsNone(ai_provider.text_cost({
+                    **OBSERVED_SUMMARY_USAGE, "providerServiceTier": tier}))
+
     def test_unexpected_usage_is_unknown_and_never_throws(self):
         values = [None, "", [], {}, {"input_tokens": -1, "output_tokens": 2},
                   {"input_tokens": True, "output_tokens": 2},
@@ -858,6 +1099,8 @@ class UsageParserTests(unittest.TestCase):
                 provider.text("test", {}, {})
         self.assertTrue(caught.exception.uncertain)
         self.assertIsNone(ai_provider.text_cost(caught.exception.usage))
+
+
 
 
 

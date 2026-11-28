@@ -30,6 +30,11 @@ def _response_usage(response):
     if isinstance(model,str) and re.fullmatch(r"[A-Za-z0-9_.:-]{1,160}",model):
         usage = dict(usage) if isinstance(usage,dict) else {}
         usage["providerModel"] = model
+    if "service_tier" in response:
+        usage = dict(usage) if isinstance(usage, dict) else {}
+        tier = response["service_tier"]
+        usage["providerServiceTier"] = tier if tier in (
+            "default", "auto", "flex", "priority", "fast", "scale", "ultrafast") else "unknown"
     return usage
 
 
@@ -74,7 +79,7 @@ class OpenAIProvider:
 
     def text(self, instructions, context, schema):
         payload = {
-            "model": self.text_model, "store": False,
+            "model": self.text_model, "store": False, "service_tier": "default",
             "reasoning": {"effort": "none"},
             "max_output_tokens": MAX_OUTPUT_TOKENS,
             "input": [
@@ -150,35 +155,57 @@ def text_cost(usage):
     if not isinstance(usage, dict):
         return None
     if set(usage) - {"input_tokens","output_tokens","total_tokens","input_tokens_details",
-                     "output_tokens_details","providerModel","type"}:
+                     "output_tokens_details","providerModel","providerServiceTier","type"}:
         return None
     actual_model = usage.get("providerModel")
     if actual_model is not None and (not isinstance(actual_model,str) or not (
             actual_model == TEXT_MODEL or actual_model.startswith(TEXT_MODEL + "-"))):
         return None
+    if usage.get("providerServiceTier", "default") != "default":
+        return None
     incoming = _nonnegative_integer(usage.get("input_tokens"))
     outgoing = _nonnegative_integer(usage.get("output_tokens"))
     if incoming is None or outgoing is None:
         return None
+    if ("total_tokens" in usage and
+            _nonnegative_integer(usage["total_tokens"]) != incoming + outgoing):
+        return None
     details = usage.get("input_tokens_details")
     if details is None:
         details = {}
-    if not isinstance(details, dict) or set(details) - {"cached_tokens","cache_write_tokens"}:
+    if not isinstance(details, dict) or set(details) - {
+            "cached_tokens", "cache_write_tokens", "cache_write_tokens_details"}:
         return None
     output_details = usage.get("output_tokens_details")
     if output_details is not None and (
             not isinstance(output_details,dict) or set(output_details) - {"reasoning_tokens"}):
         return None
+    if isinstance(output_details, dict) and "reasoning_tokens" in output_details:
+        reasoning = _nonnegative_integer(output_details["reasoning_tokens"])
+        if reasoning is None or reasoning > outgoing:
+            return None
     cached = _nonnegative_integer(details.get("cached_tokens", 0))
     writes = _nonnegative_integer(details.get("cache_write_tokens", 0))
     if cached is None or writes is None or cached + writes > incoming:
         return None
-    # Cache-write duration is not inferred from a missing provider field. Use
-    # the highest documented tier (2.5) until billing is reconciled. This is a
-    # conservative tariff estimate, not an assertion about the provider invoice.
-    # Exact integer arithmetic also avoids malformed-count overflow.
-    numerator = 20 * (incoming - cached - writes) + cached + 50 * writes + 100 * outgoing
-    return (numerator + 10) // 20
+    writes_30m, writes_12h = 0, writes
+    if "cache_write_tokens_details" in details:
+        lifetimes = details["cache_write_tokens_details"]
+        if not isinstance(lifetimes, dict) or set(lifetimes) != {
+                "ttl_30m_tokens", "ttl_12h_tokens"}:
+            return None
+        writes_30m = _nonnegative_integer(lifetimes["ttl_30m_tokens"])
+        writes_12h = _nonnegative_integer(lifetimes["ttl_12h_tokens"])
+        if (writes_30m is None or writes_12h is None or
+                writes_30m + writes_12h != writes):
+            return None
+    # Standard Terra tariff per million tokens: ordinary input $1, cache read
+    # $0.05, 30m writes $1.25, 12h writes $2.50, output $5. Missing write
+    # lifetimes conservatively use 12h; malformed/unknown lifetimes remain
+    # reserved. TTL counts are disjoint, so never charge writes twice.
+    numerator = (20 * (incoming - cached - writes) + cached +
+                 25 * writes_30m + 50 * writes_12h + 100 * outgoing)
+    return (numerator + 19) // 20  # Round upward to whole USD millionths.
 
 
 def reserve_text_cost(context_bytes):
