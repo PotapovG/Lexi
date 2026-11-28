@@ -30,6 +30,9 @@
     network:["Не удалось связаться с сервисом. Сохранённые результаты доступны после восстановления связи.","The service could not be reached. Saved results remain available when the connection returns.","无法连接服务。网络恢复后可查看已保存的结果。","تعذّر الاتصال بالخدمة. تبقى النتائج المحفوظة متاحة عند عودة الاتصال.","No se pudo conectar con el servicio. Los resultados guardados seguirán disponibles al recuperar la conexión.","Não foi possível contactar o serviço. Os resultados guardados ficam disponíveis quando a ligação voltar."],
     unavailable:["Эта практика сейчас недоступна. Можно продолжить обычный урок.","This practice is unavailable right now. You can continue the regular course.","此练习暂时不可用。可以继续普通课程。","هذا التدريب غير متاح الآن. يمكنك متابعة الدروس العادية.","Esta práctica no está disponible ahora. Puedes continuar el curso habitual.","Esta prática está indisponível neste momento. Podes continuar o curso habitual."],
     failed:["Не удалось подготовить результат. Обычный прогресс сохранён.","A result could not be prepared. Your ordinary progress is saved.","未能生成结果。普通学习进度已保存。","تعذّر إعداد النتيجة. تقدمك العادي محفوظ.","No se pudo preparar el resultado. El progreso habitual está guardado.","Não foi possível preparar o resultado. O progresso habitual está guardado."],
+    retrySummary:["Повторить разбор","Try summary again","重新生成总结","إعادة محاولة الملخص","Volver a intentar el resumen","Tentar o resumo novamente"],
+    retrySummaryCost:["Повтор отправит отдельный запрос ИИ.","Trying again sends a separate AI request.","重试会发送一个单独的 AI 请求。","ترسل إعادة المحاولة طلباً منفصلاً إلى الذكاء الاصطناعي.","El reintento enviará una nueva solicitud de IA.","Uma nova tentativa envia um pedido de IA separado."],
+    retryUnknownCost:["Стоимость предыдущего запроса пока неизвестна. Повтор может списать средства ещё раз.","The previous request's cost is still unknown. Trying again may incur another charge.","上次请求的费用仍未知，重试可能产生另一笔费用。","لا تزال تكلفة الطلب السابق غير معروفة. قد تترتب على إعادة المحاولة رسوم أخرى.","Aún se desconoce el coste de la solicitud anterior. Reintentarlo puede generar otro cargo.","O custo do pedido anterior ainda é desconhecido. Uma nova tentativa pode gerar outra cobrança."],
     unknown:["Исход прошлого запроса неизвестен. Сначала проверь статус. Автоматического повтора не будет.","The previous request's outcome is unknown. Check its status first. It will not be resent automatically.","上次请求的结果未知。请先查询状态。不会自动重发。","نتيجة الطلب السابق غير معروفة. تحقّق من حالته أولاً. لن يُعاد إرساله تلقائياً.","Se desconoce el resultado de la solicitud anterior. Consulta primero su estado. No se reenviará automáticamente.","O resultado do pedido anterior é desconhecido. Consulta primeiro o estado. Não será reenviado automaticamente."],
     missingOperation:["Сервис пока не нашёл этот запрос. Повторная отправка возможна только по твоему нажатию.","The service has not found this request. Resending requires your explicit action.","服务尚未找到此请求。只有您主动点击才会重新发送。","لم تعثر الخدمة على هذا الطلب. لا تتم إعادة الإرسال إلا بطلب منك.","El servicio no ha encontrado la solicitud. Solo se reenviará si tú lo indicas.","O serviço não encontrou este pedido. Só será reenviado por tua indicação."],
     retrySend:["Повторить ту же отправку","Resend the same request","重发同一请求","إعادة إرسال الطلب نفسه","Reenviar la misma solicitud","Reenviar o mesmo pedido"],
@@ -132,6 +135,7 @@
   const greek=text=>{const node=el("p",text,"lexi-ai-greek");node.lang="el";node.dir="ltr";return node;};
   const mixed=text=>{const node=el("p",text);node.dir="auto";return node;};
   const activeStatus=job=>job&&["queued","running"].includes(job.status);
+  const retryableSummary=job=>job?.kind==="summary"&&["failed","cancelled","unknown"].includes(job.status);
   const key="lexi-ai-pending-v1";
   let current=null,epoch=0,uid=0;
   const uuid=()=>crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
@@ -400,7 +404,8 @@
         ctx.operation=null;persist(ctx);ctx.error=errorKey(error);
         if(["reading_fragment_conflict","reading_fragment_unavailable"].includes(error.body?.error)){
           stopMedia(ctx);ctx.readingFragment=null;ctx.fragmentJobId=null;await reload(ctx);ctx.error="fragmentChanged";
-        }else if(error.status===409&&operation.conversationId&&ctx.conversation){ctx.notice="stale";await refreshConversation(ctx);}
+        }else if(error.status===409&&error.body?.error==="summary_retry_conflict"){await reload(ctx);}
+        else if(error.status===409&&operation.conversationId&&ctx.conversation){ctx.notice="stale";await refreshConversation(ctx);}
       }else ctx.notice="unknown";
     }finally{if(valid(ctx,version)){ctx.posting=false;render(ctx);}}
   }
@@ -533,6 +538,21 @@
     if(busy(ctx)||!await consent(ctx,"summary")||!valid(ctx))return;
     await sendOperation(ctx,operation(ctx,"summary","ai/summary",{runId:ctx.runId,lang:ctx.contentLang}));
   }
+  async function retrySummary(ctx,job){
+    if(busy(ctx)||!retryableSummary(job)||!await consent(ctx,"summary")||!valid(ctx))return;
+    // An unknown outcome is checked before an explicit new paid attempt.
+    // The previous job and its reserved cost remain owned by the server.
+    if(job.status==="unknown"){
+      ctx.posting=true;render(ctx);
+      try{
+        job=await request(ctx,"ai/jobs/"+encodeURIComponent(job.id));
+        await adopt(ctx,job);
+      }catch(error){if(valid(ctx)){ctx.error=errorKey(error);}return;}
+      finally{if(valid(ctx)){ctx.posting=false;render(ctx);}}
+    }
+    if(!valid(ctx)||busy(ctx)||!retryableSummary(job))return;
+    await sendOperation(ctx,operation(ctx,"summary","ai/jobs/"+encodeURIComponent(job.id)+"/retry",{}));
+  }
   async function startDialogue(ctx){
     if(busy(ctx)||!valid(ctx))return;
     const scenarios=ctx.options.dialogues||[],turns=ctx.options.dialogueTurns||ctx.caps.limits?.dialogueTurns||[4,5];
@@ -662,6 +682,11 @@
       const create=button(t("createSummary"),()=>createSummary(ctx),"create-summary");create.disabled=busy(ctx);panel.append(create);return panel;
     }
     panel.append(jobStatus(ctx,job));
+    if(retryableSummary(job)){
+      panel.append(el("p",t(job.status==="unknown"?"retryUnknownCost":"retrySummaryCost"),"lexi-ai-notice"));
+      const retry=button(t("retrySummary"),()=>retrySummary(ctx,job),"retry-summary");
+      retry.disabled=busy(ctx);panel.append(retry);
+    }
     if(job.status!=="succeeded"||!job.result)return panel;
     const result=job.result;
     if(result.evidenceComplete===false)panel.append(el("p",t("partialEvidence"),"lexi-ai-notice"));
@@ -920,6 +945,14 @@
     const detail=event.detail||{},runId=detail.runId||detail.lesson?.runId;
     const host=document.getElementById("lesson-summary-ai");
     if(!host||!runId||!app()?.loggedIn?.())return;
+    // The board replaces its result DOM while translating the same lesson.
+    // Reattach the existing owner/run context so drafts, conversation identity
+    // and in-flight receipts survive both synchronous and refreshed renders.
+    if(current?.runId===runId&&current.owner===app()?.accountKey?.()&&current.caps?.enabled){
+      const ctx=current;ctx.host=host;render(ctx);
+      if(ctx.paused&&!document.hidden)await resumeContext(ctx);
+      return;
+    }
     destroy();host.replaceChildren();host.hidden=true;
     const ctx={host,runId,owner:app()?.accountKey?.(),epoch:++epoch,contentLang:langs.includes(detail.lang)?detail.lang:lang(),caps:null,options:null,
       controllers:new Set(),watches:new Map(),pollPaused:new Set(),reported:new Set(),consents:new Set(),

@@ -62,7 +62,7 @@ const html=["<!doctype html><html><head><meta charset='utf-8'><meta name='viewpo
   "</select><section id='lesson-summary-ai'></section><button id='continue-course'>Continue course</button></main>",
   "<script>("+fixture.toString()+")()</script><script src='/ai_ui.js'></script></body></html>"].join("");
 const server=http.createServer((req,res)=>{
-  if(req.url==="/ai_ui.js"||req.url==="/ai_ui.css"){
+  if(req.url==="/ai_ui.js"||req.url==="/ai_ui.css"||req.url==="/board.js"){
     res.writeHead(200,{"Content-Type":req.url.endsWith(".js")?"application/javascript; charset=utf-8":"text/css; charset=utf-8"});
     res.end(fs.readFileSync(path.join(root,req.url.slice(1))));return;
   }
@@ -84,9 +84,11 @@ const server=http.createServer((req,res)=>{
     const state={caps:copy(caps),jobs:new Map(),ops:new Map(),conversations:new Map(),readingJobs:new Map(),summary:null,
       readingRepeats:new Map(),calls:[],count:0,pendingAlways:false,dropAfterCommit:false,dropBeforeCommit:false,uncertainNext:false,erased:false,...config};
     if(config.disabled)state.caps.enabled=false;
-    if(config.cached){
-      state.summary={id:"cached-summary",kind:"summary",runId,status:"succeeded",result:copy(summaryResult),reported:false};
+    if(config.cached||config.summaryStatus){
+      const status=config.summaryStatus||"succeeded";
+      state.summary={id:"cached-summary",kind:"summary",runId,status,result:status==="succeeded"?copy(summaryResult):null,reported:false,usageState:status==="unknown"?"unknown":"known"};
       state.jobs.set(state.summary.id,state.summary);
+      state.ops.set("original-summary-operation",state.summary);
     }
     function job(kind,fields={}){
       const result={id:"job"+(++state.count),kind,runId,status:"queued",result:null,reported:false,usageState:"reserved",...fields};
@@ -122,6 +124,13 @@ const server=http.createServer((req,res)=>{
         assert.equal(req.headers()["x-lexi-owner"],"synthetic-learner","every AI mutation carries the captured expected owner");
         if(state.expectedOwner&&state.expectedOwner!==req.headers()["x-lexi-owner"])return send({error:"account_changed"},409);
       }
+      if(method==="GET"&&endpoint==="board"){
+        state.boardReads=(state.boardReads||0)+1;
+        const lesson={runId,index:16,chapter:3,name:"Completed lesson",family:"words",attempts:2,correct:1,errors:1,activeSeconds:25};
+        return send({revision:1,round:3,chapterLimit:3,roundReady:false,finished:false,backlog:{due:0,items:[]},lastCompletedLesson:lesson,
+          nodes:[{index:16,number:1,state:"completed",name:lesson.name,stats:lesson}],
+          roundStats:{lessons:[lesson],lessonsCompleted:1,attempts:2,errors:1,activeSeconds:25}});
+      }
       if(method==="GET"&&endpoint==="ai/capabilities")return send(state.caps);
       if(method==="GET"&&endpoint==="ai/options"){
         if(state.erased)return send({error:"lesson_evidence_unavailable"},404);
@@ -148,6 +157,12 @@ const server=http.createServer((req,res)=>{
       let result;
       if(endpoint==="ai/summary"&&method==="POST"){
         result=state.summary||job("summary");state.summary=result;state.ops.set(body.operationId,result);
+      }else if(endpoint.startsWith("ai/jobs/")&&endpoint.endsWith("/retry")&&method==="POST"){
+        if(state.retryConflict)return send({error:"summary_retry_conflict"},409);
+        const previous=state.jobs.get(endpoint.split("/")[2]);
+        assert.ok(previous&&previous.kind==="summary"&&["failed","cancelled","unknown"].includes(previous.status));
+        result=state.ops.get(body.operationId)||job("summary");
+        state.summary=result;state.ops.set(body.operationId,result);
       }else if(endpoint==="ai/conversations"&&method==="POST"){
         result={id:"conversation"+(++state.count),runId,status:"active",revision:0,pendingJob:null,targetTurns:body.turns,history:[],question:{id:"q0",text:"Πώς σε λένε;"},turnCount:0,scopeVersion:"v1"};
         state.conversations.set(result.id,result);state.ops.set(body.operationId,result);
@@ -495,6 +510,88 @@ const server=http.createServer((req,res)=>{
       assert.ok((await page.locator("#lesson-summary-ai").innerText()).includes("This feedback changed"));
       assert.equal(state.readingRepeats.size,0);assert.equal(await page.evaluate(()=>window.__urls.size),0);
       await close();console.log("PASS changed parent rejects stale phrase and discards clip before returning to refreshed whole reading");
+    }
+    {
+      for(const status of ["failed","cancelled","unknown"]){
+        const {page,state,close}=await fresh({summaryStatus:status,fastPoll:true});
+        const previous=state.summary;
+        await page.locator("[data-ai-focus='retry-summary']").waitFor();
+        assert.equal(state.calls.filter(x=>x.method==="POST").length,0);
+        if(status==="unknown")assert.ok((await page.locator("#lesson-summary-ai").innerText()).includes("may incur another charge"));
+        state.dropAfterCommit=status==="unknown";
+        await click(page,"retry-summary");await confirm(page);
+        if(status==="unknown"){
+          await page.locator("[data-ai-focus='recover-operation']").waitFor();
+          await click(page,"recover-operation");
+        }
+        await page.locator(".lexi-ai-claim").first().waitFor();
+        const retries=state.calls.filter(x=>x.method==="POST"&&x.endpoint==="ai/jobs/"+previous.id+"/retry");
+        assert.equal(retries.length,1);
+        assert.ok(retries[0].body.operationId&&retries[0].body.operationId!=="original-summary-operation");
+        assert.notEqual(state.summary.id,previous.id);
+        assert.equal(state.ops.get("original-summary-operation"),previous);
+        assert.equal(previous.status,status);
+        if(status==="unknown"){
+          assert.equal(previous.usageState,"unknown");
+          const check=state.calls.findIndex(x=>x.endpoint==="ai/jobs/"+previous.id&&x.method==="GET");
+          const retry=state.calls.findIndex(x=>x.endpoint==="ai/jobs/"+previous.id+"/retry"&&x.method==="POST");
+          assert.ok(check>=0&&check<retry,"unknown state checked before a fresh paid retry");
+        }
+        assert.equal(await page.locator("[data-ai-focus='retry-summary']").count(),0);
+        await close();
+      }
+      console.log("PASS explicit failed/cancelled/unknown summary retry; fresh operation, warning, old receipt and lost-response recovery");
+    }
+    {
+      const {page,state,close}=await fresh({summaryStatus:"failed",fastPoll:true,retryConflict:true});
+      state.summary={id:"newer-summary",kind:"summary",runId,status:"succeeded",result:copy(summaryResult),reported:false,usageState:"known"};
+      state.jobs.set(state.summary.id,state.summary);
+      await click(page,"retry-summary");await confirm(page);await page.locator(".lexi-ai-claim").first().waitFor();
+      assert.equal(state.calls.filter(x=>x.method==="POST"&&x.endpoint.endsWith("/retry")).length,1);
+      assert.equal(state.calls.filter(x=>x.method==="POST"&&x.endpoint==="ai/summary").length,0);
+      assert.equal(await page.locator("[data-ai-focus='retry-summary']").count(),0);
+      await close();console.log("PASS stale summary retry refreshes the latest server result without another submission");
+    }
+    {
+      const {page,state,close}=await fresh({fastPoll:true});
+      // Load the real board module and its completed-lesson route. Its locale
+      // handler replaces the AI host twice; the standalone fixture alone does not.
+      await page.evaluate(()=>{
+        const root=document.getElementById("board-view"),host=document.getElementById("lesson-summary-ai");
+        const map=document.createElement("div");map.id="board-map";
+        const play=document.createElement("div");play.id="board-play";play.append(host);
+        const message=document.createElement("div");message.id="board-message";root.append(message,map,play);
+        window.LexiUI={lang:()=>document.getElementById("lang").value,t:key=>key};
+      });
+      await page.addScriptTag({url:base+"/board.js"});
+      await page.evaluate(()=>window.lexiBoard.onOpen());
+      await page.locator(".lesson-result-link").click();await page.locator("[data-ai-focus='choose-dialogue']").waitFor();
+      await page.evaluate(()=>{
+        window.__localeRenders=0;window.__localeFinished=0;
+        document.addEventListener("lexi:lesson-complete",()=>window.__localeRenders++);
+        document.getElementById("lang").addEventListener("change",()=>window.lexiBoard.onLanguageChange().then(()=>window.__localeFinished++));
+      });
+      await click(page,"choose-dialogue");await click(page,"start-dialogue");await click(page,"typed-mode");
+      const conversation=[...state.conversations.values()][0];
+      await page.locator("#ai-typed-answer").fill("Μένω στη Λευκωσία.");
+      const callsBefore=state.calls.filter(x=>x.method==="POST").length;
+      await page.evaluate(()=>window.__oldAiHost=document.getElementById("lesson-summary-ai"));
+      await page.locator("#lang").selectOption("ar");await page.waitForFunction(()=>window.__localeFinished===1);
+      assert.equal(await page.evaluate(()=>window.__oldAiHost.isConnected),false);
+      assert.equal(await page.evaluate(()=>window.__localeRenders),2);
+      assert.equal(await page.locator("#ai-typed-answer").inputValue(),"Μένω στη Λευκωσία.");
+      assert.equal(await page.locator("#lesson-summary-ai").getAttribute("dir"),"rtl");
+      assert.equal(state.conversations.size,1);assert.equal(conversation.turnCount,0);
+      assert.equal(state.calls.filter(x=>x.method==="POST").length,callsBefore);
+      await click(page,"send-text");await confirm(page);await page.locator("[data-ai-focus='edit-turn']").waitFor();
+      await click(page,"edit-turn");await page.locator("#ai-transcript-edit").fill("Με λένε Άννα.");
+      const afterAnswer=state.calls.filter(x=>x.method==="POST").length;
+      await page.locator("#lang").selectOption("ru");await page.waitForFunction(()=>window.__localeFinished===2);
+      assert.equal(await page.locator("#ai-transcript-edit").inputValue(),"Με λένε Άννα.");
+      assert.equal(conversation.turnCount,1);assert.equal(state.conversations.size,1);
+      assert.equal(state.calls.filter(x=>x.method==="POST").length,afterAnswer);
+      assert.ok(state.boardReads>=3,"actual board fetch and re-render executed");
+      await close();console.log("PASS real board locale re-renders preserve active dialogue, typed draft, edit draft and operation count");
     }
     assert.deepEqual(allErrors,[]);console.log("PASS no uncaught browser errors; all API/provider work mocked");
   }finally{

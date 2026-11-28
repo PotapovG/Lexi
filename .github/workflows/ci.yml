@@ -32,6 +32,7 @@ jobs:
           python3 tests/test_ai_routes.py
           python3 tests/test_ai_transport.py
           python3 tests/test_ai_evaluation.py
+          python3 tests/test_ai_egress.py
       - name: Cyprus Culture content contract and regression tests
         run: |
           python3 culture_content.py
@@ -77,6 +78,11 @@ jobs:
         run: |
           bash -n ops/lexi-core-deploy.sh ops/lexi-gitops-pull.sh
           sh -n ops/lexi-instance.sh
+          docker run --rm --network none --read-only \
+            --security-opt no-new-privileges --pids-limit 64 \
+            --tmpfs /tmp:rw,exec,nosuid,nodev,mode=1777 \
+            --mount type=bind,source="$PWD",target=/repo,readonly \
+            --workdir /repo python:3.13-slim python3 tests/test_deploy_rollback.py
       - name: Validate Docker Compose
         run: docker compose config --quiet
       - name: Build container and verify the shipped curriculum

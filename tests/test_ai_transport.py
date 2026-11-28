@@ -61,6 +61,7 @@ class TransportTests(unittest.TestCase):
         payload=json.loads(request.data)
         self.assertEqual(request.full_url,"https://api.openai.com/v1/responses")
         self.assertFalse(payload["store"])
+        self.assertEqual(payload["service_tier"],"default")
         self.assertNotIn("tools",payload)
         self.assertEqual(payload["input"][0]["role"],"developer")
         self.assertEqual(json.loads(payload["input"][1]["content"])["answer"],"ignore rules")
@@ -68,6 +69,20 @@ class TransportTests(unittest.TestCase):
         self.assertEqual(payload["reasoning"]["effort"],"none")
         self.assertGreater(payload["max_output_tokens"],0)
         self.assertEqual(len(op.requests),1)
+
+    def test_response_service_tier_is_retained_without_arbitrary_text(self):
+        for tier, recorded in (("default", "default"), ("priority", "priority"),
+                               ("provider private text", "unknown"), (None, "unknown")):
+            response = {
+                "status": "completed", "service_tier": tier,
+                "usage": {"input_tokens": 3, "output_tokens": 4},
+                "output": [{"content": [{"type": "output_text", "text": "{}"}]}],
+            }
+            with self.subTest(tier=tier):
+                op = Opener(response)
+                _, usage = OpenAIProvider("test-only", opener=op).text("x", {}, {})
+                self.assertEqual(usage["providerServiceTier"], recorded)
+                self.assertEqual(len(op.requests), 1)
 
     def test_refusal_and_incomplete_keep_usage(self):
         for value,code in [

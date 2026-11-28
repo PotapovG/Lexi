@@ -37,12 +37,20 @@ tmp=$(mktemp -d "$root/.staging-$sha.XXXXXXXX")
 cleanup() { rm -rf -- "$tmp"; }
 changed_secondary=0
 changed_primary=0
+# The DynamicUser launchers must read the pointer even when umask is private.
+# Use the same atomic writer for both rollout and rollback under deploy.lock.
+write_slot_pointer() {
+    local slot="$1" release_sha="$2"
+    local pointer_tmp="$state/slots/$slot.tmp"
+    printf '%s\n' "$release_sha" >"$pointer_tmp"
+    chown 0:0 "$pointer_tmp"
+    chmod 0644 "$pointer_tmp"
+    mv -f -- "$pointer_tmp" "$state/slots/$slot"
+}
 rollback() {
     echo 'Deploy failed. Restoring prior slot pointers and restarting affected slot(s).' >&2
-    printf '%s\n' "$old_secondary" >"$state/slots/secondary.tmp"
-    mv -f "$state/slots/secondary.tmp" "$state/slots/secondary"
-    printf '%s\n' "$old_primary" >"$state/slots/primary.tmp"
-    mv -f "$state/slots/primary.tmp" "$state/slots/primary"
+    write_slot_pointer secondary "$old_secondary"
+    write_slot_pointer primary "$old_primary"
     if [[ "$changed_secondary" == 1 ]]; then systemctl restart greek-trainer-secondary.service || true; fi
     if [[ "$changed_primary" == 1 ]]; then systemctl restart greek-trainer.service || true; fi
 }
@@ -100,16 +108,12 @@ health() {
 }
 # Caddy continues serving the old primary during the secondary restart.
 trap 'rollback' ERR
-printf '%s\n' "$sha" >"$state/slots/secondary.tmp"
-chmod 0644 "$state/slots/secondary.tmp"
-mv -f "$state/slots/secondary.tmp" "$state/slots/secondary"
+write_slot_pointer secondary "$sha"
 changed_secondary=1
 systemctl restart greek-trainer-secondary.service
 health 18561
 # During primary restart, Caddy's active/passive upstream fallback serves secondary.
-printf '%s\n' "$sha" >"$state/slots/primary.tmp"
-chmod 0644 "$state/slots/primary.tmp"
-mv -f "$state/slots/primary.tmp" "$state/slots/primary"
+write_slot_pointer primary "$sha"
 changed_primary=1
 systemctl restart greek-trainer.service
 health 18560

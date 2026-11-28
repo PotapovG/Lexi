@@ -59,6 +59,32 @@ def _usd(value, fallback):
         return 0
 
 
+def dialogue_request(state, speech, is_edit=False):
+    """Build the production dialogue payload/schema without I/O or state mutation."""
+    context = state["context"]
+    history = state["history"][:]
+    previous = history.pop() if is_edit else None
+    question = previous["question"] if is_edit else state["question"]
+    used = [x["question"]["id"] for x in history] + [question["id"]]
+    remaining = {x["id"]: x for x in context["questions"] if x["id"] not in used}
+    final = len(history) + 1 >= state["targetTurns"]
+    if is_edit and not final and previous.get("nextQuestion"):
+        next_question = previous["nextQuestion"]
+        remaining = {next_question["id"]: next_question}
+    request = {
+        "interfaceLanguage": context["interfaceLanguage"],
+        "chapter": context["chapter"], "allowedGreekVocabulary": context["allowedGreekVocabulary"],
+        "history": [{"question": x["question"]["text"], "answer": x["transcript"],
+                     "reply": x["reply"]} for x in history],
+        "question": question["text"], "answer": speech["transcript"],
+        "origin": speech["origin"], "remainingTurns": state["targetTurns"] - len(history) - 1,
+        "remainingQuestions": [] if final else list(remaining.values()),
+    }
+    if not final and not remaining:
+        raise AIError("scenario_exhausted", 422)
+    return request, curriculum.dialogue_schema(list(remaining), final)
+
+
 def _usage_metadata(usage):
     """Keep numerical accounting facts, never provider text or arbitrary fields."""
     if not isinstance(usage, dict):
@@ -67,6 +93,10 @@ def _usage_metadata(usage):
     model = usage.get("providerModel")
     if isinstance(model,str) and re.fullmatch(r"[A-Za-z0-9_.:-]{1,160}",model):
         result["providerModel"] = model
+    if "providerServiceTier" in usage:
+        tier = usage["providerServiceTier"]
+        result["providerServiceTier"] = tier if tier in (
+            "default", "auto", "flex", "priority", "fast", "scale", "ultrafast") else "unknown"
     if usage.get("type") in ("duration", "tokens"):
         result["type"] = usage["type"]
     for key in ("input_tokens", "output_tokens", "total_tokens", "seconds"):
@@ -82,7 +112,13 @@ def _usage_metadata(usage):
         details = usage.get(key)
         if isinstance(details, dict):
             result[key] = {name: details[name] for name in allowed
-                           if type(details.get(name)) is int and details[name] >= 0}
+                           if type(details.get(name)) is int and 0 <= details[name] <= 2**53 - 1}
+            if key == "input_tokens_details":
+                lifetimes = details.get("cache_write_tokens_details")
+                if isinstance(lifetimes, dict):
+                    result[key]["cache_write_tokens_details"] = {
+                        name: lifetimes[name] for name in ("ttl_30m_tokens", "ttl_12h_tokens")
+                        if type(lifetimes.get(name)) is int and 0 <= lifetimes[name] <= 2**53 - 1}
     return result
 
 @dataclass
@@ -259,16 +295,20 @@ class Service:
                 "readingRepeats":self._reading_jobs(uid,run_id,lang,repeats=True),
                 "conversations":self.list_conversations(uid,run_id)}
 
+    def _latest_summary(self, db, uid, run_id, lang):
+        rows = db.execute("""SELECT * FROM ai_jobs WHERE owner=? AND run_id=?
+            AND kind='summary' AND status!='deleted' AND created>?
+            ORDER BY created DESC,rowid DESC""",
+            (uid,run_id,self.clock()-TEXT_RETENTION)).fetchall()
+        for row in rows:
+            if json.loads(row["payload"] or "{}").get("lang")==lang:
+                return row
+        return None
+
     def _existing_summary(self, uid, run_id, lang):
         with self.db() as db:
-            rows = db.execute("""SELECT * FROM ai_jobs WHERE owner=? AND run_id=?
-                AND kind='summary' AND status!='deleted' AND created>?
-                ORDER BY created""", (uid,run_id,self.clock()-TEXT_RETENTION)).fetchall()
-        for row in rows:
-            payload = json.loads(row["payload"] or "{}")
-            if payload.get("lang")==lang:
-                return self._public_job(row)
-        return None
+            row = self._latest_summary(db,uid,run_id,lang)
+        return self._public_job(row) if row else None
 
     def _reading_jobs(self, uid, run_id, lang, repeats=False):
         with self.db() as db:
@@ -361,6 +401,11 @@ class Service:
         existing=self._existing_summary(uid,run_id,lang)
         if existing:
             return self._alias_existing_job(uid,operation_id,existing["id"],generation)
+        payload,reserve,cache_key=self._summary_request(uid,run_id,lang)
+        return self._enqueue(uid,operation_id,"summary",run_id,payload,reserve,
+                             cache_key=cache_key,expected_generation=generation)
+
+    def _summary_request(self, uid, run_id, lang):
         context=self._context(uid,run_id,lang)
         if not context["evidence"]:
             raise AIError("lesson_evidence_unavailable",422)
@@ -369,9 +414,35 @@ class Service:
         payload={"context":compact,"lang":lang,"promptVersion":PROMPT_VERSION,
                  "model":self.config.text_model}
         reserve=reserve_text_cost(len((_dump(compact)+curriculum.SUMMARY_INSTRUCTIONS+_dump(curriculum.summary_schema(compact))).encode())+512)
-        return self._enqueue(uid,operation_id,"summary",run_id,payload,reserve,
-                             cache_key="summary:"+_hash([run_id,lang,context["hash"],PROMPT_VERSION]),
-                             expected_generation=generation)
+        cache_key="summary:"+_hash([run_id,lang,context["hash"],PROMPT_VERSION])
+        return payload,reserve,cache_key
+
+    def _retry_summary_source(self, db, uid, job_id):
+        row=db.execute("SELECT * FROM ai_jobs WHERE owner=? AND id=?",(uid,job_id)).fetchone()
+        if not row:
+            raise AIError("job_not_found",404)
+        if self._expired(row):
+            raise AIError("operation_deleted",410)
+        if row["kind"]!="summary" or row["status"] not in ("failed","cancelled","unknown"):
+            raise AIError("job_not_retryable",409)
+        return row
+
+    def retry_summary(self, uid, job_id, operation_id):
+        """Explicit fresh attempt; keep the prior receipt and possible paid cost."""
+        self._permission(uid,"summary")
+        job_id,operation_id=_id(job_id),_id(operation_id)
+        generation=self._owner_generation(uid)
+        prior=self._replay(uid,operation_id,"summary",None,{"retryOf":job_id})
+        if prior:
+            return prior
+        with self.db() as db:
+            source=self._retry_summary_source(db,uid,job_id)
+        lang=json.loads(source["payload"] or "{}")["lang"]
+        payload,reserve,_=self._summary_request(uid,source["run_id"],lang)
+        payload["retryOf"]=job_id
+        return self._enqueue(uid,operation_id,"summary",source["run_id"],payload,reserve,
+                             cache_key="summary-retry:"+job_id,
+                             expected_generation=generation,retry_summary_id=job_id)
 
     def _replay(self,uid,operation_id,kind,run_id,fields,conversation_id=None):
         with self.db() as db:
@@ -413,7 +484,7 @@ class Service:
 
     def _enqueue(self, uid, operation_id, kind, run_id, payload, reserve,
                  cache_key=None, conversation_id=None, expected_revision=None,
-                 expected_generation=None):
+                 expected_generation=None, retry_summary_id=None):
         self._permission(uid,kind)
         operation_id=_id(operation_id)
         comparable={k:v for k,v in payload.items() if k!="audioPath"}
@@ -435,6 +506,14 @@ class Service:
             if (db.execute("SELECT 1 FROM ai_reading_edits WHERE owner=? AND operation_id=?", (uid,operation_id)).fetchone()
                     or db.execute("SELECT 1 FROM ai_conversations WHERE owner=? AND operation_id=?", (uid,operation_id)).fetchone()):
                 raise AIError("operation_conflict",409)
+            if retry_summary_id is not None:
+                self._retry_summary_source(db,uid,retry_summary_id)
+                latest=self._latest_summary(db,uid,run_id,payload["lang"])
+                if (latest and latest["id"]!=retry_summary_id and
+                        json.loads(latest["payload"] or "{}").get("retryOf")!=retry_summary_id):
+                    # A stale view must reload the latest attempt rather than
+                    # creating a parallel retry chain or losing request identity.
+                    raise AIError("summary_retry_conflict",409)
             if cache_key:
                 existing=db.execute("SELECT * FROM ai_jobs WHERE owner=? AND cache_key=?",(uid,cache_key)).fetchone()
                 if existing:
@@ -738,7 +817,7 @@ class Service:
         payload={"conversation":state,"conversationRevision":revision,
                  "editedTranscript":text.strip(),"originalJob":job_id,
                  "lang":state["context"]["interfaceLanguage"]}
-        reserve=reserve_text_cost(len((_dump(state)+curriculum.DIALOGUE_INSTRUCTIONS).encode())+24000)
+        reserve=self._dialogue_text_reserve(state,text.strip())
         return self._enqueue(uid,operation_id,"dialogue_edit",row["run_id"],payload,reserve,
                              conversation_id=row["conversation_id"],expected_revision=revision,
                              expected_generation=generation)
@@ -809,6 +888,28 @@ class Service:
             self._delete_audio(row)
         return {"deleted":True,"ordinaryProgressPreserved":True}
 
+    def _dialogue_text_reserve(self, state, text):
+        """Bound the known text request without charging for stored receipt fields."""
+        context = state["context"]
+        questions = context["questions"]
+        # Include every question and history turn: edits/final turns send a
+        # subset. Use the longest question and origin for an upper bound.
+        request = {
+            "interfaceLanguage": context["interfaceLanguage"], "chapter": context["chapter"],
+            "allowedGreekVocabulary": context["allowedGreekVocabulary"],
+            "history": [{"question": x["question"]["text"], "answer": x["transcript"],
+                         "reply": x["reply"]} for x in state["history"]],
+            "question": max((q["text"] for q in questions),
+                            key=lambda value: len(json.dumps(value, ensure_ascii=False).encode())),
+            "answer": text, "origin": "edited_transcript",
+            "remainingTurns": state["targetTurns"], "remainingQuestions": questions,
+        }
+        schema = curriculum.dialogue_schema([q["id"] for q in questions])
+        context_bytes = len((json.dumps(request, ensure_ascii=False) +
+                             curriculum.DIALOGUE_INSTRUCTIONS +
+                             json.dumps(schema, ensure_ascii=False)).encode())
+        return reserve_text_cost(context_bytes + 512)
+
     def text_turn(self,uid,cid,revision,text,operation_id):
         """Explicit meaning-only fallback; never masquerades as voice evidence."""
         self._permission(uid,"dialogue")
@@ -822,7 +923,7 @@ class Service:
         row,state=self._conversation_payload(uid,cid,revision)
         payload={"conversation":state,"conversationRevision":revision,
                  "typedTranscript":text.strip(),"lang":state["context"]["interfaceLanguage"]}
-        reserve=reserve_text_cost(len((_dump(state)+curriculum.DIALOGUE_INSTRUCTIONS).encode())+24000)
+        reserve=self._dialogue_text_reserve(state,text.strip())
         return self._enqueue(uid,operation_id,"dialogue",row["run_id"],payload,reserve,
                              conversation_id=cid,expected_revision=revision,
                              expected_generation=generation)
@@ -967,27 +1068,16 @@ class Service:
     def _dialogue(self,row,payload,speech,calls):
         state=json.loads(_dump(payload["conversation"]))
         context=state["context"]
-        history=state["history"][:]
         is_edit=row["kind"]=="dialogue_edit"
+        request,schema=dialogue_request(state,speech,is_edit)
+        history=state["history"][:]
         previous=history.pop() if is_edit else None
         question=previous["question"] if is_edit else state["question"]
         used=[x["question"]["id"] for x in history]+[question["id"]]
-        remaining={x["id"]:x for x in context["questions"] if x["id"] not in used}
-        final=len(history)+1>=state["targetTurns"]
-        if is_edit and not final and previous.get("nextQuestion"):
-            next_question=previous["nextQuestion"]
-            remaining={next_question["id"]:next_question}
-        request={"interfaceLanguage":context["interfaceLanguage"],
-                 "chapter":context["chapter"],"allowedGreekVocabulary":context["allowedGreekVocabulary"],
-                 "history":[{"question":x["question"]["text"],"answer":x["transcript"],
-                             "reply":x["reply"]} for x in history],
-                 "question":question["text"],"answer":speech["transcript"],
-                 "origin":speech["origin"],"remainingTurns":state["targetTurns"]-len(history)-1,
-                 "remainingQuestions":[] if final else list(remaining.values())}
-        if not final and not remaining:
-            raise AIError("scenario_exhausted",422)
+        remaining={x["id"]:x for x in request["remainingQuestions"]}
+        final=request["remainingTurns"]==0
         value=self._text_call(curriculum.DIALOGUE_INSTRUCTIONS,request,
-                             curriculum.dialogue_schema(list(remaining),final),calls,row=row)
+                             schema,calls,row=row)
         value=curriculum.validate_dialogue(value,context,remaining,final)
         if not value["understood"]:
             return {"kind":"dialogue","status":"recognition_uncertain",
