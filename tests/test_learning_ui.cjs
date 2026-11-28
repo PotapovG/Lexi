@@ -256,25 +256,57 @@ async function testAccountSwitch(browser){
     await page.unroute("**/greek/api/board",dropAnswer);
     await advanceFeedback();
 
-    // Leave while a real answer is committed but its response is still in flight.
-    let delayed=false;
+    // Leave after the real server commits, while delivery is explicitly held.
+    // Rendering the list is optimistic: the durable pause follows the answer.
+    let delayed=false,delayedAnswerPosts=0,answerCommitted,releaseAnswer;
+    const committedAnswer=new Promise(resolve=>{answerCommitted=resolve;});
+    const answerGate=new Promise(resolve=>{releaseAnswer=resolve;});
+    const pausedResponse=page.waitForResponse(response=>{
+      const request=response.request();
+      return new URL(response.url()).pathname==="/greek/api/board"&&
+        request.method()==="POST"&&request.postDataJSON()?.action==="pause";
+    });
     const delayAnswer=async route=>{
       const body=route.request().method()==="POST"?route.request().postDataJSON():null;
-      if(body?.action==="answer"&&!delayed){delayed=true;const response=await route.fetch();await sleep(350);return route.fulfill({response});}
+      if(body?.action==="answer"){
+        delayedAnswerPosts++;
+        if(!delayed){
+          delayed=true;const response=await route.fetch();assert.equal(response.status(),200);
+          answerCommitted(await response.json());await answerGate;
+          return route.fulfill({response});
+        }
+      }
       return route.continue();
     };
     await page.route("**/greek/api/board",delayAnswer);
-    await chooseVisible(false);await page.locator(".lesson-play-top button").click();
-    await page.locator(".lesson-resume button").waitFor();
-    await page.waitForFunction(()=>!document.querySelector("#board-map").hidden);
-    await sleep(450);
-    let away=await board();assert.ok(away.lastReceipt);assert.equal(away.lesson.paused,true);
-    assert.equal(await page.locator("#board-play").isVisible(),false,"late receipt does not reopen a dismissed lesson");
-    await page.locator(".lesson-resume button").click();
-    await page.locator("#lesson-feedback").waitFor({state:"visible"});
-    await advanceFeedback();
-    assert.equal((await board()).lesson.paused,false,"receipt recovery resumes the next question before scoring");
-    await page.unroute("**/greek/api/board",delayAnswer);
+    try{
+      await chooseVisible(false);
+      const committedWhileAway=await committedAnswer;
+      await page.locator(".lesson-play-top button").click();
+      await page.locator(".lesson-resume button").waitFor();
+      await page.waitForFunction(()=>!document.querySelector("#board-map").hidden);
+      assert.equal(await page.locator("#board-play").isVisible(),false,"dismissal does not wait for the held answer");
+      releaseAnswer();
+      const pauseResponse=await pausedResponse;
+      assert.equal(pauseResponse.status(),200);
+      assert.equal((await pauseResponse.json()).lesson.paused,true,"deferred pause commits after answer delivery");
+      await pauseResponse.finished();
+      const away=await board();assert.ok(away.lastReceipt);assert.equal(away.lesson.paused,true);
+      assert.equal(away.lastReceipt.requestId,committedWhileAway.lastReceipt.requestId,"pause preserves the committed answer receipt");
+      assert.equal(delayedAnswerPosts,1,"leaving never submits the answer twice");
+      assert.equal(await page.locator("#board-play").isVisible(),false,"late receipt does not reopen a dismissed lesson");
+      await page.locator(".lesson-resume button").click();
+      await page.locator("#lesson-feedback").waitFor({state:"visible"});
+      await advanceFeedback();
+      assert.equal((await board()).lesson.paused,false,"receipt recovery resumes the next question before scoring");
+    }finally{
+      releaseAnswer();await page.unroute("**/greek/api/board",delayAnswer);
+    }
+    if(process.env.LEXI_UI_CASE==="pause-after-answer"){
+      assert.deepEqual(errors,[],"no uncaught frontend exceptions");
+      console.log("PASS: committed answer held through exit; deferred pause acknowledged; receipt preserved once; late answer stays hidden; resume succeeds.");
+      return;
+    }
 
     let seenTyped=false,seenDialogue=false,seenOrder=false,completed=0,steps=0;
     while(completed<6&&steps++<120){
