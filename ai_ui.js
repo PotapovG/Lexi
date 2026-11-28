@@ -3,6 +3,19 @@
   "use strict";
   const langs=["ru","en","zh","ar","es","pt"];
   const rows={
+    summaryIntro:["Пояснения к ответам и небольшая практика по теме урока. Оценка урока сохраняется.","Understand your answers and practise one lesson topic. Your lesson grade stays the same.","看懂答案，并练习本课的一个重点。课程成绩不会改变。","افهم إجاباتك وتدرّب على نقطة من الدرس. تبقى درجة الدرس كما هي.","Comprende tus respuestas y practica un punto de la lección. Tu nota se mantiene.","Compreende as tuas respostas e pratica um ponto da lição. A tua nota mantém-se."],
+    upgradeSummary:["Получить подробный разбор","Get detailed feedback","获取详细讲解","الحصول على شرح مفصّل","Recibir un análisis detallado","Receber uma análise detalhada"],
+    upgradeSummaryCost:["Для подробного разбора будет отправлен новый запрос ИИ.","Detailed feedback sends a new AI request.","获取详细讲解会发送一个新的 AI 请求。","يتطلب الشرح المفصّل إرسال طلب جديد إلى الذكاء الاصطناعي.","El análisis detallado enviará una nueva solicitud de IA.","A análise detalhada envia um novo pedido de IA."],
+    focusRepair:["Разберём подробнее","Let's look more closely","仔细看一看","لنتأمل هذه النقطة","Veámoslo con más detalle","Vamos ver com mais atenção"],
+    focusReinforce:["Закрепим","Build on what you know","巩固所学","لنثبّت ما تعلّمته","Afianza lo aprendido","Consolida o que aprendeste"],
+    focusLimited:["Небольшая практика","A little practice","小练习","تدريب قصير","Una breve práctica","Uma breve prática"],
+    practiceExamples:["Примеры для практики","Practice examples","练习例句","أمثلة للتدريب","Ejemplos para practicar","Exemplos para praticar"],
+    quickCheckTitle:["Попробуй применить","Try it yourself","试着运用","جرّب بنفسك","Pruébalo","Experimenta"],
+    quickCheckHint:["Выбери ответ, затем проверь себя.","Choose an answer, then check it.","选择一个答案，然后检查。","اختر إجابة، ثم تحقّق منها.","Elige una respuesta y compruébala.","Escolhe uma resposta e verifica-a."],
+    checkAnswer:["Проверить","Check answer","检查答案","تحقّق من الإجابة","Comprobar respuesta","Verificar resposta"],
+    checkCorrect:["Верно","That's right","答对了","صحيح","Correcto","Certo"],
+    checkReview:["Разберём ответ","Let's look at the answer","看看答案解析","لنراجع الإجابة","Veamos la respuesta","Vamos analisar a resposta"],
+    correctAnswer:["Подходящий ответ: {answer}","Answer: {answer}","答案：{answer}","الإجابة: {answer}","Respuesta: {answer}","Resposta: {answer}"],
     title:["Практика с ИИ","Practice with AI","AI 练习","تدريب بالذكاء الاصطناعي","Práctica con IA","Prática com IA"],
     optional:["По желанию","Optional","自愿使用","اختياري","Opcional","Opcional"],
     intro:["Разбор урока, чтение вслух и короткий разговор. Оценки урока не меняются.","Reflect on the lesson, read aloud or try a short conversation. Your lesson grades stay the same.","回顾课程、朗读或进行简短对话。不会改变课程成绩。","راجع الدرس أو اقرأ بصوت عالٍ أو جرّب حواراً قصيراً. تبقى درجات الدرس كما هي.","Repasa la lección, lee en voz alta o prueba una conversación breve. Las notas de la lección se conservan.","Revê a lição, lê em voz alta ou experimenta uma conversa breve. As notas da lição mantêm-se."],
@@ -84,7 +97,6 @@
     example:["Пример из урока","Example from your lesson","课程中的例子","مثال من درسك","Ejemplo de tu lección","Exemplo da tua lição"],
     nextStep:["Следующий шаг","Next step","下一步","الخطوة التالية","Siguiente paso","Próximo passo"],
     existingReview:["Открыть «Мои ошибки»","Open My mistakes","打开“我的错题”","فتح «أخطائي»","Abrir Mis errores","Abrir Os meus erros"],
-    reviewNote:["Откроется существующая очередь повторения; конкретная карточка может быть не первой.","This opens the existing review queue; the suggested card may not be first.","将打开现有复习队列，建议卡片可能不在首位。","ستُفتح قائمة المراجعة الحالية؛ قد لا تكون البطاقة المقترحة أولاً.","Se abrirá la cola de repaso existente; puede que la tarjeta sugerida no sea la primera.","Abre a fila de revisão existente; a ficha sugerida pode não ser a primeira."],
     partialEvidence:["Сохранена только часть ответов этого урока. Разбор ограничен ими.","Only part of this lesson's answers were recorded. Feedback covers those answers only.","仅保存了本课部分答案，反馈只涵盖这些答案。","حُفظ جزء فقط من إجابات هذا الدرس. الملاحظات تقتصر عليها.","Solo se guardó parte de las respuestas de esta lección. Los comentarios se limitan a ellas.","Só foi guardada parte das respostas desta lição. Os comentários limitam-se a essas respostas."],
     advisory:["Совет ИИ, а не новая оценка. Можно сообщить о неточности.","AI advice, not a new grade. You can report an inaccuracy.","这是 AI 建议，不是新的评分。可以报告不准确之处。","نصيحة من الذكاء الاصطناعي وليست درجة جديدة. يمكنك الإبلاغ عن خطأ.","Es una sugerencia de IA, no una nota nueva. Puedes señalar una imprecisión.","É uma sugestão de IA, não uma nova nota. Podes assinalar uma imprecisão."],
     scenario:["Первый вопрос","First question","第一个问题","السؤال الأول","Primera pregunta","Primeira pergunta"],
@@ -136,6 +148,8 @@
   const mixed=text=>{const node=el("p",text);node.dir="auto";return node;};
   const activeStatus=job=>job&&["queued","running"].includes(job.status);
   const retryableSummary=job=>job?.kind==="summary"&&["failed","cancelled","unknown"].includes(job.status);
+  const upgradeableSummary=job=>job?.kind==="summary"&&job.status==="succeeded"&&job.upgradeAvailable===true&&job.result?.summaryVersion!==2;
+  const repeatableSummary=job=>retryableSummary(job)||upgradeableSummary(job);
   const key="lexi-ai-pending-v1";
   let current=null,epoch=0,uid=0;
   const uuid=()=>crypto.randomUUID?.()||Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,"0")).join("");
@@ -222,7 +236,7 @@
   }
   function destroy(clear=false){
     const ctx=current;if(!ctx)return;
-    suspend(ctx);ctx.edit=null;ctx.typedText="";ctx.operation=null;
+    suspend(ctx);ctx.edit=null;ctx.typedText="";ctx.operation=null;ctx.summaryChecks.clear();
     if(clear){try{sessionStorage.removeItem(key);}catch{}ctx.host.replaceChildren();ctx.host.hidden=true;}
     current=null;
   }
@@ -311,6 +325,12 @@
       if(valid(ctx,version)&&selected&&ctx.conversation?.id===id){ctx.error=errorKey(error);ctx.needsConversationRefresh=true;render(ctx);}
     }
   }
+  function rememberSummary(ctx,job){
+    // Answers belong to one account context and one saved job. Locale rerenders
+    // keep their own local attempt; another job must never inherit its feedback.
+    if(ctx.summary?.id!==job?.id)ctx.summaryChecks.clear();
+    ctx.summary=job;
+  }
   async function adopt(ctx,value,meta={}){
     if(!valid(ctx))return;
     if(Array.isArray(value.history)&&typeof value.targetTurns==="number"){
@@ -324,7 +344,7 @@
       }else render(ctx,true);
       return;
     }
-    if(value.kind==="summary")ctx.summary=value;
+    if(value.kind==="summary")rememberSummary(ctx,value);
     else if(value.kind==="reading")rememberReading(ctx,value,meta);
     else if(value.kind==="dialogue"||value.kind==="dialogue_edit"){
       const conversationId=value.conversationId||meta.conversationId;
@@ -361,7 +381,7 @@
         const updated=await request(ctx,"ai/jobs/"+encodeURIComponent(job.id));
         if(!valid(ctx,version))return;
         // Adopt without recursively resetting the bounded poll count.
-        if(updated.kind==="summary")ctx.summary=updated;
+        if(updated.kind==="summary")rememberSummary(ctx,updated);
         else if(updated.kind==="reading")rememberReading(ctx,updated);
         else if(ctx.conversation?.id===(updated.conversationId||meta.conversationId))ctx.dialogueJob=updated;
         if(activeStatus(updated)){render(ctx);watchJob(ctx,updated,meta,count+1);}
@@ -437,7 +457,7 @@
       const options=await request(ctx,"ai/options?"+new URLSearchParams({runId:ctx.runId,lang:ctx.contentLang}));
       if(!valid(ctx,version))return;
       ctx.options=options;ctx.ready=true;ctx.error=null;
-      ctx.summary=options.existingSummary||null;
+      rememberSummary(ctx,options.existingSummary||null);
       ctx.readingJobs=new Map((options.readingJobs||[]).map(job=>[job.readingId,job]));
       ctx.readingRepeats=new Map((options.readingRepeats||[]).map(job=>[job.id,job]));
       if(ctx.readingFragment){
@@ -539,7 +559,7 @@
     await sendOperation(ctx,operation(ctx,"summary","ai/summary",{runId:ctx.runId,lang:ctx.contentLang}));
   }
   async function retrySummary(ctx,job){
-    if(busy(ctx)||!retryableSummary(job)||!await consent(ctx,"summary")||!valid(ctx))return;
+    if(busy(ctx)||!repeatableSummary(job)||ctx.summary?.id!==job.id||!await consent(ctx,"summary")||!valid(ctx))return;
     // An unknown outcome is checked before an explicit new paid attempt.
     // The previous job and its reserved cost remain owned by the server.
     if(job.status==="unknown"){
@@ -550,7 +570,7 @@
       }catch(error){if(valid(ctx)){ctx.error=errorKey(error);}return;}
       finally{if(valid(ctx)){ctx.posting=false;render(ctx);}}
     }
-    if(!valid(ctx)||busy(ctx)||!retryableSummary(job))return;
+    if(!valid(ctx)||busy(ctx)||!repeatableSummary(job)||ctx.summary?.id!==job.id)return;
     await sendOperation(ctx,operation(ctx,"summary","ai/jobs/"+encodeURIComponent(job.id)+"/retry",{}));
   }
   async function startDialogue(ctx){
@@ -604,7 +624,7 @@
     try{
       const value=await request(ctx,"ai/erase",{confirm:true});
       if(!valid(ctx))return;
-      if(value.deleted){ctx.erasing=null;ctx.erased=true;ctx.summary=null;ctx.dialogueJob=null;ctx.conversation=null;ctx.readingJobs.clear();ctx.readingRepeats.clear();ctx.readingFragment=null;ctx.fragmentJobId=null;ctx.options={readings:[],dialogues:[],conversations:[]};}
+      if(value.deleted){ctx.erasing=null;ctx.erased=true;rememberSummary(ctx,null);ctx.dialogueJob=null;ctx.conversation=null;ctx.readingJobs.clear();ctx.readingRepeats.clear();ctx.readingFragment=null;ctx.fragmentJobId=null;ctx.options={readings:[],dialogues:[],conversations:[]};}
       else ctx.erasing="unknown";
     }catch{if(valid(ctx))ctx.erasing="unknown";}
     finally{if(valid(ctx)){ctx.posting=false;render(ctx);}}
@@ -675,6 +695,76 @@
     actions.append(save,button(t("cancel"),()=>{ctx.edit=null;render(ctx);},"cancel-edit"));box.append(actions);return box;
   }
 
+  function paragraphs(parent,text,contentLang){
+    if(typeof text!=="string")return;
+    for(const part of text.split(/\n\s*\n/).map(value=>value.trim()).filter(Boolean)){
+      const paragraph=mixed(part);paragraph.lang=contentLang;paragraph.className="lexi-ai-explanation";parent.append(paragraph);
+    }
+  }
+  function localSummaryCheck(ctx,job,check){
+    if(!check||typeof check.question!=="string"||!check.question.trim()||!Array.isArray(check.choices)||
+      check.choices.length<2||check.choices.length>4||check.choices.some(choice=>typeof choice!=="string"||!choice.trim())||
+      !Number.isInteger(check.answerIndex)||check.answerIndex<0||check.answerIndex>=check.choices.length||
+      typeof check.explanation!=="string"||!check.explanation.trim())return null;
+    const language=lang();
+    if(!ctx.summaryChecks.has(language))ctx.summaryChecks.set(language,{choice:null,revealed:false});
+    const attempt=ctx.summaryChecks.get(language);
+    const section=el("section",undefined,"lexi-ai-check");
+    section.append(el("h5",t("quickCheckTitle")));
+    const hint=el("p",t("quickCheckHint"),"lexi-ai-muted");hint.id="lexi-ai-check-hint";section.append(hint);
+    const group=el("fieldset"),legend=el("legend",check.question);
+    legend.dir="auto";legend.lang=ctx.contentLang;group.append(legend);group.setAttribute("aria-describedby",hint.id);
+    for(const [index,choice] of check.choices.entries()){
+      const label=el("label",undefined,"lexi-ai-check-choice"),input=el("input"),caption=el("span",choice);
+      input.type="radio";input.name="lexi-ai-summary-check";input.value=String(index);
+      input.id="lexi-ai-summary-choice-"+index;input.dataset.aiFocus="summary-choice-"+index;
+      input.checked=attempt.choice===index;label.htmlFor=input.id;caption.dir="auto";caption.lang=ctx.contentLang;
+      if(input.checked)label.classList.add("is-selected");
+      if(attempt.revealed&&index===check.answerIndex)label.classList.add("is-answer");
+      input.addEventListener("change",()=>{
+        if(!valid(ctx)||ctx.summary?.id!==job.id||lang()!==language)return;
+        attempt.choice=index;attempt.revealed=false;render(ctx);
+      });
+      label.append(input,caption);group.append(label);
+    }
+    section.append(group);
+    const submit=button(t("checkAnswer"),()=>{
+      if(!valid(ctx)||ctx.summary?.id!==job.id||lang()!==language||attempt.choice===null)return;
+      // This is local comprehension practice: no request, grade, attempt or SRS.
+      attempt.revealed=true;render(ctx);
+    },"check-summary-answer");
+    submit.disabled=attempt.choice===null;submit.setAttribute("aria-describedby","lexi-ai-check-feedback");section.append(submit);
+    const feedback=el("div",undefined,"lexi-ai-check-feedback");feedback.id="lexi-ai-check-feedback";
+    feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");feedback.setAttribute("aria-atomic","true");
+    if(attempt.revealed){
+      feedback.append(el("p",t(attempt.choice===check.answerIndex?"checkCorrect":"checkReview"),"lexi-ai-check-verdict"));
+      const answer=mixed(t("correctAnswer",{answer:check.choices[check.answerIndex]}));feedback.append(answer);
+      paragraphs(feedback,check.explanation,ctx.contentLang);
+    }
+    section.append(feedback);return section;
+  }
+  function tutoringSummary(ctx,job){
+    const result=job.result,focus=result.focus||{},box=el("div",undefined,"lexi-ai-tutoring");
+    box.dataset.summaryVersion="2";
+    const takeaway=el("div",undefined,"lexi-ai-takeaway");paragraphs(takeaway,result.takeaway?.text,ctx.contentLang);box.append(takeaway);
+    const detail=el("section",undefined,"lexi-ai-focus");
+    detail.append(el("span",t(focus.mode==="repair"?"focusRepair":focus.mode==="reinforce"?"focusReinforce":"focusLimited"),"lexi-ai-label"));
+    const title=el("h4",focus.title||"");title.dir="auto";title.lang=ctx.contentLang;detail.append(title);
+    paragraphs(detail,focus.explanation,ctx.contentLang);
+    const examples=Array.isArray(focus.examples)?focus.examples.slice(0,3):[];
+    if(examples.length){
+      const practice=el("section",undefined,"lexi-ai-examples"),list=el("ul");
+      practice.append(el("h5",t("practiceExamples")));
+      for(const example of examples){
+        const item=el("li"),translation=mixed(example.translation||"");translation.lang=ctx.contentLang;
+        item.append(greek(example.greek||""),translation);list.append(item);
+      }
+      practice.append(list);detail.append(practice);
+    }
+    box.append(detail);
+    const check=localSummaryCheck(ctx,job,result.quickCheck);if(check)box.append(check);
+    return box;
+  }
   function summaryPanel(ctx){
     const panel=el("section",undefined,"lexi-ai-section");panel.append(el("h3",t("summary")));
     const job=ctx.summary;
@@ -690,24 +780,32 @@
     if(job.status!=="succeeded"||!job.result)return panel;
     const result=job.result;
     if(result.evidenceComplete===false)panel.append(el("p",t("partialEvidence"),"lexi-ai-notice"));
-    const claim=(value,title)=>{
-      const section=el("div",undefined,"lexi-ai-claim");section.append(el("h4",title),mixed(value?.text||""));
-      if(value?.example){section.append(el("span",t("example"),"lexi-ai-label"));const quote=el("blockquote",value.example);quote.dir="auto";section.append(quote);}
-      return section;
-    };
-    panel.append(claim(result.observation,t("observation")));
-    if(Array.isArray(result.improvements)&&result.improvements.length){
-      panel.append(el("h4",t("improvements")));
-      for(const item of result.improvements.slice(0,2)){
-        const box=el("div",undefined,"lexi-ai-claim");box.append(mixed(item.text));
-        if(item.example){box.append(el("span",t("example"),"lexi-ai-label"));const quote=el("blockquote",item.example);quote.dir="auto";box.append(quote);}
-        panel.append(box);
-      }
+    if(upgradeableSummary(job)){
+      const upgrade=el("div",undefined,"lexi-ai-upgrade");
+      const request=button(t("upgradeSummary"),()=>retrySummary(ctx,job),"upgrade-summary",true);
+      request.disabled=busy(ctx);upgrade.append(request,el("p",t("upgradeSummaryCost"),"lexi-ai-muted"));panel.append(upgrade);
     }
-    if(result.nextStep)panel.append(el("h4",t("nextStep")),mixed(result.nextStep));
-    if(result.targetCardId&&app()?.routeToExistingReview){
-      panel.append(button(t("existingReview"),()=>{stopMedia(ctx);app().routeToExistingReview(result.targetCardId);},"existing-review"));
-      panel.append(el("p",t("reviewNote"),"lexi-ai-muted"));
+    if(result.summaryVersion===2)panel.append(tutoringSummary(ctx,job));
+    else{
+      const claim=(value,title)=>{
+        const section=el("div",undefined,"lexi-ai-claim");section.append(el("h4",title),mixed(value?.text||""));
+        if(value?.example){section.append(el("span",t("example"),"lexi-ai-label"));const quote=el("blockquote",value.example);quote.dir="auto";section.append(quote);}
+        return section;
+      };
+      panel.append(claim(result.observation,t("observation")));
+      if(Array.isArray(result.improvements)&&result.improvements.length){
+        panel.append(el("h4",t("improvements")));
+        for(const item of result.improvements.slice(0,2)){
+          const box=el("div",undefined,"lexi-ai-claim");box.append(mixed(item.text));
+          if(item.example){box.append(el("span",t("example"),"lexi-ai-label"));const quote=el("blockquote",item.example);quote.dir="auto";box.append(quote);}
+          panel.append(box);
+        }
+      }
+      if(result.nextStep)panel.append(el("h4",t("nextStep")),mixed(result.nextStep));
+    }
+    if(result.targetCardId&&(result.summaryVersion!==2||result.focus?.mode==="repair")&&app()?.routeToExistingReview){
+      const followup=el("div",undefined,"lexi-ai-followup");
+      followup.append(button(t("existingReview"),()=>{stopMedia(ctx);app().routeToExistingReview(result.targetCardId);},"existing-review"));panel.append(followup);
     }
     panel.append(el("p",t("advisory"),"lexi-ai-muted"),reporting(ctx,job));return panel;
   }
@@ -881,7 +979,8 @@
     const host=ctx.host;host.hidden=false;host.className="lexi-ai";host.dir=lang()==="ar"?"rtl":"ltr";host.lang=lang();
     const fragment=document.createDocumentFragment(),header=el("header",undefined,"lexi-ai-header"),title=el("h2",t("title"));
     title.tabIndex=-1;title.id="lexi-ai-title";host.setAttribute("aria-labelledby",title.id);
-    header.append(el("span",t("optional"),"lexi-ai-kicker"),title,el("p",t("intro"),"lexi-ai-muted"));fragment.append(header);
+    const intro=ctx.caps.features?.summary&&!ctx.caps.features?.reading&&!ctx.caps.features?.dialogue?"summaryIntro":"intro";
+    header.append(el("span",t("optional"),"lexi-ai-kicker"),title,el("p",t(intro),"lexi-ai-muted"));fragment.append(header);
     if(ctx.erased){fragment.append(el("p",t("erased"),"lexi-ai-positive"));host.replaceChildren(fragment);return;}
     if(ctx.erasing){
       const message=el("p",t(ctx.erasing==="pending"?"erasing":"eraseUnknown"));message.setAttribute("role","status");fragment.append(message);
@@ -956,7 +1055,7 @@
     destroy();host.replaceChildren();host.hidden=true;
     const ctx={host,runId,owner:app()?.accountKey?.(),epoch:++epoch,contentLang:langs.includes(detail.lang)?detail.lang:lang(),caps:null,options:null,
       controllers:new Set(),watches:new Map(),pollPaused:new Set(),reported:new Set(),consents:new Set(),
-      mode:"overview",summary:null,readingJobs:new Map(),readingRepeats:new Map(),readingId:null,readingFragment:null,fragmentJobId:null,conversation:null,dialogueJob:null,
+      mode:"overview",summary:null,summaryChecks:new Map(),readingJobs:new Map(),readingRepeats:new Map(),readingId:null,readingFragment:null,fragmentJobId:null,conversation:null,dialogueJob:null,
       media:null,mediaEpoch:0,paused:false,posting:false,ready:false,error:null,notice:null,edit:null,typed:false,typedText:""};
     current=ctx;restore(ctx);
     try{

@@ -28,6 +28,7 @@ jobs:
       - name: Optional AI offline safety and transport contracts
         run: |
           python3 tests/test_ai_curriculum.py
+          python3 tests/test_ai_teaching.py
           python3 tests/test_ai_service.py
           python3 tests/test_ai_routes.py
           python3 tests/test_ai_transport.py

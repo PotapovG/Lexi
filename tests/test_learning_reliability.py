@@ -190,7 +190,10 @@ class EvidenceTests(IsolatedDatabase):
             evidence.begin(db,self.uid,active)
             evidence.record(db,self.uid,active,dict(action="answer",selected="first"),
                             {"feedback":{"correct":False,"answer":"canonical",
-                                         "answerErrorType":"spelling"}},str(uuid4()))
+                                         "answerErrorType":"spelling",
+                                         "clozeGreek":"Το βιβλίο.",
+                                         "clozeTranslation":"The book.",
+                                         "clozeTranslationLang":"en"}},str(uuid4()))
             active["at"]=1
             complete=dict(index=0,chapter=1,attempts=1,correct=0,errors=1,skips=1,total=2)
             evidence.record(db,self.uid,active,dict(action="answer",selected="unverified"),
@@ -201,6 +204,8 @@ class EvidenceTests(IsolatedDatabase):
             self.assertTrue(snapshot["evidenceComplete"])
             self.assertEqual(snapshot["evidence"][0]["selected"],"first")
             self.assertEqual(snapshot["evidence"][0]["result"]["answerErrorType"],"spelling")
+            self.assertEqual(snapshot["evidence"][0]["result"]["clozeTranslationLang"],"en")
+            self.assertEqual(snapshot["evidence"][0]["result"]["clozeTranslation"],"The book.")
             self.assertIsNone(snapshot["evidence"][0]["assisted"])
             self.assertIsNone(evidence.get_snapshot(db,"another-student",active["runId"]))
             with self.assertRaisesRegex(ValueError,"already_completed"):
