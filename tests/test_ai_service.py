@@ -53,6 +53,7 @@ class Clock:
 class Provider:
     def __init__(self):
         self.text_calls = 0
+        self.text_requests = []
         self.audio_calls = 0
         self.transcript = "Καλημέρα."
         self.text_usage = {"input_tokens": 20, "output_tokens": 10}
@@ -61,8 +62,10 @@ class Provider:
         self.on_audio = None
         self.text_error = None
 
-    def text(self, instructions, context, schema):
+    def text(self, instructions, context, schema, *, max_output_tokens=ai_provider.MAX_OUTPUT_TOKENS):
         self.text_calls += 1
+        self.text_requests.append({"instructions": instructions, "context": copy.deepcopy(context),
+                                   "schema": copy.deepcopy(schema), "max_output_tokens": max_output_tokens})
         if self.on_text:
             self.on_text()
         if self.text_error:
@@ -73,6 +76,26 @@ class Provider:
                       "correction": "", "explanation": "",
                       "nextQuestionId": questions[0]["id"] if questions else "",
                       "finalNote": ""}
+        elif "takeaway" in schema.get("properties", {}):
+            evidence = context["evidence"]
+            verified = [e for e in evidence if not e.get("skipped") and not e.get("unverified")
+                        and type(e.get("correct")) is bool]
+            focus = next((e for e in verified if e["correct"] is False),
+                         verified[0] if verified else evidence[0])
+            ids = [focus["evidenceId"]]
+            support = context["teachingSupport"]
+            examples = [e["id"] for e in support["examples"]
+                        if set(e["evidenceIds"]) & set(ids)]
+            checks = [e["id"] for e in support["checks"]
+                      if set(e["evidenceIds"]) & set(ids)]
+            mode = "repair" if verified and focus["correct"] is False else "reinforce" if verified else "limited"
+            result = {
+                "takeaway": {"text": "Synthetic supported takeaway.", "evidenceIds": ids},
+                "focus": {"mode": mode, "title": "Synthetic practice focus.",
+                          "evidenceIds": ids, "explanation": "Practise the expression and its meaning from the supplied lesson evidence.",
+                          "exampleIds": examples[:1] if verified else []},
+                "quickCheckId": checks[0] if verified and checks else "", "targetCardId": "",
+            }
         else:
             result = {"observation": {"text": "Synthetic supported observation.",
                                       "evidenceIds": ["e0"], "example": ""},
@@ -129,6 +152,7 @@ class AIServiceTests(unittest.TestCase):
                           "answer": "Καλημέρα.", "hintUsageKnown": False,
                           "assisted": None}],
             "eligibleTargets": [],
+            "teachingSupport": {"references": [], "examples": [], "checks": [], "constraints": {}},
             "readings": [{"id": "reading-001", "text": "Καλημέρα.",
                           "sourceVersion": "synthetic-reading-001"},
                          {"id": "reading-002", "text": "Ευχαριστώ.",
@@ -172,6 +196,24 @@ class AIServiceTests(unittest.TestCase):
 
     def summary(self, operation="summary-operation"):
         return self.service.summary(self.uid, self.run_id, "ru", operation)
+
+    def legacy_summary(self, operation="legacy-summary-operation", process=True):
+        compact = {k: self.context[k] for k in (
+            "version", "interfaceLanguage", "chapter", "sourceVersion", "rubricVersion",
+            "evidenceComplete", "evidence", "eligibleTargets", "hash")}
+        payload = {"context": compact, "lang": "ru", "promptVersion": ai_service.PROMPT_VERSION,
+                   "model": self.config.text_model}
+        reserve = ai_provider.reserve_text_cost(
+            len((ai_service._dump(compact) + ai_curriculum.LEGACY_SUMMARY_INSTRUCTIONS +
+                 ai_service._dump(ai_curriculum.legacy_summary_schema(compact))).encode()) + 512)
+        job = self.service._enqueue(
+            self.uid, operation, "summary", self.run_id, payload, reserve,
+            cache_key="summary:" + ai_service._hash([
+                self.run_id, "ru", compact["hash"], ai_service.PROMPT_VERSION]),
+            expected_generation=self.service._owner_generation(self.uid))
+        if process:
+            self.assertTrue(self.service.process_one())
+        return self.service.get_job(self.uid, job["id"])
 
     def conversation(self, operation="conversation-operation", turns=4):
         return self.service.start_conversation(
@@ -849,6 +891,164 @@ class AIServiceTests(unittest.TestCase):
         with self.service.db() as db:
             self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs WHERE status!='deleted'").fetchone()[0],0)
 
+
+    def test_v2_summary_uses_current_context_prompt_and_matching_output_reserve(self):
+        with patch.object(ai_service, "reserve_text_cost", wraps=ai_provider.reserve_text_cost) as reserve:
+            job = self.summary("summary-v2-contract")
+        self.assertEqual(reserve.call_args.kwargs["max_output_tokens"], 1400)
+        row = self.row(job["id"])
+        payload = json.loads(row["payload"])
+        self.assertEqual(payload["summaryVersion"], 2)
+        self.assertEqual(payload["promptVersion"], ai_service.SUMMARY_PROMPT_VERSION)
+        self.assertEqual(payload["context"]["teachingSupport"], self.context["teachingSupport"])
+        self.assertFalse(job["upgradeAvailable"])
+        self.assertGreaterEqual(row["reserved"], 1400 * 5 + 1500)
+        self.assertTrue(self.service.process_one())
+        result = self.service.get_job(self.uid, job["id"])
+        self.assertEqual(result["status"], "succeeded")
+        self.assertEqual(result["result"]["summaryVersion"], 2)
+        self.assertFalse(result["upgradeAvailable"])
+        self.assertNotIn("exampleIds", result["result"]["focus"])
+        self.assertEqual(result["result"]["focus"]["examples"], [])
+        self.assertIsNone(result["result"]["quickCheck"])
+        self.assertEqual(self.provider.text_requests[-1]["max_output_tokens"], 1400)
+        self.assertEqual(self.provider.text_requests[-1]["instructions"], ai_curriculum.SUMMARY_INSTRUCTIONS)
+        usage = json.loads(self.row(job["id"])["usage"])
+        self.assertEqual(usage["promptVersion"], ai_service.SUMMARY_PROMPT_VERSION)
+        conversation = self.conversation("unchanged-dialogue-cap")
+        dialogue = self.typed_turn(conversation, "unchanged-dialogue-turn")
+        self.assertTrue(self.service.process_one())
+        self.assertEqual(self.row(dialogue["id"])["status"], "succeeded")
+        self.assertEqual(self.provider.text_requests[-1]["max_output_tokens"], 900)
+        self.assertEqual(self.provider.text_requests[-1]["instructions"], ai_curriculum.DIALOGUE_INSTRUCTIONS)
+
+    def test_pending_legacy_summary_keeps_original_prompt_schema_and_output_cap(self):
+        job = self.legacy_summary("pending-legacy-summary", process=False)
+        self.assertEqual(job["status"], "queued")
+        self.assertFalse(job["upgradeAvailable"])
+        self.error("job_not_retryable", self.service.retry_summary,
+                   self.uid, job["id"], "pending-legacy-upgrade")
+        self.assertTrue(self.service.process_one())
+        saved = self.service.get_job(self.uid, job["id"])
+        self.assertEqual(saved["status"], "succeeded")
+        self.assertTrue(saved["upgradeAvailable"])
+        self.assertIn("observation", saved["result"])
+        self.assertNotIn("takeaway", saved["result"])
+        self.assertNotEqual(saved["result"].get("summaryVersion"), 2)
+        request = self.provider.text_requests[-1]
+        self.assertEqual(request["instructions"], ai_curriculum.LEGACY_SUMMARY_INSTRUCTIONS)
+        self.assertIn("observation", request["schema"]["properties"])
+        self.assertEqual(request["max_output_tokens"], 900)
+        self.assertEqual(json.loads(self.row(job["id"])["usage"])["promptVersion"], ai_service.PROMPT_VERSION)
+
+    def test_legacy_success_upgrade_is_explicit_and_preserves_immutable_result_receipt_and_cost(self):
+        legacy = self.legacy_summary("legacy-success-receipt")
+        original = self.row(legacy["id"])
+        self.assertTrue(legacy["upgradeAvailable"])
+        self.assertEqual(self.summary("legacy-summary-refresh")["id"], legacy["id"])
+        self.assertEqual(self.service.options(self.uid, self.run_id, "ru")["existingSummary"]["id"], legacy["id"])
+        self.assertEqual(self.provider.text_calls, 1)
+        self.error("job_not_found", self.service.retry_summary,
+                   "another-owner", legacy["id"], "foreign-legacy-upgrade")
+        current = self.service.retry_summary(self.uid, legacy["id"], "explicit-legacy-upgrade")
+        self.assertNotEqual(current["id"], legacy["id"])
+        self.assertFalse(current["upgradeAvailable"])
+        self.assertEqual(self.row(legacy["id"]), original)
+        self.assertEqual(self.service.retry_summary(
+            self.uid, legacy["id"], "explicit-legacy-upgrade")["id"], current["id"])
+        self.assertTrue(self.service.process_one())
+        saved = self.service.get_job(self.uid, current["id"])
+        self.assertEqual((saved["status"], saved["result"]["summaryVersion"]), ("succeeded", 2))
+        self.assertFalse(saved["upgradeAvailable"])
+        self.assertEqual(self.service.find_operation(
+            self.uid, "legacy-success-receipt")["result"], legacy["result"])
+        self.assertEqual(self.row(legacy["id"]), original)
+        self.assertEqual(self.summary("current-summary-refresh")["id"], current["id"])
+        self.error("job_not_retryable", self.service.retry_summary,
+                   self.uid, current["id"], "current-summary-regenerate")
+        self.assertEqual(self.provider.text_calls, 2)
+
+    def test_legacy_upgrade_keeps_unknown_original_spend_and_obeys_combined_budget(self):
+        self.provider.text_usage = None
+        legacy = self.legacy_summary("legacy-unknown-usage")
+        original = self.row(legacy["id"])
+        self.assertEqual(legacy["status"], "succeeded")
+        self.assertTrue(legacy["upgradeAvailable"])
+        self.assertIsNone(original["actual"])
+        _, reserve, _ = self.service._summary_request(self.uid, self.run_id, "ru")
+        self.config.month_limit = original["reserved"] + reserve - 1
+        self.error("ai_budget_limit", self.service.retry_summary,
+                   self.uid, legacy["id"], "budgeted-legacy-upgrade")
+        self.config.month_limit += 1
+        current = self.service.retry_summary(self.uid, legacy["id"], "budgeted-legacy-upgrade")
+        with self.service.db() as db:
+            total = db.execute("SELECT SUM(COALESCE(actual,reserved)) FROM ai_jobs").fetchone()[0]
+        self.assertEqual(total, self.config.month_limit)
+        self.provider.text_usage = {"input_tokens": 20, "output_tokens": 10}
+        self.assertTrue(self.service.process_one())
+        self.assertEqual(self.row(current["id"])["status"], "succeeded")
+        self.assertEqual(self.row(legacy["id"]), original)
+
+    def test_concurrent_legacy_upgrade_coalesces_and_stale_upgrade_preserves_receipts(self):
+        legacy = self.legacy_summary("legacy-upgrade-chain")
+        operations = ["concurrent-legacy-upgrade-%d" % n for n in range(6)]
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            current = list(pool.map(
+                lambda op: self.service.retry_summary(self.uid, legacy["id"], op), operations))
+        successor = current[0]["id"]
+        self.assertEqual({job["id"] for job in current}, {successor})
+        for op in operations:
+            self.assertEqual(self.service.find_operation(self.uid, op)["id"], successor)
+        self.provider.text_error = ai_provider.ProviderError("provider_limit")
+        self.assertTrue(self.service.process_one())
+        self.assertEqual(self.row(successor)["status"], "failed")
+        latest = self.service.retry_summary(self.uid, successor, "upgrade-chain-retry")
+        self.error("summary_retry_conflict", self.service.retry_summary,
+                   self.uid, legacy["id"], "stale-legacy-upgrade")
+        self.assertEqual(self.service.retry_summary(
+            self.uid, legacy["id"], operations[0])["id"], successor)
+        self.provider.text_error = None
+        self.assertTrue(self.service.process_one())
+        refreshed = self.service.options(self.uid, self.run_id, "ru")["existingSummary"]
+        self.assertEqual((refreshed["id"], refreshed["status"]), (latest["id"], "succeeded"))
+        self.assertFalse(refreshed["upgradeAvailable"])
+        self.assertEqual(self.summary("upgrade-chain-refresh")["id"], latest["id"])
+        self.assertEqual(self.provider.text_calls, 3)
+        with self.service.db() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs").fetchone()[0], 3)
+
+    def test_failed_legacy_retry_builds_v2_and_expired_legacy_is_not_upgradeable(self):
+        self.provider.text_error = ai_provider.ProviderError("provider_limit")
+        legacy = self.legacy_summary("failed-legacy-summary")
+        self.assertEqual(legacy["status"], "failed")
+        self.assertFalse(legacy["upgradeAvailable"])
+        current = self.service.retry_summary(self.uid, legacy["id"], "failed-legacy-v2-retry")
+        payload = json.loads(self.row(current["id"])["payload"])
+        self.assertEqual(payload["summaryVersion"], 2)
+        self.assertEqual(payload["context"]["teachingSupport"], self.context["teachingSupport"])
+        self.provider.text_error = None
+        self.assertTrue(self.service.process_one())
+        self.assertEqual(self.provider.text_requests[-1]["max_output_tokens"], 1400)
+        self.assertEqual(self.row(current["id"])["status"], "succeeded")
+        self.clock.value += ai_service.TEXT_RETENTION + 1
+        self.assertFalse(self.service.get_job(self.uid, legacy["id"])["upgradeAvailable"])
+        self.error("operation_deleted", self.service.retry_summary,
+                   self.uid, legacy["id"], "expired-legacy-upgrade")
+
+    def test_legacy_upgrade_generation_fences_erasure_during_context_build(self):
+        legacy = self.legacy_summary("legacy-generation-source")
+        context = self.service._context
+        def erase_while_building(*args):
+            value = context(*args)
+            self.service.erase(self.uid)
+            return value
+        self.service._context = erase_while_building
+        self.error("operation_deleted", self.service.retry_summary,
+                   self.uid, legacy["id"], "erased-legacy-upgrade")
+        with self.service.db() as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs").fetchone()[0], 1)
+        self.assertEqual(self.provider.text_calls, 1)
+        self.assertFalse(self.service.get_job(self.uid, legacy["id"])["upgradeAvailable"])
 
     def test_summary_retry_is_explicit_and_preserves_previous_receipt(self):
         first=self.summary("summary-before-failure")

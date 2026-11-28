@@ -17,6 +17,16 @@ const reading={id:"dlg001",chapter:1,text:"Καλημέρα. Με λένε Μα�
 const summaryResult={kind:"summary",observation:{text:"You completed the saved practice.",evidenceIds:["e1"],example:"Καλημέρα"},
   improvements:[{text:"Try the saved article form again.",evidenceIds:["e2"],example:"τη"}],
   nextStep:"Review familiar words.",targetCardId:"w001",evidenceComplete:true,advisory:true};
+const summaryV2Result={kind:"summary",summaryVersion:2,
+  takeaway:{text:"You recognised the people in the lesson. Look more closely at the words for possession.",evidenceIds:["e1"]},
+  focus:{mode:"repair",title:"Who does μου refer to?",evidenceIds:["e2"],
+    explanation:"The noun φίλος names the person. The short word after it tells us whose friend it is.\n\nUse μου for “my” and σου for “your”. Changing that word changes the owner.",
+    examples:[{greek:"Αυτός είναι ο φίλος μου.",translation:"This is my friend."},
+      {greek:"Αυτός είναι ο φίλος σου.",translation:"This is your friend."}]},
+  quickCheck:{question:"You want to say “my friend”. Which phrase fits?",
+    choices:["ο φίλος μου","ο φίλος σου","ο φίλος του"],answerIndex:0,
+    explanation:"μου means “my”; σου means “your”. The noun stays φίλος in both phrases.",evidenceIds:["e2"]},
+  targetCardId:"w001",evidenceComplete:true,scopeVersion:"v2",advisory:true};
 function fixture(){
   window.__loggedIn=true;window.__account="synthetic-learner";window.__reviewCalls=[];window.__accountReconciles=0;
   window.LexiApp={loggedIn:()=>window.__loggedIn,accountKey:()=>window.__account,currentLang:()=>document.getElementById("lang").value,
@@ -86,7 +96,7 @@ const server=http.createServer((req,res)=>{
     if(config.disabled)state.caps.enabled=false;
     if(config.cached||config.summaryStatus){
       const status=config.summaryStatus||"succeeded";
-      state.summary={id:"cached-summary",kind:"summary",runId,status,result:status==="succeeded"?copy(summaryResult):null,reported:false,usageState:status==="unknown"?"unknown":"known"};
+      state.summary={id:"cached-summary",kind:"summary",runId,status,result:status==="succeeded"?copy(config.cachedResult||summaryResult):null,upgradeAvailable:config.upgradeAvailable===true,reported:false,usageState:status==="unknown"?"unknown":"known"};
       state.jobs.set(state.summary.id,state.summary);
       state.ops.set("original-summary-operation",state.summary);
     }
@@ -97,7 +107,7 @@ const server=http.createServer((req,res)=>{
     function settle(value){
       if(!["queued","running"].includes(value.status)||state.pendingAlways)return;
       value.status="succeeded";value.usageState="known";
-      if(value.kind==="summary")value.result=copy(summaryResult);
+      if(value.kind==="summary")value.result=copy(state.generatedSummary||summaryResult);
       else if(value.kind==="reading")value.result=value.fragment?
         {kind:"reading",readingId:"dlg001",reference:value.fragment.text,transcript:value.fragment.text,
           fragment:copy(value.fragment),origin:"asr",edited:false,comparison:[],matchingContent:true,hasMoreDifferences:false,pronunciationAssessed:false,languageErrors:null,revision:0}:
@@ -160,7 +170,7 @@ const server=http.createServer((req,res)=>{
       }else if(endpoint.startsWith("ai/jobs/")&&endpoint.endsWith("/retry")&&method==="POST"){
         if(state.retryConflict)return send({error:"summary_retry_conflict"},409);
         const previous=state.jobs.get(endpoint.split("/")[2]);
-        assert.ok(previous&&previous.kind==="summary"&&["failed","cancelled","unknown"].includes(previous.status));
+        assert.ok(previous&&previous.kind==="summary"&&(["failed","cancelled","unknown"].includes(previous.status)||(previous.status==="succeeded"&&previous.upgradeAvailable===true)));
         result=state.ops.get(body.operationId)||job("summary");
         state.summary=result;state.ops.set(body.operationId,result);
       }else if(endpoint==="ai/conversations"&&method==="POST"){
@@ -206,7 +216,7 @@ const server=http.createServer((req,res)=>{
     await page.locator("#lang").selectOption(config.lang||"en");
     const open=()=>page.evaluate(run=>document.dispatchEvent(new CustomEvent("lexi:lesson-complete",{detail:{runId:run,lesson:{runId:run,chapter:3},chapter:3,lang:document.getElementById("lang").value,board:{}}})),runId);
     await open();
-    if(!config.disabled)await page.locator("[data-ai-focus='choose-reading']").waitFor();
+    if(!config.disabled)await page.locator(".lexi-ai-section").first().waitFor();
     return {page,state,open,close:()=>context.close()};
   }
   const click=(page,key)=>page.locator("[data-ai-focus='"+key+"']").click();
@@ -592,6 +602,142 @@ const server=http.createServer((req,res)=>{
       assert.equal(state.calls.filter(x=>x.method==="POST").length,afterAnswer);
       assert.ok(state.boardReads>=3,"actual board fetch and re-render executed");
       await close();console.log("PASS real board locale re-renders preserve active dialogue, typed draft, edit draft and operation count");
+    }
+    {
+      const summaryCaps={...copy(caps),features:{summary:true,reading:false,dialogue:false}};
+      const {page,state,open,close}=await fresh({cached:true,cachedResult:summaryV2Result,caps:summaryCaps});
+      await page.locator(".lexi-ai-tutoring").waitFor();
+      assert.equal(await page.locator(".lexi-ai-focus>h4").innerText(),summaryV2Result.focus.title);
+      assert.equal(await page.locator(".lexi-ai-focus>.lexi-ai-explanation").count(),2);
+      assert.equal(await page.locator(".lexi-ai-examples li").count(),2);
+      assert.equal(await page.locator(".lexi-ai-tutoring blockquote").count(),0);
+      assert.equal(await page.locator(".lexi-ai-examples .lexi-ai-greek").first().getAttribute("lang"),"el");
+      assert.equal(await page.locator(".lexi-ai-examples .lexi-ai-greek").first().getAttribute("dir"),"ltr");
+      const introduction=await page.locator(".lexi-ai-header").innerText();
+      assert.ok(!introduction.includes("read aloud")&&!introduction.includes("conversation"));
+      assert.equal(await page.locator("[data-ai-focus='choose-reading']").count(),0);
+      assert.equal(await page.locator("[data-ai-focus='choose-dialogue']").count(),0);
+      assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").count(),0);
+      const group=page.getByRole("group",{name:summaryV2Result.quickCheck.question});
+      assert.equal(await group.getByRole("radio").count(),3);
+      assert.equal(await page.locator("[data-ai-focus='check-summary-answer']").isDisabled(),true);
+      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"");
+      const callsBefore=state.calls.length,receipt=copy(state.summary);
+      await group.getByRole("radio").nth(0).focus();await page.keyboard.press("ArrowDown");
+      assert.equal(await group.getByRole("radio").nth(1).isChecked(),true);
+      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","selection alone does not reveal the answer");
+      await page.keyboard.press("Tab");
+      assert.equal(await page.evaluate(()=>document.activeElement.dataset.aiFocus),"check-summary-answer");
+      await page.keyboard.press("Enter");
+      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("Let's look at the answer"));
+      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("ο φίλος μου"));
+      assert.equal(await page.locator(".lexi-ai-check-feedback").getAttribute("role"),"status");
+      assert.equal(await page.locator(".lexi-ai-check-feedback").getAttribute("aria-live"),"polite");
+      await open();
+      assert.equal(await group.getByRole("radio").nth(1).isChecked(),true);
+      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("ο φίλος μου"));
+      await page.locator("#lang").selectOption("ar");
+      assert.equal(await page.locator(".lexi-ai-check input:checked").count(),0);
+      assert.equal(await page.locator("[data-ai-focus='check-summary-answer']").isDisabled(),true);
+      await page.locator(".lexi-ai-check input").nth(0).check();await click(page,"check-summary-answer");
+      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("صحيح"));
+      await page.locator("#lang").selectOption("en");
+      assert.equal(await group.getByRole("radio").nth(1).isChecked(),true);
+      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("Let's look at the answer"));
+      await group.getByRole("radio").nth(0).check();
+      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","another local attempt can be checked");
+      await click(page,"check-summary-answer");
+      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("That's right"));
+      assert.equal(state.calls.length,callsBefore,"local choice, checking and rerenders make no network request");
+      assert.deepEqual(state.summary,receipt,"local practice does not mutate the saved summary");
+      assert.deepEqual(await page.evaluate(()=>window.__reviewCalls),[]);
+      state.summary={...copy(receipt),id:"different-saved-summary"};
+      state.jobs.set(state.summary.id,state.summary);
+      await page.evaluate(()=>{
+        document.dispatchEvent(new Event("lexi:page-leave"));
+        document.dispatchEvent(new CustomEvent("lexi:page-enter",{detail:{page:"board"}}));
+      });
+      await page.waitForFunction(()=>document.querySelector(".lexi-ai-check input")&&!document.querySelector(".lexi-ai-check input:checked"));
+      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","a different job clears local answers");
+      await page.locator(".lexi-ai-check input").nth(0).check();await click(page,"check-summary-answer");
+      await page.evaluate(()=>{
+        document.dispatchEvent(new Event("lexi:logout"));
+        window.__account="another-synthetic-learner";window.__loggedIn=true;
+      });
+      await open();await page.locator(".lexi-ai-tutoring").waitFor();
+      assert.equal(await page.locator(".lexi-ai-check input:checked").count(),0);
+      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","account changes clear local answers");
+      assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
+      await close();console.log("PASS v2 teaching focus, keyboard local check without network/grading, locale rerenders and job/account isolation");
+    }
+    {
+      const {page,state,close}=await fresh({cached:true,upgradeAvailable:true,generatedSummary:summaryV2Result,fastPoll:true,lang:"ru"});
+      const previous=state.summary;
+      assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").innerText(),"Получить подробный разбор");
+      assert.equal(await page.locator(".lexi-ai-claim").first().innerText().then(text=>text.includes(previous.result.observation.text)),true);
+      assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
+      await click(page,"upgrade-summary");await click(page,"dialog-cancel");
+      assert.equal(state.calls.filter(call=>call.method==="POST").length,0,"cancelled upgrade consent never submits");
+      state.dropAfterCommit=true;
+      await click(page,"upgrade-summary");await confirm(page);
+      await page.locator("[data-ai-focus='recover-operation']").waitFor();
+      assert.equal(await page.locator(".lexi-ai-claim").count()>0,true,"legacy feedback remains available during uncertain submission");
+      await click(page,"recover-operation");await page.locator(".lexi-ai-tutoring").waitFor();
+      const upgrades=state.calls.filter(call=>call.method==="POST"&&call.endpoint==="ai/jobs/"+previous.id+"/retry");
+      assert.equal(upgrades.length,1);
+      assert.ok(upgrades[0].body.operationId&&upgrades[0].body.operationId!=="original-summary-operation");
+      assert.equal(state.calls.filter(call=>call.method==="POST"&&call.endpoint==="ai/summary").length,0);
+      assert.equal(previous.status,"succeeded");assert.equal(previous.result.summaryVersion,undefined);
+      assert.equal(state.ops.get("original-summary-operation"),previous);
+      assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").count(),0);
+      await close();console.log("PASS explicit legacy upgrade consent, preserved receipt, fresh operation and lost-response recovery without another paid submission");
+    }
+    {
+      const examplesLabels={ru:"Примеры для практики",en:"Practice examples",zh:"练习例句",ar:"أمثلة للتدريب",es:"Ejemplos para practicar",pt:"Exemplos para praticar"};
+      const checkLabels={ru:"Проверить",en:"Check answer",zh:"检查答案",ar:"تحقّق من الإجابة",es:"Comprobar respuesta",pt:"Verificar resposta"};
+      for(const language of ["ru","en","zh","ar","es","pt"]){
+        const result=copy(summaryV2Result);
+        result.focus.title="<img src=x onerror=alert(1)> "+result.focus.title;
+        result.focus.explanation+="\n\n"+"μου".repeat(100);
+        result.focus.examples.push({greek:"Αυτή είναι η φίλη μου.",translation:"This is my friend."});
+        result.focus.examples.push({greek:"Αυτή είναι η φίλη σου.",translation:"This is your friend."});
+        const {page,state,close}=await fresh({cached:true,cachedResult:result,lang:language});
+        await page.setViewportSize({width:320,height:780});await noOverflow(page,"v2 light "+language);
+        assert.equal(await page.locator(".lexi-ai-examples h5").innerText(),examplesLabels[language]);
+        assert.equal(await page.locator("[data-ai-focus='check-summary-answer']").innerText(),checkLabels[language]);
+        assert.equal(await page.locator(".lexi-ai-examples li").count(),3);
+        assert.equal(await page.locator(".lexi-ai-tutoring img").count(),0);
+        assert.equal(await page.locator(".lexi-ai-tutoring").innerText().then(text=>text.includes("e1")||text.includes("e2")),false);
+        assert.equal(await page.locator("#lesson-summary-ai").getAttribute("dir"),language==="ar"?"rtl":"ltr");
+        assert.equal(await page.locator(".lexi-ai-examples .lexi-ai-greek").first().getAttribute("dir"),"ltr");
+        if(process.env.LEXI_ARTIFACT_DIR&&["ru","ar"].includes(language))
+          await page.screenshot({path:path.join(process.env.LEXI_ARTIFACT_DIR,"ai_tutoring_"+language+"_320.png"),fullPage:true});
+        await page.evaluate(()=>{
+          const colors={"--bg":"#0c1621","--panel":"#142332","--line":"#3d5261","--text":"#e5efef","--muted":"#aac1c4","--accent":"#83c9c2","--accent-text":"#102a2b"};
+          for(const [name,value] of Object.entries(colors))document.documentElement.style.setProperty(name,value);
+        });
+        await noOverflow(page,"v2 dark "+language);
+        assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
+        await close();
+      }
+      console.log("PASS six v2 locales, escaped provider text, bounded practice examples, 320px light/dark layouts and Greek/Arabic direction");
+    }
+    {
+      for(const [mode,quickCheck] of [
+        ["reinforce",null],
+        ["limited",{...copy(summaryV2Result.quickCheck),answerIndex:8}],
+        ["repair",{...copy(summaryV2Result.quickCheck),choices:["only one"]}]
+      ]){
+        const result=copy(summaryV2Result);result.focus.mode=mode;result.quickCheck=quickCheck;
+        const {page,state,close}=await fresh({cached:true,cachedResult:result});
+        assert.equal(await page.locator(".lexi-ai-check").count(),0);
+        assert.equal(await page.locator(".lexi-ai-focus>h4").innerText(),result.focus.title);
+        assert.equal(await page.locator("[data-ai-focus='existing-review']").count(),mode==="repair"?1:0);
+        assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").count(),0);
+        assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
+        await close();
+      }
+      console.log("PASS optional/malformed local checks suppressed and review remains secondary only when useful");
     }
     assert.deepEqual(allErrors,[]);console.log("PASS no uncaught browser errors; all API/provider work mocked");
   }finally{

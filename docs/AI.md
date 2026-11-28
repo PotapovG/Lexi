@@ -1,11 +1,10 @@
 # Optional AI learning experience
 
-Status: implementation staged behind default-off gates. The planned first
-activation is an `internal`, summary-only cohort containing only the owner's
-explicit account ID; this document does not record that activation as complete.
-Controlled provider-check evidence is recorded separately in
-[Internal AI validation](AI_INTERNAL_VALIDATION.md). Greek speech quality and
-the human/mobile learner pilot are **not yet validated**.
+Status: the owner-only `internal`, summary-only cohort is active. Ordinary
+learners remain behind default-off gates. Controlled provider-check evidence is
+recorded in [Internal AI validation](AI_INTERNAL_VALIDATION.md) and the
+[summary quality review](AI_SUMMARY_QUALITY.md). Greek speech quality and the
+human/mobile learner pilot are **not yet validated**.
 Scope: [#54–65](https://github.com/PotapovG/Lexi/issues/54), authorized by the
 owner on 2026-11-26. This extends existing lesson results and practice; it adds
 no separate course, mode, grading system or spaced-repetition ledger.
@@ -21,13 +20,30 @@ the course.
 A summary uses the completed run's first submitted answers. It distinguishes
 graded, skipped, unverified and assisted evidence. Where hint use was not
 recorded, that fact remains unknown. Historical aggregate-only lessons do not
-receive invented answer evidence. At most two improvement points are shown;
-examples must occur in cited evidence, and the proposed review card must be an
-existing card within the lesson's chapter scope. These structural checks do not
-prove the semantic truth of generated prose: feedback remains advisory and
-requires a real pilot. A failed, cancelled or unknown summary can be retried
-only by an explicit learner action. The previous receipt remains available;
-an unknown earlier charge remains reserved, and a new attempt may cost money.
+receive invented answer evidence.
+
+Summary version 2 presents one grounded teaching focus: a concrete takeaway,
+an explanation of the relevant meaning or grammatical distinction, up to three
+bilingual examples, and one optional check inside the completed lesson. It does
+not require generic praise or a fixed number of errors. Correct-only work gets
+reinforcement and transfer; unverified/skipped work never becomes negative
+evidence. The context preserves accepted alternatives, authoritative grammar
+feedback and whether the task was recognition or typed production.
+
+The model selects example/check IDs from a bounded server-owned pool. The server
+supplies their text, translations and answer key. Examples are labelled as
+practice material, not the learner's answers. The check is local and advisory:
+neither selecting nor checking an answer calls the provider, writes an attempt
+or changes the lesson score, progress, error debt or SRS. A relevant existing
+review card can still lead to the ordinary mistakes queue as a secondary action.
+
+Successful legacy reports remain readable and are not regenerated automatically.
+An explicit `Get detailed feedback` action can upgrade a legacy report once,
+using the same retry/receipt mechanism as failed, cancelled or unknown jobs.
+The original receipt/result remains available. Unknown earlier charges remain
+reserved and any new provider request must pass the current budget checks.
+These structural gates do not prove the semantic truth of all generated prose;
+the owner pilot and independent Greek/editorial review remain necessary.
 
 Reading recognition is independent of the displayed reference: the full
 reference and keyword hints are not sent to transcription. The UI shows
@@ -73,7 +89,7 @@ elliptical follow-ups and duplicate intents are not used to manufacture turns.
 | `dlg006:0` | Τι δουλειά κάνει η μητέρα σου; |
 | `dlg006:2` | Τι δουλειά κάνει ο πατέρας σου; |
 
-The context records `version=lexi-ai-scope-2` and
+The context records `version=lexi-ai-scope-3` and
 `questionPolicyVersion=lexi-ai-questions-2`. Chapter/grammar gates still filter
 the list for each lesson; eight policy entries do not mean eight questions are
 available in every chapter. The model chooses only an eligible remaining ID.
@@ -136,7 +152,7 @@ normal release procedure for both serving processes. Do not print secrets in
 shell commands, service status output, screenshots or issue comments. Keep the
 established exact `GREEK_ORIGIN`, private upstream and HTTPS configuration.
 
-For the planned first owner cohort, configure `LEXI_AI_STAGE=internal`,
+The active owner cohort uses `LEXI_AI_STAGE=internal`,
 `LEXI_AI_FEATURES=summary` and an explicit owner-only `LEXI_AI_COHORT`, with a
 small operational budget. Keep `LEXI_AI_SPEECH_VALIDATED=0`. The speech gate
 also applies to internal accounts: a successful text probe or synthetic audio
@@ -191,7 +207,8 @@ deny-any/localhost policy during refresh and rollback.
 The adapter uses the official fixed OpenAI API origin, without arbitrary base
 URLs, provider tools, redirects, background responses or automatic paid retries.
 Text uses Responses with `store:false`, strict JSON Schema,
-`reasoning.effort=none`, `service_tier=default` and a 900-token output cap.
+`reasoning.effort=none`, `service_tier=default` and a 900-token output cap for dialogue and legacy summaries. Version 2
+summary generation uses a 1,400-token cap with a matching budget reservation.
 The explicit tier requests Standard processing rather than inheriting the
 project's `auto` tier. Refusal, incomplete
 generation, malformed JSON and business-schema failures have separate safe
@@ -308,7 +325,7 @@ profile; they must not replay that action under the new account.
 | GET `capabilities` | Enabled features, device decoder availability, limits |
 | GET `options?runId=…&lang=…` | Eligible existing materials and saved results |
 | POST `summary` | Request the first summary or recover the latest saved attempt for a completed run and locale |
-| POST `jobs/:id/retry` | Explicitly retry an owned failed/cancelled/unknown summary with a fresh operation ID |
+| POST `jobs/:id/retry` | Explicitly retry an owned failed/cancelled/unknown summary or upgrade a successful legacy report with a fresh operation ID |
 | POST `conversations` | Start an eligible four/five-turn conversation |
 | POST `audio?…` | Bounded raw audio body; no base64 expansion |
 | GET `jobs/:id` | Owner-scoped job/result status |
@@ -322,8 +339,9 @@ profile; they must not replay that action under the new account.
 | POST `erase` | Erase AI data with explicit confirmation |
 
 For a summary retry, send `{"operationId":"<fresh-operation-id>"}` to
-`jobs/:previousSummaryId/retry`. Only a terminal `failed`, `cancelled` or
-`unknown` summary owned by the current account is eligible. The new job
+`jobs/:previousSummaryId/retry`. An owned terminal `failed`, `cancelled` or `unknown` summary is eligible.
+A successful legacy summary is also eligible when `upgradeAvailable=true`;
+successful version 2 reports cannot be regenerated through this endpoint. The new job
 preserves the earlier job, immutable operation receipts and any unknown-cost
 reservation; it must pass all current permission and budget checks. Concurrent
 requests retrying the same source coalesce to one successor with durable
@@ -360,13 +378,11 @@ not Greek recognition quality. Controlled real-provider checks and their
 limits are documented in [Internal AI validation](AI_INTERNAL_VALIDATION.md);
 they do not replace independent human Greek review or physical mobile tests.
 
-1. **Internal summary-only owner cohort (planned):** review the controlled
-   provider evidence, confirm project access/credits and small dedicated
-   budgets, and verify both serving processes. The first activation is
+1. **Internal summary-only owner cohort (active):** both serving processes use
    `stage=internal`, `features=summary`, an explicit owner-only cohort and
    `speech_validated=false`. Confirm real usage, refusal handling, latency and
-   evidence accuracy on new completed runs. Record activation separately;
-   staging code or preparing egress does not complete this gate.
+   evidence accuracy on completed runs. The first owner quality report led to
+   summary version 2; ongoing pedagogical review remains open.
 2. **Independent speech evaluation (#61):** collect approximately 40–60
    consented real recordings, separate tuning/control material and involve a
    person capable of independently judging Greek. Include correct speech with

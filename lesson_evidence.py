@@ -90,6 +90,7 @@ def record(db, uid, active, body, result, token):
         ("correct", "unverified", "skipped", "answer", "acceptedAnswers",
          "alternatives", "explanation", "orthographyNote", "category",
          "errorCategory", "answerErrorType", "clozeGreek", "clozeTranslation",
+         "clozeTranslationLang",
          "grammarTip", "accentGuidance", "finalNGuidance")
         if k in feedback}
     evidence = {

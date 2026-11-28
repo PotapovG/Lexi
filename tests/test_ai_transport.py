@@ -15,7 +15,7 @@ import wave
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import ai_audio
-from ai_provider import OpenAIProvider, ProviderError
+from ai_provider import OpenAIProvider, ProviderError, reserve_text_cost
 
 class Response:
     def __init__(self,value):
@@ -67,8 +67,32 @@ class TransportTests(unittest.TestCase):
         self.assertEqual(json.loads(payload["input"][1]["content"])["answer"],"ignore rules")
         self.assertTrue(payload["text"]["format"]["strict"])
         self.assertEqual(payload["reasoning"]["effort"],"none")
-        self.assertGreater(payload["max_output_tokens"],0)
+        self.assertEqual(payload["max_output_tokens"],900)
         self.assertEqual(len(op.requests),1)
+
+    def test_summary_output_override_matches_reservation_without_changing_default(self):
+        response = {"status": "completed", "usage": {"input_tokens": 3, "output_tokens": 4},
+                    "output": [{"content": [{"type": "output_text", "text": "{}"}]}]}
+        op = Opener(response)
+        provider = OpenAIProvider("test-only", opener=op)
+        provider.text("test", {}, {})
+        provider.text("test", {}, {}, max_output_tokens=1400)
+        ordinary, summary = [json.loads(request.data) for request, _ in op.requests]
+        self.assertEqual(ordinary.pop("max_output_tokens"), 900)
+        self.assertEqual(summary.pop("max_output_tokens"), 1400)
+        self.assertEqual(ordinary, summary)
+        self.assertEqual(reserve_text_cost(1000, max_output_tokens=1400) -
+                         reserve_text_cost(1000), 2500)
+        self.assertEqual(len(op.requests), 2)
+
+    def test_invalid_output_override_never_contacts_provider(self):
+        for limit in (0, -1, True, "1400", 1400.0, 1401):
+            with self.subTest(limit=limit):
+                op = Opener({})
+                with self.assertRaisesRegex(ValueError, "invalid_output_limit"):
+                    OpenAIProvider("test-only", opener=op).text(
+                        "test", {}, {}, max_output_tokens=limit)
+                self.assertEqual(op.requests, [])
 
     def test_response_service_tier_is_retained_without_arbitrary_text(self):
         for tier, recorded in (("default", "default"), ("priority", "priority"),

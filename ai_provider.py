@@ -16,6 +16,7 @@ TEXT_MODEL = "gpt-6.1-terra"
 AUDIO_MODEL = "gpt-transcribe"
 MAX_RESPONSE_BYTES = 1024 * 1024
 MAX_OUTPUT_TOKENS = 900
+MAX_SUMMARY_OUTPUT_TOKENS = 1400
 
 
 class ProviderError(Exception):
@@ -77,11 +78,13 @@ class OpenAIProvider:
         except (json.JSONDecodeError, UnicodeError):
             raise ProviderError("provider_invalid_response", uncertain=True) from None
 
-    def text(self, instructions, context, schema):
+    def text(self, instructions, context, schema, *, max_output_tokens=MAX_OUTPUT_TOKENS):
+        if type(max_output_tokens) is not int or not 1 <= max_output_tokens <= MAX_SUMMARY_OUTPUT_TOKENS:
+            raise ValueError("invalid_output_limit")
         payload = {
             "model": self.text_model, "store": False, "service_tier": "default",
             "reasoning": {"effort": "none"},
-            "max_output_tokens": MAX_OUTPUT_TOKENS,
+            "max_output_tokens": max_output_tokens,
             "input": [
                 {"role": "developer", "content": instructions},
                 {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
@@ -208,10 +211,10 @@ def text_cost(usage):
     return (numerator + 19) // 20  # Round upward to whole USD millionths.
 
 
-def reserve_text_cost(context_bytes):
+def reserve_text_cost(context_bytes, max_output_tokens=MAX_OUTPUT_TOKENS):
     # One UTF-8 byte per token is a conservative cap, not a tokenizer estimate.
     # Covers the highest documented cache-write tier until duration is known.
-    return int(context_bytes * 2.5 + MAX_OUTPUT_TOKENS * 5 + 1500)
+    return int(context_bytes * 2.5 + max_output_tokens * 5 + 1500)
 
 
 def audio_cost(seconds):

@@ -23,7 +23,7 @@ class CurriculumTests(unittest.TestCase):
                 "improvements":[{"text":"Review the shown meaning.","evidenceIds":["e0"],"example":self.card["en"]}],
                 "nextStep":"Open existing review.","targetCardId":self.card["id"]}
     def test_examples_and_target_must_be_real_evidence(self):
-        self.assertEqual(curriculum.validate_summary(self.value(),self.context)["targetCardId"],self.card["id"])
+        self.assertEqual(curriculum.legacy_validate_summary(self.value(),self.context)["targetCardId"],self.card["id"])
         cases=[("missing evidence",lambda v:v["observation"].update(evidenceIds=["invented"])),
                ("invented example",lambda v:v["observation"].update(example="not present in any answer")),
                ("unknown target",lambda v:v.update(targetCardId="new-ai-card")),
@@ -32,13 +32,13 @@ class CurriculumTests(unittest.TestCase):
         for name,mutate in cases:
             with self.subTest(name=name):
                 value=self.value();mutate(value)
-                with self.assertRaises(ValueError):curriculum.validate_summary(value,self.context)
+                with self.assertRaises(ValueError):curriculum.legacy_validate_summary(value,self.context)
     def test_correct_skipped_unverified_are_not_negative_evidence(self):
         for flag in ("correct","skipped","unverified"):
             context=copy.deepcopy(self.context);context["evidence"][0][flag]=True
             with self.subTest(flag=flag):
                 with self.assertRaisesRegex(ValueError,"unsupported_correction"):
-                    curriculum.validate_summary(self.value(),context)
+                    curriculum.legacy_validate_summary(self.value(),context)
     def test_changed_answers_change_context_and_unknown_hints_stay_unknown(self):
         second=copy.deepcopy(self.snapshot);second["evidence"][0]["selected"]="another answer"
         different=curriculum.build(server,second,"en")
@@ -91,7 +91,7 @@ class CurriculumTests(unittest.TestCase):
         questions = {q["id"]: q["text"] for q in context["questions"]}
         self.assertEqual(questions["dlg003:0"], "Πού μένεις;")
         self.assertEqual(questions["dlg005:0"], "Έχεις αδέλφια;")
-        self.assertEqual(context["version"], "lexi-ai-scope-2")
+        self.assertEqual(context["version"], "lexi-ai-scope-3")
         self.assertEqual(context["questionPolicyVersion"], "lexi-ai-questions-2")
         for reading in context["readings"]:
             source = before[reading["sourceId"]]
@@ -128,9 +128,158 @@ class CurriculumTests(unittest.TestCase):
             context=curriculum.build(server,self.snapshot,lang)
             self.assertEqual(context["interfaceLanguage"],lang)
         with self.assertRaises(ValueError):curriculum.build(server,self.snapshot,"de")
-        schema=curriculum.summary_schema(self.context)
+        schema=curriculum.legacy_summary_schema(self.context)
         self.assertEqual(schema["properties"]["observation"]["properties"]["evidenceIds"]["items"]["enum"],["e0"])
         self.assertIn(self.card["id"],schema["properties"]["targetCardId"]["enum"])
+
+
+
+class SummaryTeachingTests(unittest.TestCase):
+    def setUp(self):
+        base = CurriculumTests()
+        base.setUp()
+        self.card, self.snapshot, self.context = base.card, base.snapshot, base.context
+        self.context["teachingSupport"] = {
+            "references": [],
+            "examples": [{"id": "ex0", "sourceId": self.card["id"],
+                          "evidenceIds": ["e0"], "greek": self.card["gr"],
+                          "translation": self.card["en"]}],
+            "checks": [{"id": "check0", "question": "Which meaning fits?",
+                        "choices": [self.card["en"], "A different meaning"],
+                        "answerIndex": 0, "explanation": "Compare the two meanings.",
+                        "evidenceIds": ["e0"]}],
+            "constraints": {},
+        }
+
+    def value(self):
+        return {
+            "takeaway": {"text": "The selected meaning differs in this item.",
+                         "evidenceIds": ["e0"]},
+            "focus": {"mode": "repair", "title": "Distinguish the meanings",
+                      "explanation": "The supplied word has a different meaning from the selected option.",
+                      "evidenceIds": ["e0"], "exampleIds": ["ex0"]},
+            "quickCheckId": "check0", "targetCardId": self.card["id"],
+        }
+
+    def test_materializes_source_examples_and_answer_key_without_mutation(self):
+        before = copy.deepcopy(self.context)
+        result = curriculum.validate_summary(self.value(), self.context)
+        self.assertEqual(set(result), {"takeaway", "focus", "quickCheck", "targetCardId"})
+        self.assertEqual(result["focus"]["examples"],
+                         [{"greek": self.card["gr"], "translation": self.card["en"]}])
+        self.assertEqual(result["quickCheck"]["answerIndex"], 0)
+        self.assertEqual(result["quickCheck"]["choices"][0], self.card["en"])
+        self.assertNotIn("exampleIds", result["focus"])
+        self.assertNotIn("quickCheckId", result)
+        self.assertEqual(self.context, before)
+
+    def test_untrusted_response_cannot_supply_example_or_answer_key(self):
+        cases = [
+            ("invented example", lambda v: v["focus"].update(exampleIds=["invented"]),
+             "unsupported_example"),
+            ("invented check", lambda v: v.update(quickCheckId="invented"),
+             "unsupported_check"),
+            ("authored answer key", lambda v: v.update(quickCheck={"answerIndex": 1}),
+             "invalid_summary"),
+            ("no teaching example", lambda v: v["focus"].update(exampleIds=[]),
+             "missing_teaching_example"),
+            ("no check", lambda v: v.update(quickCheckId=""),
+             "missing_comprehension_check"),
+            ("unknown evidence", lambda v: v["focus"].update(evidenceIds=["invented"]),
+             "unsupported_evidence"),
+            ("duplicate evidence", lambda v: v["takeaway"].update(evidenceIds=["e0", "e0"]),
+             "unsupported_evidence"),
+            ("foreign Greek", lambda v: v["focus"].update(explanation="Θα εξερευνήσουμε το σύμπαν."),
+             "unsupported_greek"),
+            ("URL", lambda v: v["focus"].update(explanation="Read https://example.com"),
+             "invalid_summary"),
+        ]
+        for name, mutate, error in cases:
+            with self.subTest(name=name):
+                value = self.value()
+                mutate(value)
+                with self.assertRaisesRegex(ValueError, error):
+                    curriculum.validate_summary(value, self.context)
+
+    def test_valid_but_unrelated_candidates_and_targets_are_rejected(self):
+        self.context["evidence"].append(dict(self.context["evidence"][0],
+                                           evidenceId="e1", cardId="other-card"))
+        self.context["eligibleTargets"].append(
+            {"cardId": "other-card", "evidenceId": "e1", "chapter": 1})
+        support = self.context["teachingSupport"]
+        support["examples"].append(dict(support["examples"][0], id="ex1", evidenceIds=["e1"]))
+        support["checks"].append(dict(support["checks"][0], id="check1", evidenceIds=["e1"]))
+        for mutate, code in (
+                (lambda v: v["focus"].update(exampleIds=["ex1"]), "unsupported_example"),
+                (lambda v: v.update(quickCheckId="check1"), "unsupported_check"),
+                (lambda v: v.update(targetCardId="other-card"), "invalid_target")):
+            value = self.value()
+            mutate(value)
+            with self.assertRaisesRegex(ValueError, code):
+                curriculum.validate_summary(value, self.context)
+
+    def test_verified_state_controls_repair_reinforce_and_limited_modes(self):
+        for flag in ("correct", "skipped", "unverified"):
+            context = copy.deepcopy(self.context)
+            context["evidence"][0][flag] = True
+            with self.subTest(flag=flag):
+                with self.assertRaisesRegex(ValueError, "unsupported_correction"):
+                    curriculum.validate_summary(self.value(), context)
+        correct = copy.deepcopy(self.context)
+        correct["evidence"][0]["correct"] = True
+        value = self.value()
+        value["focus"]["mode"] = "reinforce"
+        curriculum.validate_summary(value, correct)
+        with self.assertRaisesRegex(ValueError, "unsupported_reinforcement"):
+            curriculum.validate_summary(value, self.context)
+        value["focus"]["mode"] = "limited"
+        with self.assertRaisesRegex(ValueError, "unsupported_limitation"):
+            curriculum.validate_summary(value, correct)
+        limited = copy.deepcopy(self.context)
+        limited["evidence"][0]["unverified"] = True
+        limited["teachingSupport"]["examples"] = []
+        limited["teachingSupport"]["checks"] = []
+        value["focus"]["exampleIds"] = []
+        value["quickCheckId"] = ""
+        curriculum.validate_summary(value, limited)
+
+    def test_empty_material_pool_is_honest_and_still_has_bounded_schema(self):
+        self.context["teachingSupport"]["examples"] = []
+        self.context["teachingSupport"]["checks"] = []
+        value = self.value()
+        value["focus"]["exampleIds"] = []
+        value["quickCheckId"] = ""
+        result = curriculum.validate_summary(value, self.context)
+        self.assertEqual(result["focus"]["examples"], [])
+        self.assertIsNone(result["quickCheck"])
+        schema = curriculum.summary_schema(self.context)
+        self.assertEqual(schema["properties"]["quickCheckId"]["enum"], [""])
+        self.assertEqual(schema["properties"]["takeaway"]["properties"]
+                         ["evidenceIds"]["items"]["enum"], ["e0"])
+
+    def test_feedback_and_question_provenance_reaches_tutor(self):
+        snapshot = copy.deepcopy(self.snapshot)
+        item = snapshot["evidence"][0]
+        item["question"].update(kind="word", type="choice", direction="gr-ru", promptLang="gr")
+        item["result"].update(acceptedAnswers=["first accepted", "second accepted"],
+                              alternatives=["another"], grammarTip="Authoritative form rule.",
+                              clozeGreek="Το βιβλίο.", clozeTranslation="The book.",
+                              clozeTranslationLang="en", answerErrorType="meaning",
+                              orthographyNote="Preserve accepted spelling.")
+        fact = curriculum.build(server, snapshot, "en")["evidence"][0]
+        self.assertEqual(fact["acceptedAnswers"], ["first accepted", "second accepted"])
+        self.assertEqual(fact["type"], "choice")
+        self.assertEqual(fact["direction"], "gr-ru")
+        self.assertEqual(fact["clozeTranslationLang"], "en")
+        self.assertEqual(fact["grammarTip"], "Authoritative form rule.")
+        self.assertIsNone(fact["assisted"])
+        self.assertFalse(fact["hintUsageKnown"])
+
+    def test_tonos_is_semantic_in_tutor_quotes(self):
+        self.assertNotEqual(curriculum._greek_tokens("πότε"), curriculum._greek_tokens("ποτέ"))
+        self.assertEqual(curriculum._greek_tokens("ΠΟΤΈ"), curriculum._greek_tokens("ποτέ"))
+        with self.assertRaisesRegex(ValueError, "unsupported_greek"):
+            curriculum._summary_prose("πότε", 20, curriculum._greek_tokens("ποτέ"))
 
 if __name__=="__main__":
     unittest.main(verbosity=2)

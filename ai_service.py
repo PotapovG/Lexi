@@ -23,9 +23,11 @@ import ai_audio
 import ai_curriculum as curriculum
 import lesson_evidence
 from ai_provider import (OpenAIProvider, ProviderError, TEXT_MODEL, AUDIO_MODEL,
-                         text_cost, audio_cost, audio_usage_cost, reserve_text_cost)
+                         text_cost, audio_cost, audio_usage_cost, reserve_text_cost,
+                         MAX_OUTPUT_TOKENS, MAX_SUMMARY_OUTPUT_TOKENS)
 
 PROMPT_VERSION = "lexi-ai-prompt-1"
+SUMMARY_PROMPT_VERSION = "lexi-ai-summary-2"
 JOB_TTL = 3600
 TEXT_RETENTION = 30 * 86400
 TERMINAL = ("succeeded", "failed", "unknown", "cancelled", "deleted")
@@ -340,6 +342,8 @@ class Service:
                 "result":json.loads(row["result"]) if row["result"] and not deleted else None,
                 "error":row["error_code"] if not deleted else None,
                 "reported":bool(row["reported"]) if not deleted else False,
+                "upgradeAvailable":not deleted and row["kind"]=="summary" and row["status"]=="succeeded"
+                    and payload.get("summaryVersion")!=curriculum.SUMMARY_VERSION,
                 "usageState":"known" if row["actual"] is not None else
                     "reserved" if row["status"] in ("queued","running") and not deleted else "unknown"}
 
@@ -410,11 +414,15 @@ class Service:
         if not context["evidence"]:
             raise AIError("lesson_evidence_unavailable",422)
         compact={k:context[k] for k in ("version","interfaceLanguage","chapter",
-                 "sourceVersion","rubricVersion","evidenceComplete","evidence","eligibleTargets","hash")}
-        payload={"context":compact,"lang":lang,"promptVersion":PROMPT_VERSION,
-                 "model":self.config.text_model}
-        reserve=reserve_text_cost(len((_dump(compact)+curriculum.SUMMARY_INSTRUCTIONS+_dump(curriculum.summary_schema(compact))).encode())+512)
-        cache_key="summary:"+_hash([run_id,lang,context["hash"],PROMPT_VERSION])
+                 "sourceVersion","rubricVersion","evidenceComplete","evidence","eligibleTargets","hash","teachingSupport")}
+        payload={"context":compact,"lang":lang,"promptVersion":SUMMARY_PROMPT_VERSION,
+                 "summaryVersion":curriculum.SUMMARY_VERSION,"model":self.config.text_model}
+        reserve=reserve_text_cost(
+            len((_dump(compact)+curriculum.SUMMARY_INSTRUCTIONS+
+                 _dump(curriculum.summary_schema(compact))).encode())+512,
+            max_output_tokens=MAX_SUMMARY_OUTPUT_TOKENS)
+        cache_key="summary:"+_hash([run_id,lang,context["hash"],SUMMARY_PROMPT_VERSION,
+                                    curriculum.SUMMARY_VERSION])
         return payload,reserve,cache_key
 
     def _retry_summary_source(self, db, uid, job_id):
@@ -423,12 +431,15 @@ class Service:
             raise AIError("job_not_found",404)
         if self._expired(row):
             raise AIError("operation_deleted",410)
-        if row["kind"]!="summary" or row["status"] not in ("failed","cancelled","unknown"):
+        legacy_success=(row["status"]=="succeeded" and
+                        json.loads(row["payload"] or "{}").get("summaryVersion")!=curriculum.SUMMARY_VERSION)
+        if row["kind"]!="summary" or (
+                row["status"] not in ("failed","cancelled","unknown") and not legacy_success):
             raise AIError("job_not_retryable",409)
         return row
 
     def retry_summary(self, uid, job_id, operation_id):
-        """Explicit fresh attempt; keep the prior receipt and possible paid cost."""
+        """Explicit retry or legacy upgrade; keep the prior result, receipt and cost."""
         self._permission(uid,"summary")
         job_id,operation_id=_id(job_id),_id(operation_id)
         generation=self._owner_generation(uid)
@@ -1025,14 +1036,18 @@ class Service:
                     current["generation"]==generation[0]==row["generation"] and
                     self.config.permits(row["owner"],row["kind"]))
 
-    def _text_call(self,instructions,context,schema,calls,row=None):
+    def _text_call(self,instructions,context,schema,calls,row=None,max_output_tokens=MAX_OUTPUT_TOKENS):
         if row is not None and not self._live(row):
             raise AIError("cancelled",409)
         # Record the attempted paid stage before invoking or parsing the provider.
         call={"kind":"text","usage":None,"cost":None}
         calls.append(call)
         try:
-            value,usage=self.provider.text(instructions,context,schema)
+            if max_output_tokens==MAX_OUTPUT_TOKENS:
+                value,usage=self.provider.text(instructions,context,schema)
+            else:
+                value,usage=self.provider.text(instructions,context,schema,
+                                               max_output_tokens=max_output_tokens)
             call.update({"usage":_usage_metadata(usage),"cost":text_cost(usage)})
             return value
         except ProviderError as error:
@@ -1115,11 +1130,17 @@ class Service:
         try:
             if row["kind"]=="summary":
                 context=payload["context"]
-                result=self._text_call(curriculum.SUMMARY_INSTRUCTIONS,context,
-                                       curriculum.summary_schema(context),calls,row=row)
-                result=curriculum.validate_summary(result,context)
+                current=payload.get("summaryVersion")==curriculum.SUMMARY_VERSION
+                instructions=curriculum.SUMMARY_INSTRUCTIONS if current else curriculum.LEGACY_SUMMARY_INSTRUCTIONS
+                schema=curriculum.summary_schema(context) if current else curriculum.legacy_summary_schema(context)
+                validate=curriculum.validate_summary if current else curriculum.legacy_validate_summary
+                result=self._text_call(instructions,context,schema,calls,row=row,
+                                       max_output_tokens=MAX_SUMMARY_OUTPUT_TOKENS if current else MAX_OUTPUT_TOKENS)
+                result=validate(result,context)
                 result.update({"kind":"summary","evidenceComplete":context["evidenceComplete"],
                                "scopeVersion":context["hash"],"advisory":True})
+                if current:
+                    result["summaryVersion"]=curriculum.SUMMARY_VERSION
             else:
                 if "editedTranscript" in payload:
                     speech={"transcript":payload["editedTranscript"],"origin":"edited_transcript","edited":True}
@@ -1157,7 +1178,7 @@ class Service:
         actual=sum(x["cost"] for x in calls) if all(x["cost"] is not None for x in calls) else None
         usage={"calls":calls,"model":self.config.text_model,"audioModel":self.config.audio_model,
                "costBasis":"conservative_tariff_estimate",
-               "promptVersion":PROMPT_VERSION,"latencySeconds":max(0,self.clock()-started)}
+               "promptVersion":payload.get("promptVersion",PROMPT_VERSION),"latencySeconds":max(0,self.clock()-started)}
         with self.db(True) as db:
             current=db.execute("SELECT * FROM ai_jobs WHERE id=?",(row["id"],)).fetchone()
             generation=db.execute("SELECT generation FROM ai_owner_generation WHERE owner=?",(row["owner"],)).fetchone()
