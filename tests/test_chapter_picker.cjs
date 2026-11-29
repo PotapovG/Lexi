@@ -54,9 +54,10 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     for(const width of [320,390,1280]){
       await page.setViewportSize({width,height:900});
       for(const lang of ["ru","en","zh","ar","es","pt"]){
-        const localized=page.waitForResponse(r=>r.url().includes('/api/board?lang='+lang)&&r.request().method()==="GET");
-        await page.locator("#lang").selectOption(lang);await (await localized).finished();await picker.waitFor();
+        await page.waitForFunction(()=>document.querySelector('#board-map .chapter-picker button[type="submit"]')?.disabled===false);
+        await page.locator("#lang").selectOption(lang);await picker.waitFor();
         await page.waitForFunction(l=>document.documentElement.lang===l,lang);
+        await page.waitForFunction(()=>document.querySelector('#board-map .chapter-picker button[type="submit"]')?.disabled===false);
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${lang} ${width} overflow`);
         const ordered=await page.evaluate(()=>{const a=document.querySelector(".chapter-picker")?.getBoundingClientRect(); const b=document.querySelector(".lesson-resume")?.getBoundingClientRect();return Boolean(a&&b&&a.bottom<=b.top+1);});
         assert.ok(ordered,"picker precedes start card");
