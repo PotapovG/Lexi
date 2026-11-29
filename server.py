@@ -1598,7 +1598,10 @@ class Handler(BaseHTTPRequestHandler):
                         if qp.get("scope")!=["culture"]:raise ValueError("invalid scope")
                         output=vocab.dictionary(db,uid,lang,qp.get("q",[""])[0],qp.get("topic",["all"])[0],
                             qp.get("saved")==["1"],int(qp.get("offset",["0"])[0]),ids=qp.get("ids",[""])[0])
-                        for word in output["words"]:word["wordAudio"]=_word_audio.lookup(word["gr"],listening)
+                        current_ids=set(_culture.current_cards(CULTURE_BY_ID))
+                        for word in output["words"]:
+                            word["questionIds"]=[qid for qid in word["questionIds"] if qid in current_ids]
+                            word["wordAudio"]=_word_audio.lookup(word["gr"],listening)
                     elif path=="/api/culture/materials":
                         eligible=set(_culture.current_cards(CULTURE_BY_ID))
                         output=dict(lessons=[dict(id=r["id"],topic=r["topic"],title=r["title"][lang],body=r["body"][lang],
