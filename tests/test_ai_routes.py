@@ -50,6 +50,24 @@ class RoutesTests(unittest.TestCase):
         result=(response.status,response.read(),dict(response.headers))
         connection.close()
         return result
+    def test_budget_requires_auth_and_approval_and_never_exposes_money(self):
+        self.assertEqual(self.request("GET","/api/ai/budget",authorized=False)[0],401)
+        status,body,_=self.request("GET","/api/ai/budget")
+        self.assertEqual(status,200)
+        self.assertEqual(json.loads(body),{"visible":False,"accountKey":self.owner})
+        config=server._lexi_ai_engine.config
+        config.stage="internal";config.key="synthetic-never-sent";config.features=frozenset({"summary"})
+        config.cohort=frozenset({self.uid})
+        status,body,_=self.request("GET","/api/ai/budget")
+        value=json.loads(body)
+        self.assertEqual(status,200)
+        self.assertEqual(value["day"]["remainingPercent"],100)
+        self.assertEqual(value["accountKey"],self.owner)
+        self.assertNotIn("limitMicroUsd",value)
+        self.assertNotIn(config.key,body.decode())
+        config.cohort=frozenset()
+        self.assertFalse(json.loads(self.request("GET","/api/ai/budget")[1])["visible"])
+
     def test_auth_origin_precede_large_audio_body_read(self):
         status,_,_=self.request("GET","/api/ai/capabilities",authorized=False)
         self.assertEqual(status,401)

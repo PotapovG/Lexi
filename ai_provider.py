@@ -231,6 +231,13 @@ def audio_cost(seconds):
         return None
 
 
+def reserve_audio_cost(seconds):
+    """Cover provider whole-second duration rounding before admitting audio."""
+    if audio_cost(seconds) is None:
+        return None
+    return audio_cost(math.ceil(seconds))
+
+
 def audio_usage_cost(usage):
     if (not isinstance(usage, dict) or usage.get("type") != "duration"
             or set(usage) - {"type","seconds","providerModel"}):

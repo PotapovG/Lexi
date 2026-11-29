@@ -179,8 +179,9 @@ Never expose the key to the browser, source, logs or public receipts.
 - `ffmpeg` and `ffprobe` decode browser WebM/Ogg/MP4 recordings. There is
   no device TTS dependency or runtime synthesis of listening materials.
 
-The initial owner cohort retains the shared $1 daily, $5 monthly and $0.10
-per-job ceilings. They are spending ceilings, not prepaid credit. A blocked
+The initial owner cohort used shared $1 daily, $5 monthly and $0.10
+per-job ceilings. Current deployments may configure a verified promotional-credit
+period and a different monthly cap; see [AI allowance](AI_BUDGET.md). They are spending ceilings, not prepaid credit. A blocked
 follow-up preserves the recognized answer and allows explicit continuation
 without recording or transcribing it again.
 
