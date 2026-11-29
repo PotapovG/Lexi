@@ -1,0 +1,1151 @@
+[
+  {
+    "id": "cyv_health_0001",
+    "topic": "HEALTH",
+    "lemma_el": "η υγεία",
+    "translations": {
+      "ru": "здоровье",
+      "en": "health"
+    },
+    "example_el": "Ο ασθενής επισκέπτεται το νοσοκομείο. Ο γιατρός και ο νοσηλευτής φροντίζουν την υγεία του.",
+    "example_translations": {
+      "ru": "Пациент обращается в больницу. Врач и медсестра заботятся о его здоровье.",
+      "en": "The patient visits the hospital. The doctor and nurse care for the patient's health."
+    },
+    "question_ids": [
+      "cyq_health_0005",
+      "cyq_health_0006",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_bc56154f6e353c"
+  },
+  {
+    "id": "cyv_health_0002",
+    "topic": "HEALTH",
+    "lemma_el": "το νοσοκομείο",
+    "translations": {
+      "ru": "больница",
+      "en": "hospital"
+    },
+    "example_el": "Ο ασθενής επισκέπτεται το νοσοκομείο. Ο γιατρός και ο νοσηλευτής φροντίζουν την υγεία του.",
+    "example_translations": {
+      "ru": "Пациент обращается в больницу. Врач и медсестра заботятся о его здоровье.",
+      "en": "The patient visits the hospital. The doctor and nurse care for the patient's health."
+    },
+    "question_ids": [
+      "cyq_health_0005",
+      "cyq_health_0006",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0003",
+    "topic": "HEALTH",
+    "lemma_el": "ο γιατρός",
+    "translations": {
+      "ru": "врач",
+      "en": "doctor"
+    },
+    "example_el": "Ο ασθενής επισκέπτεται το νοσοκομείο. Ο γιατρός και ο νοσηλευτής φροντίζουν την υγεία του.",
+    "example_translations": {
+      "ru": "Пациент обращается в больницу. Врач и медсестра заботятся о его здоровье.",
+      "en": "The patient visits the hospital. The doctor and nurse care for the patient's health."
+    },
+    "question_ids": [
+      "cyq_health_0005",
+      "cyq_health_0006",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0004",
+    "topic": "HEALTH",
+    "lemma_el": "ο ασθενής",
+    "translations": {
+      "ru": "пациент",
+      "en": "patient"
+    },
+    "example_el": "Ο ασθενής επισκέπτεται το νοσοκομείο. Ο γιατρός και ο νοσηλευτής φροντίζουν την υγεία του.",
+    "example_translations": {
+      "ru": "Пациент обращается в больницу. Врач и медсестра заботятся о его здоровье.",
+      "en": "The patient visits the hospital. The doctor and nurse care for the patient's health."
+    },
+    "question_ids": [
+      "cyq_health_0005",
+      "cyq_health_0006",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0005",
+    "topic": "HEALTH",
+    "lemma_el": "ο νοσηλευτής",
+    "translations": {
+      "ru": "медицинский брат, медсестра",
+      "en": "nurse"
+    },
+    "example_el": "Ο ασθενής επισκέπτεται το νοσοκομείο. Ο γιατρός και ο νοσηλευτής φροντίζουν την υγεία του.",
+    "example_translations": {
+      "ru": "Пациент обращается в больницу. Врач и медсестра заботятся о его здоровье.",
+      "en": "The patient visits the hospital. The doctor and nurse care for the patient's health."
+    },
+    "question_ids": [
+      "cyq_health_0005",
+      "cyq_health_0006",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0006",
+    "topic": "HEALTH",
+    "lemma_el": "ο προσωπικός γιατρός",
+    "translations": {
+      "ru": "личный врач",
+      "en": "personal doctor"
+    },
+    "example_el": "Στην επίσκεψη, ο προσωπικός γιατρός κάνει εξέταση. Όταν χρειάζεται, δίνει παραπεμπτικό για ειδικό γιατρό.",
+    "example_translations": {
+      "ru": "На приёме личный врач проводит обследование. При необходимости выдаёт направление к специалисту.",
+      "en": "During the visit, the personal doctor carries out an examination. When needed, a referral to a specialist is given."
+    },
+    "question_ids": [
+      "cyq_health_0009",
+      "cyq_health_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0007",
+    "topic": "HEALTH",
+    "lemma_el": "το παραπεμπτικό",
+    "translations": {
+      "ru": "направление к специалисту",
+      "en": "referral"
+    },
+    "example_el": "Στην επίσκεψη, ο προσωπικός γιατρός κάνει εξέταση. Όταν χρειάζεται, δίνει παραπεμπτικό για ειδικό γιατρό.",
+    "example_translations": {
+      "ru": "На приёме личный врач проводит обследование. При необходимости выдаёт направление к специалисту.",
+      "en": "During the visit, the personal doctor carries out an examination. When needed, a referral to a specialist is given."
+    },
+    "question_ids": [
+      "cyq_health_0009",
+      "cyq_health_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0008",
+    "topic": "HEALTH",
+    "lemma_el": "ο ειδικός γιατρός",
+    "translations": {
+      "ru": "врач-специалист",
+      "en": "specialist doctor"
+    },
+    "example_el": "Στην επίσκεψη, ο προσωπικός γιατρός κάνει εξέταση. Όταν χρειάζεται, δίνει παραπεμπτικό για ειδικό γιατρό.",
+    "example_translations": {
+      "ru": "На приёме личный врач проводит обследование. При необходимости выдаёт направление к специалисту.",
+      "en": "During the visit, the personal doctor carries out an examination. When needed, a referral to a specialist is given."
+    },
+    "question_ids": [
+      "cyq_health_0009",
+      "cyq_health_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0009",
+    "topic": "HEALTH",
+    "lemma_el": "η επίσκεψη",
+    "translations": {
+      "ru": "посещение",
+      "en": "visit"
+    },
+    "example_el": "Στην επίσκεψη, ο προσωπικός γιατρός κάνει εξέταση. Όταν χρειάζεται, δίνει παραπεμπτικό για ειδικό γιατρό.",
+    "example_translations": {
+      "ru": "На приёме личный врач проводит обследование. При необходимости выдаёт направление к специалисту.",
+      "en": "During the visit, the personal doctor carries out an examination. When needed, a referral to a specialist is given."
+    },
+    "question_ids": [
+      "cyq_health_0009",
+      "cyq_health_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3205"
+  },
+  {
+    "id": "cyv_health_0010",
+    "topic": "HEALTH",
+    "lemma_el": "η εξέταση",
+    "translations": {
+      "ru": "обследование",
+      "en": "examination"
+    },
+    "example_el": "Στην επίσκεψη, ο προσωπικός γιατρός κάνει εξέταση. Όταν χρειάζεται, δίνει παραπεμπτικό για ειδικό γιατρό.",
+    "example_translations": {
+      "ru": "На приёме личный врач проводит обследование. При необходимости выдаёт направление к специалисту.",
+      "en": "During the visit, the personal doctor carries out an examination. When needed, a referral to a specialist is given."
+    },
+    "question_ids": [
+      "cyq_health_0009",
+      "cyq_health_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0011",
+    "topic": "HEALTH",
+    "lemma_el": "το φαρμακείο",
+    "translations": {
+      "ru": "аптека",
+      "en": "pharmacy"
+    },
+    "example_el": "Στο φαρμακείο δείχνω τη συνταγή. Ρωτώ για τη δόση του φαρμάκου και αναφέρω την αλλεργία μου.",
+    "example_translations": {
+      "ru": "В аптеке показываю рецепт. Спрашиваю о дозе лекарства и сообщаю о своей аллергии.",
+      "en": "At the pharmacy I show the prescription. I ask about the medicine's dose and mention my allergy."
+    },
+    "question_ids": [
+      "cyq_health_0003",
+      "cyq_health_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0012",
+    "topic": "HEALTH",
+    "lemma_el": "το φάρμακο",
+    "translations": {
+      "ru": "лекарство",
+      "en": "medicine"
+    },
+    "example_el": "Στο φαρμακείο δείχνω τη συνταγή. Ρωτώ για τη δόση του φαρμάκου και αναφέρω την αλλεργία μου.",
+    "example_translations": {
+      "ru": "В аптеке показываю рецепт. Спрашиваю о дозе лекарства и сообщаю о своей аллергии.",
+      "en": "At the pharmacy I show the prescription. I ask about the medicine's dose and mention my allergy."
+    },
+    "question_ids": [
+      "cyq_health_0003",
+      "cyq_health_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0013",
+    "topic": "HEALTH",
+    "lemma_el": "η συνταγή",
+    "translations": {
+      "ru": "медицинский рецепт",
+      "en": "prescription"
+    },
+    "example_el": "Στο φαρμακείο δείχνω τη συνταγή. Ρωτώ για τη δόση του φαρμάκου και αναφέρω την αλλεργία μου.",
+    "example_translations": {
+      "ru": "В аптеке показываю рецепт. Спрашиваю о дозе лекарства и сообщаю о своей аллергии.",
+      "en": "At the pharmacy I show the prescription. I ask about the medicine's dose and mention my allergy."
+    },
+    "question_ids": [
+      "cyq_health_0003",
+      "cyq_health_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0014",
+    "topic": "HEALTH",
+    "lemma_el": "η δόση",
+    "translations": {
+      "ru": "доза",
+      "en": "dose"
+    },
+    "example_el": "Στο φαρμακείο δείχνω τη συνταγή. Ρωτώ για τη δόση του φαρμάκου και αναφέρω την αλλεργία μου.",
+    "example_translations": {
+      "ru": "В аптеке показываю рецепт. Спрашиваю о дозе лекарства и сообщаю о своей аллергии.",
+      "en": "At the pharmacy I show the prescription. I ask about the medicine's dose and mention my allergy."
+    },
+    "question_ids": [
+      "cyq_health_0003",
+      "cyq_health_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0015",
+    "topic": "HEALTH",
+    "lemma_el": "η αλλεργία",
+    "translations": {
+      "ru": "аллергия",
+      "en": "allergy"
+    },
+    "example_el": "Στο φαρμακείο δείχνω τη συνταγή. Ρωτώ για τη δόση του φαρμάκου και αναφέρω την αλλεργία μου.",
+    "example_translations": {
+      "ru": "В аптеке показываю рецепт. Спрашиваю о дозе лекарства и сообщаю о своей аллергии.",
+      "en": "At the pharmacy I show the prescription. I ask about the medicine's dose and mention my allergy."
+    },
+    "question_ids": [
+      "cyq_health_0003",
+      "cyq_health_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0147"
+  },
+  {
+    "id": "cyv_health_0016",
+    "topic": "HEALTH",
+    "lemma_el": "το επείγον περιστατικό",
+    "translations": {
+      "ru": "неотложный случай",
+      "en": "emergency case"
+    },
+    "example_el": "Ο τραυματισμός είναι επείγον περιστατικό. Η ομάδα διάσωσης παρέχει πρώτες βοήθειες και φτάνει ασθενοφόρο.",
+    "example_translations": {
+      "ru": "Травма требует неотложной помощи. Спасательная группа оказывает первую помощь, и приезжает скорая.",
+      "en": "The injury is an emergency. The rescue team gives first aid and an ambulance arrives."
+    },
+    "question_ids": [
+      "cyq_health_0002",
+      "cyq_health_0005",
+      "cyq_health_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0017",
+    "topic": "HEALTH",
+    "lemma_el": "το ασθενοφόρο",
+    "translations": {
+      "ru": "скорая помощь, автомобиль",
+      "en": "ambulance"
+    },
+    "example_el": "Ο τραυματισμός είναι επείγον περιστατικό. Η ομάδα διάσωσης παρέχει πρώτες βοήθειες και φτάνει ασθενοφόρο.",
+    "example_translations": {
+      "ru": "Травма требует неотложной помощи. Спасательная группа оказывает первую помощь, и приезжает скорая.",
+      "en": "The injury is an emergency. The rescue team gives first aid and an ambulance arrives."
+    },
+    "question_ids": [
+      "cyq_health_0002",
+      "cyq_health_0005",
+      "cyq_health_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0018",
+    "topic": "HEALTH",
+    "lemma_el": "οι πρώτες βοήθειες",
+    "translations": {
+      "ru": "первая помощь",
+      "en": "first aid"
+    },
+    "example_el": "Ο τραυματισμός είναι επείγον περιστατικό. Η ομάδα διάσωσης παρέχει πρώτες βοήθειες και φτάνει ασθενοφόρο.",
+    "example_translations": {
+      "ru": "Травма требует неотложной помощи. Спасательная группа оказывает первую помощь, и приезжает скорая.",
+      "en": "The injury is an emergency. The rescue team gives first aid and an ambulance arrives."
+    },
+    "question_ids": [
+      "cyq_health_0002",
+      "cyq_health_0005",
+      "cyq_health_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0019",
+    "topic": "HEALTH",
+    "lemma_el": "ο τραυματισμός",
+    "translations": {
+      "ru": "травма",
+      "en": "injury"
+    },
+    "example_el": "Ο τραυματισμός είναι επείγον περιστατικό. Η ομάδα διάσωσης παρέχει πρώτες βοήθειες και φτάνει ασθενοφόρο.",
+    "example_translations": {
+      "ru": "Травма требует неотложной помощи. Спасательная группа оказывает первую помощь, и приезжает скорая.",
+      "en": "The injury is an emergency. The rescue team gives first aid and an ambulance arrives."
+    },
+    "question_ids": [
+      "cyq_health_0002",
+      "cyq_health_0005",
+      "cyq_health_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3228"
+  },
+  {
+    "id": "cyv_health_0020",
+    "topic": "HEALTH",
+    "lemma_el": "η διάσωση",
+    "translations": {
+      "ru": "спасение",
+      "en": "rescue"
+    },
+    "example_el": "Ο τραυματισμός είναι επείγον περιστατικό. Η ομάδα διάσωσης παρέχει πρώτες βοήθειες και φτάνει ασθενοφόρο.",
+    "example_translations": {
+      "ru": "Травма требует неотложной помощи. Спасательная группа оказывает первую помощь, и приезжает скорая.",
+      "en": "The injury is an emergency. The rescue team gives first aid and an ambulance arrives."
+    },
+    "question_ids": [
+      "cyq_health_0002",
+      "cyq_health_0005",
+      "cyq_health_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0021",
+    "topic": "HEALTH",
+    "lemma_el": "το σύστημα υγείας",
+    "translations": {
+      "ru": "система здравоохранения",
+      "en": "health system"
+    },
+    "example_el": "Ο δικαιούχος ενημερώνεται για την εγγραφή, την εισφορά και την κάλυψη του συστήματος υγείας.",
+    "example_translations": {
+      "ru": "Лицо, имеющее право на услуги, узнаёт о регистрации, взносах и покрытии системы здравоохранения.",
+      "en": "The beneficiary obtains information about enrolment, contributions and health-system coverage."
+    },
+    "question_ids": [
+      "cyq_health_0001",
+      "cyq_health_0007",
+      "cyq_health_0008",
+      "cyq_health_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0022",
+    "topic": "HEALTH",
+    "lemma_el": "η εισφορά",
+    "translations": {
+      "ru": "взнос",
+      "en": "contribution"
+    },
+    "example_el": "Ο δικαιούχος ενημερώνεται για την εγγραφή, την εισφορά και την κάλυψη του συστήματος υγείας.",
+    "example_translations": {
+      "ru": "Лицо, имеющее право на услуги, узнаёт о регистрации, взносах и покрытии системы здравоохранения.",
+      "en": "The beneficiary obtains information about enrolment, contributions and health-system coverage."
+    },
+    "question_ids": [
+      "cyq_health_0001",
+      "cyq_health_0007",
+      "cyq_health_0008",
+      "cyq_health_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0023",
+    "topic": "HEALTH",
+    "lemma_el": "ο δικαιούχος",
+    "translations": {
+      "ru": "лицо, имеющее право на услугу",
+      "en": "beneficiary"
+    },
+    "example_el": "Ο δικαιούχος ενημερώνεται για την εγγραφή, την εισφορά και την κάλυψη του συστήματος υγείας.",
+    "example_translations": {
+      "ru": "Лицо, имеющее право на услуги, узнаёт о регистрации, взносах и покрытии системы здравоохранения.",
+      "en": "The beneficiary obtains information about enrolment, contributions and health-system coverage."
+    },
+    "question_ids": [
+      "cyq_health_0001",
+      "cyq_health_0007",
+      "cyq_health_0008",
+      "cyq_health_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0024",
+    "topic": "HEALTH",
+    "lemma_el": "η εγγραφή",
+    "translations": {
+      "ru": "регистрация",
+      "en": "enrolment"
+    },
+    "example_el": "Ο δικαιούχος ενημερώνεται για την εγγραφή, την εισφορά και την κάλυψη του συστήματος υγείας.",
+    "example_translations": {
+      "ru": "Лицо, имеющее право на услуги, узнаёт о регистрации, взносах и покрытии системы здравоохранения.",
+      "en": "The beneficiary obtains information about enrolment, contributions and health-system coverage."
+    },
+    "question_ids": [
+      "cyq_health_0001",
+      "cyq_health_0007",
+      "cyq_health_0008",
+      "cyq_health_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0025",
+    "topic": "HEALTH",
+    "lemma_el": "η κάλυψη",
+    "translations": {
+      "ru": "покрытие услуг",
+      "en": "coverage"
+    },
+    "example_el": "Ο δικαιούχος ενημερώνεται για την εγγραφή, την εισφορά και την κάλυψη του συστήματος υγείας.",
+    "example_translations": {
+      "ru": "Лицо, имеющее право на услуги, узнаёт о регистрации, взносах и покрытии системы здравоохранения.",
+      "en": "The beneficiary obtains information about enrolment, contributions and health-system coverage."
+    },
+    "question_ids": [
+      "cyq_health_0001",
+      "cyq_health_0007",
+      "cyq_health_0008",
+      "cyq_health_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

@@ -1352,3 +1352,19 @@ body.lesson-active .site-header{height:70px;border-bottom:0}
 #culture-view{margin-top:20px}
 @media(max-width:360px){.direction-button{font-size:13px;padding:9px 10px;flex:1 1 125px;justify-content:center}}
 @media(max-width:480px){.culture-stats{grid-template-columns:1fr}.culture-stats .tile{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}.culture-stats .tile span{font-size:12px}.culture-stats .tile strong{margin:0;font-size:25px}}
+
+/* Internal Cyprus Culture views reuse the lesson and vocabulary controls. */
+.culture-tabs,.culture-search{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center;margin:1.3rem 0}
+.culture-tabs button[aria-pressed="true"]{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.culture-theory-item,.culture-word{border:1px solid var(--line);border-radius:12px;padding:1rem;margin:.7rem 0;overflow-wrap:anywhere}
+.culture-theory-item summary{font-weight:700;cursor:pointer;padding:.25rem 0}
+.culture-prose,#culture-wording-text{white-space:pre-line;line-height:1.65}
+.culture-word h4{font-size:1.25rem;margin:0 0 .5rem}.culture-word p{margin:.6rem 0}
+.culture-vocab-example{grid-column:1/-1;margin:.15rem 0;white-space:pre-line;overflow-wrap:anywhere}
+.culture-history-item{display:block;width:100%;text-align:start;margin:.6rem 0}
+.culture-exam-navigation{flex-wrap:wrap}.culture-exam-grid{flex-basis:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:.4rem;width:100%;margin:.5rem 0}
+.culture-exam-grid button{min-width:0;padding:.55rem .1rem;min-height:44px}.culture-exam-grid .is-answered{background:var(--accent);color:var(--accent-text)}
+.culture-exam-grid button[aria-current="step"]{outline:3px solid var(--text);outline-offset:2px}.culture-exam-grid .is-flagged{border-style:dashed;border-width:2px}
+#culture-vocab-view .panel{padding:0;border:0;box-shadow:none;background:transparent}
+.culture-search input[type="search"]{flex:1;min-width:120px;max-width:100%}.culture-search label{display:flex;gap:.5rem;align-items:center}
+@media(max-width:600px){.culture-tabs button{flex:1 1 40%;min-width:0}.culture-word .culture-actions button{white-space:normal}.culture-word,.culture-theory-item{padding:.8rem}.culture-exam-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}

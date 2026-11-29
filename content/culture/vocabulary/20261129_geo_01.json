@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "cyv_geo_0001",
+    "topic": "GEO",
+    "lemma_el": "το νησί",
+    "translations": {
+      "ru": "остров",
+      "en": "island"
+    },
+    "example_el": "Το νησί έχει μεγάλη ακτή. Η παραλία βρίσκεται σε έναν κόλπο και βλέπει στη θάλασσα.",
+    "example_translations": {
+      "ru": "У острова протяжённое побережье. Пляж находится в заливе и выходит к морю.",
+      "en": "The island has a long coast. The beach is in a bay and faces the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0003",
+      "cyq_geo_0004",
+      "cyq_geo_0035",
+      "cyq_geo_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0002",
+    "topic": "GEO",
+    "lemma_el": "η θάλασσα",
+    "translations": {
+      "ru": "море",
+      "en": "sea"
+    },
+    "example_el": "Το νησί έχει μεγάλη ακτή. Η παραλία βρίσκεται σε έναν κόλπο και βλέπει στη θάλασσα.",
+    "example_translations": {
+      "ru": "У острова протяжённое побережье. Пляж находится в заливе и выходит к морю.",
+      "en": "The island has a long coast. The beach is in a bay and faces the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0003",
+      "cyq_geo_0004",
+      "cyq_geo_0035",
+      "cyq_geo_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0003",
+    "topic": "GEO",
+    "lemma_el": "η ακτή",
+    "translations": {
+      "ru": "побережье",
+      "en": "coast"
+    },
+    "example_el": "Το νησί έχει μεγάλη ακτή. Η παραλία βρίσκεται σε έναν κόλπο και βλέπει στη θάλασσα.",
+    "example_translations": {
+      "ru": "У острова протяжённое побережье. Пляж находится в заливе и выходит к морю.",
+      "en": "The island has a long coast. The beach is in a bay and faces the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0003",
+      "cyq_geo_0004",
+      "cyq_geo_0035",
+      "cyq_geo_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0224"
+  },
+  {
+    "id": "cyv_geo_0004",
+    "topic": "GEO",
+    "lemma_el": "η παραλία",
+    "translations": {
+      "ru": "пляж",
+      "en": "beach"
+    },
+    "example_el": "Το νησί έχει μεγάλη ακτή. Η παραλία βρίσκεται σε έναν κόλπο και βλέπει στη θάλασσα.",
+    "example_translations": {
+      "ru": "У острова протяжённое побережье. Пляж находится в заливе и выходит к морю.",
+      "en": "The island has a long coast. The beach is in a bay and faces the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0003",
+      "cyq_geo_0004",
+      "cyq_geo_0035",
+      "cyq_geo_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0005",
+    "topic": "GEO",
+    "lemma_el": "ο κόλπος",
+    "translations": {
+      "ru": "залив",
+      "en": "bay"
+    },
+    "example_el": "Το νησί έχει μεγάλη ακτή. Η παραλία βρίσκεται σε έναν κόλπο και βλέπει στη θάλασσα.",
+    "example_translations": {
+      "ru": "У острова протяжённое побережье. Пляж находится в заливе и выходит к морю.",
+      "en": "The island has a long coast. The beach is in a bay and faces the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0003",
+      "cyq_geo_0004",
+      "cyq_geo_0035",
+      "cyq_geo_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_2ea86fde5af9aaa041fe"
+  },
+  {
+    "id": "cyv_geo_0006",
+    "topic": "GEO",
+    "lemma_el": "ο βορράς",
+    "translations": {
+      "ru": "север",
+      "en": "north"
+    },
+    "example_el": "Ο χάρτης δείχνει τέσσερις κατευθύνσεις: βορρά, νότο, ανατολή και δύση.",
+    "example_translations": {
+      "ru": "На карте указаны четыре направления: север, юг, восток и запад.",
+      "en": "The map shows four directions: north, south, east and west."
+    },
+    "question_ids": [
+      "cyq_geo_0004",
+      "cyq_geo_0007",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0007",
+    "topic": "GEO",
+    "lemma_el": "ο νότος",
+    "translations": {
+      "ru": "юг",
+      "en": "south"
+    },
+    "example_el": "Ο χάρτης δείχνει τέσσερις κατευθύνσεις: βορρά, νότο, ανατολή και δύση.",
+    "example_translations": {
+      "ru": "На карте указаны четыре направления: север, юг, восток и запад.",
+      "en": "The map shows four directions: north, south, east and west."
+    },
+    "question_ids": [
+      "cyq_geo_0004",
+      "cyq_geo_0007",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0008",
+    "topic": "GEO",
+    "lemma_el": "η ανατολή",
+    "translations": {
+      "ru": "восток",
+      "en": "east"
+    },
+    "example_el": "Ο χάρτης δείχνει τέσσερις κατευθύνσεις: βορρά, νότο, ανατολή και δύση.",
+    "example_translations": {
+      "ru": "На карте указаны четыре направления: север, юг, восток и запад.",
+      "en": "The map shows four directions: north, south, east and west."
+    },
+    "question_ids": [
+      "cyq_geo_0004",
+      "cyq_geo_0007",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0009",
+    "topic": "GEO",
+    "lemma_el": "η δύση",
+    "translations": {
+      "ru": "запад",
+      "en": "west"
+    },
+    "example_el": "Ο χάρτης δείχνει τέσσερις κατευθύνσεις: βορρά, νότο, ανατολή και δύση.",
+    "example_translations": {
+      "ru": "На карте указаны четыре направления: север, юг, восток и запад.",
+      "en": "The map shows four directions: north, south, east and west."
+    },
+    "question_ids": [
+      "cyq_geo_0004",
+      "cyq_geo_0007",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0010",
+    "topic": "GEO",
+    "lemma_el": "η κατεύθυνση",
+    "translations": {
+      "ru": "направление",
+      "en": "direction"
+    },
+    "example_el": "Ο χάρτης δείχνει τέσσερις κατευθύνσεις: βορρά, νότο, ανατολή και δύση.",
+    "example_translations": {
+      "ru": "На карте указаны четыре направления: север, юг, восток и запад.",
+      "en": "The map shows four directions: north, south, east and west."
+    },
+    "question_ids": [
+      "cyq_geo_0004",
+      "cyq_geo_0007",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0030"
+  },
+  {
+    "id": "cyv_geo_0011",
+    "topic": "GEO",
+    "lemma_el": "το βουνό",
+    "translations": {
+      "ru": "гора",
+      "en": "mountain"
+    },
+    "example_el": "Το βουνό ανήκει σε μια οροσειρά. Ανεβαίνουμε την πλαγιά προς την κορυφή και το υψόμετρο αυξάνεται.",
+    "example_translations": {
+      "ru": "Гора входит в горный хребет. Мы поднимаемся по склону к вершине, и высота над уровнем моря увеличивается.",
+      "en": "The mountain is part of a range. We climb the slope towards the peak and the altitude increases."
+    },
+    "question_ids": [
+      "cyq_geo_0006",
+      "cyq_geo_0009",
+      "cyq_geo_0052"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0012",
+    "topic": "GEO",
+    "lemma_el": "η οροσειρά",
+    "translations": {
+      "ru": "горный хребет",
+      "en": "mountain range"
+    },
+    "example_el": "Το βουνό ανήκει σε μια οροσειρά. Ανεβαίνουμε την πλαγιά προς την κορυφή και το υψόμετρο αυξάνεται.",
+    "example_translations": {
+      "ru": "Гора входит в горный хребет. Мы поднимаемся по склону к вершине, и высота над уровнем моря увеличивается.",
+      "en": "The mountain is part of a range. We climb the slope towards the peak and the altitude increases."
+    },
+    "question_ids": [
+      "cyq_geo_0006",
+      "cyq_geo_0009",
+      "cyq_geo_0052"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0013",
+    "topic": "GEO",
+    "lemma_el": "η κορυφή",
+    "translations": {
+      "ru": "вершина",
+      "en": "peak"
+    },
+    "example_el": "Το βουνό ανήκει σε μια οροσειρά. Ανεβαίνουμε την πλαγιά προς την κορυφή και το υψόμετρο αυξάνεται.",
+    "example_translations": {
+      "ru": "Гора входит в горный хребет. Мы поднимаемся по склону к вершине, и высота над уровнем моря увеличивается.",
+      "en": "The mountain is part of a range. We climb the slope towards the peak and the altitude increases."
+    },
+    "question_ids": [
+      "cyq_geo_0006",
+      "cyq_geo_0009",
+      "cyq_geo_0052"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0014",
+    "topic": "GEO",
+    "lemma_el": "η πλαγιά",
+    "translations": {
+      "ru": "склон",
+      "en": "slope"
+    },
+    "example_el": "Το βουνό ανήκει σε μια οροσειρά. Ανεβαίνουμε την πλαγιά προς την κορυφή και το υψόμετρο αυξάνεται.",
+    "example_translations": {
+      "ru": "Гора входит в горный хребет. Мы поднимаемся по склону к вершине, и высота над уровнем моря увеличивается.",
+      "en": "The mountain is part of a range. We climb the slope towards the peak and the altitude increases."
+    },
+    "question_ids": [
+      "cyq_geo_0006",
+      "cyq_geo_0009",
+      "cyq_geo_0052"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_20f6c5178d8c302348bd"
+  },
+  {
+    "id": "cyv_geo_0015",
+    "topic": "GEO",
+    "lemma_el": "το υψόμετρο",
+    "translations": {
+      "ru": "высота над уровнем моря",
+      "en": "altitude"
+    },
+    "example_el": "Το βουνό ανήκει σε μια οροσειρά. Ανεβαίνουμε την πλαγιά προς την κορυφή και το υψόμετρο αυξάνεται.",
+    "example_translations": {
+      "ru": "Гора входит в горный хребет. Мы поднимаемся по склону к вершине, и высота над уровнем моря увеличивается.",
+      "en": "The mountain is part of a range. We climb the slope towards the peak and the altitude increases."
+    },
+    "question_ids": [
+      "cyq_geo_0006",
+      "cyq_geo_0009",
+      "cyq_geo_0052"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0016",
+    "topic": "GEO",
+    "lemma_el": "η πεδιάδα",
+    "translations": {
+      "ru": "равнина",
+      "en": "plain"
+    },
+    "example_el": "Από τον λόφο βλέπουμε την πεδιάδα και την κοιλάδα. Στο στενό φαράγγι ξεχωρίζει ένας μεγάλος βράχος.",
+    "example_translations": {
+      "ru": "С холма видны равнина и долина. В узком ущелье выделяется большая скала.",
+      "en": "From the hill we can see the plain and the valley. A large rock stands out in the narrow gorge."
+    },
+    "question_ids": [
+      "cyq_geo_0008",
+      "cyq_geo_0029",
+      "cyq_geo_0030",
+      "cyq_geo_0034"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_fcbba2fbaea93c89e01b"
+  },
+  {
+    "id": "cyv_geo_0017",
+    "topic": "GEO",
+    "lemma_el": "η κοιλάδα",
+    "translations": {
+      "ru": "долина",
+      "en": "valley"
+    },
+    "example_el": "Από τον λόφο βλέπουμε την πεδιάδα και την κοιλάδα. Στο στενό φαράγγι ξεχωρίζει ένας μεγάλος βράχος.",
+    "example_translations": {
+      "ru": "С холма видны равнина и долина. В узком ущелье выделяется большая скала.",
+      "en": "From the hill we can see the plain and the valley. A large rock stands out in the narrow gorge."
+    },
+    "question_ids": [
+      "cyq_geo_0008",
+      "cyq_geo_0029",
+      "cyq_geo_0030",
+      "cyq_geo_0034"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_6797a94a4aa6d257520c"
+  },
+  {
+    "id": "cyv_geo_0018",
+    "topic": "GEO",
+    "lemma_el": "ο λόφος",
+    "translations": {
+      "ru": "холм",
+      "en": "hill"
+    },
+    "example_el": "Από τον λόφο βλέπουμε την πεδιάδα και την κοιλάδα. Στο στενό φαράγγι ξεχωρίζει ένας μεγάλος βράχος.",
+    "example_translations": {
+      "ru": "С холма видны равнина и долина. В узком ущелье выделяется большая скала.",
+      "en": "From the hill we can see the plain and the valley. A large rock stands out in the narrow gorge."
+    },
+    "question_ids": [
+      "cyq_geo_0008",
+      "cyq_geo_0029",
+      "cyq_geo_0030",
+      "cyq_geo_0034"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_9ed25e9e11931efab51c"
+  },
+  {
+    "id": "cyv_geo_0019",
+    "topic": "GEO",
+    "lemma_el": "το φαράγγι",
+    "translations": {
+      "ru": "ущелье",
+      "en": "gorge"
+    },
+    "example_el": "Από τον λόφο βλέπουμε την πεδιάδα και την κοιλάδα. Στο στενό φαράγγι ξεχωρίζει ένας μεγάλος βράχος.",
+    "example_translations": {
+      "ru": "С холма видны равнина и долина. В узком ущелье выделяется большая скала.",
+      "en": "From the hill we can see the plain and the valley. A large rock stands out in the narrow gorge."
+    },
+    "question_ids": [
+      "cyq_geo_0008",
+      "cyq_geo_0029",
+      "cyq_geo_0030",
+      "cyq_geo_0034"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_d22f5e569e27dc68d3c2"
+  },
+  {
+    "id": "cyv_geo_0020",
+    "topic": "GEO",
+    "lemma_el": "ο βράχος",
+    "translations": {
+      "ru": "скала",
+      "en": "rock"
+    },
+    "example_el": "Από τον λόφο βλέπουμε την πεδιάδα και την κοιλάδα. Στο στενό φαράγγι ξεχωρίζει ένας μεγάλος βράχος.",
+    "example_translations": {
+      "ru": "С холма видны равнина и долина. В узком ущелье выделяется большая скала.",
+      "en": "From the hill we can see the plain and the valley. A large rock stands out in the narrow gorge."
+    },
+    "question_ids": [
+      "cyq_geo_0008",
+      "cyq_geo_0029",
+      "cyq_geo_0030",
+      "cyq_geo_0034"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_8e921b0407e1f2a0af07"
+  },
+  {
+    "id": "cyv_geo_0021",
+    "topic": "GEO",
+    "lemma_el": "η χερσόνησος",
+    "translations": {
+      "ru": "полуостров",
+      "en": "peninsula"
+    },
+    "example_el": "Ο χάρτης δείχνει την τοποθεσία της χερσονήσου. Στο άκρο της βρίσκεται ένα ακρωτήρι.",
+    "example_translations": {
+      "ru": "Карта показывает расположение полуострова. На его краю находится мыс.",
+      "en": "The map shows the peninsula's location. A cape lies at its tip."
+    },
+    "question_ids": [
+      "cyq_geo_0013",
+      "cyq_geo_0051",
+      "cyq_geo_0054",
+      "cyq_geo_0055"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0022",
+    "topic": "GEO",
+    "lemma_el": "το ακρωτήρι",
+    "translations": {
+      "ru": "мыс",
+      "en": "cape"
+    },
+    "example_el": "Ο χάρτης δείχνει την τοποθεσία της χερσονήσου. Στο άκρο της βρίσκεται ένα ακρωτήρι.",
+    "example_translations": {
+      "ru": "Карта показывает расположение полуострова. На его краю находится мыс.",
+      "en": "The map shows the peninsula's location. A cape lies at its tip."
+    },
+    "question_ids": [
+      "cyq_geo_0013",
+      "cyq_geo_0051",
+      "cyq_geo_0054",
+      "cyq_geo_0055"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0023",
+    "topic": "GEO",
+    "lemma_el": "το άκρο",
+    "translations": {
+      "ru": "край",
+      "en": "tip"
+    },
+    "example_el": "Ο χάρτης δείχνει την τοποθεσία της χερσονήσου. Στο άκρο της βρίσκεται ένα ακρωτήρι.",
+    "example_translations": {
+      "ru": "Карта показывает расположение полуострова. На его краю находится мыс.",
+      "en": "The map shows the peninsula's location. A cape lies at its tip."
+    },
+    "question_ids": [
+      "cyq_geo_0013",
+      "cyq_geo_0051",
+      "cyq_geo_0054",
+      "cyq_geo_0055"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0024",
+    "topic": "GEO",
+    "lemma_el": "ο χάρτης",
+    "translations": {
+      "ru": "карта",
+      "en": "map"
+    },
+    "example_el": "Ο χάρτης δείχνει την τοποθεσία της χερσονήσου. Στο άκρο της βρίσκεται ένα ακρωτήρι.",
+    "example_translations": {
+      "ru": "Карта показывает расположение полуострова. На его краю находится мыс.",
+      "en": "The map shows the peninsula's location. A cape lies at its tip."
+    },
+    "question_ids": [
+      "cyq_geo_0013",
+      "cyq_geo_0051",
+      "cyq_geo_0054",
+      "cyq_geo_0055"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0025",
+    "topic": "GEO",
+    "lemma_el": "η τοποθεσία",
+    "translations": {
+      "ru": "местоположение",
+      "en": "location"
+    },
+    "example_el": "Ο χάρτης δείχνει την τοποθεσία της χερσονήσου. Στο άκρο της βρίσκεται ένα ακρωτήρι.",
+    "example_translations": {
+      "ru": "Карта показывает расположение полуострова. На его краю находится мыс.",
+      "en": "The map shows the peninsula's location. A cape lies at its tip."
+    },
+    "question_ids": [
+      "cyq_geo_0013",
+      "cyq_geo_0051",
+      "cyq_geo_0054",
+      "cyq_geo_0055"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_ba57e34786eee8f3d019"
+  }
+]

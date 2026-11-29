@@ -1,0 +1,1402 @@
+[
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0002",
+    "fact_id": "cyf_econ_0002",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος ευρύς τομέας κυριαρχούσε στην κυπριακή οικονομία το 2024, σύμφωνα με το Υπουργείο Οικονομικών;",
+    "options_el": [
+      "Η εξόρυξη",
+      "Η αλιεία",
+      "Οι υπηρεσίες",
+      "Η γεωργία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой укрупнённый сектор преобладал в экономике Кипра в 2024 году по данным Министерства финансов?",
+        "options": [
+          "Добыча полезных ископаемых",
+          "Рыболовство",
+          "Услуги",
+          "Сельское хозяйство"
+        ]
+      },
+      "en": {
+        "question": "Which broad sector dominated the Cypriot economy in 2024, according to the Ministry of Finance?",
+        "options": [
+          "Mining",
+          "Fishing",
+          "Services",
+          "Agriculture"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "В структуре экономики за 2024 год наибольшую долю занимал сектор услуг.",
+      "en": "Services had the largest share in the economy's 2024 structure."
+    },
+    "vocab_ids": [
+      "cyv_econ_0001",
+      "cyv_econ_0002",
+      "cyv_econ_0003",
+      "cyv_econ_0004",
+      "cyv_econ_0005",
+      "cyv_econ_0006",
+      "cyv_econ_0007",
+      "cyv_econ_0008",
+      "cyv_econ_0009",
+      "cyv_econ_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0003",
+    "fact_id": "cyf_econ_0003",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιον ευρύ τομέα ανήκουν τα ξενοδοχεία και τα εστιατόρια;",
+    "options_el": [
+      "Στη μεταποίηση μετάλλων",
+      "Στις υπηρεσίες",
+      "Στην εξόρυξη",
+      "Στη γεωργία"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "К какому укрупнённому сектору относятся гостиницы и рестораны?",
+        "options": [
+          "К обработке металлов",
+          "К услугам",
+          "К добыче полезных ископаемых",
+          "К сельскому хозяйству"
+        ]
+      },
+      "en": {
+        "question": "Which broad sector includes hotels and restaurants?",
+        "options": [
+          "Metal manufacturing",
+          "Services",
+          "Mining",
+          "Agriculture"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Гостиницы и общественное питание относятся к сфере услуг.",
+      "en": "Hotels and food service activities belong to the services sector."
+    },
+    "vocab_ids": [
+      "cyv_econ_0001",
+      "cyv_econ_0002",
+      "cyv_econ_0003",
+      "cyv_econ_0004",
+      "cyv_econ_0005",
+      "cyv_econ_0011",
+      "cyv_econ_0012",
+      "cyv_econ_0013",
+      "cyv_econ_0014",
+      "cyv_econ_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0004",
+    "fact_id": "cyf_econ_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο υφυπουργείο είναι αρμόδιο για το κυπριακό νηολόγιο;",
+    "options_el": [
+      "Το Υφυπουργείο Ναυτιλίας",
+      "Το Υφυπουργείο Τουρισμού",
+      "Το Υφυπουργείο Πολιτισμού",
+      "Το Υφυπουργείο Κοινωνικής Πρόνοιας"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какое подминистерство отвечает за кипрский судовой реестр?",
+        "options": [
+          "Подминистерство судоходства",
+          "Подминистерство туризма",
+          "Подминистерство культуры",
+          "Подминистерство социального обеспечения"
+        ]
+      },
+      "en": {
+        "question": "Which deputy ministry is responsible for the Cyprus ship registry?",
+        "options": [
+          "The Shipping Deputy Ministry",
+          "The Deputy Ministry of Tourism",
+          "The Deputy Ministry of Culture",
+          "The Deputy Ministry of Social Welfare"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Регистрация судов под кипрским флагом относится к компетенции Подминистерства судоходства.",
+      "en": "Registration of ships under the Cyprus flag is within the Shipping Deputy Ministry's remit."
+    },
+    "vocab_ids": [
+      "cyv_econ_0016",
+      "cyv_econ_0017",
+      "cyv_econ_0018",
+      "cyv_econ_0019",
+      "cyv_econ_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Public Works Department — National Land Transport Strategy, December 2025, page 27",
+      "url": "https://www.mcw.gov.cy/mtcw/pwd/pwd.nsf/657C6CBA3FCA3041C2258A1B00306323/%24file/National%20Land%20Transport%20Strategy_Final%20-%20Dec2025_.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0005",
+    "fact_id": "cyf_econ_0005",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο λιμάνι περιγράφεται στην Εθνική Στρατηγική Χερσαίων Μεταφορών ως το κύριο λιμάνι της Κύπρου;",
+    "options_el": [
+      "Το λιμανάκι Αγίας Νάπας",
+      "Το λιμανάκι Λατσιού",
+      "Το λιμανάκι Πωμού",
+      "Το λιμάνι Λεμεσού"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какой порт Национальная стратегия наземного транспорта называет главным портом Кипра?",
+        "options": [
+          "Гавань Айя-Напы",
+          "Гавань Лачи",
+          "Гавань Помоса",
+          "Порт Лимасола"
+        ]
+      },
+      "en": {
+        "question": "Which port does the National Land Transport Strategy describe as Cyprus's main port?",
+        "options": [
+          "Ayia Napa harbour",
+          "Latchi harbour",
+          "Pomos harbour",
+          "Limassol Port"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Главным портом в стратегии назван Лимасол; он обслуживает грузы и пассажиров.",
+      "en": "The strategy identifies Limassol as the main port, serving cargo and passengers."
+    },
+    "vocab_ids": [
+      "cyv_econ_0016",
+      "cyv_econ_0017",
+      "cyv_econ_0018",
+      "cyv_econ_0019",
+      "cyv_econ_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Foreign trade statistics, January–August 2026 domestic exports",
+      "url": "https://www.gov.cy/en/economy-and-finance/foreign-trade-statistics-provisional-data-for-september-2026-and-final-data-for-august-2026/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0006",
+    "fact_id": "cyf_econ_0006",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο κυπριακό γαλακτοκομικό προϊόν εμφανίζεται στις κύριες κατηγορίες εγχώριων εξαγωγών του Ιανουαρίου–Αυγούστου 2026;",
+    "options_el": [
+      "Το ροκφόρ",
+      "Το καμαμπέρ",
+      "Το χαλλούμι",
+      "Η παρμεζάνα"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой кипрский молочный продукт входит в основные категории экспорта товаров местного производства за январь–август 2026 года?",
+        "options": [
+          "Рокфор",
+          "Камамбер",
+          "Халлуми",
+          "Пармезан"
+        ]
+      },
+      "en": {
+        "question": "Which Cypriot dairy product appears among the main domestic export categories for January–August 2026?",
+        "options": [
+          "Roquefort",
+          "Camembert",
+          "Halloumi",
+          "Parmesan"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Халлуми указан CYSTAT среди основных категорий экспорта товаров местного производства за этот период.",
+      "en": "CYSTAT lists halloumi among the main domestic export categories for that period."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — ECB, ESCB and the Eurosystem",
+      "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0007",
+    "fact_id": "cyf_econ_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιοι αποτελούν το Ευρωσύστημα, στο οποίο συμμετέχει και η Κεντρική Τράπεζα της Κύπρου;",
+    "options_el": [
+      "Μόνο το Ευρωπαϊκό Κοινοβούλιο",
+      "Η ΕΚΤ και οι εθνικές κεντρικές τράπεζες της ζώνης του ευρώ",
+      "Όλες οι εμπορικές τράπεζες του κόσμου",
+      "Μόνο τα υπουργεία Οικονομικών"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Кто образует Евросистему, в которой участвует и Центральный банк Кипра?",
+        "options": [
+          "Только Европейский парламент",
+          "ЕЦБ и национальные центральные банки еврозоны",
+          "Все коммерческие банки мира",
+          "Только министерства финансов"
+        ]
+      },
+      "en": {
+        "question": "Who makes up the Eurosystem, which includes the Central Bank of Cyprus?",
+        "options": [
+          "Only the European Parliament",
+          "The ECB and the euro area's national central banks",
+          "All commercial banks worldwide",
+          "Only finance ministries"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Евросистема объединяет ЕЦБ и национальные центральные банки стран еврозоны.",
+      "en": "The Eurosystem comprises the ECB and the national central banks of euro-area countries."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0008",
+    "fact_id": "cyf_econ_0008",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Γιατί χρησιμοποιείται εναρμονισμένος δείκτης τιμών καταναλωτή στην ΕΕ;",
+    "options_el": [
+      "Για συγκρίσιμη μέτρηση του πληθωρισμού μεταξύ χωρών",
+      "Για την καταμέτρηση των βουλευτών",
+      "Για τον καθορισμό σχολικών διακοπών",
+      "Για τη μέτρηση του μήκους των δρόμων"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Для чего в ЕС используют гармонизированный индекс потребительских цен?",
+        "options": [
+          "Для сопоставимого измерения инфляции в разных странах",
+          "Для подсчёта депутатов",
+          "Для определения школьных каникул",
+          "Для измерения длины дорог"
+        ]
+      },
+      "en": {
+        "question": "Why is a harmonised index of consumer prices used in the EU?",
+        "options": [
+          "To measure inflation comparably across countries",
+          "To count members of parliament",
+          "To set school holidays",
+          "To measure road lengths"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Общая методика позволяет сравнивать инфляцию потребительских цен между странами.",
+      "en": "The common methodology allows consumer price inflation to be compared across countries."
+    },
+    "vocab_ids": [
+      "cyv_econ_0031",
+      "cyv_econ_0032",
+      "cyv_econ_0033",
+      "cyv_econ_0034",
+      "cyv_econ_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — GDP for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/gross-domestic-product"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0009",
+    "fact_id": "cyf_econ_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι μετρά σε γενικές γραμμές το Ακαθάριστο Εγχώριο Προϊόν (ΑΕΠ);",
+    "options_el": [
+      "Μόνο τον αριθμό των κατοίκων",
+      "Μόνο την έκταση της χώρας",
+      "Μόνο τον αριθμό των τουριστών",
+      "Την αξία των αγαθών και υπηρεσιών που παράγει μια οικονομία σε μια περίοδο"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Что в общих чертах измеряет валовой внутренний продукт (ВВП)?",
+        "options": [
+          "Только численность населения",
+          "Только площадь страны",
+          "Только число туристов",
+          "Стоимость товаров и услуг, произведённых экономикой за период"
+        ]
+      },
+      "en": {
+        "question": "Broadly, what does gross domestic product (GDP) measure?",
+        "options": [
+          "Only the number of residents",
+          "Only the country's area",
+          "Only the number of tourists",
+          "The value of goods and services produced by an economy over a period"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "ВВП измеряет объём произведённых товаров и услуг в стоимостном выражении за определённый период.",
+      "en": "GDP measures economic production in value terms over a specified period."
+    },
+    "vocab_ids": [
+      "cyv_econ_0026",
+      "cyv_econ_0027",
+      "cyv_econ_0028",
+      "cyv_econ_0029",
+      "cyv_econ_0030",
+      "cyv_econ_0031",
+      "cyv_econ_0032",
+      "cyv_econ_0033",
+      "cyv_econ_0034",
+      "cyv_econ_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0010",
+    "fact_id": "cyf_econ_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι σημαίνει πληθωρισμός;",
+    "options_el": [
+      "Μείωση όλων των τιμών",
+      "Αλλαγή του ονόματος του νομίσματος",
+      "Γενική άνοδος των τιμών αγαθών και υπηρεσιών",
+      "Αύξηση μόνο του πληθυσμού"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Что означает инфляция?",
+        "options": [
+          "Снижение всех цен",
+          "Смена названия валюты",
+          "Общий рост цен на товары и услуги",
+          "Только рост населения"
+        ]
+      },
+      "en": {
+        "question": "What does inflation mean?",
+        "options": [
+          "A fall in all prices",
+          "A change in the currency's name",
+          "A broad increase in prices of goods and services",
+          "Only population growth"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Инфляция — общий рост цен; подорожание одного товара само по себе ещё не описывает инфляцию.",
+      "en": "Inflation is a broad rise in prices; one product becoming dearer does not by itself describe inflation."
+    },
+    "vocab_ids": [
+      "cyv_econ_0031",
+      "cyv_econ_0032",
+      "cyv_econ_0033",
+      "cyv_econ_0034",
+      "cyv_econ_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0011",
+    "fact_id": "cyf_econ_0011",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο παράδειγμα δείχνει μείωση της αγοραστικής δύναμης λόγω πληθωρισμού;",
+    "options_el": [
+      "Αλλάζει μόνο το χρώμα των κερμάτων",
+      "Με τα ίδια ευρώ αγοράζουμε λιγότερα προϊόντα",
+      "Με τα ίδια ευρώ αγοράζουμε περισσότερα προϊόντα",
+      "Όλες οι τιμές μένουν ίδιες"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой пример показывает снижение покупательной способности из-за инфляции?",
+        "options": [
+          "Меняется только цвет монет",
+          "За то же количество евро покупаем меньше товаров",
+          "За те же евро покупаем больше товаров",
+          "Все цены остаются прежними"
+        ]
+      },
+      "en": {
+        "question": "Which example shows a loss of purchasing power due to inflation?",
+        "options": [
+          "Only the colour of coins changes",
+          "The same euros buy fewer goods",
+          "The same euros buy more goods",
+          "All prices stay unchanged"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "При росте цен неизменная сумма денег позволяет купить меньше.",
+      "en": "When prices rise, an unchanged amount of money buys less."
+    },
+    "vocab_ids": [
+      "cyv_econ_0031",
+      "cyv_econ_0032",
+      "cyv_econ_0033",
+      "cyv_econ_0034",
+      "cyv_econ_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "current",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0012",
+    "fact_id": "cyf_econ_0012",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος είναι ο κανονικός συντελεστής ΦΠΑ στην Κύπρο κατά τον έλεγχο της 29ης Νοεμβρίου 2026;",
+    "options_el": [
+      "19%",
+      "5%",
+      "9%",
+      "0%"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какова стандартная ставка НДС на Кипре по состоянию на проверку 29 ноября 2026 года?",
+        "options": [
+          "19%",
+          "5%",
+          "9%",
+          "0%"
+        ]
+      },
+      "en": {
+        "question": "What is Cyprus's standard VAT rate as checked on 29 November 2026?",
+        "options": [
+          "19%",
+          "5%",
+          "9%",
+          "0%"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Стандартная ставка — 19%. Для отдельных категорий действуют иные ставки или освобождения; вопрос не определяет ставку конкретной покупки.",
+      "en": "The standard rate is 19%. Other rates or exemptions apply to certain categories; this question does not determine the rate for a particular purchase."
+    },
+    "vocab_ids": [
+      "cyv_econ_0036",
+      "cyv_econ_0037",
+      "cyv_econ_0038",
+      "cyv_econ_0039",
+      "cyv_econ_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Gov.cy — Value added tax services",
+      "url": "https://www.gov.cy/services/periousia-kai-forologia/emmesh-forologia-fpa/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0013",
+    "fact_id": "cyf_econ_0013",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Τα αρχικά ΦΠΑ σημαίνουν ___.",
+    "options_el": [
+      "Φόρος Πρώτης Αγοράς",
+      "Φόρος Προσωπικής Αποταμίευσης",
+      "Φόρος Παράκτιας Ανάπτυξης",
+      "Φόρος Προστιθέμενης Αξίας"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Сокращение ΦΠΑ означает ___.",
+        "options": [
+          "Налог на первую покупку",
+          "Налог на личные сбережения",
+          "Налог на развитие побережья",
+          "Налог на добавленную стоимость"
+        ]
+      },
+      "en": {
+        "question": "The Greek abbreviation ΦΠΑ stands for ___.",
+        "options": [
+          "First purchase tax",
+          "Personal savings tax",
+          "Coastal development tax",
+          "Value added tax"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "ΦΠΑ — греческое сокращение названия налога на добавленную стоимость.",
+      "en": "ΦΠΑ is the Greek abbreviation for value added tax."
+    },
+    "vocab_ids": [
+      "cyv_econ_0036",
+      "cyv_econ_0037",
+      "cyv_econ_0038",
+      "cyv_econ_0039",
+      "cyv_econ_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0014",
+    "fact_id": "cyf_econ_0014",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια δραστηριότητα ανήκει στη γεωργία;",
+    "options_el": [
+      "Η τραπεζική υπηρεσία",
+      "Η κατασκευή πλοίων",
+      "Η καλλιέργεια πατάτας",
+      "Η λειτουργία ξενοδοχείου"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какая деятельность относится к сельскому хозяйству?",
+        "options": [
+          "Банковское обслуживание",
+          "Строительство судов",
+          "Выращивание картофеля",
+          "Управление гостиницей"
+        ]
+      },
+      "en": {
+        "question": "Which activity belongs to agriculture?",
+        "options": [
+          "Providing banking services",
+          "Building ships",
+          "Growing potatoes",
+          "Running a hotel"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Выращивание картофеля относится к сельскому хозяйству.",
+      "en": "Growing potatoes is an agricultural activity."
+    },
+    "vocab_ids": [
+      "cyv_econ_0041",
+      "cyv_econ_0042",
+      "cyv_econ_0043",
+      "cyv_econ_0044",
+      "cyv_econ_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0015",
+    "fact_id": "cyf_econ_0015",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποια καλλιέργεια ασχολείται η αμπελουργία;",
+    "options_el": [
+      "Με τη λεμονιά",
+      "Με το αμπέλι",
+      "Με την πατάτα",
+      "Με τη χαρουπιά"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой культурой занимается виноградарство?",
+        "options": [
+          "Лимонным деревом",
+          "Виноградной лозой",
+          "Картофелем",
+          "Рожковым деревом"
+        ]
+      },
+      "en": {
+        "question": "Which crop does viticulture deal with?",
+        "options": [
+          "Lemon trees",
+          "Vines",
+          "Potatoes",
+          "Carob trees"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Виноградарство связано с выращиванием лозы и получением винограда.",
+      "en": "Viticulture concerns cultivating vines and growing grapes."
+    },
+    "vocab_ids": [
+      "cyv_econ_0041",
+      "cyv_econ_0042",
+      "cyv_econ_0043",
+      "cyv_econ_0044",
+      "cyv_econ_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Milk and milk products methodology",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/EN/apro_mk_esqrs.htm"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0016",
+    "fact_id": "cyf_econ_0016",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο παράδειγμα αφορά μεταποίηση αγροτικού προϊόντος;",
+    "options_el": [
+      "Η παραγωγή τυριού από γάλα",
+      "Η ξενάγηση σε μουσείο",
+      "Η έκδοση εισιτηρίου λεωφορείου",
+      "Η παροχή τηλεφωνικής σύνδεσης"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какой пример относится к переработке сельскохозяйственной продукции?",
+        "options": [
+          "Производство сыра из молока",
+          "Экскурсия по музею",
+          "Продажа автобусного билета",
+          "Предоставление телефонной связи"
+        ]
+      },
+      "en": {
+        "question": "Which example involves processing an agricultural product?",
+        "options": [
+          "Making cheese from milk",
+          "A guided museum tour",
+          "Issuing a bus ticket",
+          "Providing a telephone connection"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "При производстве сыра молоко перерабатывают в другой продукт.",
+      "en": "Cheesemaking processes milk into a different product."
+    },
+    "vocab_ids": [
+      "cyv_econ_0006",
+      "cyv_econ_0007",
+      "cyv_econ_0008",
+      "cyv_econ_0009",
+      "cyv_econ_0010",
+      "cyv_econ_0041",
+      "cyv_econ_0042",
+      "cyv_econ_0043",
+      "cyv_econ_0044",
+      "cyv_econ_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0017",
+    "fact_id": "cyf_econ_0017",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι περιλαμβάνει η έννοια «έσοδα από τον τουρισμό» στα στοιχεία της CYSTAT;",
+    "options_el": [
+      "Μόνο δαπάνες Κυπρίων στο εξωτερικό",
+      "Μόνο έσοδα από εξαγωγή χαλκού",
+      "Μόνο φόρους ακινήτων",
+      "Έσοδα από τουρίστες κατά την επίσκεψή τους στην Κύπρο"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Что означает показатель «доходы от туризма» в данных CYSTAT?",
+        "options": [
+          "Только расходы киприотов за рубежом",
+          "Только доходы от экспорта меди",
+          "Только налоги на недвижимость",
+          "Доходы от туристов во время их посещения Кипра"
+        ]
+      },
+      "en": {
+        "question": "What does “revenue from tourism” mean in CYSTAT's statistics?",
+        "options": [
+          "Only spending by Cypriots abroad",
+          "Only revenue from copper exports",
+          "Only property taxes",
+          "Revenue from tourists during their visit to Cyprus"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Показатель касается доходов от приезжающих на Кипр туристов, а не расходов жителей Кипра за границей.",
+      "en": "The measure concerns revenue from tourists visiting Cyprus, rather than spending by Cyprus residents abroad."
+    },
+    "vocab_ids": [
+      "cyv_econ_0011",
+      "cyv_econ_0012",
+      "cyv_econ_0013",
+      "cyv_econ_0014",
+      "cyv_econ_0015",
+      "cyv_econ_0026",
+      "cyv_econ_0027",
+      "cyv_econ_0028",
+      "cyv_econ_0029",
+      "cyv_econ_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0018",
+    "fact_id": "cyf_econ_0018",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Μια κυπριακή επιχείρηση στέλνει προϊόντα της σε πελάτη άλλης χώρας. Πώς ονομάζεται αυτή η εμπορική ροή;",
+    "options_el": [
+      "Εγχώρια κατανάλωση",
+      "Μισθοδοσία",
+      "Εξαγωγή",
+      "Εισαγωγή"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Кипрская компания отправляет свою продукцию покупателю в другой стране. Как называется этот торговый поток?",
+        "options": [
+          "Внутреннее потребление",
+          "Выплата зарплаты",
+          "Экспорт",
+          "Импорт"
+        ]
+      },
+      "en": {
+        "question": "A Cypriot business sends its products to a customer in another country. What is this trade flow called?",
+        "options": [
+          "Domestic consumption",
+          "Payroll",
+          "Export",
+          "Import"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "В этом примере поставка товаров за границу является экспортом.",
+      "en": "In this example, sending goods abroad is an export."
+    },
+    "vocab_ids": [
+      "cyv_econ_0021",
+      "cyv_econ_0022",
+      "cyv_econ_0023",
+      "cyv_econ_0024",
+      "cyv_econ_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0019",
+    "fact_id": "cyf_econ_0019",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Μια κυπριακή επιχείρηση αγοράζει και παραλαμβάνει προϊόντα από άλλη χώρα. Πώς ονομάζεται αυτή η εμπορική ροή;",
+    "options_el": [
+      "Μισθοδοσία",
+      "Εισαγωγή",
+      "Εξαγωγή",
+      "Εγχώρια παραγωγή"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Кипрская компания покупает и получает товары из другой страны. Как называется этот торговый поток?",
+        "options": [
+          "Выплата зарплаты",
+          "Импорт",
+          "Экспорт",
+          "Внутреннее производство"
+        ]
+      },
+      "en": {
+        "question": "A Cypriot business buys and receives goods from another country. What is this trade flow called?",
+        "options": [
+          "Payroll",
+          "Import",
+          "Export",
+          "Domestic production"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "В этом примере получение товаров из-за границы является импортом.",
+      "en": "In this example, receiving goods from abroad is an import."
+    },
+    "vocab_ids": [
+      "cyv_econ_0021",
+      "cyv_econ_0022",
+      "cyv_econ_0023",
+      "cyv_econ_0024",
+      "cyv_econ_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_econ_0020",
+    "fact_id": "cyf_econ_0020",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ένα υποθετικό παράδειγμα, οι εισαγωγές αγαθών είναι 10 και οι εξαγωγές 4 δισ. ευρώ. Ποιο είναι το εμπορικό ισοζύγιο αγαθών;",
+    "options_el": [
+      "Έλλειμμα 6 δισ. ευρώ",
+      "Πλεόνασμα 6 δισ. ευρώ",
+      "Μηδενικό ισοζύγιο",
+      "Πλεόνασμα 14 δισ. ευρώ"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "В условном примере импорт товаров равен 10, а экспорт — 4 млрд евро. Каково сальдо торговли товарами?",
+        "options": [
+          "Дефицит 6 млрд евро",
+          "Профицит 6 млрд евро",
+          "Нулевое сальдо",
+          "Профицит 14 млрд евро"
+        ]
+      },
+      "en": {
+        "question": "In a hypothetical example, goods imports are €10 billion and exports €4 billion. What is the goods trade balance?",
+        "options": [
+          "A deficit of €6 billion",
+          "A surplus of €6 billion",
+          "A zero balance",
+          "A surplus of €14 billion"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Это учебные, не реальные показатели Кипра: 4 − 10 = −6 млрд евро, то есть дефицит.",
+      "en": "These are teaching figures, not actual Cyprus data: 4 − 10 = −€6 billion, a deficit."
+    },
+    "vocab_ids": [
+      "cyv_econ_0021",
+      "cyv_econ_0022",
+      "cyv_econ_0023",
+      "cyv_econ_0024",
+      "cyv_econ_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

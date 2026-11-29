@@ -57,12 +57,34 @@ def load(root, *, today: date | None = None):
     if errors:
         raise ValueError("invalid Cyprus Culture content: " + "; ".join(errors[:6]))
     by_fact = {row["id"]: row for row in facts}
+    # Back-links also cover the original batch without rewriting its records.
+    word_links = {}
+    for word in vocabulary:
+        if resource_current(word, today=today):
+            for qid in word.get("question_ids", []):
+                word_links.setdefault(qid, []).append(word["id"])
     cards = {}
     for q in questions:
         fact = by_fact[q["fact_id"]]
         if contract.exam_eligible(q, fact, today=today):
-            cards[q["id"]] = to_card(q, fact)
+            linked = dict(q, vocab_ids=sorted(set(q["vocab_ids"]) | set(word_links.get(q["id"], []))))
+            cards[q["id"]] = to_card(linked, fact)
     return config, cards
+
+
+def resource_current(row, *, today=None):
+    day = (today or date.today()).isoformat()
+    return row.get("status") == "published" and row.get("verified_at", "9999") <= day and all(
+        row.get(field) is None or row[field] >= day for field in ("review_due", "valid_until"))
+
+
+def resources(root):
+    """Validated content for the existing vocabulary engine and Culture views."""
+    bank = contract.read_bank(root / "content" / "culture")
+    errors = contract.validate(*bank, enforce_freshness=False)
+    if errors:
+        raise ValueError("invalid Cyprus Culture resources: " + "; ".join(errors[:6]))
+    return bank[0], bank[3], bank[4]
 
 
 def format_card(card: dict, lang: str, *, shuffle=random.sample) -> dict:

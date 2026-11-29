@@ -1,0 +1,422 @@
+[
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0002",
+    "statement_el": "Το 112 είναι αριθμός έκτακτης ανάγκης για ασθενοφόρο, πυροσβεστική και αστυνομία."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0003",
+    "statement_el": "Ο πράσινος σταυρός είναι το χαρακτηριστικό σήμα των φαρμακείων."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0004",
+    "statement_el": "Υπάρχουν κατάλογοι εφημερευόντων φαρμακείων για βράδια και αργίες."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0005",
+    "statement_el": "Το ΤΑΕΠ αντιμετωπίζει ατυχήματα και επείγοντα περιστατικά."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0006",
+    "statement_el": "Στην Κύπρο λειτουργούν δημόσιες και ιδιωτικές μονάδες υγείας."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0007",
+    "statement_el": "Ο Οργανισμός Ασφάλισης Υγείας είναι υπεύθυνος για τη διαχείριση του ΓεΣΥ."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0008",
+    "statement_el": "Το ΓεΣΥ είναι το Γενικό Σύστημα Υγείας."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0009",
+    "statement_el": "Ο προσωπικός ιατρός παρέχει πρωτοβάθμια φροντίδα και καθοδήγηση."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0010",
+    "statement_el": "Η πρόσβαση προϋποθέτει εγγραφή του δικαιούχου στο σύστημα και σε προσωπικό ιατρό."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0011",
+    "statement_el": "Ο προσωπικός ιατρός μπορεί να παραπέμψει τον δικαιούχο σε ειδικότερες υπηρεσίες."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0012",
+    "statement_el": "Το 1441 είναι αριθμός του Κέντρου Συντονισμού Έρευνας και Διάσωσης."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0013",
+    "statement_el": "Τους σχετικούς ελέγχους διενεργούν υγειονομικές υπηρεσίες και τοπικές αρχές."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0014",
+    "statement_el": "Το πλήρωμα πρέπει να εξηγεί τη χρήση του σωστικού εξοπλισμού."
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_health_0015",
+    "statement_el": "Τα κέντρα υγείας αποτελούν μέρος του δικτύου φροντίδας στην ύπαιθρο."
+  }
+]

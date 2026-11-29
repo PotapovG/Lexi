@@ -1,0 +1,242 @@
+[
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Commandaria wine, inscription 2025",
+      "url": "https://ich.unesco.org/en/RL/02288"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0003",
+    "statement_el": "Η κουμανδαρία εγγράφηκε στον κατάλογο της UNESCO το 2025."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "current",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Official news, checked 29 November 2026",
+      "url": "https://www.gov.cy/en/president-of-the-republic-presidency/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0004",
+    "statement_el": "Κατά τον έλεγχο της 29ης Νοεμβρίου 2026 Πρόεδρος είναι ο Νίκος Χριστοδουλίδης."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Irish Council presidency — Ireland in the EU, July–December 2026",
+      "url": "https://irish-presidency.consilium.europa.eu/en/presidency/ireland-in-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0005",
+    "statement_el": "Την Κύπρο διαδέχθηκε η Ιρλανδία για το δεύτερο εξάμηνο του 2026."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "current",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission — Costas Kadis, 2024–2029 portfolio",
+      "url": "https://commission.europa.eu/about/organisation/college-commissioners/costas-kadis_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0006",
+    "statement_el": "Ο Κώστας Καδής είναι Επίτροπος Αλιείας και Ωκεανών."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0007",
+    "statement_el": "Η Λάρνακα έχει οριστεί Πολιτιστική Πρωτεύουσα της Ευρώπης για το 2030."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0008",
+    "statement_el": "Οι βουλευτικές εκλογές του 2026 έγιναν στις 24 Μαΐου."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0009",
+    "statement_el": "Το σύνθημα ήταν «Μια Αυτόνομη Ένωση. Ανοιχτή στον Κόσμο»."
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — Presidency schedule and trios",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_news_0010",
+    "statement_el": "Η τριάδα περιλάμβανε την Πολωνία, τη Δανία και την Κύπρο."
+  }
+]

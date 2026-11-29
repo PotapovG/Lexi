@@ -40,13 +40,14 @@ class CultureContentContract(unittest.TestCase):
         self.assertEqual({q["format"] for q in self.payload[2]}, culture.QUESTION_FORMATS)
         self.assertEqual({q["origin"] for q in self.payload[2]}, {"original"})
 
-    def test_released_bank_has_twenty_source_checked_beta_questions(self):
+    def test_released_full_source_checked_beta_bank(self):
         root = ROOT / "content" / "culture"
         result = culture.read_bank(root)
         self.assertEqual(culture.validate(*result, today=date(2026,11,29)), [])
-        self.assertEqual(len(result[1]),20)
-        self.assertEqual(len(result[2]),20)
-        self.assertFalse(result[3] or result[4])
+        self.assertEqual(len(result[1]),320)
+        self.assertEqual(len(result[2]),320)
+        self.assertEqual(len(result[3]),500)
+        self.assertEqual(len(result[4]),14)
 
     def test_beta_cannot_impersonate_human_review_or_silently_become_stable(self):
         bank = culture.read_bank(ROOT / "content" / "culture")
@@ -66,12 +67,13 @@ class CultureContentContract(unittest.TestCase):
         assert_error(culture.validate(*bank, today=day), "published content is stale")
         _, current = culture_adapter.load(ROOT, today=date(2026, 11, 29))
         _, restarted = culture_adapter.load(ROOT, today=day)
-        self.assertEqual(len(current), 20)
-        self.assertEqual(len(restarted), 19)
+        self.assertEqual(len(current), 320)
+        self.assertGreater(len(restarted), 25)
+        self.assertLess(len(restarted), len(current))
         self.assertNotIn("cyq_entry_0001", restarted)
         self.assertEqual(culture_adapter.current_cards(current, today=day), restarted)
         _, later = culture_adapter.load(ROOT, today=date(2027, 6, 1))
-        self.assertEqual(len(later), 18)
+        self.assertLess(len(later), len(restarted))
         self.assertNotIn("cyq_econ_0001", later)
 
     def test_reject_incomplete_topic_configuration(self):

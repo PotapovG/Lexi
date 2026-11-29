@@ -188,6 +188,14 @@ def validate(
         return ["config: expected object"]
     if config.get("schema_version") != SCHEMA_VERSION:
         errors.append("config: unsupported schema_version")
+    publication = config.get("publication") or {}
+    audit_paths = []
+    if isinstance(publication, dict):
+        additional_audits = publication.get("additional_audits", [])
+        if not isinstance(additional_audits, list) or not all(_is_text(p) for p in additional_audits):
+            errors.append("config: additional_audits must be a list of nonempty paths")
+        else:
+            audit_paths = [publication.get("audit"), *additional_audits]
     topics = config.get("topics")
     if not isinstance(topics, list) or {t.get("code") for t in topics if isinstance(t, dict)} != set(TOPIC_CODES) or len(topics) != len(TOPIC_CODES):
         errors.append("config: must define each of the 14 official topic buckets exactly once")
@@ -225,10 +233,9 @@ def validate(
                 continue
             path = f"{name}[{index}]"
             if isinstance(row.get("review"), dict) and row["review"].get("method") == "source_checked_beta":
-                publication = config.get("publication") or {}
                 if (not isinstance(publication, dict) or publication.get("channel") != "beta" or
                         publication.get("owner_authorized_at") != "2026-11-29" or
-                        row["review"].get("audit") != publication.get("audit")):
+                        row["review"].get("audit") not in audit_paths):
                     errors.append(f"{path}: source-checked review requires the owner-authorized beta channel and audit")
             if name == "facts":
                 if ident:
@@ -300,6 +307,9 @@ def validate(
                 if not _is_text(row.get("example_el")):
                     errors.append(f"{path}: example_el required")
                 _lang_map(errors, f"{path}.example_translations", row.get("example_translations"), ("text",))
+                if "question_ids" in row and (not isinstance(row["question_ids"], list) or
+                        any(not _is_text(qid) for qid in row["question_ids"])):
+                    errors.append(f"{path}: question_ids must be a list of stable IDs")
             elif name == "lessons":
                 _lang_map(errors, f"{path}.title", row.get("title"), ("text",))
                 _lang_map(errors, f"{path}.body", row.get("body"), ("text",))
@@ -320,11 +330,12 @@ def validate(
         for vid in row.get("vocab_ids", []) if isinstance(row.get("vocab_ids"), list) else []:
             if vid not in vocabulary_ids:
                 errors.append(f"questions[{index}]: unknown vocab_id {vid}")
-    for index, row in enumerate(lessons):
-        if isinstance(row, dict) and isinstance(row.get("question_ids"), list):
-            for qid in row["question_ids"]:
-                if qid not in questions_by_id:
-                    errors.append(f"lessons[{index}]: unknown question_id {qid}")
+    for name, records in (("lessons",lessons),("vocabulary",vocabulary)):
+        for index, row in enumerate(records):
+            if isinstance(row, dict) and isinstance(row.get("question_ids"), list):
+                for qid in row["question_ids"]:
+                    if not _is_text(qid) or qid not in questions_by_id:
+                        errors.append(f"{name}[{index}]: unknown question_id {qid}")
     return errors
 
 

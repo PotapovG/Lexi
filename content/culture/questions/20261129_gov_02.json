@@ -1,0 +1,1633 @@
+[
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0028",
+    "fact_id": "cyf_gov_0028",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιον ανεξάρτητο θεσμό μπορεί να απευθυνθεί κάποιος για κακοδιοίκηση από δημόσια υπηρεσία;",
+    "options_el": [
+      "Στον Επίτροπο Διοικήσεως και Προστασίας Ανθρωπίνων Δικαιωμάτων",
+      "Στην Αρχή Λιμένων",
+      "Στην Αρχή Ηλεκτρισμού",
+      "Στο Τμήμα Γεωλογικής Επισκόπησης"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "К какому независимому институту можно обратиться с жалобой на ненадлежащее администрирование в госслужбе?",
+        "options": [
+          "К комиссару по вопросам администрации и защиты прав человека",
+          "В Портовое управление",
+          "В Электроэнергетическое управление",
+          "В Геологическую службу"
+        ]
+      },
+      "en": {
+        "question": "Which independent institution handles complaints about maladministration by a public service?",
+        "options": [
+          "The Commissioner for Administration and the Protection of Human Rights",
+          "The Ports Authority",
+          "The Electricity Authority",
+          "The Geological Survey Department"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Такие жалобы рассматривает комиссар по вопросам администрации — омбудсмен.",
+      "en": "The Commissioner for Administration, or Ombudsman, examines such complaints."
+    },
+    "vocab_ids": [
+      "cyv_gov_0051",
+      "cyv_gov_0052",
+      "cyv_gov_0053",
+      "cyv_gov_0054",
+      "cyv_gov_0055"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0029",
+    "fact_id": "cyf_gov_0029",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια υπηρεσία ελέγχει ανεξάρτητα τη διαχείριση δημόσιων πόρων;",
+    "options_el": [
+      "Η Μετεωρολογική Υπηρεσία",
+      "Το Τμήμα Αρχαιοτήτων",
+      "Η Ταχυδρομική Υπηρεσία",
+      "Η Ελεγκτική Υπηρεσία"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какая служба независимо проверяет управление государственными ресурсами?",
+        "options": [
+          "Метеорологическая служба",
+          "Департамент древностей",
+          "Почтовая служба",
+          "Аудиторская служба"
+        ]
+      },
+      "en": {
+        "question": "Which office independently audits the management of public resources?",
+        "options": [
+          "The Meteorological Service",
+          "The Department of Antiquities",
+          "The Postal Service",
+          "The Audit Office"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Аудиторская служба проводит независимые проверки для обеспечения государственной подотчётности.",
+      "en": "The Audit Office conducts independent audits for public accountability."
+    },
+    "vocab_ids": [
+      "cyv_gov_0046",
+      "cyv_gov_0047",
+      "cyv_gov_0048",
+      "cyv_gov_0049",
+      "cyv_gov_0050"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0030",
+    "fact_id": "cyf_gov_0030",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο ___ της Δημοκρατίας είναι ο νομικός σύμβουλος της Δημοκρατίας και της κυβέρνησης.",
+    "options_el": [
+      "Αρχηγός Αστυνομίας",
+      "Διευθυντής Ταχυδρομείων",
+      "Γενικός Εισαγγελέας",
+      "Γενικός Ελεγκτής"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "___ Республики является юридическим советником Республики и правительства.",
+        "options": [
+          "Начальник полиции",
+          "Директор почты",
+          "Генеральный прокурор",
+          "Генеральный аудитор"
+        ]
+      },
+      "en": {
+        "question": "The Republic's ___ is the legal adviser to the Republic and its government.",
+        "options": [
+          "Chief of Police",
+          "Director of Postal Services",
+          "Attorney General",
+          "Auditor General"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Генеральный прокурор выполняет конституционную роль юридического советника.",
+      "en": "The Attorney General has the constitutional role of legal adviser."
+    },
+    "vocab_ids": [
+      "cyv_gov_0076",
+      "cyv_gov_0077",
+      "cyv_gov_0078",
+      "cyv_gov_0079",
+      "cyv_gov_0080"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Central Bank of Cyprus — History and functions",
+      "url": "https://www.centralbank.cy/en/the-bank/general-information-on-the-central-bank-of-cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0031",
+    "fact_id": "cyf_gov_0031",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος είναι ο πρωταρχικός στόχος της Κεντρικής Τράπεζας της Κύπρου;",
+    "options_el": [
+      "Η συντήρηση αρχαιολογικών χώρων",
+      "Η σταθερότητα των τιμών",
+      "Η διοργάνωση εκλογών",
+      "Η έκδοση διαβατηρίων"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какова первоочередная цель Центрального банка Кипра?",
+        "options": [
+          "Содержание археологических объектов",
+          "Стабильность цен",
+          "Организация выборов",
+          "Выдача паспортов"
+        ]
+      },
+      "en": {
+        "question": "What is the primary objective of the Central Bank of Cyprus?",
+        "options": [
+          "Maintaining archaeological sites",
+          "Price stability",
+          "Organising elections",
+          "Issuing passports"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Первоочередная цель Центрального банка — стабильность цен.",
+      "en": "The Central Bank's primary objective is price stability."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0032",
+    "fact_id": "cyf_gov_0032",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια υπηρεσία είναι αρμόδια για τη συγκέντρωση και δημοσίευση των περισσότερων επίσημων στατιστικών στοιχείων;",
+    "options_el": [
+      "Η Στατιστική Υπηρεσία, CYSTAT",
+      "Η Πυροσβεστική Υπηρεσία",
+      "Το Τμήμα Δασών",
+      "Η Αρχή Λιμένων"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какая служба отвечает за сбор и публикацию большинства официальных статистических данных?",
+        "options": [
+          "Статистическая служба CYSTAT",
+          "Пожарная служба",
+          "Департамент лесного хозяйства",
+          "Портовое управление"
+        ]
+      },
+      "en": {
+        "question": "Which service compiles and publishes most official statistics?",
+        "options": [
+          "The Statistical Service, CYSTAT",
+          "The Fire Service",
+          "The Department of Forests",
+          "The Ports Authority"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "CYSTAT производит и публикует официальную статистику.",
+      "en": "CYSTAT produces and publishes official statistics."
+    },
+    "vocab_ids": [
+      "cyv_gov_0086",
+      "cyv_gov_0087",
+      "cyv_gov_0088",
+      "cyv_gov_0089",
+      "cyv_gov_0090"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0033",
+    "fact_id": "cyf_gov_0033",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Τα ΚΕΠ είναι Κέντρα ___ του Πολίτη.",
+    "options_el": [
+      "Εκπαίδευσης",
+      "Εκλογής",
+      "Εξέτασης",
+      "Εξυπηρέτησης"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "КЕП — это центры ___ граждан.",
+        "options": [
+          "обучения",
+          "избрания",
+          "экзаменования",
+          "обслуживания"
+        ]
+      },
+      "en": {
+        "question": "KEP are Citizen ___ Centres.",
+        "options": [
+          "Training",
+          "Election",
+          "Examination",
+          "Service"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Центры обслуживания граждан предоставляют разные государственные услуги в одном месте.",
+      "en": "Citizen Service Centres bring multiple public services together at one point."
+    },
+    "vocab_ids": [
+      "cyv_gov_0071",
+      "cyv_gov_0072",
+      "cyv_gov_0073",
+      "cyv_gov_0074",
+      "cyv_gov_0075"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — CY Login",
+      "url": "https://cge.cyprus.gov.cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0034",
+    "fact_id": "cyf_gov_0034",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε τι χρησιμεύει το CY Login;",
+    "options_el": [
+      "Για αυτόματη απόκτηση υπηκοότητας",
+      "Για έκδοση αεροπορικών εισιτηρίων από τη Βουλή",
+      "Για πρόσβαση με κοινό λογαριασμό σε ηλεκτρονικές κρατικές υπηρεσίες",
+      "Για αλλαγή της εθνικής σημαίας"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Для чего используется CY Login?",
+        "options": [
+          "Для автоматического получения гражданства",
+          "Для выдачи парламентом авиабилетов",
+          "Для доступа к электронным госуслугам с общей учётной записью",
+          "Для изменения государственного флага"
+        ]
+      },
+      "en": {
+        "question": "What is CY Login used for?",
+        "options": [
+          "Automatically acquiring citizenship",
+          "Parliament issuing airline tickets",
+          "Accessing government e-services with a common account",
+          "Changing the national flag"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "CY Login — общий механизм входа в электронные государственные сервисы.",
+      "en": "CY Login is a common sign-in mechanism for government e-services."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Services directory",
+      "url": "https://www.gov.cy/en/service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0035",
+    "fact_id": "cyf_gov_0035",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια διεύθυνση είναι η κεντρική διαδικτυακή πύλη υπηρεσιών της κυπριακής κυβέρνησης;",
+    "options_el": [
+      "europa.eu ως εθνικό κυπριακό μητρώο",
+      "gov.cy",
+      "gov.gr",
+      "gov.uk"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой адрес является центральным интернет-порталом услуг правительства Кипра?",
+        "options": [
+          "europa.eu как национальный кипрский реестр",
+          "gov.cy",
+          "gov.gr",
+          "gov.uk"
+        ]
+      },
+      "en": {
+        "question": "Which address is the Cypriot government's central services portal?",
+        "options": [
+          "europa.eu as a Cypriot national registry",
+          "gov.cy",
+          "gov.gr",
+          "gov.uk"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Портал gov.cy объединяет кипрские государственные услуги и сведения.",
+      "en": "The gov.cy portal brings together Cypriot government services and information."
+    },
+    "vocab_ids": [
+      "cyv_gov_0071",
+      "cyv_gov_0072",
+      "cyv_gov_0073",
+      "cyv_gov_0074",
+      "cyv_gov_0075"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0036",
+    "fact_id": "cyf_gov_0036",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια υπηρεσία συνδέεται με την καταχώριση γεννήσεων και την έκδοση πιστοποιητικών γέννησης;",
+    "options_el": [
+      "Το Αρχείο Πληθυσμού και οι Επαρχιακές Διοικήσεις",
+      "Η Κεντρική Τράπεζα",
+      "Το Τμήμα Δασών",
+      "Η Αρχή Λιμένων"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какая служба связана с регистрацией рождений и выдачей свидетельств о рождении?",
+        "options": [
+          "Реестр населения и районные администрации",
+          "Центральный банк",
+          "Департамент лесного хозяйства",
+          "Портовое управление"
+        ]
+      },
+      "en": {
+        "question": "Which service is responsible for birth registration and birth certificates?",
+        "options": [
+          "The Civil Registry and District Administrations",
+          "The Central Bank",
+          "The Department of Forests",
+          "The Ports Authority"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Соответствующие услуги предоставляют реестр населения и районные администрации.",
+      "en": "These services are provided through the Civil Registry and District Administrations."
+    },
+    "vocab_ids": [
+      "cyv_gov_0056",
+      "cyv_gov_0057",
+      "cyv_gov_0058",
+      "cyv_gov_0059",
+      "cyv_gov_0060"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0037",
+    "fact_id": "cyf_gov_0037",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Για τίτλο ιδιοκτησίας και κτηματικά σχέδια απευθυνόμαστε στο Τμήμα ___.",
+    "options_el": [
+      "Αρχαιοτήτων",
+      "Μετεωρολογίας",
+      "Ταχυδρομικών Υπηρεσιών",
+      "Κτηματολογίου και Χωρομετρίας"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "По вопросам титула собственности и кадастровых планов обращаются в Департамент ___.",
+        "options": [
+          "древностей",
+          "метеорологии",
+          "почтовых услуг",
+          "земель и топографических съёмок"
+        ]
+      },
+      "en": {
+        "question": "For title deeds and cadastral plans, contact the Department of ___.",
+        "options": [
+          "Antiquities",
+          "Meteorology",
+          "Postal Services",
+          "Lands and Surveys"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Земельный реестр предоставляет услуги, связанные с недвижимостью.",
+      "en": "The land registry provides services concerning immovable property."
+    },
+    "vocab_ids": [
+      "cyv_gov_0061",
+      "cyv_gov_0062",
+      "cyv_gov_0063",
+      "cyv_gov_0064",
+      "cyv_gov_0065"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "National Open Data Portal — Tax Department mission",
+      "url": "https://data.gov.cy/index.php/en/group/52"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0038",
+    "fact_id": "cyf_gov_0038",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια υπηρεσία εφαρμόζει τη φορολογική νομοθεσία και εισπράττει φορολογικά έσοδα;",
+    "options_el": [
+      "Το Τμήμα Αρχαιοτήτων",
+      "Το Τμήμα Μετεωρολογίας",
+      "Το Τμήμα Φορολογίας",
+      "Το Τμήμα Δασών"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какая служба применяет налоговое законодательство и собирает налоговые поступления?",
+        "options": [
+          "Департамент древностей",
+          "Метеорологический департамент",
+          "Налоговый департамент",
+          "Департамент лесного хозяйства"
+        ]
+      },
+      "en": {
+        "question": "Which department applies tax legislation and collects tax revenue?",
+        "options": [
+          "The Department of Antiquities",
+          "The Department of Meteorology",
+          "The Tax Department",
+          "The Department of Forests"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Налоговый департамент отвечает за применение налогового законодательства.",
+      "en": "The Tax Department is responsible for applying tax legislation."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Apply for statutory pension",
+      "url": "https://www.gov.cy/en/service/statutory-pension-application/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0039",
+    "fact_id": "cyf_gov_0039",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πού υποβάλλεται αίτηση για θεσμοθετημένη σύνταξη;",
+    "options_el": [
+      "Στη Μετεωρολογική Υπηρεσία",
+      "Στις Υπηρεσίες Κοινωνικών Ασφαλίσεων",
+      "Στην Αρχή Λιμένων",
+      "Στο Τμήμα Αρχαιοτήτων"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "В какую службу подают заявление на государственную страховую пенсию?",
+        "options": [
+          "В Метеорологическую службу",
+          "В Службы социального страхования",
+          "В Портовое управление",
+          "В Департамент древностей"
+        ]
+      },
+      "en": {
+        "question": "Which service receives applications for a statutory pension?",
+        "options": [
+          "The Meteorological Service",
+          "The Social Insurance Services",
+          "The Ports Authority",
+          "The Department of Antiquities"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Страховая пенсия относится к компетенции Служб социального страхования.",
+      "en": "Statutory pensions are handled by the Social Insurance Services."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Justice and Public Order — Responsibilities (functions only)",
+      "url": "https://www.gov.cy/mjpo/en/about/who-we-are/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0040",
+    "fact_id": "cyf_gov_0040",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια από τις ακόλουθες λειτουργίες ανήκει στην Αστυνομία;",
+    "options_el": [
+      "Η πρόληψη και διερεύνηση εγκλημάτων",
+      "Η ψήφιση του κρατικού προϋπολογισμού",
+      "Η χάραξη νομισματικής πολιτικής",
+      "Η εκλογή του Προέδρου της Βουλής"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какая из следующих функций относится к полиции?",
+        "options": [
+          "Предупреждение и расследование преступлений",
+          "Принятие государственного бюджета",
+          "Определение денежной политики",
+          "Избрание председателя парламента"
+        ]
+      },
+      "en": {
+        "question": "Which of the following is a police function?",
+        "options": [
+          "Preventing and investigating crime",
+          "Voting on the state budget",
+          "Setting monetary policy",
+          "Electing the President of the House"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Полиция поддерживает общественный порядок, предупреждает и расследует преступления.",
+      "en": "The Police maintain public order and prevent and investigate crime."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Justice and Public Order — Responsibilities (functions only)",
+      "url": "https://www.gov.cy/mjpo/en/about/who-we-are/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0041",
+    "fact_id": "cyf_gov_0041",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η κατάσβεση πυρκαγιών και η διάσωση ζωής είναι βασικές αποστολές της ___ Υπηρεσίας.",
+    "options_el": [
+      "Στατιστικής",
+      "Ταχυδρομικής",
+      "Φορολογικής",
+      "Πυροσβεστικής"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Тушение пожаров и спасение людей — основные задачи ___ службы.",
+        "options": [
+          "статистической",
+          "почтовой",
+          "налоговой",
+          "пожарной"
+        ]
+      },
+      "en": {
+        "question": "Firefighting and saving lives are core duties of the ___ Service.",
+        "options": [
+          "Statistical",
+          "Postal",
+          "Tax",
+          "Fire"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Пожарная служба тушит пожары и выполняет спасательные задачи.",
+      "en": "The Fire Service fights fires and provides rescue assistance."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Forests — Vision, mission and responsibilities",
+      "url": "https://www.moa.gov.cy/moa/fd/fd.nsf/fd02_en/fd02_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0042",
+    "fact_id": "cyf_gov_0042",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο τμήμα έχει αρμοδιότητα για την προστασία και αειφόρο διαχείριση των κρατικών δασών;",
+    "options_el": [
+      "Το Τμήμα Οδικών Μεταφορών",
+      "Το Τμήμα Ταχυδρομικών Υπηρεσιών",
+      "Το Τμήμα Δασών",
+      "Το Τμήμα Φορολογίας"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой департамент отвечает за охрану и устойчивое управление государственными лесами?",
+        "options": [
+          "Департамент дорожного транспорта",
+          "Департамент почтовых услуг",
+          "Департамент лесного хозяйства",
+          "Налоговый департамент"
+        ]
+      },
+      "en": {
+        "question": "Which department protects and sustainably manages state forests?",
+        "options": [
+          "The Road Transport Department",
+          "The Postal Services Department",
+          "The Department of Forests",
+          "The Tax Department"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Департамент лесного хозяйства охраняет государственные леса и управляет ими.",
+      "en": "The Department of Forests protects and manages state forests."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Antiquities — Responsibilities",
+      "url": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/DMLdirector_en/DMLdirector_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0043",
+    "fact_id": "cyf_gov_0043",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο τμήμα είναι αρμόδιο για την αρχαιολογική κληρονομιά και τα δημόσια αρχαιολογικά μουσεία;",
+    "options_el": [
+      "Η Υπηρεσία Κοινωνικών Ασφαλίσεων",
+      "Το Τμήμα Αρχαιοτήτων",
+      "Το Τμήμα Φορολογίας",
+      "Η Μετεωρολογική Υπηρεσία"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой департамент отвечает за археологическое наследие и государственные археологические музеи?",
+        "options": [
+          "Служба социального страхования",
+          "Департамент древностей",
+          "Налоговый департамент",
+          "Метеорологическая служба"
+        ]
+      },
+      "en": {
+        "question": "Which department is responsible for archaeological heritage and public archaeological museums?",
+        "options": [
+          "The Social Insurance Service",
+          "The Department of Antiquities",
+          "The Tax Department",
+          "The Meteorological Service"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Департамент древностей охраняет памятники и управляет археологическими музеями.",
+      "en": "The Department of Antiquities protects monuments and manages archaeological museums."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0044",
+    "fact_id": "cyf_gov_0044",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πώς αναδεικνύεται ο δήμαρχος ενός δήμου;",
+    "options_el": [
+      "Με εκλογή από τους εκλογείς του δήμου",
+      "Με διορισμό από την Κεντρική Τράπεζα",
+      "Με κλήρωση μεταξύ τουριστών",
+      "Αυτόματα ως αρχαιότερος δημότης"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Как избирается мэр муниципалитета?",
+        "options": [
+          "Голосованием избирателей муниципалитета",
+          "Назначением Центрального банка",
+          "Жребием среди туристов",
+          "Автоматически как самый старый житель"
+        ]
+      },
+      "en": {
+        "question": "How is a municipality's mayor chosen?",
+        "options": [
+          "By the municipality's electorate",
+          "By appointment by the Central Bank",
+          "By a lottery among tourists",
+          "Automatically as the oldest resident"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Мэра избирают избиратели соответствующего муниципалитета.",
+      "en": "The mayor is elected by the municipality's electorate."
+    },
+    "vocab_ids": [
+      "cyv_gov_0066",
+      "cyv_gov_0067",
+      "cyv_gov_0068",
+      "cyv_gov_0069",
+      "cyv_gov_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Interior — District local government organisations",
+      "url": "https://www.gov.cy/moi/en/about/directorate-of-local-government/section-of-district-self-government-organizations/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0045",
+    "fact_id": "cyf_gov_0045",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια αρμοδιότητα ανέλαβαν οι Επαρχιακοί Οργανισμοί Αυτοδιοίκησης από την 1η Ιουλίου 2024;",
+    "options_el": [
+      "Την έκδοση του ευρώ",
+      "Την εξωτερική πολιτική",
+      "Τη διοίκηση του Ευρωπαϊκού Κοινοβουλίου",
+      "Την αδειοδότηση της ανάπτυξης, όπως οικοδομικές άδειες"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какую функцию приняли районные организации местного самоуправления с 1 июля 2024 года?",
+        "options": [
+          "Эмиссию евро",
+          "Внешнюю политику",
+          "Управление Европарламентом",
+          "Разрешения на застройку, включая строительные разрешения"
+        ]
+      },
+      "en": {
+        "question": "Which responsibility did District Local Government Organisations take over from 1 July 2024?",
+        "options": [
+          "Issuing the euro",
+          "Foreign policy",
+          "Running the European Parliament",
+          "Development licensing, including building permits"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Реформа передала районным организациям, в частности, разрешения на застройку.",
+      "en": "The reform assigned development licensing to the district organisations, among other functions."
+    },
+    "vocab_ids": [
+      "cyv_gov_0066",
+      "cyv_gov_0067",
+      "cyv_gov_0068",
+      "cyv_gov_0069",
+      "cyv_gov_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Union — Cyprus country profile",
+      "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en?prefLang=uk"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0046",
+    "fact_id": "cyf_gov_0046",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Κατά την περίοδο 2024–2029 η Κύπρος έχει ___ ευρωβουλευτές.",
+    "options_el": [
+      "είκοσι",
+      "πενήντα έξι",
+      "έξι",
+      "δύο"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "В период 2024–2029 годов у Кипра ___ депутатов Европарламента.",
+        "options": [
+          "двадцать",
+          "пятьдесят шесть",
+          "шесть",
+          "два"
+        ]
+      },
+      "en": {
+        "question": "For the 2024–2029 term, Cyprus has ___ Members of the European Parliament.",
+        "options": [
+          "twenty",
+          "fifty-six",
+          "six",
+          "two"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипр представлен шестью депутатами Европарламента.",
+      "en": "Cyprus is represented by six MEPs."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — European citizens voting rights",
+      "url": "https://www.gov.cy/moi-elections/en/documents/european-citizens/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0047",
+    "fact_id": "cyf_gov_0047",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Μπορεί πολίτης άλλου κράτους μέλους της ΕΕ που διαμένει στην Κύπρο να ψηφίσει εκεί στις ευρωεκλογές;",
+    "options_el": [
+      "Μόνο αν είναι δήμαρχος",
+      "Ναι, εφόσον πληροί τις προϋποθέσεις και εγγραφεί στον ειδικό εκλογικό κατάλογο",
+      "Όχι, σε καμία περίπτωση",
+      "Ναι, χωρίς καμία εγγραφή ή προϋπόθεση"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Может ли гражданин другого государства ЕС, проживающий на Кипре, голосовать там на выборах в Европарламент?",
+        "options": [
+          "Только если он мэр",
+          "Да, при соблюдении условий и регистрации в специальном списке избирателей",
+          "Нет, ни при каких условиях",
+          "Да, без регистрации и любых условий"
+        ]
+      },
+      "en": {
+        "question": "Can a citizen of another EU member state living in Cyprus vote there in European elections?",
+        "options": [
+          "Only if they are a mayor",
+          "Yes, if eligible and registered on the special electoral roll",
+          "No, under no circumstances",
+          "Yes, without registration or any conditions"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Граждане ЕС могут зарегистрироваться в специальном списке при выполнении законных условий.",
+      "en": "EU citizens may register on the special roll if they meet the legal conditions."
+    },
+    "vocab_ids": [
+      "cyv_gov_0036",
+      "cyv_gov_0037",
+      "cyv_gov_0038",
+      "cyv_gov_0039",
+      "cyv_gov_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0048",
+    "fact_id": "cyf_gov_0048",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιοι εκπροσωπούν τα κράτη μέλη στο Συμβούλιο της Ευρωπαϊκής Ένωσης;",
+    "options_el": [
+      "Οι αρμόδιοι εθνικοί υπουργοί",
+      "Μόνο οι δήμαρχοι των πρωτευουσών",
+      "Μόνο οι ευρωβουλευτές",
+      "Οι δικαστές των εθνικών δικαστηρίων"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Кто представляет государства-члены в Совете Европейского союза?",
+        "options": [
+          "Соответствующие национальные министры",
+          "Только мэры столиц",
+          "Только депутаты Европарламента",
+          "Судьи национальных судов"
+        ]
+      },
+      "en": {
+        "question": "Who represents member states in the Council of the European Union?",
+        "options": [
+          "The relevant national ministers",
+          "Only capital-city mayors",
+          "Only MEPs",
+          "National court judges"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "В Совете ЕС встречаются министры по соответствующему направлению.",
+      "en": "The Council of the EU brings together ministers responsible for the subject concerned."
+    },
+    "vocab_ids": [
+      "cyv_gov_0081",
+      "cyv_gov_0082",
+      "cyv_gov_0083",
+      "cyv_gov_0084",
+      "cyv_gov_0085"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0049",
+    "fact_id": "cyf_gov_0049",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Στο Ευρωπαϊκό Συμβούλιο συμμετέχουν οι ___ των κρατών μελών.",
+    "options_el": [
+      "διευθυντές ταχυδρομείων",
+      "μόνο δήμαρχοι",
+      "μόνο διοικητές αεροδρομίων",
+      "αρχηγοί κρατών ή κυβερνήσεων"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В Европейском совете участвуют ___ государств-членов.",
+        "options": [
+          "директора почтовых служб",
+          "только мэры",
+          "только руководители аэропортов",
+          "главы государств или правительств"
+        ]
+      },
+      "en": {
+        "question": "The European Council includes member states' ___.",
+        "options": [
+          "postal directors",
+          "mayors only",
+          "airport managers only",
+          "heads of state or government"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Европейский совет действует на уровне глав государств или правительств.",
+      "en": "The European Council operates at the level of heads of state or government."
+    },
+    "vocab_ids": [
+      "cyv_gov_0081",
+      "cyv_gov_0082",
+      "cyv_gov_0083",
+      "cyv_gov_0084",
+      "cyv_gov_0085"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Relationship with the European Union",
+      "url": "https://www.coe.int/en/web/portal/european-union"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_gov_0050",
+    "fact_id": "cyf_gov_0050",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποια δήλωση για το Συμβούλιο της Ευρώπης είναι λανθασμένη;",
+    "options_el": [
+      "Ασχολείται με τα ανθρώπινα δικαιώματα",
+      "Προωθεί το κράτος δικαίου",
+      "Είναι το ίδιο όργανο με το Συμβούλιο της Ευρωπαϊκής Ένωσης",
+      "Είναι χωριστός οργανισμός από την ΕΕ"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какое утверждение о Совете Европы неверно?",
+        "options": [
+          "Он занимается правами человека",
+          "Он содействует верховенству права",
+          "Это тот же орган, что Совет Европейского союза",
+          "Это отдельная от ЕС организация"
+        ]
+      },
+      "en": {
+        "question": "Which statement about the Council of Europe is incorrect?",
+        "options": [
+          "It works on human rights",
+          "It promotes the rule of law",
+          "It is the same body as the Council of the European Union",
+          "It is a separate organisation from the EU"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Совет Европы — организация, отличная от Европейского союза.",
+      "en": "The Council of Europe is a separate organisation from the European Union."
+    },
+    "vocab_ids": [
+      "cyv_gov_0081",
+      "cyv_gov_0082",
+      "cyv_gov_0083",
+      "cyv_gov_0084",
+      "cyv_gov_0085"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      true,
+      true,
+      false,
+      true
+    ]
+  }
+]

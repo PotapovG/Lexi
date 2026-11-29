@@ -1,0 +1,1132 @@
+[
+  {
+    "id": "cyv_geo_0051",
+    "topic": "GEO",
+    "lemma_el": "το δάσος",
+    "translations": {
+      "ru": "лес",
+      "en": "forest"
+    },
+    "example_el": "Στο δάσος παρατηρούμε τη βλάστηση. Ο κέδρος και το πεύκο είναι δέντρα.",
+    "example_translations": {
+      "ru": "В лесу мы наблюдаем за растительностью. Кедр и сосна — деревья.",
+      "en": "In the forest we observe the vegetation. Cedars and pines are trees."
+    },
+    "question_ids": [
+      "cyq_geo_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos region",
+      "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0210"
+  },
+  {
+    "id": "cyv_geo_0052",
+    "topic": "GEO",
+    "lemma_el": "το δέντρο",
+    "translations": {
+      "ru": "дерево",
+      "en": "tree"
+    },
+    "example_el": "Στο δάσος παρατηρούμε τη βλάστηση. Ο κέδρος και το πεύκο είναι δέντρα.",
+    "example_translations": {
+      "ru": "В лесу мы наблюдаем за растительностью. Кедр и сосна — деревья.",
+      "en": "In the forest we observe the vegetation. Cedars and pines are trees."
+    },
+    "question_ids": [
+      "cyq_geo_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos region",
+      "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0053",
+    "topic": "GEO",
+    "lemma_el": "ο κέδρος",
+    "translations": {
+      "ru": "кедр",
+      "en": "cedar"
+    },
+    "example_el": "Στο δάσος παρατηρούμε τη βλάστηση. Ο κέδρος και το πεύκο είναι δέντρα.",
+    "example_translations": {
+      "ru": "В лесу мы наблюдаем за растительностью. Кедр и сосна — деревья.",
+      "en": "In the forest we observe the vegetation. Cedars and pines are trees."
+    },
+    "question_ids": [
+      "cyq_geo_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos region",
+      "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0054",
+    "topic": "GEO",
+    "lemma_el": "το πεύκο",
+    "translations": {
+      "ru": "сосна",
+      "en": "pine"
+    },
+    "example_el": "Στο δάσος παρατηρούμε τη βλάστηση. Ο κέδρος και το πεύκο είναι δέντρα.",
+    "example_translations": {
+      "ru": "В лесу мы наблюдаем за растительностью. Кедр и сосна — деревья.",
+      "en": "In the forest we observe the vegetation. Cedars and pines are trees."
+    },
+    "question_ids": [
+      "cyq_geo_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos region",
+      "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0055",
+    "topic": "GEO",
+    "lemma_el": "η βλάστηση",
+    "translations": {
+      "ru": "растительность",
+      "en": "vegetation"
+    },
+    "example_el": "Στο δάσος παρατηρούμε τη βλάστηση. Ο κέδρος και το πεύκο είναι δέντρα.",
+    "example_translations": {
+      "ru": "В лесу мы наблюдаем за растительностью. Кедр и сосна — деревья.",
+      "en": "In the forest we observe the vegetation. Cedars and pines are trees."
+    },
+    "question_ids": [
+      "cyq_geo_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos region",
+      "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0056",
+    "topic": "GEO",
+    "lemma_el": "το αγρινό",
+    "translations": {
+      "ru": "кипрский муфлон",
+      "en": "Cyprus mouflon"
+    },
+    "example_el": "Το αγρινό είναι άγριο πρόβατο. Ο όρος «ενδημικός» περιγράφει ένα ζώο ή φυτό που απαντά φυσικά σε συγκεκριμένη περιοχή.",
+    "example_translations": {
+      "ru": "Муфлон — дикая овца. Термин «эндемичный» описывает животное или растение, естественно встречающееся в определённой местности.",
+      "en": "A mouflon is a wild sheep. “Endemic” describes an animal or plant naturally restricted to a particular area."
+    },
+    "question_ids": [
+      "cyq_geo_0012",
+      "cyq_geo_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0057",
+    "topic": "GEO",
+    "lemma_el": "το ζώο",
+    "translations": {
+      "ru": "животное",
+      "en": "animal"
+    },
+    "example_el": "Το αγρινό είναι άγριο πρόβατο. Ο όρος «ενδημικός» περιγράφει ένα ζώο ή φυτό που απαντά φυσικά σε συγκεκριμένη περιοχή.",
+    "example_translations": {
+      "ru": "Муфлон — дикая овца. Термин «эндемичный» описывает животное или растение, естественно встречающееся в определённой местности.",
+      "en": "A mouflon is a wild sheep. “Endemic” describes an animal or plant naturally restricted to a particular area."
+    },
+    "question_ids": [
+      "cyq_geo_0012",
+      "cyq_geo_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0058",
+    "topic": "GEO",
+    "lemma_el": "το πρόβατο",
+    "translations": {
+      "ru": "овца",
+      "en": "sheep"
+    },
+    "example_el": "Το αγρινό είναι άγριο πρόβατο. Ο όρος «ενδημικός» περιγράφει ένα ζώο ή φυτό που απαντά φυσικά σε συγκεκριμένη περιοχή.",
+    "example_translations": {
+      "ru": "Муфлон — дикая овца. Термин «эндемичный» описывает животное или растение, естественно встречающееся в определённой местности.",
+      "en": "A mouflon is a wild sheep. “Endemic” describes an animal or plant naturally restricted to a particular area."
+    },
+    "question_ids": [
+      "cyq_geo_0012",
+      "cyq_geo_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3265"
+  },
+  {
+    "id": "cyv_geo_0059",
+    "topic": "GEO",
+    "lemma_el": "άγριος",
+    "translations": {
+      "ru": "дикий",
+      "en": "wild"
+    },
+    "example_el": "Το αγρινό είναι άγριο πρόβατο. Ο όρος «ενδημικός» περιγράφει ένα ζώο ή φυτό που απαντά φυσικά σε συγκεκριμένη περιοχή.",
+    "example_translations": {
+      "ru": "Муфлон — дикая овца. Термин «эндемичный» описывает животное или растение, естественно встречающееся в определённой местности.",
+      "en": "A mouflon is a wild sheep. “Endemic” describes an animal or plant naturally restricted to a particular area."
+    },
+    "question_ids": [
+      "cyq_geo_0012",
+      "cyq_geo_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0060",
+    "topic": "GEO",
+    "lemma_el": "ενδημικός",
+    "translations": {
+      "ru": "эндемичный",
+      "en": "endemic"
+    },
+    "example_el": "Το αγρινό είναι άγριο πρόβατο. Ο όρος «ενδημικός» περιγράφει ένα ζώο ή φυτό που απαντά φυσικά σε συγκεκριμένη περιοχή.",
+    "example_translations": {
+      "ru": "Муфлон — дикая овца. Термин «эндемичный» описывает животное или растение, естественно встречающееся в определённой местности.",
+      "en": "A mouflon is a wild sheep. “Endemic” describes an animal or plant naturally restricted to a particular area."
+    },
+    "question_ids": [
+      "cyq_geo_0012",
+      "cyq_geo_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0061",
+    "topic": "GEO",
+    "lemma_el": "το κυκλάμινο",
+    "translations": {
+      "ru": "цикламен",
+      "en": "cyclamen"
+    },
+    "example_el": "Το κυκλάμινο είναι φυτό με όμορφο λουλούδι. Παρατηρούμε τα φύλλα του χωρίς να πειράζουμε τη ρίζα.",
+    "example_translations": {
+      "ru": "Цикламен — растение с красивым цветком. Мы рассматриваем его листья, не повреждая корень.",
+      "en": "The cyclamen is a plant with a beautiful flower. We observe its leaves without disturbing the root."
+    },
+    "question_ids": [
+      "cyq_geo_0010",
+      "cyq_geo_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0062",
+    "topic": "GEO",
+    "lemma_el": "το λουλούδι",
+    "translations": {
+      "ru": "цветок",
+      "en": "flower"
+    },
+    "example_el": "Το κυκλάμινο είναι φυτό με όμορφο λουλούδι. Παρατηρούμε τα φύλλα του χωρίς να πειράζουμε τη ρίζα.",
+    "example_translations": {
+      "ru": "Цикламен — растение с красивым цветком. Мы рассматриваем его листья, не повреждая корень.",
+      "en": "The cyclamen is a plant with a beautiful flower. We observe its leaves without disturbing the root."
+    },
+    "question_ids": [
+      "cyq_geo_0010",
+      "cyq_geo_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0063",
+    "topic": "GEO",
+    "lemma_el": "το φυτό",
+    "translations": {
+      "ru": "растение",
+      "en": "plant"
+    },
+    "example_el": "Το κυκλάμινο είναι φυτό με όμορφο λουλούδι. Παρατηρούμε τα φύλλα του χωρίς να πειράζουμε τη ρίζα.",
+    "example_translations": {
+      "ru": "Цикламен — растение с красивым цветком. Мы рассматриваем его листья, не повреждая корень.",
+      "en": "The cyclamen is a plant with a beautiful flower. We observe its leaves without disturbing the root."
+    },
+    "question_ids": [
+      "cyq_geo_0010",
+      "cyq_geo_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_cb0414b60bc0f62732b3"
+  },
+  {
+    "id": "cyv_geo_0064",
+    "topic": "GEO",
+    "lemma_el": "το φύλλο",
+    "translations": {
+      "ru": "лист растения",
+      "en": "leaf"
+    },
+    "example_el": "Το κυκλάμινο είναι φυτό με όμορφο λουλούδι. Παρατηρούμε τα φύλλα του χωρίς να πειράζουμε τη ρίζα.",
+    "example_translations": {
+      "ru": "Цикламен — растение с красивым цветком. Мы рассматриваем его листья, не повреждая корень.",
+      "en": "The cyclamen is a plant with a beautiful flower. We observe its leaves without disturbing the root."
+    },
+    "question_ids": [
+      "cyq_geo_0010",
+      "cyq_geo_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0065",
+    "topic": "GEO",
+    "lemma_el": "η ρίζα",
+    "translations": {
+      "ru": "корень",
+      "en": "root"
+    },
+    "example_el": "Το κυκλάμινο είναι φυτό με όμορφο λουλούδι. Παρατηρούμε τα φύλλα του χωρίς να πειράζουμε τη ρίζα.",
+    "example_translations": {
+      "ru": "Цикламен — растение с красивым цветком. Мы рассматриваем его листья, не повреждая корень.",
+      "en": "The cyclamen is a plant with a beautiful flower. We observe its leaves without disturbing the root."
+    },
+    "question_ids": [
+      "cyq_geo_0010",
+      "cyq_geo_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_46a32a36e7518ad4aed9"
+  },
+  {
+    "id": "cyv_geo_0066",
+    "topic": "GEO",
+    "lemma_el": "το πέτρωμα",
+    "translations": {
+      "ru": "горная порода",
+      "en": "rock material"
+    },
+    "example_el": "Η γεωλογία μελετά πετρώματα και ορυκτά. Ο ασβεστόλιθος είναι πέτρωμα, ενώ ο χαλκός είναι μέταλλο.",
+    "example_translations": {
+      "ru": "Геология изучает горные породы и минералы. Известняк — горная порода, а медь — металл.",
+      "en": "Geology studies rocks and minerals. Limestone is a rock, while copper is a metal."
+    },
+    "question_ids": [
+      "cyq_geo_0050",
+      "cyq_geo_0059",
+      "cyq_geo_0060"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Geological introduction",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page45_en/page45_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0067",
+    "topic": "GEO",
+    "lemma_el": "ο ασβεστόλιθος",
+    "translations": {
+      "ru": "известняк",
+      "en": "limestone"
+    },
+    "example_el": "Η γεωλογία μελετά πετρώματα και ορυκτά. Ο ασβεστόλιθος είναι πέτρωμα, ενώ ο χαλκός είναι μέταλλο.",
+    "example_translations": {
+      "ru": "Геология изучает горные породы и минералы. Известняк — горная порода, а медь — металл.",
+      "en": "Geology studies rocks and minerals. Limestone is a rock, while copper is a metal."
+    },
+    "question_ids": [
+      "cyq_geo_0050",
+      "cyq_geo_0059",
+      "cyq_geo_0060"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Geological introduction",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page45_en/page45_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0068",
+    "topic": "GEO",
+    "lemma_el": "ο χαλκός",
+    "translations": {
+      "ru": "медь",
+      "en": "copper"
+    },
+    "example_el": "Η γεωλογία μελετά πετρώματα και ορυκτά. Ο ασβεστόλιθος είναι πέτρωμα, ενώ ο χαλκός είναι μέταλλο.",
+    "example_translations": {
+      "ru": "Геология изучает горные породы и минералы. Известняк — горная порода, а медь — металл.",
+      "en": "Geology studies rocks and minerals. Limestone is a rock, while copper is a metal."
+    },
+    "question_ids": [
+      "cyq_geo_0050",
+      "cyq_geo_0059",
+      "cyq_geo_0060"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Geological introduction",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page45_en/page45_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0069",
+    "topic": "GEO",
+    "lemma_el": "το ορυκτό",
+    "translations": {
+      "ru": "минерал",
+      "en": "mineral"
+    },
+    "example_el": "Η γεωλογία μελετά πετρώματα και ορυκτά. Ο ασβεστόλιθος είναι πέτρωμα, ενώ ο χαλκός είναι μέταλλο.",
+    "example_translations": {
+      "ru": "Геология изучает горные породы и минералы. Известняк — горная порода, а медь — металл.",
+      "en": "Geology studies rocks and minerals. Limestone is a rock, while copper is a metal."
+    },
+    "question_ids": [
+      "cyq_geo_0050",
+      "cyq_geo_0059",
+      "cyq_geo_0060"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Geological introduction",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page45_en/page45_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0070",
+    "topic": "GEO",
+    "lemma_el": "η γεωλογία",
+    "translations": {
+      "ru": "геология",
+      "en": "geology"
+    },
+    "example_el": "Η γεωλογία μελετά πετρώματα και ορυκτά. Ο ασβεστόλιθος είναι πέτρωμα, ενώ ο χαλκός είναι μέταλλο.",
+    "example_translations": {
+      "ru": "Геология изучает горные породы и минералы. Известняк — горная порода, а медь — металл.",
+      "en": "Geology studies rocks and minerals. Limestone is a rock, while copper is a metal."
+    },
+    "question_ids": [
+      "cyq_geo_0050",
+      "cyq_geo_0059",
+      "cyq_geo_0060"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Geological introduction",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page45_en/page45_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0071",
+    "topic": "GEO",
+    "lemma_el": "η φύση",
+    "translations": {
+      "ru": "природа",
+      "en": "nature"
+    },
+    "example_el": "Προστατεύουμε τη φύση και το τοπίο. Η παραλία μπορεί να είναι βιότοπος της θαλάσσιας χελώνας.",
+    "example_translations": {
+      "ru": "Мы защищаем природу и ландшафт. Пляж может быть средой обитания морской черепахи.",
+      "en": "We protect nature and the landscape. A beach can be a sea turtle habitat."
+    },
+    "question_ids": [
+      "cyq_geo_0014",
+      "cyq_geo_0056"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0222"
+  },
+  {
+    "id": "cyv_geo_0072",
+    "topic": "GEO",
+    "lemma_el": "το τοπίο",
+    "translations": {
+      "ru": "пейзаж",
+      "en": "landscape"
+    },
+    "example_el": "Προστατεύουμε τη φύση και το τοπίο. Η παραλία μπορεί να είναι βιότοπος της θαλάσσιας χελώνας.",
+    "example_translations": {
+      "ru": "Мы защищаем природу и ландшафт. Пляж может быть средой обитания морской черепахи.",
+      "en": "We protect nature and the landscape. A beach can be a sea turtle habitat."
+    },
+    "question_ids": [
+      "cyq_geo_0014",
+      "cyq_geo_0056"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0073",
+    "topic": "GEO",
+    "lemma_el": "η χελώνα",
+    "translations": {
+      "ru": "черепаха",
+      "en": "turtle"
+    },
+    "example_el": "Προστατεύουμε τη φύση και το τοπίο. Η παραλία μπορεί να είναι βιότοπος της θαλάσσιας χελώνας.",
+    "example_translations": {
+      "ru": "Мы защищаем природу и ландшафт. Пляж может быть средой обитания морской черепахи.",
+      "en": "We protect nature and the landscape. A beach can be a sea turtle habitat."
+    },
+    "question_ids": [
+      "cyq_geo_0014",
+      "cyq_geo_0056"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0074",
+    "topic": "GEO",
+    "lemma_el": "ο βιότοπος",
+    "translations": {
+      "ru": "среда обитания",
+      "en": "habitat"
+    },
+    "example_el": "Προστατεύουμε τη φύση και το τοπίο. Η παραλία μπορεί να είναι βιότοπος της θαλάσσιας χελώνας.",
+    "example_translations": {
+      "ru": "Мы защищаем природу и ландшафт. Пляж может быть средой обитания морской черепахи.",
+      "en": "We protect nature and the landscape. A beach can be a sea turtle habitat."
+    },
+    "question_ids": [
+      "cyq_geo_0014",
+      "cyq_geo_0056"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0075",
+    "topic": "GEO",
+    "lemma_el": "προστατεύω",
+    "translations": {
+      "ru": "защищать",
+      "en": "protect"
+    },
+    "example_el": "Προστατεύουμε τη φύση και το τοπίο. Η παραλία μπορεί να είναι βιότοπος της θαλάσσιας χελώνας.",
+    "example_translations": {
+      "ru": "Мы защищаем природу и ландшафт. Пляж может быть средой обитания морской черепахи.",
+      "en": "We protect nature and the landscape. A beach can be a sea turtle habitat."
+    },
+    "question_ids": [
+      "cyq_geo_0014",
+      "cyq_geo_0056"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

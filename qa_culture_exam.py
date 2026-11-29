@@ -202,8 +202,8 @@ def test_server_profile():
                     server.CULTURE_BY_ID,server.CULTURE_CONFIG,now=AT+dt.timedelta(minutes=7))
                 assert completed_again["score"]==done["score"]
             with server.conn() as db:
-                assert db.execute("SELECT COUNT(*) FROM attempts").fetchone()[0]==0
-                assert db.execute("SELECT COUNT(*) FROM progress").fetchone()[0]==0
+                assert db.execute("SELECT COUNT(*) FROM attempts").fetchone()[0]==25
+                assert db.execute("SELECT COUNT(*) FROM progress").fetchone()[0]==25
                 assert db.execute("SELECT COUNT(*) FROM srs_schedule").fetchone()[0]==0
 
             # New exam uses new immutable question snapshot and own deadline.

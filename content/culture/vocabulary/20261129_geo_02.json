@@ -1,0 +1,1169 @@
+[
+  {
+    "id": "cyv_geo_0026",
+    "topic": "GEO",
+    "lemma_el": "η έκταση",
+    "translations": {
+      "ru": "площадь территории",
+      "en": "area"
+    },
+    "example_el": "Μετράμε το μήκος, το πλάτος και την απόσταση σε χιλιόμετρα. Η έκταση μετριέται σε τετραγωνικά χιλιόμετρα.",
+    "example_translations": {
+      "ru": "Длину, ширину и расстояние измеряют в километрах. Площадь измеряют в квадратных километрах.",
+      "en": "Length, width and distance are measured in kilometres. Area is measured in square kilometres."
+    },
+    "question_ids": [
+      "cyq_geo_0005",
+      "cyq_geo_0046"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0027",
+    "topic": "GEO",
+    "lemma_el": "το μήκος",
+    "translations": {
+      "ru": "длина",
+      "en": "length"
+    },
+    "example_el": "Μετράμε το μήκος, το πλάτος και την απόσταση σε χιλιόμετρα. Η έκταση μετριέται σε τετραγωνικά χιλιόμετρα.",
+    "example_translations": {
+      "ru": "Длину, ширину и расстояние измеряют в километрах. Площадь измеряют в квадратных километрах.",
+      "en": "Length, width and distance are measured in kilometres. Area is measured in square kilometres."
+    },
+    "question_ids": [
+      "cyq_geo_0005",
+      "cyq_geo_0046"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0028",
+    "topic": "GEO",
+    "lemma_el": "το πλάτος",
+    "translations": {
+      "ru": "ширина",
+      "en": "width"
+    },
+    "example_el": "Μετράμε το μήκος, το πλάτος και την απόσταση σε χιλιόμετρα. Η έκταση μετριέται σε τετραγωνικά χιλιόμετρα.",
+    "example_translations": {
+      "ru": "Длину, ширину и расстояние измеряют в километрах. Площадь измеряют в квадратных километрах.",
+      "en": "Length, width and distance are measured in kilometres. Area is measured in square kilometres."
+    },
+    "question_ids": [
+      "cyq_geo_0005",
+      "cyq_geo_0046"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_cd9ea140158ef3e9a7ef"
+  },
+  {
+    "id": "cyv_geo_0029",
+    "topic": "GEO",
+    "lemma_el": "η απόσταση",
+    "translations": {
+      "ru": "расстояние",
+      "en": "distance"
+    },
+    "example_el": "Μετράμε το μήκος, το πλάτος και την απόσταση σε χιλιόμετρα. Η έκταση μετριέται σε τετραγωνικά χιλιόμετρα.",
+    "example_translations": {
+      "ru": "Длину, ширину и расстояние измеряют в километрах. Площадь измеряют в квадратных километрах.",
+      "en": "Length, width and distance are measured in kilometres. Area is measured in square kilometres."
+    },
+    "question_ids": [
+      "cyq_geo_0005",
+      "cyq_geo_0046"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_fa8ec1bde7f90751b0bf"
+  },
+  {
+    "id": "cyv_geo_0030",
+    "topic": "GEO",
+    "lemma_el": "το χιλιόμετρο",
+    "translations": {
+      "ru": "километр",
+      "en": "kilometre"
+    },
+    "example_el": "Μετράμε το μήκος, το πλάτος και την απόσταση σε χιλιόμετρα. Η έκταση μετριέται σε τετραγωνικά χιλιόμετρα.",
+    "example_translations": {
+      "ru": "Длину, ширину и расстояние измеряют в километрах. Площадь измеряют в квадратных километрах.",
+      "en": "Length, width and distance are measured in kilometres. Area is measured in square kilometres."
+    },
+    "question_ids": [
+      "cyq_geo_0005",
+      "cyq_geo_0046"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0031",
+    "topic": "GEO",
+    "lemma_el": "η ήπειρος",
+    "translations": {
+      "ru": "континент",
+      "en": "continent"
+    },
+    "example_el": "Βρίσκουμε τη θέση μιας χώρας στον χάρτη της ηπείρου. Κοιτάζουμε τα σύνορα και τους γείτονές της.",
+    "example_translations": {
+      "ru": "Находим положение страны на карте континента. Рассматриваем её границы и соседей.",
+      "en": "We locate a country on the continent's map and look at its borders and neighbours."
+    },
+    "question_ids": [
+      "cyq_geo_0027",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0032",
+    "topic": "GEO",
+    "lemma_el": "η χώρα",
+    "translations": {
+      "ru": "страна",
+      "en": "country"
+    },
+    "example_el": "Βρίσκουμε τη θέση μιας χώρας στον χάρτη της ηπείρου. Κοιτάζουμε τα σύνορα και τους γείτονές της.",
+    "example_translations": {
+      "ru": "Находим положение страны на карте континента. Рассматриваем её границы и соседей.",
+      "en": "We locate a country on the continent's map and look at its borders and neighbours."
+    },
+    "question_ids": [
+      "cyq_geo_0027",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0033",
+    "topic": "GEO",
+    "lemma_el": "τα σύνορα",
+    "translations": {
+      "ru": "граница государства",
+      "en": "border"
+    },
+    "example_el": "Βρίσκουμε τη θέση μιας χώρας στον χάρτη της ηπείρου. Κοιτάζουμε τα σύνορα και τους γείτονές της.",
+    "example_translations": {
+      "ru": "Находим положение страны на карте континента. Рассматриваем её границы и соседей.",
+      "en": "We locate a country on the continent's map and look at its borders and neighbours."
+    },
+    "question_ids": [
+      "cyq_geo_0027",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0034",
+    "topic": "GEO",
+    "lemma_el": "ο γείτονας",
+    "translations": {
+      "ru": "сосед",
+      "en": "neighbour"
+    },
+    "example_el": "Βρίσκουμε τη θέση μιας χώρας στον χάρτη της ηπείρου. Κοιτάζουμε τα σύνορα και τους γείτονές της.",
+    "example_translations": {
+      "ru": "Находим положение страны на карте континента. Рассматриваем её границы и соседей.",
+      "en": "We locate a country on the continent's map and look at its borders and neighbours."
+    },
+    "question_ids": [
+      "cyq_geo_0027",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0085"
+  },
+  {
+    "id": "cyv_geo_0035",
+    "topic": "GEO",
+    "lemma_el": "η θέση",
+    "translations": {
+      "ru": "положение",
+      "en": "position"
+    },
+    "example_el": "Βρίσκουμε τη θέση μιας χώρας στον χάρτη της ηπείρου. Κοιτάζουμε τα σύνορα και τους γείτονές της.",
+    "example_translations": {
+      "ru": "Находим положение страны на карте континента. Рассматриваем её границы и соседей.",
+      "en": "We locate a country on the continent's map and look at its borders and neighbours."
+    },
+    "question_ids": [
+      "cyq_geo_0027",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0036",
+    "topic": "GEO",
+    "lemma_el": "η πρωτεύουσα",
+    "translations": {
+      "ru": "столица",
+      "en": "capital city"
+    },
+    "example_el": "Η πρωτεύουσα είναι πόλη. Σε κάθε επαρχία υπάρχουν διαφορετικές περιοχές, πόλεις και χωριά.",
+    "example_translations": {
+      "ru": "Столица — это город. В каждом административном районе есть разные местности, города и деревни.",
+      "en": "A capital is a city. Each district contains different areas, towns and villages."
+    },
+    "question_ids": [
+      "cyq_geo_0001",
+      "cyq_geo_0002",
+      "cyq_geo_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0037",
+    "topic": "GEO",
+    "lemma_el": "η πόλη",
+    "translations": {
+      "ru": "город",
+      "en": "city"
+    },
+    "example_el": "Η πρωτεύουσα είναι πόλη. Σε κάθε επαρχία υπάρχουν διαφορετικές περιοχές, πόλεις και χωριά.",
+    "example_translations": {
+      "ru": "Столица — это город. В каждом административном районе есть разные местности, города и деревни.",
+      "en": "A capital is a city. Each district contains different areas, towns and villages."
+    },
+    "question_ids": [
+      "cyq_geo_0001",
+      "cyq_geo_0002",
+      "cyq_geo_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0038",
+    "topic": "GEO",
+    "lemma_el": "το χωριό",
+    "translations": {
+      "ru": "деревня",
+      "en": "village"
+    },
+    "example_el": "Η πρωτεύουσα είναι πόλη. Σε κάθε επαρχία υπάρχουν διαφορετικές περιοχές, πόλεις και χωριά.",
+    "example_translations": {
+      "ru": "Столица — это город. В каждом административном районе есть разные местности, города и деревни.",
+      "en": "A capital is a city. Each district contains different areas, towns and villages."
+    },
+    "question_ids": [
+      "cyq_geo_0001",
+      "cyq_geo_0002",
+      "cyq_geo_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0039",
+    "topic": "GEO",
+    "lemma_el": "η επαρχία",
+    "translations": {
+      "ru": "административный район",
+      "en": "district"
+    },
+    "example_el": "Η πρωτεύουσα είναι πόλη. Σε κάθε επαρχία υπάρχουν διαφορετικές περιοχές, πόλεις και χωριά.",
+    "example_translations": {
+      "ru": "Столица — это город. В каждом административном районе есть разные местности, города и деревни.",
+      "en": "A capital is a city. Each district contains different areas, towns and villages."
+    },
+    "question_ids": [
+      "cyq_geo_0001",
+      "cyq_geo_0002",
+      "cyq_geo_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0040",
+    "topic": "GEO",
+    "lemma_el": "η περιοχή",
+    "translations": {
+      "ru": "местность, район",
+      "en": "area"
+    },
+    "example_el": "Η πρωτεύουσα είναι πόλη. Σε κάθε επαρχία υπάρχουν διαφορετικές περιοχές, πόλεις και χωριά.",
+    "example_translations": {
+      "ru": "Столица — это город. В каждом административном районе есть разные местности, города и деревни.",
+      "en": "A capital is a city. Each district contains different areas, towns and villages."
+    },
+    "question_ids": [
+      "cyq_geo_0001",
+      "cyq_geo_0002",
+      "cyq_geo_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0131"
+  },
+  {
+    "id": "cyv_geo_0041",
+    "topic": "GEO",
+    "lemma_el": "ο ποταμός",
+    "translations": {
+      "ru": "река",
+      "en": "river"
+    },
+    "example_el": "Η πηγή τροφοδοτεί τον ποταμό. Το φράγμα συγκρατεί νερό σε έναν ταμιευτήρα, μια τεχνητή λίμνη.",
+    "example_translations": {
+      "ru": "Источник питает реку. Плотина удерживает воду в водохранилище — искусственном озере.",
+      "en": "The spring feeds the river. The dam holds water in a reservoir, an artificial lake."
+    },
+    "question_ids": [
+      "cyq_geo_0026",
+      "cyq_geo_0057",
+      "cyq_geo_0058"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0042",
+    "topic": "GEO",
+    "lemma_el": "η λίμνη",
+    "translations": {
+      "ru": "озеро",
+      "en": "lake"
+    },
+    "example_el": "Η πηγή τροφοδοτεί τον ποταμό. Το φράγμα συγκρατεί νερό σε έναν ταμιευτήρα, μια τεχνητή λίμνη.",
+    "example_translations": {
+      "ru": "Источник питает реку. Плотина удерживает воду в водохранилище — искусственном озере.",
+      "en": "The spring feeds the river. The dam holds water in a reservoir, an artificial lake."
+    },
+    "question_ids": [
+      "cyq_geo_0026",
+      "cyq_geo_0057",
+      "cyq_geo_0058"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0211"
+  },
+  {
+    "id": "cyv_geo_0043",
+    "topic": "GEO",
+    "lemma_el": "το φράγμα",
+    "translations": {
+      "ru": "плотина",
+      "en": "dam"
+    },
+    "example_el": "Η πηγή τροφοδοτεί τον ποταμό. Το φράγμα συγκρατεί νερό σε έναν ταμιευτήρα, μια τεχνητή λίμνη.",
+    "example_translations": {
+      "ru": "Источник питает реку. Плотина удерживает воду в водохранилище — искусственном озере.",
+      "en": "The spring feeds the river. The dam holds water in a reservoir, an artificial lake."
+    },
+    "question_ids": [
+      "cyq_geo_0026",
+      "cyq_geo_0057",
+      "cyq_geo_0058"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0044",
+    "topic": "GEO",
+    "lemma_el": "ο ταμιευτήρας",
+    "translations": {
+      "ru": "водохранилище",
+      "en": "reservoir"
+    },
+    "example_el": "Η πηγή τροφοδοτεί τον ποταμό. Το φράγμα συγκρατεί νερό σε έναν ταμιευτήρα, μια τεχνητή λίμνη.",
+    "example_translations": {
+      "ru": "Источник питает реку. Плотина удерживает воду в водохранилище — искусственном озере.",
+      "en": "The spring feeds the river. The dam holds water in a reservoir, an artificial lake."
+    },
+    "question_ids": [
+      "cyq_geo_0026",
+      "cyq_geo_0057",
+      "cyq_geo_0058"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0045",
+    "topic": "GEO",
+    "lemma_el": "η πηγή",
+    "translations": {
+      "ru": "источник воды",
+      "en": "spring"
+    },
+    "example_el": "Η πηγή τροφοδοτεί τον ποταμό. Το φράγμα συγκρατεί νερό σε έναν ταμιευτήρα, μια τεχνητή λίμνη.",
+    "example_translations": {
+      "ru": "Источник питает реку. Плотина удерживает воду в водохранилище — искусственном озере.",
+      "en": "The spring feeds the river. The dam holds water in a reservoir, an artificial lake."
+    },
+    "question_ids": [
+      "cyq_geo_0026",
+      "cyq_geo_0057",
+      "cyq_geo_0058"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0046",
+    "topic": "GEO",
+    "lemma_el": "η αλυκή",
+    "translations": {
+      "ru": "солёное озеро",
+      "en": "salt lake"
+    },
+    "example_el": "Τα φλαμίνγκο είναι πουλιά που βλέπουμε στην αλυκή. Οι υγρότοποι είναι σημαντικοί κατά τη μετανάστευσή τους.",
+    "example_translations": {
+      "ru": "Фламинго — птицы, которых можно увидеть на солёном озере. Водно-болотные угодья важны во время их миграции.",
+      "en": "Flamingos are birds we can see at the salt lake. Wetlands are important during their migration."
+    },
+    "question_ids": [
+      "cyq_geo_0023",
+      "cyq_geo_0024",
+      "cyq_geo_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Larnaka Salt Lake",
+      "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0047",
+    "topic": "GEO",
+    "lemma_el": "το φλαμίνγκο",
+    "translations": {
+      "ru": "фламинго",
+      "en": "flamingo"
+    },
+    "example_el": "Τα φλαμίνγκο είναι πουλιά που βλέπουμε στην αλυκή. Οι υγρότοποι είναι σημαντικοί κατά τη μετανάστευσή τους.",
+    "example_translations": {
+      "ru": "Фламинго — птицы, которых можно увидеть на солёном озере. Водно-болотные угодья важны во время их миграции.",
+      "en": "Flamingos are birds we can see at the salt lake. Wetlands are important during their migration."
+    },
+    "question_ids": [
+      "cyq_geo_0023",
+      "cyq_geo_0024",
+      "cyq_geo_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Larnaka Salt Lake",
+      "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0048",
+    "topic": "GEO",
+    "lemma_el": "το πουλί",
+    "translations": {
+      "ru": "птица",
+      "en": "bird"
+    },
+    "example_el": "Τα φλαμίνγκο είναι πουλιά που βλέπουμε στην αλυκή. Οι υγρότοποι είναι σημαντικοί κατά τη μετανάστευσή τους.",
+    "example_translations": {
+      "ru": "Фламинго — птицы, которых можно увидеть на солёном озере. Водно-болотные угодья важны во время их миграции.",
+      "en": "Flamingos are birds we can see at the salt lake. Wetlands are important during their migration."
+    },
+    "question_ids": [
+      "cyq_geo_0023",
+      "cyq_geo_0024",
+      "cyq_geo_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Larnaka Salt Lake",
+      "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3262"
+  },
+  {
+    "id": "cyv_geo_0049",
+    "topic": "GEO",
+    "lemma_el": "ο υγρότοπος",
+    "translations": {
+      "ru": "водно-болотное угодье",
+      "en": "wetland"
+    },
+    "example_el": "Τα φλαμίνγκο είναι πουλιά που βλέπουμε στην αλυκή. Οι υγρότοποι είναι σημαντικοί κατά τη μετανάστευσή τους.",
+    "example_translations": {
+      "ru": "Фламинго — птицы, которых можно увидеть на солёном озере. Водно-болотные угодья важны во время их миграции.",
+      "en": "Flamingos are birds we can see at the salt lake. Wetlands are important during their migration."
+    },
+    "question_ids": [
+      "cyq_geo_0023",
+      "cyq_geo_0024",
+      "cyq_geo_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Larnaka Salt Lake",
+      "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0050",
+    "topic": "GEO",
+    "lemma_el": "η μετανάστευση",
+    "translations": {
+      "ru": "миграция",
+      "en": "migration"
+    },
+    "example_el": "Τα φλαμίνγκο είναι πουλιά που βλέπουμε στην αλυκή. Οι υγρότοποι είναι σημαντικοί κατά τη μετανάστευσή τους.",
+    "example_translations": {
+      "ru": "Фламинго — птицы, которых можно увидеть на солёном озере. Водно-болотные угодья важны во время их миграции.",
+      "en": "Flamingos are birds we can see at the salt lake. Wetlands are important during their migration."
+    },
+    "question_ids": [
+      "cyq_geo_0023",
+      "cyq_geo_0024",
+      "cyq_geo_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Larnaka Salt Lake",
+      "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_2dcd35818c7222f1a169"
+  }
+]

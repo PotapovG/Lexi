@@ -1,0 +1,238 @@
+[
+  {
+    "id": "cyv_currency_0001",
+    "topic": "CURRENCY",
+    "lemma_el": "το νόμισμα",
+    "translations": {
+      "ru": "валюта, монета",
+      "en": "currency, coin"
+    },
+    "example_el": "Το ευρώ είναι το νόμισμα της Κύπρου. Πληρώνουμε με τραπεζογραμμάτια και κέρματα· ένα ευρώ έχει εκατό λεπτά.",
+    "example_translations": {
+      "ru": "Евро — валюта Кипра. Платят банкнотами и монетами; в одном евро сто центов.",
+      "en": "The euro is Cyprus's currency. Payments use banknotes and coins; one euro has one hundred cents."
+    },
+    "question_ids": [
+      "cyq_currency_0002",
+      "cyq_currency_0003",
+      "cyq_currency_0004",
+      "cyq_currency_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0019"
+  },
+  {
+    "id": "cyv_currency_0002",
+    "topic": "CURRENCY",
+    "lemma_el": "το ευρώ",
+    "translations": {
+      "ru": "евро",
+      "en": "euro"
+    },
+    "example_el": "Το ευρώ είναι το νόμισμα της Κύπρου. Πληρώνουμε με τραπεζογραμμάτια και κέρματα· ένα ευρώ έχει εκατό λεπτά.",
+    "example_translations": {
+      "ru": "Евро — валюта Кипра. Платят банкнотами и монетами; в одном евро сто центов.",
+      "en": "The euro is Cyprus's currency. Payments use banknotes and coins; one euro has one hundred cents."
+    },
+    "question_ids": [
+      "cyq_currency_0002",
+      "cyq_currency_0003",
+      "cyq_currency_0004",
+      "cyq_currency_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_currency_0003",
+    "topic": "CURRENCY",
+    "lemma_el": "το τραπεζογραμμάτιο",
+    "translations": {
+      "ru": "банкнота",
+      "en": "banknote"
+    },
+    "example_el": "Το ευρώ είναι το νόμισμα της Κύπρου. Πληρώνουμε με τραπεζογραμμάτια και κέρματα· ένα ευρώ έχει εκατό λεπτά.",
+    "example_translations": {
+      "ru": "Евро — валюта Кипра. Платят банкнотами и монетами; в одном евро сто центов.",
+      "en": "The euro is Cyprus's currency. Payments use banknotes and coins; one euro has one hundred cents."
+    },
+    "question_ids": [
+      "cyq_currency_0002",
+      "cyq_currency_0003",
+      "cyq_currency_0004",
+      "cyq_currency_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_currency_0004",
+    "topic": "CURRENCY",
+    "lemma_el": "το κέρμα",
+    "translations": {
+      "ru": "монета",
+      "en": "coin"
+    },
+    "example_el": "Το ευρώ είναι το νόμισμα της Κύπρου. Πληρώνουμε με τραπεζογραμμάτια και κέρματα· ένα ευρώ έχει εκατό λεπτά.",
+    "example_translations": {
+      "ru": "Евро — валюта Кипра. Платят банкнотами и монетами; в одном евро сто центов.",
+      "en": "The euro is Cyprus's currency. Payments use banknotes and coins; one euro has one hundred cents."
+    },
+    "question_ids": [
+      "cyq_currency_0002",
+      "cyq_currency_0003",
+      "cyq_currency_0004",
+      "cyq_currency_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_currency_0005",
+    "topic": "CURRENCY",
+    "lemma_el": "το λεπτό",
+    "translations": {
+      "ru": "цент",
+      "en": "cent"
+    },
+    "example_el": "Το ευρώ είναι το νόμισμα της Κύπρου. Πληρώνουμε με τραπεζογραμμάτια και κέρματα· ένα ευρώ έχει εκατό λεπτά.",
+    "example_translations": {
+      "ru": "Евро — валюта Кипра. Платят банкнотами и монетами; в одном евро сто центов.",
+      "en": "The euro is Cyprus's currency. Payments use banknotes and coins; one euro has one hundred cents."
+    },
+    "question_ids": [
+      "cyq_currency_0002",
+      "cyq_currency_0003",
+      "cyq_currency_0004",
+      "cyq_currency_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

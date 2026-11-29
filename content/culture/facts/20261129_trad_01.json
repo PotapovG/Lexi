@@ -1,0 +1,752 @@
+[
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0003",
+    "statement_el": "Τα λευκαρίτικα είναι χειροποίητα κεντήματα που συνδέονται με τα Λεύκαρα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0004",
+    "statement_el": "Τα φυθκιώτικα υφαντά συνδέονται με τη Φύτη."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0005",
+    "statement_el": "Ο Κόρνος και το Φοινί έχουν παράδοση στην αγγειοπλαστική."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0006",
+    "statement_el": "Η καλαθοπλεκτική αποτελεί παραδοσιακή τέχνη των Λιβαδιών."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0007",
+    "statement_el": "Η αγγειοπλαστική διαμορφώνει αντικείμενα από πηλό."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0008",
+    "statement_el": "Τα τσιαττιστά είναι αυτοσχέδιοι ομοιοκατάληκτοι στίχοι σε ποιητική αναμέτρηση."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Art of dry stone construction",
+      "url": "https://ich.unesco.org/en/RL/art-of-dry-stone-construction-knowledge-and-techniques-02106"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0009",
+    "statement_el": "Η ξερολιθιά κατασκευάζεται χωρίς συνδετικό υλικό."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Byzantine Chant",
+      "url": "https://www.unesco.org.cy/Programmes-Byzantine_Chant,EN-PROGRAMMES-04-02-03-22,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0010",
+    "statement_el": "Η βυζαντινή ψαλτική είναι εκκλησιαστική μουσική παράδοση."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Mediterranean diet",
+      "url": "https://ich.unesco.org/en/lists?RL=00884"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0011",
+    "statement_el": "Η μεσογειακή διατροφή ως κληρονομιά περιλαμβάνει γνώσεις, πρακτικές και το κοινό γεύμα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0012",
+    "statement_el": "Τα λευκαρίτικα ανήκουν στην άυλη κληρονομιά, όχι στις τρεις εγγραφές μνημείων."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0013",
+    "statement_el": "Η Χοιροκοιτία είναι νεολιθικός οικισμός."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0014",
+    "statement_el": "Τα χαρακτηριστικά κτίσματα της Χοιροκοιτίας είναι κυκλικά."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos mosaics",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0015",
+    "statement_el": "Οι ρωμαϊκές οικίες της Κάτω Πάφου έχουν περίφημα ψηφιδωτά δάπεδα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0016",
+    "statement_el": "Το όνομα οφείλεται στη μεγαλοπρέπεια των τάφων, όχι σε ταφές βασιλέων."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Theatre of Kourion",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0017",
+    "statement_el": "Το αρχαίο θέατρο του Κουρίου φιλοξενεί πολιτιστικές παραστάσεις."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0018",
+    "statement_el": "Το Κολόσσι συνδέεται με τους Ιωαννίτες Ιππότες."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Omodos village",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/omodos-village-3/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0019",
+    "statement_el": "Στο Όμοδος βρίσκεται η Μονή Τιμίου Σταυρού."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos mosaics",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0020",
+    "statement_el": "Η οικία ονομάστηκε από το ψηφιδωτό του Θησέα με τον Μινώταυρο."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Agios Lazaros Church",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0021",
+    "statement_el": "Η εκκλησία του Αγίου Λαζάρου βρίσκεται στη Λάρνακα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Agios Neophytos Monastery Museum",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/agios-neophytos-monastery-museum/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0022",
+    "statement_el": "Η Εγκλείστρα είναι λαξευμένο ασκητήριο κοντά στην Πάφο."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0023",
+    "statement_el": "Η Παναγία της Ασίνου βρίσκεται κοντά στο Νικητάρι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0024",
+    "statement_el": "Ο Άγιος Νικόλαος της Στέγης βρίσκεται κοντά στην Κακοπετριά."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0025",
+    "statement_el": "Το Ιερό της Αφροδίτης στην Παλαίπαφο βρίσκεται στα Κούκλια."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0026",
+    "statement_el": "Το χαλλούμι αντέχει σε υψηλή θερμοκρασία και συχνά ψήνεται στη σχάρα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0027",
+    "statement_el": "Η ανάρη είναι τυρί από τυρόγαλα."
+  }
+]

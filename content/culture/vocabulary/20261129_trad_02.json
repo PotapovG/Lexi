@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "cyv_trad_0026",
+    "topic": "TRAD",
+    "lemma_el": "το μνημείο",
+    "translations": {
+      "ru": "памятник",
+      "en": "monument"
+    },
+    "example_el": "Η αρχαιολογία μελετά και προϊστορικούς οικισμούς. Μια ανασκαφή αποκαλύπτει ερείπια και μνημεία.",
+    "example_translations": {
+      "ru": "Археология изучает в том числе доисторические поселения. Раскопки раскрывают руины и памятники.",
+      "en": "Archaeology also studies prehistoric settlements. An excavation reveals ruins and monuments."
+    },
+    "question_ids": [
+      "cyq_trad_0013",
+      "cyq_trad_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_ac2ece7b4900953ae83c"
+  },
+  {
+    "id": "cyv_trad_0027",
+    "topic": "TRAD",
+    "lemma_el": "η αρχαιολογία",
+    "translations": {
+      "ru": "археология",
+      "en": "archaeology"
+    },
+    "example_el": "Η αρχαιολογία μελετά και προϊστορικούς οικισμούς. Μια ανασκαφή αποκαλύπτει ερείπια και μνημεία.",
+    "example_translations": {
+      "ru": "Археология изучает в том числе доисторические поселения. Раскопки раскрывают руины и памятники.",
+      "en": "Archaeology also studies prehistoric settlements. An excavation reveals ruins and monuments."
+    },
+    "question_ids": [
+      "cyq_trad_0013",
+      "cyq_trad_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0028",
+    "topic": "TRAD",
+    "lemma_el": "η ανασκαφή",
+    "translations": {
+      "ru": "раскопки",
+      "en": "excavation"
+    },
+    "example_el": "Η αρχαιολογία μελετά και προϊστορικούς οικισμούς. Μια ανασκαφή αποκαλύπτει ερείπια και μνημεία.",
+    "example_translations": {
+      "ru": "Археология изучает в том числе доисторические поселения. Раскопки раскрывают руины и памятники.",
+      "en": "Archaeology also studies prehistoric settlements. An excavation reveals ruins and monuments."
+    },
+    "question_ids": [
+      "cyq_trad_0013",
+      "cyq_trad_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0029",
+    "topic": "TRAD",
+    "lemma_el": "τα ερείπια",
+    "translations": {
+      "ru": "руины",
+      "en": "ruins"
+    },
+    "example_el": "Η αρχαιολογία μελετά και προϊστορικούς οικισμούς. Μια ανασκαφή αποκαλύπτει ερείπια και μνημεία.",
+    "example_translations": {
+      "ru": "Археология изучает в том числе доисторические поселения. Раскопки раскрывают руины и памятники.",
+      "en": "Archaeology also studies prehistoric settlements. An excavation reveals ruins and monuments."
+    },
+    "question_ids": [
+      "cyq_trad_0013",
+      "cyq_trad_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0030",
+    "topic": "TRAD",
+    "lemma_el": "προϊστορικός",
+    "translations": {
+      "ru": "доисторический",
+      "en": "prehistoric"
+    },
+    "example_el": "Η αρχαιολογία μελετά και προϊστορικούς οικισμούς. Μια ανασκαφή αποκαλύπτει ερείπια και μνημεία.",
+    "example_translations": {
+      "ru": "Археология изучает в том числе доисторические поселения. Раскопки раскрывают руины и памятники.",
+      "en": "Archaeology also studies prehistoric settlements. An excavation reveals ruins and monuments."
+    },
+    "question_ids": [
+      "cyq_trad_0013",
+      "cyq_trad_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0031",
+    "topic": "TRAD",
+    "lemma_el": "το ψηφιδωτό",
+    "translations": {
+      "ru": "мозаика",
+      "en": "mosaic"
+    },
+    "example_el": "Στην εκκλησία του μοναστηριού παρατηρούμε εικόνες και τοιχογραφίες. Το ψηφιδωτό είναι άλλη μορφή διακόσμησης.",
+    "example_translations": {
+      "ru": "В монастырской церкви рассматриваем иконы и фрески. Мозаика — другой вид декора.",
+      "en": "In the monastery church we observe icons and frescoes. Mosaic is another form of decoration."
+    },
+    "question_ids": [
+      "cyq_trad_0015",
+      "cyq_trad_0021",
+      "cyq_trad_0023",
+      "cyq_trad_0024"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0032",
+    "topic": "TRAD",
+    "lemma_el": "η τοιχογραφία",
+    "translations": {
+      "ru": "настенная роспись, фреска",
+      "en": "wall painting, fresco"
+    },
+    "example_el": "Στην εκκλησία του μοναστηριού παρατηρούμε εικόνες και τοιχογραφίες. Το ψηφιδωτό είναι άλλη μορφή διακόσμησης.",
+    "example_translations": {
+      "ru": "В монастырской церкви рассматриваем иконы и фрески. Мозаика — другой вид декора.",
+      "en": "In the monastery church we observe icons and frescoes. Mosaic is another form of decoration."
+    },
+    "question_ids": [
+      "cyq_trad_0015",
+      "cyq_trad_0021",
+      "cyq_trad_0023",
+      "cyq_trad_0024"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0033",
+    "topic": "TRAD",
+    "lemma_el": "η εικόνα",
+    "translations": {
+      "ru": "икона, изображение",
+      "en": "icon, image"
+    },
+    "example_el": "Στην εκκλησία του μοναστηριού παρατηρούμε εικόνες και τοιχογραφίες. Το ψηφιδωτό είναι άλλη μορφή διακόσμησης.",
+    "example_translations": {
+      "ru": "В монастырской церкви рассматриваем иконы и фрески. Мозаика — другой вид декора.",
+      "en": "In the monastery church we observe icons and frescoes. Mosaic is another form of decoration."
+    },
+    "question_ids": [
+      "cyq_trad_0015",
+      "cyq_trad_0021",
+      "cyq_trad_0023",
+      "cyq_trad_0024"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0034",
+    "topic": "TRAD",
+    "lemma_el": "η εκκλησία",
+    "translations": {
+      "ru": "церковь",
+      "en": "church"
+    },
+    "example_el": "Στην εκκλησία του μοναστηριού παρατηρούμε εικόνες και τοιχογραφίες. Το ψηφιδωτό είναι άλλη μορφή διακόσμησης.",
+    "example_translations": {
+      "ru": "В монастырской церкви рассматриваем иконы и фрески. Мозаика — другой вид декора.",
+      "en": "In the monastery church we observe icons and frescoes. Mosaic is another form of decoration."
+    },
+    "question_ids": [
+      "cyq_trad_0015",
+      "cyq_trad_0021",
+      "cyq_trad_0023",
+      "cyq_trad_0024"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0035",
+    "topic": "TRAD",
+    "lemma_el": "το μοναστήρι",
+    "translations": {
+      "ru": "монастырь",
+      "en": "monastery"
+    },
+    "example_el": "Στην εκκλησία του μοναστηριού παρατηρούμε εικόνες και τοιχογραφίες. Το ψηφιδωτό είναι άλλη μορφή διακόσμησης.",
+    "example_translations": {
+      "ru": "В монастырской церкви рассматриваем иконы и фрески. Мозаика — другой вид декора.",
+      "en": "In the monastery church we observe icons and frescoes. Mosaic is another form of decoration."
+    },
+    "question_ids": [
+      "cyq_trad_0015",
+      "cyq_trad_0021",
+      "cyq_trad_0023",
+      "cyq_trad_0024"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_3b933335b51083937897"
+  },
+  {
+    "id": "cyv_trad_0036",
+    "topic": "TRAD",
+    "lemma_el": "το κάστρο",
+    "translations": {
+      "ru": "замок",
+      "en": "castle"
+    },
+    "example_el": "Στον πολιτιστικό χάρτη σημειώνουμε ένα κάστρο, ένα φρούριο, έναν τάφο και ένα ιερό. Οι ιππότες συνδέονται με μεσαιωνικά κάστρα.",
+    "example_translations": {
+      "ru": "На культурной карте отмечаем замок, крепость, гробницу и святилище. Рыцари связаны со средневековыми замками.",
+      "en": "On the cultural map we mark a castle, a fortress, a tomb and a sanctuary. Knights are associated with medieval castles."
+    },
+    "question_ids": [
+      "cyq_trad_0016",
+      "cyq_trad_0018",
+      "cyq_trad_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_bc82bf248bb2f164570e"
+  },
+  {
+    "id": "cyv_trad_0037",
+    "topic": "TRAD",
+    "lemma_el": "το φρούριο",
+    "translations": {
+      "ru": "крепость",
+      "en": "fortress"
+    },
+    "example_el": "Στον πολιτιστικό χάρτη σημειώνουμε ένα κάστρο, ένα φρούριο, έναν τάφο και ένα ιερό. Οι ιππότες συνδέονται με μεσαιωνικά κάστρα.",
+    "example_translations": {
+      "ru": "На культурной карте отмечаем замок, крепость, гробницу и святилище. Рыцари связаны со средневековыми замками.",
+      "en": "On the cultural map we mark a castle, a fortress, a tomb and a sanctuary. Knights are associated with medieval castles."
+    },
+    "question_ids": [
+      "cyq_trad_0016",
+      "cyq_trad_0018",
+      "cyq_trad_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_4b71f5644daed30268db"
+  },
+  {
+    "id": "cyv_trad_0038",
+    "topic": "TRAD",
+    "lemma_el": "ο ιππότης",
+    "translations": {
+      "ru": "рыцарь",
+      "en": "knight"
+    },
+    "example_el": "Στον πολιτιστικό χάρτη σημειώνουμε ένα κάστρο, ένα φρούριο, έναν τάφο και ένα ιερό. Οι ιππότες συνδέονται με μεσαιωνικά κάστρα.",
+    "example_translations": {
+      "ru": "На культурной карте отмечаем замок, крепость, гробницу и святилище. Рыцари связаны со средневековыми замками.",
+      "en": "On the cultural map we mark a castle, a fortress, a tomb and a sanctuary. Knights are associated with medieval castles."
+    },
+    "question_ids": [
+      "cyq_trad_0016",
+      "cyq_trad_0018",
+      "cyq_trad_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0039",
+    "topic": "TRAD",
+    "lemma_el": "ο τάφος",
+    "translations": {
+      "ru": "гробница, могила",
+      "en": "tomb, grave"
+    },
+    "example_el": "Στον πολιτιστικό χάρτη σημειώνουμε ένα κάστρο, ένα φρούριο, έναν τάφο και ένα ιερό. Οι ιππότες συνδέονται με μεσαιωνικά κάστρα.",
+    "example_translations": {
+      "ru": "На культурной карте отмечаем замок, крепость, гробницу и святилище. Рыцари связаны со средневековыми замками.",
+      "en": "On the cultural map we mark a castle, a fortress, a tomb and a sanctuary. Knights are associated with medieval castles."
+    },
+    "question_ids": [
+      "cyq_trad_0016",
+      "cyq_trad_0018",
+      "cyq_trad_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0040",
+    "topic": "TRAD",
+    "lemma_el": "το ιερό",
+    "translations": {
+      "ru": "святилище",
+      "en": "sanctuary"
+    },
+    "example_el": "Στον πολιτιστικό χάρτη σημειώνουμε ένα κάστρο, ένα φρούριο, έναν τάφο και ένα ιερό. Οι ιππότες συνδέονται με μεσαιωνικά κάστρα.",
+    "example_translations": {
+      "ru": "На культурной карте отмечаем замок, крепость, гробницу и святилище. Рыцари связаны со средневековыми замками.",
+      "en": "On the cultural map we mark a castle, a fortress, a tomb and a sanctuary. Knights are associated with medieval castles."
+    },
+    "question_ids": [
+      "cyq_trad_0016",
+      "cyq_trad_0018",
+      "cyq_trad_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0041",
+    "topic": "TRAD",
+    "lemma_el": "το χαλλούμι",
+    "translations": {
+      "ru": "халлуми",
+      "en": "halloumi"
+    },
+    "example_el": "Το χαλλούμι είναι τυρί από γάλα. Η ανάρη παράγεται από το τυρόγαλα.",
+    "example_translations": {
+      "ru": "Халлуми — сыр из молока. Анари производят из молочной сыворотки.",
+      "en": "Halloumi is a cheese made from milk. Anari is made from whey."
+    },
+    "question_ids": [
+      "cyq_trad_0026",
+      "cyq_trad_0027"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0042",
+    "topic": "TRAD",
+    "lemma_el": "η ανάρη",
+    "translations": {
+      "ru": "анари",
+      "en": "anari"
+    },
+    "example_el": "Το χαλλούμι είναι τυρί από γάλα. Η ανάρη παράγεται από το τυρόγαλα.",
+    "example_translations": {
+      "ru": "Халлуми — сыр из молока. Анари производят из молочной сыворотки.",
+      "en": "Halloumi is a cheese made from milk. Anari is made from whey."
+    },
+    "question_ids": [
+      "cyq_trad_0026",
+      "cyq_trad_0027"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0043",
+    "topic": "TRAD",
+    "lemma_el": "το τυρί",
+    "translations": {
+      "ru": "сыр",
+      "en": "cheese"
+    },
+    "example_el": "Το χαλλούμι είναι τυρί από γάλα. Η ανάρη παράγεται από το τυρόγαλα.",
+    "example_translations": {
+      "ru": "Халлуми — сыр из молока. Анари производят из молочной сыворотки.",
+      "en": "Halloumi is a cheese made from milk. Anari is made from whey."
+    },
+    "question_ids": [
+      "cyq_trad_0026",
+      "cyq_trad_0027"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_60f7f3ed8775cf"
+  },
+  {
+    "id": "cyv_trad_0044",
+    "topic": "TRAD",
+    "lemma_el": "το τυρόγαλα",
+    "translations": {
+      "ru": "молочная сыворотка",
+      "en": "whey"
+    },
+    "example_el": "Το χαλλούμι είναι τυρί από γάλα. Η ανάρη παράγεται από το τυρόγαλα.",
+    "example_translations": {
+      "ru": "Халлуми — сыр из молока. Анари производят из молочной сыворотки.",
+      "en": "Halloumi is a cheese made from milk. Anari is made from whey."
+    },
+    "question_ids": [
+      "cyq_trad_0026",
+      "cyq_trad_0027"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0045",
+    "topic": "TRAD",
+    "lemma_el": "το γάλα",
+    "translations": {
+      "ru": "молоко",
+      "en": "milk"
+    },
+    "example_el": "Το χαλλούμι είναι τυρί από γάλα. Η ανάρη παράγεται από το τυρόγαλα.",
+    "example_translations": {
+      "ru": "Халлуми — сыр из молока. Анари производят из молочной сыворотки.",
+      "en": "Halloumi is a cheese made from milk. Anari is made from whey."
+    },
+    "question_ids": [
+      "cyq_trad_0026",
+      "cyq_trad_0027"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_5a7807936ad864"
+  },
+  {
+    "id": "cyv_trad_0046",
+    "topic": "TRAD",
+    "lemma_el": "το κρασί",
+    "translations": {
+      "ru": "вино",
+      "en": "wine"
+    },
+    "example_el": "Από το σταφύλι παίρνουμε μούστο για κρασί. Η κουμανδαρία είναι γλυκό κρασί, ενώ η ζιβανία είναι απόσταγμα.",
+    "example_translations": {
+      "ru": "Из винограда получают сусло для вина. Коммандария — сладкое вино, а зивания — дистиллят.",
+      "en": "Grapes provide must for wine. Commandaria is a sweet wine, while Zivania is a distillate."
+    },
+    "question_ids": [
+      "cyq_trad_0028",
+      "cyq_trad_0029",
+      "cyq_trad_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0047",
+    "topic": "TRAD",
+    "lemma_el": "η κουμανδαρία",
+    "translations": {
+      "ru": "коммандария",
+      "en": "Commandaria"
+    },
+    "example_el": "Από το σταφύλι παίρνουμε μούστο για κρασί. Η κουμανδαρία είναι γλυκό κρασί, ενώ η ζιβανία είναι απόσταγμα.",
+    "example_translations": {
+      "ru": "Из винограда получают сусло для вина. Коммандария — сладкое вино, а зивания — дистиллят.",
+      "en": "Grapes provide must for wine. Commandaria is a sweet wine, while Zivania is a distillate."
+    },
+    "question_ids": [
+      "cyq_trad_0028",
+      "cyq_trad_0029",
+      "cyq_trad_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0048",
+    "topic": "TRAD",
+    "lemma_el": "η ζιβανία",
+    "translations": {
+      "ru": "зивания",
+      "en": "Zivania"
+    },
+    "example_el": "Από το σταφύλι παίρνουμε μούστο για κρασί. Η κουμανδαρία είναι γλυκό κρασί, ενώ η ζιβανία είναι απόσταγμα.",
+    "example_translations": {
+      "ru": "Из винограда получают сусло для вина. Коммандария — сладкое вино, а зивания — дистиллят.",
+      "en": "Grapes provide must for wine. Commandaria is a sweet wine, while Zivania is a distillate."
+    },
+    "question_ids": [
+      "cyq_trad_0028",
+      "cyq_trad_0029",
+      "cyq_trad_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0049",
+    "topic": "TRAD",
+    "lemma_el": "ο μούστος",
+    "translations": {
+      "ru": "виноградное сусло",
+      "en": "grape must"
+    },
+    "example_el": "Από το σταφύλι παίρνουμε μούστο για κρασί. Η κουμανδαρία είναι γλυκό κρασί, ενώ η ζιβανία είναι απόσταγμα.",
+    "example_translations": {
+      "ru": "Из винограда получают сусло для вина. Коммандария — сладкое вино, а зивания — дистиллят.",
+      "en": "Grapes provide must for wine. Commandaria is a sweet wine, while Zivania is a distillate."
+    },
+    "question_ids": [
+      "cyq_trad_0028",
+      "cyq_trad_0029",
+      "cyq_trad_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0050",
+    "topic": "TRAD",
+    "lemma_el": "το σταφύλι",
+    "translations": {
+      "ru": "виноград",
+      "en": "grape"
+    },
+    "example_el": "Από το σταφύλι παίρνουμε μούστο για κρασί. Η κουμανδαρία είναι γλυκό κρασί, ενώ η ζιβανία είναι απόσταγμα.",
+    "example_translations": {
+      "ru": "Из винограда получают сусло для вина. Коммандария — сладкое вино, а зивания — дистиллят.",
+      "en": "Grapes provide must for wine. Commandaria is a sweet wine, while Zivania is a distillate."
+    },
+    "question_ids": [
+      "cyq_trad_0028",
+      "cyq_trad_0029",
+      "cyq_trad_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0060"
+  }
+]

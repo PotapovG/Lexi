@@ -10,6 +10,23 @@ import statistics
 LANGS=('ru','en','zh','ar','es','pt')
 UTC=dt.timezone.utc
 
+def record_attempt(db,user_id,key,kind,unit,correct,now,*,assisted=False,srs=False):
+    """Shared practice ledger; caller owns the transaction and replay guard."""
+    independent=bool(correct and not assisted)
+    row=db.execute("SELECT miss_debt FROM progress WHERE user_id=? AND card_key=?",
+                   (user_id,key)).fetchone()
+    debt=(row['miss_debt'] if assisted else max(0,row['miss_debt']-1)
+          if correct else min(7,row['miss_debt']+2)) if row else (0 if independent or assisted else 2)
+    db.execute("""INSERT INTO progress(user_id,card_key,attempts,correct,miss_debt,updated_at)
+      VALUES(?,?,?,?,?,?) ON CONFLICT(user_id,card_key) DO UPDATE SET
+      attempts=attempts+1,correct=correct+excluded.correct,
+      miss_debt=excluded.miss_debt,updated_at=excluded.updated_at""",
+      (user_id,key,1,int(independent),debt,now))
+    db.execute("""INSERT INTO attempts(user_id,card_key,kind,unit,correct,created_at,assisted)
+      VALUES(?,?,?,?,?,?,?)""",(user_id,key,kind,unit,int(correct),now,int(assisted)))
+    info=update(db,user_id,key,correct,now) if srs and not assisted else None
+    return debt,info
+
 def schema(db):
     db.executescript("""
     CREATE TABLE IF NOT EXISTS srs_schedule (

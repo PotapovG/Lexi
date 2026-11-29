@@ -1,0 +1,675 @@
+[
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0002",
+    "fact_id": "cyf_climate_0002",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Στην Κύπρο το μεγαλύτερο μέρος της βροχής πέφτει τον ___.",
+    "options_el": [
+      "Αύγουστο",
+      "ξηρό καλοκαιρινό καιρό",
+      "χειμώνα",
+      "Ιούλιο"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "На Кипре большая часть осадков выпадает ___.",
+        "options": [
+          "в августе",
+          "в сухую летнюю погоду",
+          "зимой",
+          "в июле"
+        ]
+      },
+      "en": {
+        "question": "In Cyprus, most rain falls in ___.",
+        "options": [
+          "August",
+          "dry summer weather",
+          "winter",
+          "July"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Основной дождливый сезон — зима.",
+      "en": "Rain is concentrated mainly in winter."
+    },
+    "vocab_ids": [
+      "cyv_climate_0001",
+      "cyv_climate_0002",
+      "cyv_climate_0003",
+      "cyv_climate_0004",
+      "cyv_climate_0005",
+      "cyv_climate_0011",
+      "cyv_climate_0012",
+      "cyv_climate_0013",
+      "cyv_climate_0014",
+      "cyv_climate_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0003",
+    "fact_id": "cyf_climate_0003",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια περιοχή της Κύπρου μπορεί να χιονίσει τον χειμώνα;",
+    "options_el": [
+      "Μόνο μέσα στην αλυκή της Λάρνακας",
+      "Στα ψηλά βουνά του Τροόδους",
+      "Μόνο στις παραλίες της Αγίας Νάπας",
+      "Αποκλειστικά στο λιμάνι της Λεμεσού"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "В какой местности Кипра зимой может выпадать снег?",
+        "options": [
+          "Только в солёном озере Ларнаки",
+          "В высокогорье Троодоса",
+          "Только на пляжах Айя-Напы",
+          "Исключительно в порту Лимасола"
+        ]
+      },
+      "en": {
+        "question": "Which part of Cyprus can receive snow in winter?",
+        "options": [
+          "Only within Larnaca Salt Lake",
+          "In the high Troodos mountains",
+          "Only on Ayia Napa's beaches",
+          "Exclusively in Limassol harbour"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Зимой в Троодосе возможен снег.",
+      "en": "Troodos can receive snow in winter."
+    },
+    "vocab_ids": [
+      "cyv_climate_0001",
+      "cyv_climate_0002",
+      "cyv_climate_0003",
+      "cyv_climate_0004",
+      "cyv_climate_0005",
+      "cyv_climate_0006",
+      "cyv_climate_0007",
+      "cyv_climate_0008",
+      "cyv_climate_0009",
+      "cyv_climate_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0004",
+    "fact_id": "cyf_climate_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιοι μήνες είναι συνήθως οι πιο ζεστοί στην Κύπρο;",
+    "options_el": [
+      "Ο Ιούλιος και ο Αύγουστος",
+      "Ο Ιανουάριος και ο Φεβρουάριος",
+      "Ο Νοέμβριος και ο Δεκέμβριος",
+      "Ο Μάρτιος και ο Απρίλιος"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какие месяцы на Кипре обычно самые жаркие?",
+        "options": [
+          "Июль и август",
+          "Январь и февраль",
+          "Ноябрь и декабрь",
+          "Март и апрель"
+        ]
+      },
+      "en": {
+        "question": "Which months are usually the hottest in Cyprus?",
+        "options": [
+          "July and August",
+          "January and February",
+          "November and December",
+          "March and April"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Июль и август обычно самые тёплые месяцы.",
+      "en": "July and August are usually the warmest months."
+    },
+    "vocab_ids": [
+      "cyv_climate_0006",
+      "cyv_climate_0007",
+      "cyv_climate_0008",
+      "cyv_climate_0009",
+      "cyv_climate_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0005",
+    "fact_id": "cyf_climate_0005",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο πιο κρύος μήνας στην Κύπρο είναι συνήθως ο ___.",
+    "options_el": [
+      "Ιούνιος",
+      "Ιούλιος",
+      "Αύγουστος",
+      "Ιανουάριος"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Самый холодный месяц на Кипре обычно ___.",
+        "options": [
+          "июнь",
+          "июль",
+          "август",
+          "январь"
+        ]
+      },
+      "en": {
+        "question": "The coldest month in Cyprus is usually ___.",
+        "options": [
+          "June",
+          "July",
+          "August",
+          "January"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Январь обычно самый холодный месяц.",
+      "en": "January is usually the coldest month."
+    },
+    "vocab_ids": [
+      "cyv_climate_0006",
+      "cyv_climate_0007",
+      "cyv_climate_0008",
+      "cyv_climate_0009",
+      "cyv_climate_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0006",
+    "fact_id": "cyf_climate_0006",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πού είναι συνήθως πιο δροσερά το καλοκαίρι;",
+    "options_el": [
+      "Σε κάθε παραλία από ό,τι στα βουνά",
+      "Παντού η θερμοκρασία είναι ίδια",
+      "Στα ψηλότερα μέρη του Τροόδους",
+      "Στην πεδιάδα της Μεσαορίας"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Где летом обычно прохладнее?",
+        "options": [
+          "На любом пляже по сравнению с горами",
+          "Температура везде одинакова",
+          "В высокогорных районах Троодоса",
+          "На равнине Месаория"
+        ]
+      },
+      "en": {
+        "question": "Where is it usually cooler in summer?",
+        "options": [
+          "On every beach compared with the mountains",
+          "The temperature is the same everywhere",
+          "In the higher parts of Troodos",
+          "On the Mesaoria plain"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Высокогорье Троодоса обычно прохладнее низин.",
+      "en": "The higher elevations of Troodos are usually cooler than the lowlands."
+    },
+    "vocab_ids": [
+      "cyv_climate_0006",
+      "cyv_climate_0007",
+      "cyv_climate_0008",
+      "cyv_climate_0009",
+      "cyv_climate_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0007",
+    "fact_id": "cyf_climate_0007",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η άνοιξη και το φθινόπωρο στην Κύπρο είναι σχετικά ___.",
+    "options_el": [
+      "ίδιες με τον τροπικό μουσώνα",
+      "σύντομες μεταβατικές εποχές",
+      "μακρές πολικές νύχτες",
+      "περίοδοι συνεχούς χιονιού σε όλο το νησί"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Весна и осень на Кипре сравнительно ___.",
+        "options": [
+          "такие же, как тропический муссон",
+          "короткие переходные сезоны",
+          "долгие полярные ночи",
+          "периоды постоянного снега на всём острове"
+        ]
+      },
+      "en": {
+        "question": "Spring and autumn in Cyprus are relatively ___.",
+        "options": [
+          "the same as a tropical monsoon",
+          "short transitional seasons",
+          "long polar nights",
+          "periods of continuous snow across the island"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Весна и осень — короткие переходные сезоны.",
+      "en": "Spring and autumn are short transitional seasons."
+    },
+    "vocab_ids": [
+      "cyv_climate_0011",
+      "cyv_climate_0012",
+      "cyv_climate_0013",
+      "cyv_climate_0014",
+      "cyv_climate_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0008",
+    "fact_id": "cyf_climate_0008",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια γενική περιγραφή ταιριάζει στη διάρκεια του κυπριακού καλοκαιριού;",
+    "options_el": [
+      "Περίπου από τα μέσα Μαΐου ως τα μέσα Οκτωβρίου",
+      "Μόνο η τελευταία εβδομάδα του Ιουνίου",
+      "Από τον Δεκέμβριο ως τον Φεβρουάριο",
+      "Ακριβώς δώδεκα μήνες"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какое общее описание подходит к продолжительности кипрского лета?",
+        "options": [
+          "Примерно с середины мая до середины октября",
+          "Только последняя неделя июня",
+          "С декабря по февраль",
+          "Ровно двенадцать месяцев"
+        ]
+      },
+      "en": {
+        "question": "Which broad description fits the length of the Cypriot summer?",
+        "options": [
+          "Approximately mid-May to mid-October",
+          "Only the last week of June",
+          "December to February",
+          "Exactly twelve months"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Долгое лето обычно описывают как период с середины мая до середины октября.",
+      "en": "The long summer is broadly described as lasting from mid-May to mid-October."
+    },
+    "vocab_ids": [
+      "cyv_climate_0011",
+      "cyv_climate_0012",
+      "cyv_climate_0013",
+      "cyv_climate_0014",
+      "cyv_climate_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0009",
+    "fact_id": "cyf_climate_0009",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποια δήλωση για την ηλιοφάνεια στην Κύπρο είναι λανθασμένη;",
+    "options_el": [
+      "Υπάρχει ηλιοφάνεια και τον Ιανουάριο",
+      "Το καλοκαίρι έχει συνήθως περισσότερες ώρες ηλιοφάνειας",
+      "Η ηλιοφάνεια διαφέρει ανά εποχή",
+      "Τον χειμώνα δεν υπάρχει καθόλου ηλιοφάνεια"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какое утверждение о солнечной погоде на Кипре неверно?",
+        "options": [
+          "Солнечные часы бывают и в январе",
+          "Летом солнечных часов обычно больше",
+          "Продолжительность солнечного сияния зависит от сезона",
+          "Зимой солнечных часов совсем нет"
+        ]
+      },
+      "en": {
+        "question": "Which statement about sunshine in Cyprus is incorrect?",
+        "options": [
+          "There is sunshine in January too",
+          "Summer usually has more hours of sunshine",
+          "Sunshine duration varies by season",
+          "There is no sunshine at all in winter"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "На Кипре солнце бывает и зимой, а не только летом.",
+      "en": "Cyprus receives sunshine in winter as well as summer."
+    },
+    "vocab_ids": [
+      "cyv_climate_0006",
+      "cyv_climate_0007",
+      "cyv_climate_0008",
+      "cyv_climate_0009",
+      "cyv_climate_0010"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  {
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_climate_0010",
+    "fact_id": "cyf_climate_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια από αυτές τις τιμές περιγράφει κατά προσέγγιση τη μέση ημερήσια ηλιοφάνεια τον Δεκέμβριο και τον Ιανουάριο;",
+    "options_el": [
+      "Είκοσι τέσσερις ώρες",
+      "Δεκαοκτώ ώρες",
+      "Έξι ώρες",
+      "Καμία ώρα"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какое значение примерно описывает среднее число солнечных часов в сутки в декабре и январе?",
+        "options": [
+          "Двадцать четыре часа",
+          "Восемнадцать часов",
+          "Шесть часов",
+          "Ноль часов"
+        ]
+      },
+      "en": {
+        "question": "Which value approximately describes average daily sunshine in December and January?",
+        "options": [
+          "Twenty-four hours",
+          "Eighteen hours",
+          "Six hours",
+          "Zero hours"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Средняя продолжительность солнечного сияния в декабре и январе — около шести часов в сутки.",
+      "en": "Average daily sunshine in December and January is about six hours."
+    },
+    "vocab_ids": [
+      "cyv_climate_0006",
+      "cyv_climate_0007",
+      "cyv_climate_0008",
+      "cyv_climate_0009",
+      "cyv_climate_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

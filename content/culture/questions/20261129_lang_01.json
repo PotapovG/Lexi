@@ -1,0 +1,669 @@
+[
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0002",
+    "fact_id": "cyf_lang_0002",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο ζεύγος περιλαμβάνει τις επίσημες γλώσσες της Κυπριακής Δημοκρατίας;",
+    "options_el": [
+      "Ελληνική και ιταλική",
+      "Τουρκική και γερμανική",
+      "Ελληνική και τουρκική",
+      "Αγγλική και γαλλική"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какая пара включает официальные языки Республики Кипр?",
+        "options": [
+          "Греческий и итальянский",
+          "Турецкий и немецкий",
+          "Греческий и турецкий",
+          "Английский и французский"
+        ]
+      },
+      "en": {
+        "question": "Which pair contains the official languages of the Republic of Cyprus?",
+        "options": [
+          "Greek and Italian",
+          "Turkish and German",
+          "Greek and Turkish",
+          "English and French"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Официальные языки Республики — греческий и турецкий.",
+      "en": "The Republic's official languages are Greek and Turkish."
+    },
+    "vocab_ids": [
+      "cyv_lang_0001",
+      "cyv_lang_0002",
+      "cyv_lang_0003",
+      "cyv_lang_0004",
+      "cyv_lang_0005",
+      "cyv_lang_0006",
+      "cyv_lang_0007",
+      "cyv_lang_0008",
+      "cyv_lang_0009",
+      "cyv_lang_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0003",
+    "fact_id": "cyf_lang_0003",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η ___ ομιλείται ευρέως στην Κύπρο, χωρίς να είναι επίσημη γλώσσα της Δημοκρατίας.",
+    "options_el": [
+      "φινλανδική",
+      "αγγλική",
+      "ισλανδική",
+      "ιαπωνική"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "___ широко распространён на Кипре, но не является официальным языком Республики.",
+        "options": [
+          "Финский",
+          "Английский",
+          "Исландский",
+          "Японский"
+        ]
+      },
+      "en": {
+        "question": "___ is widely spoken in Cyprus without being an official language of the Republic.",
+        "options": [
+          "Finnish",
+          "English",
+          "Icelandic",
+          "Japanese"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Английский широко используется, в частности в туризме.",
+      "en": "English is widely used, particularly in tourism."
+    },
+    "vocab_ids": [
+      "cyv_lang_0001",
+      "cyv_lang_0002",
+      "cyv_lang_0003",
+      "cyv_lang_0004",
+      "cyv_lang_0005",
+      "cyv_lang_0006",
+      "cyv_lang_0007",
+      "cyv_lang_0008",
+      "cyv_lang_0009",
+      "cyv_lang_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0004",
+    "fact_id": "cyf_lang_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια χριστιανική παράδοση ανήκει η πλειονότητα των Ελληνοκυπρίων;",
+    "options_el": [
+      "Στην ορθόδοξη",
+      "Στη λουθηρανική",
+      "Στη μεθοδιστική",
+      "Στην αγγλικανική"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "К какой христианской традиции относится большинство греков-киприотов?",
+        "options": [
+          "К православной",
+          "К лютеранской",
+          "К методистской",
+          "К англиканской"
+        ]
+      },
+      "en": {
+        "question": "Which Christian tradition do most Greek Cypriots belong to?",
+        "options": [
+          "Orthodox",
+          "Lutheran",
+          "Methodist",
+          "Anglican"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Большинство греков-киприотов — православные христиане.",
+      "en": "Most Greek Cypriots are Orthodox Christians."
+    },
+    "vocab_ids": [
+      "cyv_lang_0011",
+      "cyv_lang_0012",
+      "cyv_lang_0013",
+      "cyv_lang_0014",
+      "cyv_lang_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0005",
+    "fact_id": "cyf_lang_0005",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η τουρκοκυπριακή κοινότητα είναι κατά πλειονότητα ___.",
+    "options_el": [
+      "βουδιστική",
+      "ινδουιστική",
+      "σιντοϊστική",
+      "μουσουλμανική"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Большинство турок-киприотов исповедует ___.",
+        "options": [
+          "буддизм",
+          "индуизм",
+          "синтоизм",
+          "ислам"
+        ]
+      },
+      "en": {
+        "question": "The Turkish Cypriot community is predominantly ___.",
+        "options": [
+          "Buddhist",
+          "Hindu",
+          "Shinto",
+          "Muslim"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Большинство турок-киприотов — мусульмане.",
+      "en": "Most Turkish Cypriots are Muslim."
+    },
+    "vocab_ids": [
+      "cyv_lang_0011",
+      "cyv_lang_0012",
+      "cyv_lang_0013",
+      "cyv_lang_0014",
+      "cyv_lang_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0006",
+    "fact_id": "cyf_lang_0006",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιες τρεις θρησκευτικές ομάδες αναγνωρίζει το Σύνταγμα της Κύπρου;",
+    "options_el": [
+      "Λουθηρανοί, Μεθοδιστές και Κουάκεροι",
+      "Κόπτες, Αντβεντιστές και Μορμόνοι",
+      "Αρμένιοι, Μαρωνίτες και Λατίνοι",
+      "Βουδιστές, Σιντοϊστές και Ινδουιστές"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какие три религиозные группы признаёт Конституция Кипра?",
+        "options": [
+          "Лютеране, методисты и квакеры",
+          "Копты, адвентисты и мормоны",
+          "Армяне, марониты и латиняне",
+          "Буддисты, синтоисты и индуисты"
+        ]
+      },
+      "en": {
+        "question": "Which three religious groups does the Constitution of Cyprus recognise?",
+        "options": [
+          "Lutherans, Methodists and Quakers",
+          "Copts, Adventists and Mormons",
+          "Armenians, Maronites and Latins",
+          "Buddhists, Shintoists and Hindus"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Конституция признаёт группы армян, маронитов и латинян.",
+      "en": "The Constitution recognises the Armenian, Maronite and Latin religious groups."
+    },
+    "vocab_ids": [
+      "cyv_lang_0011",
+      "cyv_lang_0012",
+      "cyv_lang_0013",
+      "cyv_lang_0014",
+      "cyv_lang_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0007",
+    "fact_id": "cyf_lang_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιες δύο μειονοτικές γλώσσες της Κύπρου καλύπτονται από τον Ευρωπαϊκό Χάρτη Περιφερειακών ή Μειονοτικών Γλωσσών;",
+    "options_el": [
+      "Η ουγγρική και η φινλανδική",
+      "Η αρμενική και η κυπριακή μαρωνιτική αραβική",
+      "Η ιαπωνική και η κορεατική",
+      "Η δανική και η σουηδική"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какие два языка меньшинств Кипра охватывает Европейская хартия региональных языков или языков меньшинств?",
+        "options": [
+          "Венгерский и финский",
+          "Армянский и кипрский маронитский арабский",
+          "Японский и корейский",
+          "Датский и шведский"
+        ]
+      },
+      "en": {
+        "question": "Which two minority languages in Cyprus are covered by the European Charter for Regional or Minority Languages?",
+        "options": [
+          "Hungarian and Finnish",
+          "Armenian and Cypriot Maronite Arabic",
+          "Japanese and Korean",
+          "Danish and Swedish"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "На Кипре Хартия охватывает армянский и кипрский маронитский арабский.",
+      "en": "In Cyprus the Charter covers Armenian and Cypriot Maronite Arabic."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance (2018), stable cultural facts only",
+      "url": "https://publications.gov.cy/en/assets/user/publications/GAAG/CAAG_EN_2018/files/assets/common/downloads/Cyprus%20at%20a%20Glance_AR.pdf?uni=3c14eb97fcd21de4b5094111a1935290"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0008",
+    "fact_id": "cyf_lang_0008",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Εκκλησία της Κύπρου είναι ___ ορθόδοξη Εκκλησία.",
+    "options_el": [
+      "αυτοκέφαλη",
+      "λουθηρανική",
+      "αγγλικανική",
+      "μεθοδιστική"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Церковь Кипра — ___ православная церковь.",
+        "options": [
+          "автокефальная",
+          "лютеранская",
+          "англиканская",
+          "методистская"
+        ]
+      },
+      "en": {
+        "question": "The Church of Cyprus is an ___ Orthodox Church.",
+        "options": [
+          "autocephalous",
+          "Lutheran",
+          "Anglican",
+          "Methodist"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Церковь Кипра автокефальна: у неё самостоятельное церковное управление.",
+      "en": "The Church of Cyprus is autocephalous, with its own ecclesiastical government."
+    },
+    "vocab_ids": [
+      "cyv_lang_0011",
+      "cyv_lang_0012",
+      "cyv_lang_0013",
+      "cyv_lang_0014",
+      "cyv_lang_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0009",
+    "fact_id": "cyf_lang_0009",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποια δήλωση για τη θρησκευτική ζωή στην Κύπρο είναι λανθασμένη;",
+    "options_el": [
+      "Υπάρχουν ορθόδοξοι ναοί",
+      "Υπάρχουν μουσουλμανικά τεμένη",
+      "Υπάρχουν καθολικές κοινότητες",
+      "Επιτρέπεται η λατρεία μόνο σε μία θρησκεία"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какое утверждение о религиозной жизни Кипра неверно?",
+        "options": [
+          "Есть православные храмы",
+          "Есть мусульманские мечети",
+          "Есть католические общины",
+          "Богослужения разрешены только одной религии"
+        ]
+      },
+      "en": {
+        "question": "Which statement about religious life in Cyprus is incorrect?",
+        "options": [
+          "There are Orthodox churches",
+          "There are Muslim mosques",
+          "There are Catholic communities",
+          "Worship is permitted for only one religion"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "На Кипре существует свобода вероисповедания и разные религиозные общины.",
+      "en": "Cyprus has freedom of worship and different religious communities."
+    },
+    "vocab_ids": [
+      "cyv_lang_0011",
+      "cyv_lang_0012",
+      "cyv_lang_0013",
+      "cyv_lang_0014",
+      "cyv_lang_0015"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      true,
+      true,
+      true,
+      false
+    ]
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance (2018), stable cultural facts only",
+      "url": "https://publications.gov.cy/en/assets/user/publications/GAAG/CAAG_EN_2018/files/assets/common/downloads/Cyprus%20at%20a%20Glance_AR.pdf?uni=3c14eb97fcd21de4b5094111a1935290"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_lang_0010",
+    "fact_id": "cyf_lang_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποια εκκλησία συνδέεται η θρησκευτική ομάδα των Λατίνων της Κύπρου;",
+    "options_el": [
+      "Με τη Λουθηρανική Εκκλησία",
+      "Με την Κοπτική Εκκλησία",
+      "Με τη Ρωμαιοκαθολική Εκκλησία",
+      "Με την Αγγλικανική Εκκλησία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "С какой церковью связана религиозная группа латинян Кипра?",
+        "options": [
+          "С Лютеранской церковью",
+          "С Коптской церковью",
+          "С Римско-католической церковью",
+          "С Англиканской церковью"
+        ]
+      },
+      "en": {
+        "question": "Which church is associated with Cyprus's Latin religious group?",
+        "options": [
+          "The Lutheran Church",
+          "The Coptic Church",
+          "The Roman Catholic Church",
+          "The Anglican Church"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Латиняне Кипра относятся к Римско-католической церкви.",
+      "en": "Cyprus's Latins belong to the Roman Catholic Church."
+    },
+    "vocab_ids": [
+      "cyv_lang_0011",
+      "cyv_lang_0012",
+      "cyv_lang_0013",
+      "cyv_lang_0014",
+      "cyv_lang_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

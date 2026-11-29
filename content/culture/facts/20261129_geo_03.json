@@ -1,0 +1,242 @@
+[
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0053",
+    "statement_el": "Ο Άγιος Ιλαρίων, το Βουφαβέντο και η Καντάρα βρίσκονται στη βόρεια οροσειρά."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0054",
+    "statement_el": "Ο Ακάμας καταλαμβάνει τη βορειοδυτική γωνία του νησιού."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0055",
+    "statement_el": "Ο Αρναούτης είναι ακρωτήριο της χερσονήσου του Ακάμα."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0056",
+    "statement_el": "Ο Ακάμας είναι μέρος του δικτύου Natura 2000."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0057",
+    "statement_el": "Το φράγμα του Κούρη κατασκευάστηκε στον ομώνυμο ποταμό."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0058",
+    "statement_el": "Ο Ασπρόκρεμμος είναι φράγμα στον Ξερό Ποταμό."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Troodos ophiolite",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page47_en/page47_en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0059",
+    "statement_el": "Το Τρόοδος περιλαμβάνει ανυψωμένο τμήμα αρχαίου ωκεάνιου φλοιού."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Mineral wealth",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page52_en/page52_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0060",
+    "statement_el": "Η εκμετάλλευση χαλκού στην Κύπρο ανάγεται στην Εποχή του Χαλκού."
+  }
+]

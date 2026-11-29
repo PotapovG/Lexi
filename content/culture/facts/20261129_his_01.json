@@ -1,0 +1,752 @@
+[
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0004",
+    "statement_el": "Πρώτος Πρόεδρος ήταν ο Αρχιεπίσκοπος Μακάριος Γ΄."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0005",
+    "statement_el": "Πρώτος Αντιπρόεδρος ήταν ο Φαζίλ Κιουτσούκ."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "United Nations — Member states and admission dates",
+      "url": "https://www.un.org/en/about-us/member-states"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0006",
+    "statement_el": "Η Κύπρος εντάχθηκε στον ΟΗΕ στις 20 Σεπτεμβρίου 1960."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of Europe — Cyprus membership",
+      "url": "https://www.coe.int/en/web/portal/cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0007",
+    "statement_el": "Η Κύπρος προσχώρησε στο Συμβούλιο της Ευρώπης στις 24 Μαΐου 1961."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Commonwealth — History",
+      "url": "https://thecommonwealth.org/history"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0008",
+    "statement_el": "Η Κύπρος έγινε μέλος της Κοινοπολιτείας στις 13 Μαρτίου 1961."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0009",
+    "statement_el": "Η αίτηση ένταξης υποβλήθηκε το 1990."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0010",
+    "statement_el": "Οι διαπραγματεύσεις ένταξης άρχισαν το 1998."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0011",
+    "statement_el": "Η Συνθήκη Προσχώρησης υπογράφηκε στην Αθήνα στις 16 Απριλίου 2003."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0012",
+    "statement_el": "Η Κύπρος έγινε μέλος της ΕΕ την 1η Μαΐου 2004."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0013",
+    "statement_el": "Το ευρώ υιοθετήθηκε την 1η Ιανουαρίου 2008."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0014",
+    "statement_el": "Η UNFICYP δημιουργήθηκε το 1964."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0015",
+    "statement_el": "Το Συμβούλιο Ασφαλείας υιοθέτησε το ψήφισμα 186 στις 4 Μαρτίου 1964."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0016",
+    "statement_el": "Η UNFICYP επιτηρεί τη νεκρή ζώνη και τις γραμμές κατάπαυσης του πυρός."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0017",
+    "statement_el": "Το πραξικόπημα έγινε στις 15 Ιουλίου 1974."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0018",
+    "statement_el": "Η τουρκική εισβολή άρχισε στις 20 Ιουλίου 1974."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0019",
+    "statement_el": "Η περιγραφή της εντολής της UNFICYP αναφέρεται στην κατάπαυση του πυρός της 16ης Αυγούστου 1974."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Security Council resolution 541 (1983), PIO reproduction",
+      "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-541-1983/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0020",
+    "statement_el": "Το ψήφισμα 541 χαρακτήρισε τη δήλωση νομικά άκυρη και ζήτησε την ανάκλησή της."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Security Council resolution 550 (1984), PIO reproduction",
+      "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-550-1984/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0021",
+    "statement_el": "Το ψήφισμα 550 αναφέρεται στα Βαρώσια."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2003/572",
+      "url": "https://unsco.unmissions.org/sites/default/files/2003-05-27-sg-unficyp-report-s-2003-572.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0022",
+    "statement_el": "Τα πρώτα σημεία διέλευσης άνοιξαν στις 23 Απριλίου 2003."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — About",
+      "url": "https://unficyp.unmissions.org/en/about-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0023",
+    "statement_el": "Το σημείο διέλευσης της οδού Λήδρας άνοιξε στις 3 Απριλίου 2008."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0024",
+    "statement_el": "Τα δημοψηφίσματα έγιναν στις 24 Απριλίου 2004."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0025",
+    "statement_el": "Οι Ελληνοκύπριοι απέρριψαν το σχέδιο, ενώ οι Τουρκοκύπριοι το ενέκριναν."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0026",
+    "statement_el": "Η συμφωνία του 1977 επιτεύχθηκε μεταξύ Μακαρίου και Ντενκτάς."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0027",
+    "statement_el": "Η δεύτερη Συμφωνία Υψηλού Επιπέδου έγινε το 1979."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General — Closure of the Conference on Cyprus, 7 July 2017",
+      "url": "https://www.un.org/sg/en/content/sg/press-events/2017-07-07/the-secretary-general-remarks-the-closure-of-the-conference-cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0028",
+    "statement_el": "Το Κραν Μοντανά βρίσκεται στην Ελβετία· η διάσκεψη έκλεισε χωρίς συμφωνία τον Ιούλιο του 2017."
+  }
+]

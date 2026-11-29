@@ -1,0 +1,1153 @@
+[
+  {
+    "id": "cyv_his_0001",
+    "topic": "HIS",
+    "lemma_el": "η ιστορία",
+    "translations": {
+      "ru": "история",
+      "en": "history"
+    },
+    "example_el": "Στην ιστορία ξεχωρίζουμε την ημερομηνία ενός γεγονότος από το έτος και τον αιώνα του.",
+    "example_translations": {
+      "ru": "В истории различают точную дату события, его год и век.",
+      "en": "In history, we distinguish an event's exact date from its year and century."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002",
+      "cyq_his_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0002",
+    "topic": "HIS",
+    "lemma_el": "η ημερομηνία",
+    "translations": {
+      "ru": "дата",
+      "en": "date"
+    },
+    "example_el": "Στην ιστορία ξεχωρίζουμε την ημερομηνία ενός γεγονότος από το έτος και τον αιώνα του.",
+    "example_translations": {
+      "ru": "В истории различают точную дату события, его год и век.",
+      "en": "In history, we distinguish an event's exact date from its year and century."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002",
+      "cyq_his_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0003",
+    "topic": "HIS",
+    "lemma_el": "το έτος",
+    "translations": {
+      "ru": "год",
+      "en": "year"
+    },
+    "example_el": "Στην ιστορία ξεχωρίζουμε την ημερομηνία ενός γεγονότος από το έτος και τον αιώνα του.",
+    "example_translations": {
+      "ru": "В истории различают точную дату события, его год и век.",
+      "en": "In history, we distinguish an event's exact date from its year and century."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002",
+      "cyq_his_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0004",
+    "topic": "HIS",
+    "lemma_el": "ο αιώνας",
+    "translations": {
+      "ru": "век",
+      "en": "century"
+    },
+    "example_el": "Στην ιστορία ξεχωρίζουμε την ημερομηνία ενός γεγονότος από το έτος και τον αιώνα του.",
+    "example_translations": {
+      "ru": "В истории различают точную дату события, его год и век.",
+      "en": "In history, we distinguish an event's exact date from its year and century."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002",
+      "cyq_his_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_2714bb8085d73473389f"
+  },
+  {
+    "id": "cyv_his_0005",
+    "topic": "HIS",
+    "lemma_el": "το γεγονός",
+    "translations": {
+      "ru": "событие",
+      "en": "event"
+    },
+    "example_el": "Στην ιστορία ξεχωρίζουμε την ημερομηνία ενός γεγονότος από το έτος και τον αιώνα του.",
+    "example_translations": {
+      "ru": "В истории различают точную дату события, его год и век.",
+      "en": "In history, we distinguish an event's exact date from its year and century."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002",
+      "cyq_his_0031"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0006",
+    "topic": "HIS",
+    "lemma_el": "η κυριαρχία",
+    "translations": {
+      "ru": "суверенитет",
+      "en": "sovereignty"
+    },
+    "example_el": "Συζητούμε την ανακήρυξη της Δημοκρατίας και την κυριαρχία της. Εξετάζουμε επίσης την υπογραφή μιας συμφωνίας ή συνθήκης.",
+    "example_translations": {
+      "ru": "Мы обсуждаем провозглашение республики и её суверенитет. Также рассматриваем подписание соглашения или договора.",
+      "en": "We discuss the proclamation of the republic and its sovereignty. We also examine the signing of an agreement or treaty."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0007",
+    "topic": "HIS",
+    "lemma_el": "η ανακήρυξη",
+    "translations": {
+      "ru": "провозглашение",
+      "en": "proclamation"
+    },
+    "example_el": "Συζητούμε την ανακήρυξη της Δημοκρατίας και την κυριαρχία της. Εξετάζουμε επίσης την υπογραφή μιας συμφωνίας ή συνθήκης.",
+    "example_translations": {
+      "ru": "Мы обсуждаем провозглашение республики и её суверенитет. Также рассматриваем подписание соглашения или договора.",
+      "en": "We discuss the proclamation of the republic and its sovereignty. We also examine the signing of an agreement or treaty."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0008",
+    "topic": "HIS",
+    "lemma_el": "η συμφωνία",
+    "translations": {
+      "ru": "соглашение",
+      "en": "agreement"
+    },
+    "example_el": "Συζητούμε την ανακήρυξη της Δημοκρατίας και την κυριαρχία της. Εξετάζουμε επίσης την υπογραφή μιας συμφωνίας ή συνθήκης.",
+    "example_translations": {
+      "ru": "Мы обсуждаем провозглашение республики и её суверенитет. Также рассматриваем подписание соглашения или договора.",
+      "en": "We discuss the proclamation of the republic and its sovereignty. We also examine the signing of an agreement or treaty."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0009",
+    "topic": "HIS",
+    "lemma_el": "η συνθήκη",
+    "translations": {
+      "ru": "договор между государствами",
+      "en": "treaty"
+    },
+    "example_el": "Συζητούμε την ανακήρυξη της Δημοκρατίας και την κυριαρχία της. Εξετάζουμε επίσης την υπογραφή μιας συμφωνίας ή συνθήκης.",
+    "example_translations": {
+      "ru": "Мы обсуждаем провозглашение республики и её суверенитет. Также рассматриваем подписание соглашения или договора.",
+      "en": "We discuss the proclamation of the republic and its sovereignty. We also examine the signing of an agreement or treaty."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0010",
+    "topic": "HIS",
+    "lemma_el": "η υπογραφή",
+    "translations": {
+      "ru": "подпись, подписание",
+      "en": "signature, signing"
+    },
+    "example_el": "Συζητούμε την ανακήρυξη της Δημοκρατίας και την κυριαρχία της. Εξετάζουμε επίσης την υπογραφή μιας συμφωνίας ή συνθήκης.",
+    "example_translations": {
+      "ru": "Мы обсуждаем провозглашение республики и её суверенитет. Также рассматриваем подписание соглашения или договора.",
+      "en": "We discuss the proclamation of the republic and its sovereignty. We also examine the signing of an agreement or treaty."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0011",
+    "topic": "HIS",
+    "lemma_el": "η αποικία",
+    "translations": {
+      "ru": "колония",
+      "en": "colony"
+    },
+    "example_el": "Η αποικιοκρατία τελείωσε και ιδρύθηκε η Δημοκρατία. Ο τελευταίος κυβερνήτης της αποικίας αποχώρησε μετά τη μεταβίβαση της εξουσίας.",
+    "example_translations": {
+      "ru": "Колониальное господство закончилось, и была учреждена республика. Последний губернатор колонии ушёл после передачи власти.",
+      "en": "Colonial rule ended and the republic was established. The colony's last governor departed after the transfer of power."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0004",
+      "cyq_his_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0012",
+    "topic": "HIS",
+    "lemma_el": "η αποικιοκρατία",
+    "translations": {
+      "ru": "колониальное господство",
+      "en": "colonial rule"
+    },
+    "example_el": "Η αποικιοκρατία τελείωσε και ιδρύθηκε η Δημοκρατία. Ο τελευταίος κυβερνήτης της αποικίας αποχώρησε μετά τη μεταβίβαση της εξουσίας.",
+    "example_translations": {
+      "ru": "Колониальное господство закончилось, и была учреждена республика. Последний губернатор колонии ушёл после передачи власти.",
+      "en": "Colonial rule ended and the republic was established. The colony's last governor departed after the transfer of power."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0004",
+      "cyq_his_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0013",
+    "topic": "HIS",
+    "lemma_el": "η μεταβίβαση",
+    "translations": {
+      "ru": "передача",
+      "en": "transfer"
+    },
+    "example_el": "Η αποικιοκρατία τελείωσε και ιδρύθηκε η Δημοκρατία. Ο τελευταίος κυβερνήτης της αποικίας αποχώρησε μετά τη μεταβίβαση της εξουσίας.",
+    "example_translations": {
+      "ru": "Колониальное господство закончилось, и была учреждена республика. Последний губернатор колонии ушёл после передачи власти.",
+      "en": "Colonial rule ended and the republic was established. The colony's last governor departed after the transfer of power."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0004",
+      "cyq_his_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0014",
+    "topic": "HIS",
+    "lemma_el": "αποχωρώ",
+    "translations": {
+      "ru": "уходить, покидать",
+      "en": "depart, withdraw"
+    },
+    "example_el": "Η αποικιοκρατία τελείωσε και ιδρύθηκε η Δημοκρατία. Ο τελευταίος κυβερνήτης της αποικίας αποχώρησε μετά τη μεταβίβαση της εξουσίας.",
+    "example_translations": {
+      "ru": "Колониальное господство закончилось, и была учреждена республика. Последний губернатор колонии ушёл после передачи власти.",
+      "en": "Colonial rule ended and the republic was established. The colony's last governor departed after the transfer of power."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0004",
+      "cyq_his_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0015",
+    "topic": "HIS",
+    "lemma_el": "ιδρύω",
+    "translations": {
+      "ru": "основывать, учреждать",
+      "en": "establish"
+    },
+    "example_el": "Η αποικιοκρατία τελείωσε και ιδρύθηκε η Δημοκρατία. Ο τελευταίος κυβερνήτης της αποικίας αποχώρησε μετά τη μεταβίβαση της εξουσίας.",
+    "example_translations": {
+      "ru": "Колониальное господство закончилось, и была учреждена республика. Последний губернатор колонии ушёл после передачи власти.",
+      "en": "Colonial rule ended and the republic was established. The colony's last governor departed after the transfer of power."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0004",
+      "cyq_his_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0016",
+    "topic": "HIS",
+    "lemma_el": "ο πόλεμος",
+    "translations": {
+      "ru": "война",
+      "en": "war"
+    },
+    "example_el": "Στην ιστορία του 1974 διακρίνουμε το πραξικόπημα, την εισβολή και τον πόλεμο. Μελετούμε επίσης την κατάπαυση του πυρός και τη νεκρή ζώνη.",
+    "example_translations": {
+      "ru": "В истории 1974 года различают переворот, вторжение и войну. Также изучают прекращение огня и буферную зону.",
+      "en": "In the history of 1974, we distinguish the coup, the invasion and the war. We also study the ceasefire and the buffer zone."
+    },
+    "question_ids": [
+      "cyq_his_0003",
+      "cyq_his_0017",
+      "cyq_his_0018",
+      "cyq_his_0019"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0017",
+    "topic": "HIS",
+    "lemma_el": "η εισβολή",
+    "translations": {
+      "ru": "вторжение",
+      "en": "invasion"
+    },
+    "example_el": "Στην ιστορία του 1974 διακρίνουμε το πραξικόπημα, την εισβολή και τον πόλεμο. Μελετούμε επίσης την κατάπαυση του πυρός και τη νεκρή ζώνη.",
+    "example_translations": {
+      "ru": "В истории 1974 года различают переворот, вторжение и войну. Также изучают прекращение огня и буферную зону.",
+      "en": "In the history of 1974, we distinguish the coup, the invasion and the war. We also study the ceasefire and the buffer zone."
+    },
+    "question_ids": [
+      "cyq_his_0003",
+      "cyq_his_0017",
+      "cyq_his_0018",
+      "cyq_his_0019"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0018",
+    "topic": "HIS",
+    "lemma_el": "το πραξικόπημα",
+    "translations": {
+      "ru": "государственный переворот",
+      "en": "coup"
+    },
+    "example_el": "Στην ιστορία του 1974 διακρίνουμε το πραξικόπημα, την εισβολή και τον πόλεμο. Μελετούμε επίσης την κατάπαυση του πυρός και τη νεκρή ζώνη.",
+    "example_translations": {
+      "ru": "В истории 1974 года различают переворот, вторжение и войну. Также изучают прекращение огня и буферную зону.",
+      "en": "In the history of 1974, we distinguish the coup, the invasion and the war. We also study the ceasefire and the buffer zone."
+    },
+    "question_ids": [
+      "cyq_his_0003",
+      "cyq_his_0017",
+      "cyq_his_0018",
+      "cyq_his_0019"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0019",
+    "topic": "HIS",
+    "lemma_el": "η κατάπαυση του πυρός",
+    "translations": {
+      "ru": "прекращение огня",
+      "en": "ceasefire"
+    },
+    "example_el": "Στην ιστορία του 1974 διακρίνουμε το πραξικόπημα, την εισβολή και τον πόλεμο. Μελετούμε επίσης την κατάπαυση του πυρός και τη νεκρή ζώνη.",
+    "example_translations": {
+      "ru": "В истории 1974 года различают переворот, вторжение и войну. Также изучают прекращение огня и буферную зону.",
+      "en": "In the history of 1974, we distinguish the coup, the invasion and the war. We also study the ceasefire and the buffer zone."
+    },
+    "question_ids": [
+      "cyq_his_0003",
+      "cyq_his_0017",
+      "cyq_his_0018",
+      "cyq_his_0019"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0020",
+    "topic": "HIS",
+    "lemma_el": "η νεκρή ζώνη",
+    "translations": {
+      "ru": "буферная зона",
+      "en": "buffer zone"
+    },
+    "example_el": "Στην ιστορία του 1974 διακρίνουμε το πραξικόπημα, την εισβολή και τον πόλεμο. Μελετούμε επίσης την κατάπαυση του πυρός και τη νεκρή ζώνη.",
+    "example_translations": {
+      "ru": "В истории 1974 года различают переворот, вторжение и войну. Также изучают прекращение огня и буферную зону.",
+      "en": "In the history of 1974, we distinguish the coup, the invasion and the war. We also study the ceasefire and the buffer zone."
+    },
+    "question_ids": [
+      "cyq_his_0003",
+      "cyq_his_0017",
+      "cyq_his_0018",
+      "cyq_his_0019"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0021",
+    "topic": "HIS",
+    "lemma_el": "ο στρατός",
+    "translations": {
+      "ru": "армия",
+      "en": "army"
+    },
+    "example_el": "Οι λέξεις «στρατός» και «κατοχή» αφορούν τη σύγκρουση. «Εκτοπισμός», «πρόσφυγας» και «αγνοούμενος» περιγράφουν ανθρώπινες συνέπειές της.",
+    "example_translations": {
+      "ru": "Слова «армия» и «оккупация» относятся к конфликту. «Вынужденное перемещение», «беженец» и «пропавший без вести» описывают его человеческие последствия.",
+      "en": "“Army” and “occupation” relate to the conflict. “Displacement”, “refugee” and “missing person” describe its human consequences."
+    },
+    "question_ids": [
+      "cyq_his_0016",
+      "cyq_his_0018",
+      "cyq_his_0021"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0022",
+    "topic": "HIS",
+    "lemma_el": "η κατοχή",
+    "translations": {
+      "ru": "оккупация",
+      "en": "occupation"
+    },
+    "example_el": "Οι λέξεις «στρατός» και «κατοχή» αφορούν τη σύγκρουση. «Εκτοπισμός», «πρόσφυγας» και «αγνοούμενος» περιγράφουν ανθρώπινες συνέπειές της.",
+    "example_translations": {
+      "ru": "Слова «армия» и «оккупация» относятся к конфликту. «Вынужденное перемещение», «беженец» и «пропавший без вести» описывают его человеческие последствия.",
+      "en": "“Army” and “occupation” relate to the conflict. “Displacement”, “refugee” and “missing person” describe its human consequences."
+    },
+    "question_ids": [
+      "cyq_his_0016",
+      "cyq_his_0018",
+      "cyq_his_0021"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0023",
+    "topic": "HIS",
+    "lemma_el": "ο εκτοπισμός",
+    "translations": {
+      "ru": "вынужденное перемещение",
+      "en": "displacement"
+    },
+    "example_el": "Οι λέξεις «στρατός» και «κατοχή» αφορούν τη σύγκρουση. «Εκτοπισμός», «πρόσφυγας» και «αγνοούμενος» περιγράφουν ανθρώπινες συνέπειές της.",
+    "example_translations": {
+      "ru": "Слова «армия» и «оккупация» относятся к конфликту. «Вынужденное перемещение», «беженец» и «пропавший без вести» описывают его человеческие последствия.",
+      "en": "“Army” and “occupation” relate to the conflict. “Displacement”, “refugee” and “missing person” describe its human consequences."
+    },
+    "question_ids": [
+      "cyq_his_0016",
+      "cyq_his_0018",
+      "cyq_his_0021"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0024",
+    "topic": "HIS",
+    "lemma_el": "ο πρόσφυγας",
+    "translations": {
+      "ru": "беженец",
+      "en": "refugee"
+    },
+    "example_el": "Οι λέξεις «στρατός» και «κατοχή» αφορούν τη σύγκρουση. «Εκτοπισμός», «πρόσφυγας» και «αγνοούμενος» περιγράφουν ανθρώπινες συνέπειές της.",
+    "example_translations": {
+      "ru": "Слова «армия» и «оккупация» относятся к конфликту. «Вынужденное перемещение», «беженец» и «пропавший без вести» описывают его человеческие последствия.",
+      "en": "“Army” and “occupation” relate to the conflict. “Displacement”, “refugee” and “missing person” describe its human consequences."
+    },
+    "question_ids": [
+      "cyq_his_0016",
+      "cyq_his_0018",
+      "cyq_his_0021"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0025",
+    "topic": "HIS",
+    "lemma_el": "ο αγνοούμενος",
+    "translations": {
+      "ru": "пропавший без вести",
+      "en": "missing person"
+    },
+    "example_el": "Οι λέξεις «στρατός» και «κατοχή» αφορούν τη σύγκρουση. «Εκτοπισμός», «πρόσφυγας» και «αγνοούμενος» περιγράφουν ανθρώπινες συνέπειές της.",
+    "example_translations": {
+      "ru": "Слова «армия» и «оккупация» относятся к конфликту. «Вынужденное перемещение», «беженец» и «пропавший без вести» описывают его человеческие последствия.",
+      "en": "“Army” and “occupation” relate to the conflict. “Displacement”, “refugee” and “missing person” describe its human consequences."
+    },
+    "question_ids": [
+      "cyq_his_0016",
+      "cyq_his_0018",
+      "cyq_his_0021"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

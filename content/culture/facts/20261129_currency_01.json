@@ -1,0 +1,122 @@
+[
+  {
+    "topic": "CURRENCY",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Money and currency",
+      "url": "https://www.visitcyprus.com/useful-info/money-currency/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_currency_0002",
+    "statement_el": "Το ευρώ είναι το νόμισμα της Κυπριακής Δημοκρατίας."
+  },
+  {
+    "topic": "CURRENCY",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_currency_0003",
+    "statement_el": "Πριν από το ευρώ, η Κυπριακή Δημοκρατία χρησιμοποιούσε την κυπριακή λίρα."
+  },
+  {
+    "topic": "CURRENCY",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_currency_0004",
+    "statement_el": "Η αμετάκλητη ισοτιμία ήταν 1 ευρώ προς 0,585274 κυπριακές λίρες."
+  },
+  {
+    "topic": "CURRENCY",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Money and currency",
+      "url": "https://www.visitcyprus.com/useful-info/money-currency/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_currency_0005",
+    "statement_el": "Ένα ευρώ ισοδυναμεί με εκατό σεντ."
+  }
+]

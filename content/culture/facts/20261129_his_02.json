@@ -1,0 +1,362 @@
+[
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "University of Cyprus — Brief history",
+      "url": "https://www.ucy.ac.cy/governingbodies/brief-history/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0029",
+    "statement_el": "Το Πανεπιστήμιο Κύπρου ιδρύθηκε το 1989."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "University of Cyprus — Brief history",
+      "url": "https://www.ucy.ac.cy/governingbodies/brief-history/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0030",
+    "statement_el": "Το Πανεπιστήμιο Κύπρου δέχθηκε τους πρώτους φοιτητές του το 1992."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0031",
+    "statement_el": "Η απόφαση για 80 έδρες λήφθηκε στις 20 Ιουνίου 1985."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0032",
+    "statement_el": "Ο Μακάριος Γ΄ πέθανε το 1977."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0033",
+    "statement_el": "Ο Σπύρος Κυπριανού διαδέχθηκε τον Μακάριο το 1977."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0034",
+    "statement_el": "Κατά την ένταξη του 2004 Πρόεδρος ήταν ο Τάσσος Παπαδόπουλος."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0035",
+    "statement_el": "Ο Βασιλείου προηγήθηκε του Κληρίδη και ο Κληρίδης του Παπαδόπουλου."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0036",
+    "statement_el": "Τον Χριστόφια διαδέχθηκε ο Αναστασιάδης το 2013 και εκείνον ο Χριστοδουλίδης το 2023."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Olympic Committee — History (2017), page 17",
+      "url": "https://www.olympic.org.cy/pdf/Book-KOE-2017-En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0037",
+    "statement_el": "Ο Παύλος Κοντίδης κέρδισε αργυρό μετάλλιο στην ιστιοπλοΐα το 2012."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Presidents from 1960",
+      "url": "https://www.parliament.cy/en/general-information/οι-πρόεδροι-της-βουλής-των-αντιπροσώπων-από-το-1960-έως-σήμερα"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0038",
+    "statement_el": "Η Αννίτα Δημητρίου εξελέγη Πρόεδρος της Βουλής στις 10 Ιουνίου 2021."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Central Bank of Cyprus — History and functions",
+      "url": "https://www.centralbank.cy/en/the-bank/general-information-on-the-central-bank-of-cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0039",
+    "statement_el": "Η Κεντρική Τράπεζα της Κύπρου ιδρύθηκε το 1963."
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_his_0040",
+    "statement_el": "Η Κύπρος και η Μάλτα υιοθέτησαν το ευρώ την ίδια ημέρα."
+  }
+]

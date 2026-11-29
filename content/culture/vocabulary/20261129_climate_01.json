@@ -1,0 +1,719 @@
+[
+  {
+    "id": "cyv_climate_0001",
+    "topic": "CLIMATE",
+    "lemma_el": "το κλίμα",
+    "translations": {
+      "ru": "климат",
+      "en": "climate"
+    },
+    "example_el": "Ο καιρός αλλάζει από μέρα σε μέρα, ενώ το κλίμα περιγράφει μακροχρόνια πρότυπα. Η εποχή επηρεάζει τη βροχόπτωση και τη διάρκεια της ξηρασίας.",
+    "example_translations": {
+      "ru": "Погода меняется каждый день, а климат описывает долгосрочные закономерности. Сезон влияет на осадки и длительность засухи.",
+      "en": "Weather changes from day to day, while climate describes long-term patterns. The season affects rainfall and the duration of drought."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0002",
+    "topic": "CLIMATE",
+    "lemma_el": "ο καιρός",
+    "translations": {
+      "ru": "погода",
+      "en": "weather"
+    },
+    "example_el": "Ο καιρός αλλάζει από μέρα σε μέρα, ενώ το κλίμα περιγράφει μακροχρόνια πρότυπα. Η εποχή επηρεάζει τη βροχόπτωση και τη διάρκεια της ξηρασίας.",
+    "example_translations": {
+      "ru": "Погода меняется каждый день, а климат описывает долгосрочные закономерности. Сезон влияет на осадки и длительность засухи.",
+      "en": "Weather changes from day to day, while climate describes long-term patterns. The season affects rainfall and the duration of drought."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0003",
+    "topic": "CLIMATE",
+    "lemma_el": "η εποχή",
+    "translations": {
+      "ru": "время года",
+      "en": "season"
+    },
+    "example_el": "Ο καιρός αλλάζει από μέρα σε μέρα, ενώ το κλίμα περιγράφει μακροχρόνια πρότυπα. Η εποχή επηρεάζει τη βροχόπτωση και τη διάρκεια της ξηρασίας.",
+    "example_translations": {
+      "ru": "Погода меняется каждый день, а климат описывает долгосрочные закономерности. Сезон влияет на осадки и длительность засухи.",
+      "en": "Weather changes from day to day, while climate describes long-term patterns. The season affects rainfall and the duration of drought."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0004",
+    "topic": "CLIMATE",
+    "lemma_el": "η βροχόπτωση",
+    "translations": {
+      "ru": "количество осадков",
+      "en": "rainfall"
+    },
+    "example_el": "Ο καιρός αλλάζει από μέρα σε μέρα, ενώ το κλίμα περιγράφει μακροχρόνια πρότυπα. Η εποχή επηρεάζει τη βροχόπτωση και τη διάρκεια της ξηρασίας.",
+    "example_translations": {
+      "ru": "Погода меняется каждый день, а климат описывает долгосрочные закономерности. Сезон влияет на осадки и длительность засухи.",
+      "en": "Weather changes from day to day, while climate describes long-term patterns. The season affects rainfall and the duration of drought."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0005",
+    "topic": "CLIMATE",
+    "lemma_el": "η ξηρασία",
+    "translations": {
+      "ru": "засуха",
+      "en": "drought"
+    },
+    "example_el": "Ο καιρός αλλάζει από μέρα σε μέρα, ενώ το κλίμα περιγράφει μακροχρόνια πρότυπα. Η εποχή επηρεάζει τη βροχόπτωση και τη διάρκεια της ξηρασίας.",
+    "example_translations": {
+      "ru": "Погода меняется каждый день, а климат описывает долгосрочные закономерности. Сезон влияет на осадки и длительность засухи.",
+      "en": "Weather changes from day to day, while climate describes long-term patterns. The season affects rainfall and the duration of drought."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0006",
+    "topic": "CLIMATE",
+    "lemma_el": "η θερμοκρασία",
+    "translations": {
+      "ru": "температура",
+      "en": "temperature"
+    },
+    "example_el": "Η πρόγνωση αναφέρει θερμοκρασία, υγρασία και ηλιοφάνεια. Στα βουνά μπορεί να εμφανιστούν χιόνι και παγετός.",
+    "example_translations": {
+      "ru": "В прогнозе указывают температуру, влажность и солнечную погоду. В горах возможны снег и заморозки.",
+      "en": "The forecast mentions temperature, humidity and sunshine. Snow and frost can occur in the mountains."
+    },
+    "question_ids": [
+      "cyq_climate_0003",
+      "cyq_climate_0004",
+      "cyq_climate_0005",
+      "cyq_climate_0006",
+      "cyq_climate_0009",
+      "cyq_climate_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0146"
+  },
+  {
+    "id": "cyv_climate_0007",
+    "topic": "CLIMATE",
+    "lemma_el": "η υγρασία",
+    "translations": {
+      "ru": "влажность",
+      "en": "humidity"
+    },
+    "example_el": "Η πρόγνωση αναφέρει θερμοκρασία, υγρασία και ηλιοφάνεια. Στα βουνά μπορεί να εμφανιστούν χιόνι και παγετός.",
+    "example_translations": {
+      "ru": "В прогнозе указывают температуру, влажность и солнечную погоду. В горах возможны снег и заморозки.",
+      "en": "The forecast mentions temperature, humidity and sunshine. Snow and frost can occur in the mountains."
+    },
+    "question_ids": [
+      "cyq_climate_0003",
+      "cyq_climate_0004",
+      "cyq_climate_0005",
+      "cyq_climate_0006",
+      "cyq_climate_0009",
+      "cyq_climate_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0220"
+  },
+  {
+    "id": "cyv_climate_0008",
+    "topic": "CLIMATE",
+    "lemma_el": "η ηλιοφάνεια",
+    "translations": {
+      "ru": "солнечная погода, продолжительность сияния",
+      "en": "sunshine"
+    },
+    "example_el": "Η πρόγνωση αναφέρει θερμοκρασία, υγρασία και ηλιοφάνεια. Στα βουνά μπορεί να εμφανιστούν χιόνι και παγετός.",
+    "example_translations": {
+      "ru": "В прогнозе указывают температуру, влажность и солнечную погоду. В горах возможны снег и заморозки.",
+      "en": "The forecast mentions temperature, humidity and sunshine. Snow and frost can occur in the mountains."
+    },
+    "question_ids": [
+      "cyq_climate_0003",
+      "cyq_climate_0004",
+      "cyq_climate_0005",
+      "cyq_climate_0006",
+      "cyq_climate_0009",
+      "cyq_climate_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0009",
+    "topic": "CLIMATE",
+    "lemma_el": "το χιόνι",
+    "translations": {
+      "ru": "снег",
+      "en": "snow"
+    },
+    "example_el": "Η πρόγνωση αναφέρει θερμοκρασία, υγρασία και ηλιοφάνεια. Στα βουνά μπορεί να εμφανιστούν χιόνι και παγετός.",
+    "example_translations": {
+      "ru": "В прогнозе указывают температуру, влажность и солнечную погоду. В горах возможны снег и заморозки.",
+      "en": "The forecast mentions temperature, humidity and sunshine. Snow and frost can occur in the mountains."
+    },
+    "question_ids": [
+      "cyq_climate_0003",
+      "cyq_climate_0004",
+      "cyq_climate_0005",
+      "cyq_climate_0006",
+      "cyq_climate_0009",
+      "cyq_climate_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0212"
+  },
+  {
+    "id": "cyv_climate_0010",
+    "topic": "CLIMATE",
+    "lemma_el": "ο παγετός",
+    "translations": {
+      "ru": "мороз, заморозки",
+      "en": "frost"
+    },
+    "example_el": "Η πρόγνωση αναφέρει θερμοκρασία, υγρασία και ηλιοφάνεια. Στα βουνά μπορεί να εμφανιστούν χιόνι και παγετός.",
+    "example_translations": {
+      "ru": "В прогнозе указывают температуру, влажность и солнечную погоду. В горах возможны снег и заморозки.",
+      "en": "The forecast mentions temperature, humidity and sunshine. Snow and frost can occur in the mountains."
+    },
+    "question_ids": [
+      "cyq_climate_0003",
+      "cyq_climate_0004",
+      "cyq_climate_0005",
+      "cyq_climate_0006",
+      "cyq_climate_0009",
+      "cyq_climate_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_climate_0011",
+    "topic": "CLIMATE",
+    "lemma_el": "το καλοκαίρι",
+    "translations": {
+      "ru": "лето",
+      "en": "summer"
+    },
+    "example_el": "Το καλοκαίρι και ο χειμώνας διαφέρουν από την άνοιξη και το φθινόπωρο. Ένας ήπιος χειμώνας δεν αποκλείει κρύες μέρες.",
+    "example_translations": {
+      "ru": "Лето и зима отличаются от весны и осени. Мягкая зима не исключает холодных дней.",
+      "en": "Summer and winter differ from spring and autumn. A mild winter does not rule out cold days."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0007",
+      "cyq_climate_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0214"
+  },
+  {
+    "id": "cyv_climate_0012",
+    "topic": "CLIMATE",
+    "lemma_el": "ο χειμώνας",
+    "translations": {
+      "ru": "зима",
+      "en": "winter"
+    },
+    "example_el": "Το καλοκαίρι και ο χειμώνας διαφέρουν από την άνοιξη και το φθινόπωρο. Ένας ήπιος χειμώνας δεν αποκλείει κρύες μέρες.",
+    "example_translations": {
+      "ru": "Лето и зима отличаются от весны и осени. Мягкая зима не исключает холодных дней.",
+      "en": "Summer and winter differ from spring and autumn. A mild winter does not rule out cold days."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0007",
+      "cyq_climate_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0213"
+  },
+  {
+    "id": "cyv_climate_0013",
+    "topic": "CLIMATE",
+    "lemma_el": "η άνοιξη",
+    "translations": {
+      "ru": "весна",
+      "en": "spring"
+    },
+    "example_el": "Το καλοκαίρι και ο χειμώνας διαφέρουν από την άνοιξη και το φθινόπωρο. Ένας ήπιος χειμώνας δεν αποκλείει κρύες μέρες.",
+    "example_translations": {
+      "ru": "Лето и зима отличаются от весны и осени. Мягкая зима не исключает холодных дней.",
+      "en": "Summer and winter differ from spring and autumn. A mild winter does not rule out cold days."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0007",
+      "cyq_climate_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0215"
+  },
+  {
+    "id": "cyv_climate_0014",
+    "topic": "CLIMATE",
+    "lemma_el": "το φθινόπωρο",
+    "translations": {
+      "ru": "осень",
+      "en": "autumn"
+    },
+    "example_el": "Το καλοκαίρι και ο χειμώνας διαφέρουν από την άνοιξη και το φθινόπωρο. Ένας ήπιος χειμώνας δεν αποκλείει κρύες μέρες.",
+    "example_translations": {
+      "ru": "Лето и зима отличаются от весны и осени. Мягкая зима не исключает холодных дней.",
+      "en": "Summer and winter differ from spring and autumn. A mild winter does not rule out cold days."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0007",
+      "cyq_climate_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0216"
+  },
+  {
+    "id": "cyv_climate_0015",
+    "topic": "CLIMATE",
+    "lemma_el": "ήπιος",
+    "translations": {
+      "ru": "мягкий, умеренный",
+      "en": "mild"
+    },
+    "example_el": "Το καλοκαίρι και ο χειμώνας διαφέρουν από την άνοιξη και το φθινόπωρο. Ένας ήπιος χειμώνας δεν αποκλείει κρύες μέρες.",
+    "example_translations": {
+      "ru": "Лето и зима отличаются от весны и осени. Мягкая зима не исключает холодных дней.",
+      "en": "Summer and winter differ from spring and autumn. A mild winter does not rule out cold days."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0007",
+      "cyq_climate_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

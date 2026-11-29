@@ -4,21 +4,21 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a1220">
 <title>Λέξη — Greek practice</title>
-<link rel="stylesheet" href="/greek/styles.css?v=49">
+<link rel="stylesheet" href="/greek/styles.css?v=50">
 <link rel="stylesheet" href="/greek/ai_ui.css?v=2">
 <link rel="stylesheet" href="/greek/greek_input.css?v=1">
 <link rel="stylesheet" href="/greek/exam_ui.css?v=3">
 <script src="/greek/greek_word_audio.js?v=4" defer></script>
 <script src="/greek/ui.js?v=7" defer></script>
 <script src="/greek/greek_input.js?v=1" defer></script>
-<script src="/greek/app.js?v=54" defer></script>
+<script src="/greek/app.js?v=55" defer></script>
 <script src="/greek/chapter_picker.js?v=1" defer></script>
 <script src="/greek/board.js?v=8" defer></script>
 <script src="/greek/tracks.js?v=6" defer></script>
 <script src="/greek/life_art.js?v=1" defer></script>
 <script src="/greek/life.js?v=5" defer></script>
-<script src="/greek/vocab.js?v=8" defer></script>
-<script src="/greek/culture_ui.js?v=6" defer></script>
+<script src="/greek/vocab.js?v=9" defer></script>
+<script src="/greek/culture_ui.js?v=7" defer></script>
 <script src="/greek/ai_ui.js?v=4" defer></script>
 <script src="/greek/exam_ui.js?v=5" defer></script>
 </head>
@@ -289,6 +289,7 @@
     <div class="verb-reveal" id="verb-reveal" hidden></div>
     <div class="feedback" id="feedback" hidden></div>
     <div id="culture-exam-navigation" class="culture-exam-navigation" hidden role="group" aria-label="Mock exam navigation">
+      <div id="culture-exam-grid" class="culture-exam-grid"></div>
       <button type="button" id="culture-exam-prev" class="secondary compact">← Previous</button>
       <button type="button" id="culture-exam-flag" class="secondary compact" aria-pressed="false">Flag for review</button>
       <button type="button" id="culture-exam-next" class="secondary compact">Next →</button>
@@ -337,15 +338,52 @@
       </label>
       <label class="culture-srs-option" for="culture-srs"><input type="checkbox" id="culture-srs"/><span id="culture-srs-label">Интервальное повторение (SRS)</span></label>
     </div>
+    <nav class="culture-tabs" aria-label="Cyprus Culture">
+      <button type="button" class="secondary" data-culture-pane="study" aria-pressed="true">Учиться</button>
+      <button type="button" class="secondary" data-culture-pane="vocabulary" aria-pressed="false">Словарь</button>
+      <button type="button" class="secondary" data-culture-pane="mistakes" aria-pressed="false">Ошибки</button>
+      <button type="button" class="secondary" data-culture-pane="exam" aria-pressed="false">Пробный экзамен</button>
+    </nav>
+    <div id="culture-study-pane">
     <div class="subheading" id="culture-topics-title">Темы экзамена</div>
     <div id="culture-topics" class="culture-topics" role="group" aria-labelledby="culture-topics-title"></div>
     <div class="culture-actions">
       <button type="button" class="primary" id="culture-start" disabled>Начать тренировку</button>
+      <button type="button" class="secondary" id="culture-due">Повторить по расписанию</button>
+    </div>
+    <h3 id="culture-theory-title">Краткие уроки</h3>
+    <div id="culture-theory"></div>
+    </div>
+    <div id="culture-mistakes-pane" hidden>
+      <p id="culture-mistakes-note"></p>
+      <div class="culture-actions">
       <button type="button" class="secondary" id="culture-review" disabled>Повторить ошибки</button>
+      <button type="button" class="secondary" id="culture-word-review">Повторить слова</button>
+      </div>
+    </div>
+    <div id="culture-exam-pane" hidden>
       <button type="button" class="secondary" id="culture-exam" disabled aria-describedby="culture-exam-status">Пробный экзамен · скоро</button>
+      <p id="culture-exam-status" class="quiet">Пробный экзамен: 25 вопросов / 45 минут.</p>
+      <p id="culture-exam-rules"></p>
+      <h3 id="culture-history-title">История попыток</h3>
+      <div id="culture-exam-history"></div>
+    </div>
+    <div id="culture-vocabulary-pane" hidden>
+      <div id="culture-vocabulary-host"></div>
+      <h3 id="culture-dictionary-title">Словарь</h3>
+      <form id="culture-search-form" class="culture-search">
+        <label id="culture-search-label" for="culture-search">Поиск EL / RU / EN</label>
+        <input id="culture-search" type="search" maxlength="120" autocomplete="off"/>
+        <label id="culture-dictionary-topic-label" for="culture-dictionary-topic">Тема</label>
+        <select id="culture-dictionary-topic"></select>
+        <label><input id="culture-saved-only" type="checkbox"/><span id="culture-saved-label">Мои слова</span></label>
+        <button type="submit" class="secondary" id="culture-search-button">Найти</button>
+      </form>
+      <p id="culture-dictionary-status" role="status"></p>
+      <div id="culture-dictionary"></div>
+      <div class="culture-actions"><button type="button" class="secondary" id="culture-dictionary-prev">←</button><button type="button" class="secondary" id="culture-dictionary-next">→</button></div>
     </div>
     <p id="culture-status" class="quiet" role="status" aria-live="polite"></p>
-    <p id="culture-exam-status" class="quiet">Пробный экзамен 25 вопросов / 45 минут появится после реализации защищённого экзаменационного профиля и проверки банка.</p>
    </div>
   </section>
   <section id="tracks-view" hidden>

@@ -1,0 +1,694 @@
+[
+  {
+    "id": "cyv_telecom_0001",
+    "topic": "TELECOM",
+    "lemma_el": "το τηλέφωνο",
+    "translations": {
+      "ru": "телефон",
+      "en": "telephone"
+    },
+    "example_el": "Για διεθνή κλήση από το τηλέφωνο χρησιμοποιούμε διεθνές πρόθεμα και κωδικό χώρας. Χρειαζόμαστε ενεργή σύνδεση.",
+    "example_translations": {
+      "ru": "Для международного звонка с телефона используют международный префикс и код страны. Нужна активная связь.",
+      "en": "An international phone call uses an international prefix and a country code. An active connection is needed."
+    },
+    "question_ids": [
+      "cyq_telecom_0002",
+      "cyq_telecom_0003",
+      "cyq_telecom_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0002",
+    "topic": "TELECOM",
+    "lemma_el": "η κλήση",
+    "translations": {
+      "ru": "звонок",
+      "en": "call"
+    },
+    "example_el": "Για διεθνή κλήση από το τηλέφωνο χρησιμοποιούμε διεθνές πρόθεμα και κωδικό χώρας. Χρειαζόμαστε ενεργή σύνδεση.",
+    "example_translations": {
+      "ru": "Для международного звонка с телефона используют международный префикс и код страны. Нужна активная связь.",
+      "en": "An international phone call uses an international prefix and a country code. An active connection is needed."
+    },
+    "question_ids": [
+      "cyq_telecom_0002",
+      "cyq_telecom_0003",
+      "cyq_telecom_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0003",
+    "topic": "TELECOM",
+    "lemma_el": "ο κωδικός χώρας",
+    "translations": {
+      "ru": "телефонный код страны",
+      "en": "country calling code"
+    },
+    "example_el": "Για διεθνή κλήση από το τηλέφωνο χρησιμοποιούμε διεθνές πρόθεμα και κωδικό χώρας. Χρειαζόμαστε ενεργή σύνδεση.",
+    "example_translations": {
+      "ru": "Для международного звонка с телефона используют международный префикс и код страны. Нужна активная связь.",
+      "en": "An international phone call uses an international prefix and a country code. An active connection is needed."
+    },
+    "question_ids": [
+      "cyq_telecom_0002",
+      "cyq_telecom_0003",
+      "cyq_telecom_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0004",
+    "topic": "TELECOM",
+    "lemma_el": "το πρόθεμα",
+    "translations": {
+      "ru": "префикс",
+      "en": "prefix"
+    },
+    "example_el": "Για διεθνή κλήση από το τηλέφωνο χρησιμοποιούμε διεθνές πρόθεμα και κωδικό χώρας. Χρειαζόμαστε ενεργή σύνδεση.",
+    "example_translations": {
+      "ru": "Для международного звонка с телефона используют международный префикс и код страны. Нужна активная связь.",
+      "en": "An international phone call uses an international prefix and a country code. An active connection is needed."
+    },
+    "question_ids": [
+      "cyq_telecom_0002",
+      "cyq_telecom_0003",
+      "cyq_telecom_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0005",
+    "topic": "TELECOM",
+    "lemma_el": "η σύνδεση",
+    "translations": {
+      "ru": "подключение, связь",
+      "en": "connection"
+    },
+    "example_el": "Για διεθνή κλήση από το τηλέφωνο χρησιμοποιούμε διεθνές πρόθεμα και κωδικό χώρας. Χρειαζόμαστε ενεργή σύνδεση.",
+    "example_translations": {
+      "ru": "Для международного звонка с телефона используют международный префикс и код страны. Нужна активная связь.",
+      "en": "An international phone call uses an international prefix and a country code. An active connection is needed."
+    },
+    "question_ids": [
+      "cyq_telecom_0002",
+      "cyq_telecom_0003",
+      "cyq_telecom_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0006",
+    "topic": "TELECOM",
+    "lemma_el": "το διαδίκτυο",
+    "translations": {
+      "ru": "интернет",
+      "en": "internet"
+    },
+    "example_el": "Ο πάροχος προσφέρει πρόσβαση στο διαδίκτυο μέσω δικτύου. Η ρύθμιση των τηλεπικοινωνιών αφορά τη λειτουργία της αγοράς.",
+    "example_translations": {
+      "ru": "Провайдер предоставляет доступ в интернет через сеть. Регулирование телекоммуникаций касается работы рынка.",
+      "en": "The provider offers internet access through a network. Telecommunications regulation concerns how the market operates."
+    },
+    "question_ids": [
+      "cyq_telecom_0005",
+      "cyq_telecom_0006",
+      "cyq_telecom_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_d312137d42d237a18dc9"
+  },
+  {
+    "id": "cyv_telecom_0007",
+    "topic": "TELECOM",
+    "lemma_el": "το δίκτυο",
+    "translations": {
+      "ru": "сеть",
+      "en": "network"
+    },
+    "example_el": "Ο πάροχος προσφέρει πρόσβαση στο διαδίκτυο μέσω δικτύου. Η ρύθμιση των τηλεπικοινωνιών αφορά τη λειτουργία της αγοράς.",
+    "example_translations": {
+      "ru": "Провайдер предоставляет доступ в интернет через сеть. Регулирование телекоммуникаций касается работы рынка.",
+      "en": "The provider offers internet access through a network. Telecommunications regulation concerns how the market operates."
+    },
+    "question_ids": [
+      "cyq_telecom_0005",
+      "cyq_telecom_0006",
+      "cyq_telecom_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_04e70e416d61f91b6d7d"
+  },
+  {
+    "id": "cyv_telecom_0008",
+    "topic": "TELECOM",
+    "lemma_el": "ο πάροχος",
+    "translations": {
+      "ru": "провайдер",
+      "en": "provider"
+    },
+    "example_el": "Ο πάροχος προσφέρει πρόσβαση στο διαδίκτυο μέσω δικτύου. Η ρύθμιση των τηλεπικοινωνιών αφορά τη λειτουργία της αγοράς.",
+    "example_translations": {
+      "ru": "Провайдер предоставляет доступ в интернет через сеть. Регулирование телекоммуникаций касается работы рынка.",
+      "en": "The provider offers internet access through a network. Telecommunications regulation concerns how the market operates."
+    },
+    "question_ids": [
+      "cyq_telecom_0005",
+      "cyq_telecom_0006",
+      "cyq_telecom_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0009",
+    "topic": "TELECOM",
+    "lemma_el": "οι τηλεπικοινωνίες",
+    "translations": {
+      "ru": "телекоммуникации",
+      "en": "telecommunications"
+    },
+    "example_el": "Ο πάροχος προσφέρει πρόσβαση στο διαδίκτυο μέσω δικτύου. Η ρύθμιση των τηλεπικοινωνιών αφορά τη λειτουργία της αγοράς.",
+    "example_translations": {
+      "ru": "Провайдер предоставляет доступ в интернет через сеть. Регулирование телекоммуникаций касается работы рынка.",
+      "en": "The provider offers internet access through a network. Telecommunications regulation concerns how the market operates."
+    },
+    "question_ids": [
+      "cyq_telecom_0005",
+      "cyq_telecom_0006",
+      "cyq_telecom_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0010",
+    "topic": "TELECOM",
+    "lemma_el": "η ρύθμιση",
+    "translations": {
+      "ru": "регулирование, настройка",
+      "en": "regulation, setting"
+    },
+    "example_el": "Ο πάροχος προσφέρει πρόσβαση στο διαδίκτυο μέσω δικτύου. Η ρύθμιση των τηλεπικοινωνιών αφορά τη λειτουργία της αγοράς.",
+    "example_translations": {
+      "ru": "Провайдер предоставляет доступ в интернет через сеть. Регулирование телекоммуникаций касается работы рынка.",
+      "en": "The provider offers internet access through a network. Telecommunications regulation concerns how the market operates."
+    },
+    "question_ids": [
+      "cyq_telecom_0005",
+      "cyq_telecom_0006",
+      "cyq_telecom_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0011",
+    "topic": "TELECOM",
+    "lemma_el": "το ταχυδρομείο",
+    "translations": {
+      "ru": "почтовое отделение",
+      "en": "post office"
+    },
+    "example_el": "Γράφω τον ταχυδρομικό κώδικα στην επιστολή και αγοράζω γραμματόσημο στο ταχυδρομείο. Μετά τη βάζω στο γραμματοκιβώτιο.",
+    "example_translations": {
+      "ru": "Пишу индекс на письме и покупаю марку на почте. Затем опускаю письмо в почтовый ящик.",
+      "en": "I write the postcode on the letter and buy a stamp at the post office. Then I put it in the letterbox."
+    },
+    "question_ids": [
+      "cyq_telecom_0007",
+      "cyq_telecom_0008",
+      "cyq_telecom_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0012",
+    "topic": "TELECOM",
+    "lemma_el": "το γραμματόσημο",
+    "translations": {
+      "ru": "почтовая марка",
+      "en": "stamp"
+    },
+    "example_el": "Γράφω τον ταχυδρομικό κώδικα στην επιστολή και αγοράζω γραμματόσημο στο ταχυδρομείο. Μετά τη βάζω στο γραμματοκιβώτιο.",
+    "example_translations": {
+      "ru": "Пишу индекс на письме и покупаю марку на почте. Затем опускаю письмо в почтовый ящик.",
+      "en": "I write the postcode on the letter and buy a stamp at the post office. Then I put it in the letterbox."
+    },
+    "question_ids": [
+      "cyq_telecom_0007",
+      "cyq_telecom_0008",
+      "cyq_telecom_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0013",
+    "topic": "TELECOM",
+    "lemma_el": "το γραμματοκιβώτιο",
+    "translations": {
+      "ru": "почтовый ящик",
+      "en": "letterbox"
+    },
+    "example_el": "Γράφω τον ταχυδρομικό κώδικα στην επιστολή και αγοράζω γραμματόσημο στο ταχυδρομείο. Μετά τη βάζω στο γραμματοκιβώτιο.",
+    "example_translations": {
+      "ru": "Пишу индекс на письме и покупаю марку на почте. Затем опускаю письмо в почтовый ящик.",
+      "en": "I write the postcode on the letter and buy a stamp at the post office. Then I put it in the letterbox."
+    },
+    "question_ids": [
+      "cyq_telecom_0007",
+      "cyq_telecom_0008",
+      "cyq_telecom_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0014",
+    "topic": "TELECOM",
+    "lemma_el": "η επιστολή",
+    "translations": {
+      "ru": "письмо",
+      "en": "letter"
+    },
+    "example_el": "Γράφω τον ταχυδρομικό κώδικα στην επιστολή και αγοράζω γραμματόσημο στο ταχυδρομείο. Μετά τη βάζω στο γραμματοκιβώτιο.",
+    "example_translations": {
+      "ru": "Пишу индекс на письме и покупаю марку на почте. Затем опускаю письмо в почтовый ящик.",
+      "en": "I write the postcode on the letter and buy a stamp at the post office. Then I put it in the letterbox."
+    },
+    "question_ids": [
+      "cyq_telecom_0007",
+      "cyq_telecom_0008",
+      "cyq_telecom_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_telecom_0015",
+    "topic": "TELECOM",
+    "lemma_el": "ο ταχυδρομικός κώδικας",
+    "translations": {
+      "ru": "почтовый индекс",
+      "en": "postcode"
+    },
+    "example_el": "Γράφω τον ταχυδρομικό κώδικα στην επιστολή και αγοράζω γραμματόσημο στο ταχυδρομείο. Μετά τη βάζω στο γραμματοκιβώτιο.",
+    "example_translations": {
+      "ru": "Пишу индекс на письме и покупаю марку на почте. Затем опускаю письмо в почтовый ящик.",
+      "en": "I write the postcode on the letter and buy a stamp at the post office. Then I put it in the letterbox."
+    },
+    "question_ids": [
+      "cyq_telecom_0007",
+      "cyq_telecom_0008",
+      "cyq_telecom_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

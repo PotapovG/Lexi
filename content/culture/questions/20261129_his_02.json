@@ -1,0 +1,812 @@
+[
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "University of Cyprus — Brief history",
+      "url": "https://www.ucy.ac.cy/governingbodies/brief-history/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0029",
+    "fact_id": "cyf_his_0029",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Το Πανεπιστήμιο Κύπρου ιδρύθηκε με νόμο το ___.",
+    "options_el": [
+      "1960",
+      "2004",
+      "2012",
+      "1989"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Университет Кипра был учреждён законом в ___ году.",
+        "options": [
+          "1960",
+          "2004",
+          "2012",
+          "1989"
+        ]
+      },
+      "en": {
+        "question": "The University of Cyprus was established by law in ___.",
+        "options": [
+          "1960",
+          "2004",
+          "2012",
+          "1989"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Университет Кипра учреждён в 1989 году.",
+      "en": "The University of Cyprus was established in 1989."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "University of Cyprus — Brief history",
+      "url": "https://www.ucy.ac.cy/governingbodies/brief-history/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0030",
+    "fact_id": "cyf_his_0030",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πότε δέχθηκε το Πανεπιστήμιο Κύπρου τους πρώτους φοιτητές του;",
+    "options_el": [
+      "Το 1974",
+      "Το 2008",
+      "Το 1992",
+      "Το 1961"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Когда Университет Кипра принял первых студентов?",
+        "options": [
+          "В 1974 году",
+          "В 2008 году",
+          "В 1992 году",
+          "В 1961 году"
+        ]
+      },
+      "en": {
+        "question": "When did the University of Cyprus admit its first students?",
+        "options": [
+          "1974",
+          "2008",
+          "1992",
+          "1961"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Первые студенты поступили в Университет Кипра в 1992 году, после его учреждения в 1989 году.",
+      "en": "The first students entered the University of Cyprus in 1992, after its establishment in 1989."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0031",
+    "fact_id": "cyf_his_0031",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χρονιά η Βουλή αποφάσισε την αύξηση των προβλεπόμενων εδρών από 50 σε 80;",
+    "options_el": [
+      "Το 2017",
+      "Το 1985",
+      "Το 1960",
+      "Το 2004"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "В каком году Палата представителей решила увеличить предусмотренное число мест с 50 до 80?",
+        "options": [
+          "В 2017 году",
+          "В 1985 году",
+          "В 1960 году",
+          "В 2004 году"
+        ]
+      },
+      "en": {
+        "question": "In which year did the House decide to increase its allocated seats from 50 to 80?",
+        "options": [
+          "2017",
+          "1985",
+          "1960",
+          "2004"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Решение об увеличении предусмотренного числа мест до 80 было принято 20 июня 1985 года.",
+      "en": "The decision to increase the allocated number of seats to 80 was taken on 20 June 1985."
+    },
+    "vocab_ids": [
+      "cyv_his_0001",
+      "cyv_his_0002",
+      "cyv_his_0003",
+      "cyv_his_0004",
+      "cyv_his_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0032",
+    "fact_id": "cyf_his_0032",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χρονιά πέθανε ο Πρόεδρος Μακάριος Γ΄;",
+    "options_el": [
+      "Το 1977",
+      "Το 1960",
+      "Το 1988",
+      "Το 2003"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "В каком году умер президент Макариос III?",
+        "options": [
+          "В 1977 году",
+          "В 1960 году",
+          "В 1988 году",
+          "В 2003 году"
+        ]
+      },
+      "en": {
+        "question": "In which year did President Makarios III die?",
+        "options": [
+          "1977",
+          "1960",
+          "1988",
+          "2003"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Макариос III умер в 1977 году.",
+      "en": "Makarios III died in 1977."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0033",
+    "fact_id": "cyf_his_0033",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος διαδέχθηκε τον Μακάριο Γ΄ στην Προεδρία μετά τον θάνατό του;",
+    "options_el": [
+      "Ο Γιώργος Βασιλείου",
+      "Ο Τάσσος Παπαδόπουλος",
+      "Ο Νίκος Αναστασιάδης",
+      "Ο Σπύρος Κυπριανού"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Кто сменил Макариоса III на посту президента после его смерти?",
+        "options": [
+          "Георгиос Василиу",
+          "Тассос Пападопулос",
+          "Никос Анастасиадис",
+          "Спирос Киприану"
+        ]
+      },
+      "en": {
+        "question": "Who succeeded Makarios III as President after his death?",
+        "options": [
+          "George Vassiliou",
+          "Tassos Papadopoulos",
+          "Nicos Anastasiades",
+          "Spyros Kyprianou"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "После смерти Макариоса в 1977 году президентом стал Спирос Киприану.",
+      "en": "Spyros Kyprianou succeeded Makarios following his death in 1977."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0034",
+    "fact_id": "cyf_his_0034",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος ήταν Πρόεδρος της Δημοκρατίας όταν η Κύπρος εντάχθηκε στην ΕΕ το 2004;",
+    "options_el": [
+      "Ο Δημήτρης Χριστόφιας",
+      "Ο Νίκος Χριστοδουλίδης",
+      "Ο Τάσσος Παπαδόπουλος",
+      "Ο Γλαύκος Κληρίδης"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Кто был президентом республики при вступлении Кипра в ЕС в 2004 году?",
+        "options": [
+          "Димитрис Христофиас",
+          "Никос Христодулидис",
+          "Тассос Пападопулос",
+          "Глафкос Клеридис"
+        ]
+      },
+      "en": {
+        "question": "Who was President when Cyprus joined the EU in 2004?",
+        "options": [
+          "Demetris Christofias",
+          "Nikos Christodoulides",
+          "Tassos Papadopoulos",
+          "Glafcos Clerides"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "При вступлении в ЕС президентом был Тассос Пападопулос.",
+      "en": "Tassos Papadopoulos was President at the time of EU accession."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0035",
+    "fact_id": "cyf_his_0035",
+    "format": "CHRONOLOGY",
+    "difficulty": 2,
+    "question_el": "Ποια σειρά Προέδρων είναι χρονολογικά σωστή;",
+    "options_el": [
+      "Βασιλείου → Παπαδόπουλος → Κληρίδης",
+      "Βασιλείου → Κληρίδης → Παπαδόπουλος",
+      "Κληρίδης → Βασιλείου → Παπαδόπουλος",
+      "Παπαδόπουλος → Κληρίδης → Βασιλείου"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какая последовательность президентов хронологически верна?",
+        "options": [
+          "Василиу → Пападопулос → Клеридис",
+          "Василиу → Клеридис → Пападопулос",
+          "Клеридис → Василиу → Пападопулос",
+          "Пападопулос → Клеридис → Василиу"
+        ]
+      },
+      "en": {
+        "question": "Which sequence of Presidents is in chronological order?",
+        "options": [
+          "Vassiliou → Papadopoulos → Clerides",
+          "Vassiliou → Clerides → Papadopoulos",
+          "Clerides → Vassiliou → Papadopoulos",
+          "Papadopoulos → Clerides → Vassiliou"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Василиу занимал пост в 1988–1993, Клеридис — в 1993–2003, Пападопулос — в 2003–2008 годах.",
+      "en": "Vassiliou served in 1988–1993, Clerides in 1993–2003 and Papadopoulos in 2003–2008."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0036",
+    "fact_id": "cyf_his_0036",
+    "format": "CHRONOLOGY",
+    "difficulty": 2,
+    "question_el": "Ποια σειρά Προέδρων, από το 2008 και μετά, είναι σωστή;",
+    "options_el": [
+      "Χριστόφιας → Αναστασιάδης → Χριστοδουλίδης",
+      "Αναστασιάδης → Χριστόφιας → Χριστοδουλίδης",
+      "Χριστοδουλίδης → Αναστασιάδης → Χριστόφιας",
+      "Χριστόφιας → Χριστοδουλίδης → Αναστασιάδης"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какая последовательность президентов начиная с 2008 года верна?",
+        "options": [
+          "Христофиас → Анастасиадис → Христодулидис",
+          "Анастасиадис → Христофиас → Христодулидис",
+          "Христодулидис → Анастасиадис → Христофиас",
+          "Христофиас → Христодулидис → Анастасиадис"
+        ]
+      },
+      "en": {
+        "question": "Which sequence of Presidents from 2008 onwards is correct?",
+        "options": [
+          "Christofias → Anastasiades → Christodoulides",
+          "Anastasiades → Christofias → Christodoulides",
+          "Christodoulides → Anastasiades → Christofias",
+          "Christofias → Christodoulides → Anastasiades"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "После Христофиаса в 2013 году пост занял Анастасиадис, а в 2023 году его сменил Христодулидис.",
+      "en": "Anastasiades succeeded Christofias in 2013, and Christodoulides succeeded Anastasiades in 2023."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Olympic Committee — History (2017), page 17",
+      "url": "https://www.olympic.org.cy/pdf/Book-KOE-2017-En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0037",
+    "fact_id": "cyf_his_0037",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιο άθλημα κέρδισε ο Παύλος Κοντίδης το πρώτο ολυμπιακό μετάλλιο της Κύπρου το 2012;",
+    "options_el": [
+      "Στην κολύμβηση",
+      "Στον στίβο",
+      "Στη σκοποβολή",
+      "Στην ιστιοπλοΐα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В каком виде спорта Павлос Контидис завоевал первую олимпийскую медаль Кипра в 2012 году?",
+        "options": [
+          "В плавании",
+          "В лёгкой атлетике",
+          "В стрельбе",
+          "В парусном спорте"
+        ]
+      },
+      "en": {
+        "question": "In which sport did Pavlos Kontides win Cyprus's first Olympic medal in 2012?",
+        "options": [
+          "Swimming",
+          "Athletics",
+          "Shooting",
+          "Sailing"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Контидис завоевал серебро в парусном спорте на Олимпиаде 2012 года — первую олимпийскую медаль Кипра.",
+      "en": "Kontides won sailing silver at the 2012 Olympics, Cyprus's first Olympic medal."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Presidents from 1960",
+      "url": "https://www.parliament.cy/en/general-information/οι-πρόεδροι-της-βουλής-των-αντιπροσώπων-από-το-1960-έως-σήμερα"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0038",
+    "fact_id": "cyf_his_0038",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια έγινε η πρώτη γυναίκα Πρόεδρος της Βουλής το 2021;",
+    "options_el": [
+      "Η Ερατώ Κοζάκου Μαρκουλλή",
+      "Η Στέλλα Κυριακίδου",
+      "Η Αννίτα Δημητρίου",
+      "Η Ανδρούλλα Βασιλείου"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Кто в 2021 году стала первой женщиной — председателем Палаты представителей?",
+        "options": [
+          "Эрато Козаку-Маркули",
+          "Стелла Кириакидис",
+          "Аннита Димитриу",
+          "Андрулла Василиу"
+        ]
+      },
+      "en": {
+        "question": "Who became the first woman President of the House in 2021?",
+        "options": [
+          "Erato Kozakou-Marcoullis",
+          "Stella Kyriakides",
+          "Annita Demetriou",
+          "Androulla Vassiliou"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Аннита Димитриу была избрана 10 июня 2021 года, став первой женщиной на этом посту.",
+      "en": "Annita Demetriou was elected on 10 June 2021, becoming the first woman to hold the office."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Central Bank of Cyprus — History and functions",
+      "url": "https://www.centralbank.cy/en/the-bank/general-information-on-the-central-bank-of-cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0039",
+    "fact_id": "cyf_his_0039",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Κεντρική Τράπεζα της Κύπρου ιδρύθηκε το ___.",
+    "options_el": [
+      "2008",
+      "1963",
+      "1931",
+      "2004"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Центральный банк Кипра был создан в ___ году.",
+        "options": [
+          "2008",
+          "1963",
+          "1931",
+          "2004"
+        ]
+      },
+      "en": {
+        "question": "The Central Bank of Cyprus was established in ___.",
+        "options": [
+          "2008",
+          "1963",
+          "1931",
+          "2004"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Центральный банк Кипра был создан в 1963 году.",
+      "en": "The Central Bank of Cyprus was established in 1963."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0040",
+    "fact_id": "cyf_his_0040",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια άλλη χώρα υιοθέτησε το ευρώ την ίδια ημέρα με την Κύπρο, την 1η Ιανουαρίου 2008;",
+    "options_el": [
+      "Η Μάλτα",
+      "Η Ελλάδα",
+      "Η Γερμανία",
+      "Η Κροατία"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какая ещё страна перешла на евро в один день с Кипром, 1 января 2008 года?",
+        "options": [
+          "Мальта",
+          "Греция",
+          "Германия",
+          "Хорватия"
+        ]
+      },
+      "en": {
+        "question": "Which other country adopted the euro on the same day as Cyprus, 1 January 2008?",
+        "options": [
+          "Malta",
+          "Greece",
+          "Germany",
+          "Croatia"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипр и Мальта перешли на евро 1 января 2008 года.",
+      "en": "Cyprus and Malta adopted the euro on 1 January 2008."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  }
+]

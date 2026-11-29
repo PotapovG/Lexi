@@ -1,0 +1,1169 @@
+[
+  {
+    "id": "cyv_trad_0051",
+    "topic": "TRAD",
+    "lemma_el": "ο σουτζούκος",
+    "translations": {
+      "ru": "судзукос",
+      "en": "soutzoukos"
+    },
+    "example_el": "Ο σουτζούκος περιέχει αμύγδαλα ή καρύδια. Ο παλουζές γίνεται από μούστο, ενώ από χαρούπια φτιάχνουμε χαρουπόμελο.",
+    "example_translations": {
+      "ru": "В судзукос кладут миндаль или грецкие орехи. Палузес делают из виноградного сусла, а из плодов рожкового дерева — сироп.",
+      "en": "Soutzoukos contains almonds or walnuts. Palouzes is made from grape must, while carob pods are used to make syrup."
+    },
+    "question_ids": [
+      "cyq_trad_0030",
+      "cyq_trad_0031",
+      "cyq_trad_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0052",
+    "topic": "TRAD",
+    "lemma_el": "ο παλουζές",
+    "translations": {
+      "ru": "палузес",
+      "en": "palouzes"
+    },
+    "example_el": "Ο σουτζούκος περιέχει αμύγδαλα ή καρύδια. Ο παλουζές γίνεται από μούστο, ενώ από χαρούπια φτιάχνουμε χαρουπόμελο.",
+    "example_translations": {
+      "ru": "В судзукос кладут миндаль или грецкие орехи. Палузес делают из виноградного сусла, а из плодов рожкового дерева — сироп.",
+      "en": "Soutzoukos contains almonds or walnuts. Palouzes is made from grape must, while carob pods are used to make syrup."
+    },
+    "question_ids": [
+      "cyq_trad_0030",
+      "cyq_trad_0031",
+      "cyq_trad_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0053",
+    "topic": "TRAD",
+    "lemma_el": "το αμύγδαλο",
+    "translations": {
+      "ru": "миндаль",
+      "en": "almond"
+    },
+    "example_el": "Ο σουτζούκος περιέχει αμύγδαλα ή καρύδια. Ο παλουζές γίνεται από μούστο, ενώ από χαρούπια φτιάχνουμε χαρουπόμελο.",
+    "example_translations": {
+      "ru": "В судзукос кладут миндаль или грецкие орехи. Палузес делают из виноградного сусла, а из плодов рожкового дерева — сироп.",
+      "en": "Soutzoukos contains almonds or walnuts. Palouzes is made from grape must, while carob pods are used to make syrup."
+    },
+    "question_ids": [
+      "cyq_trad_0030",
+      "cyq_trad_0031",
+      "cyq_trad_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0054",
+    "topic": "TRAD",
+    "lemma_el": "το καρύδι",
+    "translations": {
+      "ru": "грецкий орех",
+      "en": "walnut"
+    },
+    "example_el": "Ο σουτζούκος περιέχει αμύγδαλα ή καρύδια. Ο παλουζές γίνεται από μούστο, ενώ από χαρούπια φτιάχνουμε χαρουπόμελο.",
+    "example_translations": {
+      "ru": "В судзукос кладут миндаль или грецкие орехи. Палузес делают из виноградного сусла, а из плодов рожкового дерева — сироп.",
+      "en": "Soutzoukos contains almonds or walnuts. Palouzes is made from grape must, while carob pods are used to make syrup."
+    },
+    "question_ids": [
+      "cyq_trad_0030",
+      "cyq_trad_0031",
+      "cyq_trad_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0055",
+    "topic": "TRAD",
+    "lemma_el": "το χαρούπι",
+    "translations": {
+      "ru": "плод рожкового дерева",
+      "en": "carob pod"
+    },
+    "example_el": "Ο σουτζούκος περιέχει αμύγδαλα ή καρύδια. Ο παλουζές γίνεται από μούστο, ενώ από χαρούπια φτιάχνουμε χαρουπόμελο.",
+    "example_translations": {
+      "ru": "В судзукос кладут миндаль или грецкие орехи. Палузес делают из виноградного сусла, а из плодов рожкового дерева — сироп.",
+      "en": "Soutzoukos contains almonds or walnuts. Palouzes is made from grape must, while carob pods are used to make syrup."
+    },
+    "question_ids": [
+      "cyq_trad_0030",
+      "cyq_trad_0031",
+      "cyq_trad_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0056",
+    "topic": "TRAD",
+    "lemma_el": "τα κουπέπια",
+    "translations": {
+      "ru": "купепья, виноградные листья с начинкой",
+      "en": "koupepia, stuffed vine leaves"
+    },
+    "example_el": "Στο μενού διαβάζουμε «κουπέπια», «αφέλια», «κλέφτικο» και «σεφταλιές». Για σούπα υπάρχει τραχανάς.",
+    "example_translations": {
+      "ru": "В меню читаем «купепья», «афелья», «клефтико» и «шефталья». Из супов есть траханас.",
+      "en": "The menu lists koupepia, afelia, kleftiko and sheftalia. Trahanas is available as a soup."
+    },
+    "question_ids": [
+      "cyq_trad_0033",
+      "cyq_trad_0034",
+      "cyq_trad_0035",
+      "cyq_trad_0036",
+      "cyq_trad_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0057",
+    "topic": "TRAD",
+    "lemma_el": "τα αφέλια",
+    "translations": {
+      "ru": "афелья, свинина в вине",
+      "en": "afelia, pork in wine"
+    },
+    "example_el": "Στο μενού διαβάζουμε «κουπέπια», «αφέλια», «κλέφτικο» και «σεφταλιές». Για σούπα υπάρχει τραχανάς.",
+    "example_translations": {
+      "ru": "В меню читаем «купепья», «афелья», «клефтико» и «шефталья». Из супов есть траханас.",
+      "en": "The menu lists koupepia, afelia, kleftiko and sheftalia. Trahanas is available as a soup."
+    },
+    "question_ids": [
+      "cyq_trad_0033",
+      "cyq_trad_0034",
+      "cyq_trad_0035",
+      "cyq_trad_0036",
+      "cyq_trad_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0058",
+    "topic": "TRAD",
+    "lemma_el": "το κλέφτικο",
+    "translations": {
+      "ru": "клефтико, мясо из закрытой печи",
+      "en": "kleftiko, sealed-oven meat"
+    },
+    "example_el": "Στο μενού διαβάζουμε «κουπέπια», «αφέλια», «κλέφτικο» και «σεφταλιές». Για σούπα υπάρχει τραχανάς.",
+    "example_translations": {
+      "ru": "В меню читаем «купепья», «афелья», «клефтико» и «шефталья». Из супов есть траханас.",
+      "en": "The menu lists koupepia, afelia, kleftiko and sheftalia. Trahanas is available as a soup."
+    },
+    "question_ids": [
+      "cyq_trad_0033",
+      "cyq_trad_0034",
+      "cyq_trad_0035",
+      "cyq_trad_0036",
+      "cyq_trad_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0059",
+    "topic": "TRAD",
+    "lemma_el": "η σεφταλιά",
+    "translations": {
+      "ru": "шефталья, мясное изделие с зеленью",
+      "en": "sheftalia, minced-meat parcel"
+    },
+    "example_el": "Στο μενού διαβάζουμε «κουπέπια», «αφέλια», «κλέφτικο» και «σεφταλιές». Για σούπα υπάρχει τραχανάς.",
+    "example_translations": {
+      "ru": "В меню читаем «купепья», «афелья», «клефтико» и «шефталья». Из супов есть траханас.",
+      "en": "The menu lists koupepia, afelia, kleftiko and sheftalia. Trahanas is available as a soup."
+    },
+    "question_ids": [
+      "cyq_trad_0033",
+      "cyq_trad_0034",
+      "cyq_trad_0035",
+      "cyq_trad_0036",
+      "cyq_trad_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0060",
+    "topic": "TRAD",
+    "lemma_el": "ο τραχανάς",
+    "translations": {
+      "ru": "траханас, пшенично-молочная смесь для супа",
+      "en": "trahanas, wheat-and-milk soup mixture"
+    },
+    "example_el": "Στο μενού διαβάζουμε «κουπέπια», «αφέλια», «κλέφτικο» και «σεφταλιές». Για σούπα υπάρχει τραχανάς.",
+    "example_translations": {
+      "ru": "В меню читаем «купепья», «афелья», «клефтико» и «шефталья». Из супов есть траханас.",
+      "en": "The menu lists koupepia, afelia, kleftiko and sheftalia. Trahanas is available as a soup."
+    },
+    "question_ids": [
+      "cyq_trad_0033",
+      "cyq_trad_0034",
+      "cyq_trad_0035",
+      "cyq_trad_0036",
+      "cyq_trad_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0061",
+    "topic": "TRAD",
+    "lemma_el": "το κολοκάσι",
+    "translations": {
+      "ru": "колокаси, таро",
+      "en": "kolokasi, taro"
+    },
+    "example_el": "Στο τραπέζι έχουμε κολοκάσι, λουβί και σούβλα. Οι φλαούνες συνδέονται με το Πάσχα, ενώ οι λουκουμάδες είναι γλυκό.",
+    "example_translations": {
+      "ru": "На столе колокаси, луви и сувла. Флауны связаны с Пасхой, а лукумадес — сладкое угощение.",
+      "en": "On the table are kolokasi, louvi and souvla. Flaounes are associated with Easter, while loukoumades are a sweet treat."
+    },
+    "question_ids": [
+      "cyq_trad_0038",
+      "cyq_trad_0039",
+      "cyq_trad_0040",
+      "cyq_trad_0043",
+      "cyq_trad_0044"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0062",
+    "topic": "TRAD",
+    "lemma_el": "το λουβί",
+    "translations": {
+      "ru": "луви, черноглазая фасоль",
+      "en": "louvi, black-eyed beans"
+    },
+    "example_el": "Στο τραπέζι έχουμε κολοκάσι, λουβί και σούβλα. Οι φλαούνες συνδέονται με το Πάσχα, ενώ οι λουκουμάδες είναι γλυκό.",
+    "example_translations": {
+      "ru": "На столе колокаси, луви и сувла. Флауны связаны с Пасхой, а лукумадес — сладкое угощение.",
+      "en": "On the table are kolokasi, louvi and souvla. Flaounes are associated with Easter, while loukoumades are a sweet treat."
+    },
+    "question_ids": [
+      "cyq_trad_0038",
+      "cyq_trad_0039",
+      "cyq_trad_0040",
+      "cyq_trad_0043",
+      "cyq_trad_0044"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0063",
+    "topic": "TRAD",
+    "lemma_el": "η σούβλα",
+    "translations": {
+      "ru": "сувла, мясо на вертеле",
+      "en": "souvla, spit-roasted meat"
+    },
+    "example_el": "Στο τραπέζι έχουμε κολοκάσι, λουβί και σούβλα. Οι φλαούνες συνδέονται με το Πάσχα, ενώ οι λουκουμάδες είναι γλυκό.",
+    "example_translations": {
+      "ru": "На столе колокаси, луви и сувла. Флауны связаны с Пасхой, а лукумадес — сладкое угощение.",
+      "en": "On the table are kolokasi, louvi and souvla. Flaounes are associated with Easter, while loukoumades are a sweet treat."
+    },
+    "question_ids": [
+      "cyq_trad_0038",
+      "cyq_trad_0039",
+      "cyq_trad_0040",
+      "cyq_trad_0043",
+      "cyq_trad_0044"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0064",
+    "topic": "TRAD",
+    "lemma_el": "η φλαούνα",
+    "translations": {
+      "ru": "флауна, пасхальная сырная выпечка",
+      "en": "flaouna, Easter cheese pastry"
+    },
+    "example_el": "Στο τραπέζι έχουμε κολοκάσι, λουβί και σούβλα. Οι φλαούνες συνδέονται με το Πάσχα, ενώ οι λουκουμάδες είναι γλυκό.",
+    "example_translations": {
+      "ru": "На столе колокаси, луви и сувла. Флауны связаны с Пасхой, а лукумадес — сладкое угощение.",
+      "en": "On the table are kolokasi, louvi and souvla. Flaounes are associated with Easter, while loukoumades are a sweet treat."
+    },
+    "question_ids": [
+      "cyq_trad_0038",
+      "cyq_trad_0039",
+      "cyq_trad_0040",
+      "cyq_trad_0043",
+      "cyq_trad_0044"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0065",
+    "topic": "TRAD",
+    "lemma_el": "ο λουκουμάς",
+    "translations": {
+      "ru": "лукумас, сладкий шарик из жареного теста",
+      "en": "loukoumas, sweet fried dough ball"
+    },
+    "example_el": "Στο τραπέζι έχουμε κολοκάσι, λουβί και σούβλα. Οι φλαούνες συνδέονται με το Πάσχα, ενώ οι λουκουμάδες είναι γλυκό.",
+    "example_translations": {
+      "ru": "На столе колокаси, луви и сувла. Флауны связаны с Пасхой, а лукумадес — сладкое угощение.",
+      "en": "On the table are kolokasi, louvi and souvla. Flaounes are associated with Easter, while loukoumades are a sweet treat."
+    },
+    "question_ids": [
+      "cyq_trad_0038",
+      "cyq_trad_0039",
+      "cyq_trad_0040",
+      "cyq_trad_0043",
+      "cyq_trad_0044"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0066",
+    "topic": "TRAD",
+    "lemma_el": "ο μεζές",
+    "translations": {
+      "ru": "мезе, набор небольших блюд",
+      "en": "meze, selection of small dishes"
+    },
+    "example_el": "Ο μεζές περιλαμβάνει διάφορα πιάτα με μυρωδικά. Ένα αρτοσκεύασμα μπορεί να έχει γέμιση, και το γλυκό του κουταλιού σερβίρεται ως κέρασμα.",
+    "example_translations": {
+      "ru": "Мезе включает разные блюда с ароматической зеленью. Выпечка может иметь начинку, а плоды в сиропе подают как угощение.",
+      "en": "Meze includes various dishes with herbs. A baked item may have a filling, and a spoon sweet is served as a treat."
+    },
+    "question_ids": [
+      "cyq_trad_0039",
+      "cyq_trad_0041",
+      "cyq_trad_0042"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0067",
+    "topic": "TRAD",
+    "lemma_el": "το γλυκό του κουταλιού",
+    "translations": {
+      "ru": "фрукты или другие плоды в сиропе",
+      "en": "spoon sweet"
+    },
+    "example_el": "Ο μεζές περιλαμβάνει διάφορα πιάτα με μυρωδικά. Ένα αρτοσκεύασμα μπορεί να έχει γέμιση, και το γλυκό του κουταλιού σερβίρεται ως κέρασμα.",
+    "example_translations": {
+      "ru": "Мезе включает разные блюда с ароматической зеленью. Выпечка может иметь начинку, а плоды в сиропе подают как угощение.",
+      "en": "Meze includes various dishes with herbs. A baked item may have a filling, and a spoon sweet is served as a treat."
+    },
+    "question_ids": [
+      "cyq_trad_0039",
+      "cyq_trad_0041",
+      "cyq_trad_0042"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0068",
+    "topic": "TRAD",
+    "lemma_el": "το αρτοσκεύασμα",
+    "translations": {
+      "ru": "хлебобулочное изделие",
+      "en": "baked flour product"
+    },
+    "example_el": "Ο μεζές περιλαμβάνει διάφορα πιάτα με μυρωδικά. Ένα αρτοσκεύασμα μπορεί να έχει γέμιση, και το γλυκό του κουταλιού σερβίρεται ως κέρασμα.",
+    "example_translations": {
+      "ru": "Мезе включает разные блюда с ароматической зеленью. Выпечка может иметь начинку, а плоды в сиропе подают как угощение.",
+      "en": "Meze includes various dishes with herbs. A baked item may have a filling, and a spoon sweet is served as a treat."
+    },
+    "question_ids": [
+      "cyq_trad_0039",
+      "cyq_trad_0041",
+      "cyq_trad_0042"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0069",
+    "topic": "TRAD",
+    "lemma_el": "η γέμιση",
+    "translations": {
+      "ru": "начинка",
+      "en": "filling"
+    },
+    "example_el": "Ο μεζές περιλαμβάνει διάφορα πιάτα με μυρωδικά. Ένα αρτοσκεύασμα μπορεί να έχει γέμιση, και το γλυκό του κουταλιού σερβίρεται ως κέρασμα.",
+    "example_translations": {
+      "ru": "Мезе включает разные блюда с ароматической зеленью. Выпечка может иметь начинку, а плоды в сиропе подают как угощение.",
+      "en": "Meze includes various dishes with herbs. A baked item may have a filling, and a spoon sweet is served as a treat."
+    },
+    "question_ids": [
+      "cyq_trad_0039",
+      "cyq_trad_0041",
+      "cyq_trad_0042"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0070",
+    "topic": "TRAD",
+    "lemma_el": "το μυρωδικό",
+    "translations": {
+      "ru": "ароматическая зелень",
+      "en": "culinary herb"
+    },
+    "example_el": "Ο μεζές περιλαμβάνει διάφορα πιάτα με μυρωδικά. Ένα αρτοσκεύασμα μπορεί να έχει γέμιση, και το γλυκό του κουταλιού σερβίρεται ως κέρασμα.",
+    "example_translations": {
+      "ru": "Мезе включает разные блюда с ароматической зеленью. Выпечка может иметь начинку, а плоды в сиропе подают как угощение.",
+      "en": "Meze includes various dishes with herbs. A baked item may have a filling, and a spoon sweet is served as a treat."
+    },
+    "question_ids": [
+      "cyq_trad_0039",
+      "cyq_trad_0041",
+      "cyq_trad_0042"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0071",
+    "topic": "TRAD",
+    "lemma_el": "ο καφές",
+    "translations": {
+      "ru": "кофе",
+      "en": "coffee"
+    },
+    "example_el": "Ο σκέτος καφές δεν έχει ζάχαρη. Τον ετοιμάζουμε στο μπρίκι και προσέχουμε το καϊμάκι στην επιφάνεια.",
+    "example_translations": {
+      "ru": "Кофе «скето» не содержит сахара. Его готовят в брики, сохраняя пенку на поверхности.",
+      "en": "Sketo coffee has no sugar. It is prepared in a briki, keeping the foam on top."
+    },
+    "question_ids": [
+      "cyq_trad_0045",
+      "cyq_trad_0049"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_733951f8e927b0"
+  },
+  {
+    "id": "cyv_trad_0072",
+    "topic": "TRAD",
+    "lemma_el": "το μπρίκι",
+    "translations": {
+      "ru": "брики, сосуд для варки кофе",
+      "en": "briki, coffee pot"
+    },
+    "example_el": "Ο σκέτος καφές δεν έχει ζάχαρη. Τον ετοιμάζουμε στο μπρίκι και προσέχουμε το καϊμάκι στην επιφάνεια.",
+    "example_translations": {
+      "ru": "Кофе «скето» не содержит сахара. Его готовят в брики, сохраняя пенку на поверхности.",
+      "en": "Sketo coffee has no sugar. It is prepared in a briki, keeping the foam on top."
+    },
+    "question_ids": [
+      "cyq_trad_0045",
+      "cyq_trad_0049"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0073",
+    "topic": "TRAD",
+    "lemma_el": "η ζάχαρη",
+    "translations": {
+      "ru": "сахар",
+      "en": "sugar"
+    },
+    "example_el": "Ο σκέτος καφές δεν έχει ζάχαρη. Τον ετοιμάζουμε στο μπρίκι και προσέχουμε το καϊμάκι στην επιφάνεια.",
+    "example_translations": {
+      "ru": "Кофе «скето» не содержит сахара. Его готовят в брики, сохраняя пенку на поверхности.",
+      "en": "Sketo coffee has no sugar. It is prepared in a briki, keeping the foam on top."
+    },
+    "question_ids": [
+      "cyq_trad_0045",
+      "cyq_trad_0049"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_0e3ae2adea5d85"
+  },
+  {
+    "id": "cyv_trad_0074",
+    "topic": "TRAD",
+    "lemma_el": "σκέτος",
+    "translations": {
+      "ru": "без сахара, о кофе",
+      "en": "unsweetened, of coffee"
+    },
+    "example_el": "Ο σκέτος καφές δεν έχει ζάχαρη. Τον ετοιμάζουμε στο μπρίκι και προσέχουμε το καϊμάκι στην επιφάνεια.",
+    "example_translations": {
+      "ru": "Кофе «скето» не содержит сахара. Его готовят в брики, сохраняя пенку на поверхности.",
+      "en": "Sketo coffee has no sugar. It is prepared in a briki, keeping the foam on top."
+    },
+    "question_ids": [
+      "cyq_trad_0045",
+      "cyq_trad_0049"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0075",
+    "topic": "TRAD",
+    "lemma_el": "το καϊμάκι",
+    "translations": {
+      "ru": "кофейная пенка",
+      "en": "coffee foam"
+    },
+    "example_el": "Ο σκέτος καφές δεν έχει ζάχαρη. Τον ετοιμάζουμε στο μπρίκι και προσέχουμε το καϊμάκι στην επιφάνεια.",
+    "example_translations": {
+      "ru": "Кофе «скето» не содержит сахара. Его готовят в брики, сохраняя пенку на поверхности.",
+      "en": "Sketo coffee has no sugar. It is prepared in a briki, keeping the foam on top."
+    },
+    "question_ids": [
+      "cyq_trad_0045",
+      "cyq_trad_0049"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

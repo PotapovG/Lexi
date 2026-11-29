@@ -1,0 +1,752 @@
+[
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0003",
+    "statement_el": "Αρχηγός του κράτους είναι ο Πρόεδρος της Δημοκρατίας."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Presidential term of office",
+      "url": "https://www.gov.cy/moi-elections/en/documents/presidential-elections-2023/presidential-term-of-office/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0004",
+    "statement_el": "Η προεδρική θητεία είναι πενταετής."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0005",
+    "statement_el": "Ο Πρόεδρος εκλέγεται με άμεση ψηφοφορία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0006",
+    "statement_el": "Στη σημερινή λειτουργία του κράτους, τους υπουργούς διορίζει ο Πρόεδρος."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0007",
+    "statement_el": "Το Υπουργικό Συμβούλιο είναι όργανο της εκτελεστικής εξουσίας."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0008",
+    "statement_el": "Η Βουλή ασκεί τη νομοθετική εξουσία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0009",
+    "statement_el": "Η Βουλή των Αντιπροσώπων είναι μονοθάλαμο κοινοβούλιο."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0010",
+    "statement_el": "Η ψήφιση του κρατικού προϋπολογισμού ανήκει στις αρμοδιότητες της Βουλής."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0011",
+    "statement_el": "Ο Πρόεδρος συγκαλεί το Υπουργικό Συμβούλιο και καθορίζει την ημερήσια διάταξη."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0012",
+    "statement_el": "Η δικαστική εξουσία αποτελεί ανεξάρτητη εξουσία του κράτους."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0013",
+    "statement_el": "Το Σύνταγμα θεμελιώνει την οργάνωση του κράτους και κατοχυρώνει δικαιώματα."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0014",
+    "statement_el": "Η προεδρική εκλογή γίνεται με μυστική ψηφοφορία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Electoral system (2026)",
+      "url": "https://www.gov.cy/moi-elections/en/documents/parliamentary-elections-2026/electoral-system/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0015",
+    "statement_el": "Οι έξι εκλογικές περιφέρειες αντιστοιχούν στις έξι διοικητικές επαρχίες."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0016",
+    "statement_el": "Οι προβλεπόμενες έδρες είναι 80: 56 ελληνοκυπριακές και 24 τουρκοκυπριακές."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Electoral system (2026)",
+      "url": "https://www.gov.cy/moi-elections/en/documents/parliamentary-elections-2026/electoral-system/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0017",
+    "statement_el": "Οι βουλευτικές εκλογές κατανέμουν 56 έδρες της ελληνικής κοινότητας."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0018",
+    "statement_el": "Οι 24 έδρες που προβλέπονται για την τουρκοκυπριακή κοινότητα παραμένουν κενές."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0019",
+    "statement_el": "Οι εκπρόσωποι Αρμενίων, Μαρωνιτών και Λατίνων εκφράζουν απόψεις αλλά δεν ψηφίζουν."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Presidential term of office",
+      "url": "https://www.gov.cy/moi-elections/en/documents/presidential-elections-2023/presidential-term-of-office/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0020",
+    "statement_el": "Η προεδρική θητεία αρχίζει με τη διαβεβαίωση ενώπιον της Βουλής."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0021",
+    "statement_el": "Με κενή τη θέση του Αντιπροέδρου, αναπληρώνει ο Πρόεδρος της Βουλής."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0022",
+    "statement_el": "Στο κέντρο της σημαίας βρίσκεται ο χάρτης του νησιού."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0023",
+    "statement_el": "Το χάλκινο χρώμα παραπέμπει στη μακραίωνη σχέση του νησιού με τον χαλκό."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0024",
+    "statement_el": "Τα κλαδιά ελιάς είναι σύμβολα ειρήνης."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0025",
+    "statement_el": "Η σημαία έχει λευκό φόντο."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0026",
+    "statement_el": "Στον θυρεό υπάρχει λευκό περιστέρι που κρατά κλαδί ελιάς."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0027",
+    "statement_el": "Το 1960 είναι το έτος εγκαθίδρυσης της ανεξάρτητης Κυπριακής Δημοκρατίας."
+  }
+]

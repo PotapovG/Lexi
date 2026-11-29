@@ -1,0 +1,422 @@
+[
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0002",
+    "statement_el": "Στην Κύπρο δεν λειτουργεί σήμερα σιδηροδρομικό δίκτυο."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0003",
+    "statement_el": "Τα υπεραστικά λεωφορεία συνδέουν πόλεις."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0004",
+    "statement_el": "Τα αγροτικά λεωφορεία εξυπηρετούν χωριά και συνδέσεις με πόλεις."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0005",
+    "statement_el": "Τα αστικά ταξί οφείλουν να χρησιμοποιούν ταξίμετρο."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0006",
+    "statement_el": "Τα ενοικιαζόμενα αυτοκίνητα έχουν κόκκινες πινακίδες."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0007",
+    "statement_el": "Οι οδικές αποστάσεις αναγράφονται σε χιλιόμετρα."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0008",
+    "statement_el": "Το γενικό ανώτατο όριο στους αυτοκινητοδρόμους είναι 100 χλμ./ώρα."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0009",
+    "statement_el": "Το γενικό όριο σε κατοικημένες περιοχές είναι 50 χλμ./ώρα."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0010",
+    "statement_el": "Η ζώνη ασφαλείας είναι υποχρεωτική στα μπροστινά και στα πίσω καθίσματα."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0011",
+    "statement_el": "Το κράνος είναι υποχρεωτικό για οδηγό και συνεπιβάτη μοτοσικλέτας."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0012",
+    "statement_el": "Οι πεζοί δεν επιτρέπεται να κινούνται στους αυτοκινητοδρόμους."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0013",
+    "statement_el": "Ο οδηγός πρέπει να έχει τα χέρια ελεύθερα για τον έλεγχο του οχήματος."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0014",
+    "statement_el": "Τα ισχύοντα δρομολόγια δημοσιεύονται από τις εταιρείες λεωφορείων."
+  },
+  {
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_transport_0015",
+    "statement_el": "Η ΕΜΕΛ είναι η εταιρεία μεταφοράς επιβατών της επαρχίας Λεμεσού."
+  }
+]

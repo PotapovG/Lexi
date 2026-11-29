@@ -1,6 +1,6 @@
 "use strict";
 (() => {
- const $=id=>document.getElementById(id);
+ const byId=id=>document.getElementById(id);
  const terms={
   ru:{title:"Словарь A1 / A2",subtitle:"Отдельные тематические уроки: сначала 10 слов с переводом, затем восемь вариантов ответа. Ошибки живут в отдельной очереди.",theme:"Тема",level:"Уровень",new:"Изучить 10 новых слов",review:"Повторить ошибки",preview:"Сначала запомни эти 10 слов",start:"Я запомнил — начать карточки →",next:"Следующее слово →",done:"Урок завершён",again:"Следующие 10 слов →",weak:"Ошибок",learned:"Уже тренировались",remaining:"Осталось новых",correct:"Верно",wrong:"Ошибка. Правильно: ",empty:"В этой теме больше нет новых слов. Можно повторить ошибки или выбрать другую тему.",noWeak:"Ошибок для повторения в выбранной теме пока нет.",error:"Не получилось загрузить урок: ",lesson:"УРОК СЛОВ",back:"Назад к темам",fallback:"Для этого слова ещё нет перевода на выбранный язык — показан английский.",source:"Уровни слов ориентировочные, а не официальный список CEFR. Словоформы не считаются отдельными словами."},
   en:{title:"A1 / A2 vocabulary",subtitle:"An independent vocabulary course: preview ten themed words and then practice eight-choice translation cards. Mistakes have a separate review queue.",theme:"Topic",level:"Level",new:"Learn 10 new words",review:"Review mistakes",preview:"First, remember these 10 words",start:"Ready — start the cards →",next:"Next word →",done:"Lesson completed",again:"Next 10 words →",weak:"Needs review",learned:"Practised",remaining:"New remaining",correct:"Correct",wrong:"Incorrect. Answer: ",empty:"There are no new words left here. Review mistakes or choose another topic.",noWeak:"There are no mistakes to review in this topic yet.",error:"Could not load the lesson: ",lesson:"WORD LESSON",back:"Back to topics",fallback:"A translation in the selected language is not available yet; English is shown.",source:"CEFR levels are editorial estimates, not an official mandatory word list. Inflections are not counted as separate words."},
@@ -18,6 +18,14 @@
   pt:{play:"🔊 Ouvir palavra",slow:"0,8× Devagar",previewPlay:"Ouvir pronúncia",pocket:"Gravação Pocket TTS offline.",unavailable:"A gravação Pocket TTS desta palavra ainda não está pronta.",errorAudio:"Reprodução indisponível.",doneAudio:"Terminado.",coverage:"Gravações Pocket TTS: {count} de 1700. As restantes ainda não podem ser reproduzidas."}
  };
  for(const [locale,labels] of Object.entries(AUDIO_STRINGS))Object.assign(terms[locale],labels);
+ function createVocabulary({scope="greek",prefix="vocab-"}={}){
+ const isCulture=scope==="culture";
+ const domId=id=>id.startsWith("vocab-")?prefix+id.slice(6):id;
+ const $=id=>byId(domId(id));
+ const cultureTerms={
+  ru:{title:"Словарь Culture",subtitle:"10 слов за урок: пример, перевод и карточки. Прогресс хранится отдельно от греческого курса.",source:"500 слов и выражений · бета. Проверка носителем ещё не завершена.",preview:"Запомни слова и примеры",due:"Повторить по расписанию",collection:"Набор слов",all:"Весь словарь",saved:"Мои слова",known:"Знакомо из греческого",active:"Во время пробного экзамена словарь закрыт. Завершите экзамен, чтобы продолжить.",noDue:"Нет слов, срок повторения которых наступил."},
+  en:{title:"Culture vocabulary",subtitle:"10 words per lesson: examples, translations and cards. Progress is separate from the Greek course.",source:"500 words and expressions · beta. Native-speaker review is still pending.",preview:"Remember these words and examples",due:"Spaced review",collection:"Word collection",all:"Full dictionary",saved:"My words",known:"Familiar from Greek",active:"Vocabulary is locked during a mock exam. Finish the exam to continue.",noDue:"No words are due for review."}
+ };
  function statusFromAudio(code){
    return ({pocket:"pocket",unavailable:"unavailable",error:"errorAudio",done:"doneAudio"})[code]||"errorAudio";
  }
@@ -33,15 +41,16 @@
    });
  }
 
- let meta=null,words=[],pos=0,review=false,busy=false,correct=0,wrong=0,current=null,pending=null,receipt=null,selection=null,lessonLang="en",preview=false,loadedOwner=null,ownerGeneration=0;
- const storageKey="lexi-vocab-session-v1";
+ let meta=null,words=[],pos=0,review=false,busy=false,correct=0,wrong=0,current=null,pending=null,receipt=null,selection=null,lessonLang="en",preview=false,loadedOwner=null,ownerGeneration=0,lessonSrs=false;
+ const storageKey=isCulture?"lexi-culture-vocab-session-v1":"lexi-vocab-session-v1";
  const ui=(key,values)=>window.LexiUI.t(key,values);
- const language=()=>$("lang").value;
- const visible=()=>!$("vocab-view").hidden;
+ const language=()=>isCulture?byId("culture-lang").value:$("lang").value;
+ const visible=()=>!$("vocab-view").hidden&&(!isCulture||!byId("culture-view").hidden);
  const uuid=()=>window.crypto?.randomUUID?.()||"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,c=>{const r=Math.floor(Math.random()*16);return(c==="x"?r:r&3|8).toString(16);});
- const tr=key=>(terms[language()]||terms.en)[key]||terms.en[key];
+ const tr=key=>(isCulture?cultureTerms[language()]?.[key]:null)||(terms[language()]||terms.en)[key]||terms.en[key];
  const englishHint=(value,en)=>lessonLang!=="en"&&en&&value.trim().toLocaleLowerCase()!==en.trim().toLocaleLowerCase()?value+" ("+en+")":value;
  const api=async(path,opts)=>{
+   if(isCulture)path+=(path.includes("?")?"&":"?")+"scope=culture";
    const headers=new Headers(opts?.headers),owner=headers.get("X-Lexi-Owner")||window.LexiApp?.accountKey();
    if((opts?.method||"GET").toUpperCase()==="POST"){
      if(!window.LexiApp?.loggedIn()||!owner)throw Error("account_changed");
@@ -59,7 +68,7 @@
  const focus=el=>{if(visible()){el.tabIndex=el.tabIndex<0?-1:el.tabIndex;el.focus({preventScroll:true});}};
  function save(){
    try{
-     if(words.length)sessionStorage.setItem(storageKey,JSON.stringify({owner:window.LexiApp?.accountKey(),words,pos,review,correct,wrong,pending,receipt,selection,lessonLang,preview}));
+     if(words.length)sessionStorage.setItem(storageKey,JSON.stringify({owner:window.LexiApp?.accountKey(),words,pos,review,correct,wrong,pending,receipt,selection,lessonLang,preview,lessonSrs}));
      else sessionStorage.removeItem(storageKey);
    }catch{}
  }
@@ -70,7 +79,7 @@
    try{
      const stored=JSON.parse(sessionStorage.getItem(storageKey)||"null");
      if(stored?.owner!==owner||!Array.isArray(stored.words))return;
-     ({words,pos,review,correct,wrong,pending,receipt,selection,lessonLang,preview}=stored);
+     ({words,pos,review,correct,wrong,pending,receipt,selection,lessonLang,preview,lessonSrs}=stored);
      if(pending&&!pending.owner)pending.owner=stored.owner;
      pos=Number(pos)||0;correct=Number(correct)||0;wrong=Number(wrong)||0;
    }catch{}
@@ -82,6 +91,7 @@
  }
  function failure(error,retry,id){
    if(error.message==="account_changed")return;
+   if(isCulture&&error.message==="active_culture_exam"){message(tr("active"),null,id);return;}
    if(error.status===401||error.message==="login_required"){window.LexiApp?.requireLogin();return;}
    message(ui(pending?"unknown":"network"),retry,id);
  }
@@ -101,11 +111,16 @@
    const any=node("option",allTopics[lang]);any.value="all";select.append(any);
    meta.topics.forEach(topic=>{const option=node("option",(topicLocales[lang]?.[topic.id]||(lang==="ru"?topic.ru:topic.en))+" · "+topic.count);option.value=topic.id;select.append(option);});
    if(Array.from(select.options).some(option=>option.value===prev))select.value=prev;
-   set("vocab-total",meta.count+" · A1 "+meta.levels.A1+" / A2 "+meta.levels.A2);
+   set("vocab-total",isCulture?String(meta.count):meta.count+" · A1 "+meta.levels.A1+" / A2 "+meta.levels.A2);
+   if(isCulture){
+     set("vocab-due",tr("due")+" · "+meta.due);set("vocab-collection-label",tr("collection"));
+     $("vocab-collection").options[0].textContent=tr("all");$("vocab-collection").options[1].textContent=tr("saved");
+     renderStats(meta);
+   }
  }
  async function loadMeta(){
    try{meta=await api("vocab/meta");renderMeta();}
-   catch(error){failure(error,loadMeta);}
+   catch(error){meta=null;failure(error,loadMeta);}
  }
  function renderStats(data){
    set("vocab-progress",tr("learned")+": "+data.learned+" · "+tr("remaining")+": "+data.remaining+" · "+tr("weak")+": "+data.weak);
@@ -118,26 +133,28 @@
      const row=node("div",undefined,"topic-study-row"),greek=node("strong",[word.gr,...(word.greekVariants||[])].join(" / "));
      greek.lang="el";greek.dir="ltr";
      const translation=node("span",word.translation);translation.lang=word.untranslated?"en":lessonLang;translation.dir=translation.lang==="ar"?"rtl":"ltr";
-     const level=node("small",word.level+(word.untranslated?" · EN":""));
+     const level=node("small",isCulture?(word.knownFromGreek?tr("known"):""):word.level+(word.untranslated?" · EN":""));
      const sound=node("button","♪","vocab-audio-btn");sound.type="button";const ready=window.LexiWordAudio?.available(word.wordAudio)??false;
      sound.disabled=!ready;sound.title=ready?tr("previewPlay"):ui("audioUnavailable");sound.setAttribute("aria-label",sound.title);
      sound.addEventListener("click",()=>playWord(word,{statusId:"vocab-preview-audio-status"}));
-     row.append(greek,translation,level,sound);list.append(row);
+     row.append(greek,translation,level,sound);
+     if(isCulture){const example=node("p",word.example,"culture-vocab-example");example.lang="el";row.append(example,node("p",word.exampleTranslation,"culture-vocab-example quiet"));}
+     list.append(row);
    });
    save();focus($("vocab-preview-heading"));
  }
- async function loadLesson(isReview){
+ async function loadLesson(isReview,due=false){
    if(busy||pending)return;busy=true;const generation=ownerGeneration;message(ui("loading"));
    for(const id of ["vocab-new","vocab-review"])$(id).disabled=true;
    try{
      if(!meta){meta=await api("vocab/meta");renderMeta();}
-     const topic=$("vocab-topic").value||"all",level=$("vocab-level").value||"A1",lang=language();
-     const lesson=await api("vocab/lesson?"+new URLSearchParams({topic,level,lang,review:isReview?"1":"0"}));
-     renderStats(lesson);words=lesson.words;review=isReview;pos=0;correct=0;wrong=0;current=null;receipt=null;selection=null;lessonLang=lang;
-     if(!words.length){message(review?tr("noWeak"):tr("empty"));show("vocab-lesson",false);show("vocab-controls",true);save();return;}
+     const topic=$("vocab-topic").value||"all",level=isCulture?"all":$("vocab-level").value||"A1",lang=language();
+     const lesson=await api("vocab/lesson?"+new URLSearchParams({topic,level,lang,review:isReview?"1":"0",...(isCulture?{collection:$("vocab-collection").value,due:due?"1":"0"}:{})}));
+     renderStats(lesson);words=lesson.words;review=isReview;pos=0;correct=0;wrong=0;current=null;receipt=null;selection=null;lessonLang=lang;lessonSrs=isCulture&&(byId("culture-srs").checked||due);
+     if(!words.length){message(due?tr("noDue"):review?tr("noWeak"):tr("empty"));show("vocab-lesson",false);show("vocab-controls",true);save();return;}
      message("");show("vocab-controls",false);show("vocab-lesson",true);show("vocab-summary",false);
-     if(!review)renderPreview();else renderCard();
-   }catch(error){failure(error,()=>loadLesson(isReview));}
+     if(!review&&!due)renderPreview();else renderCard();
+   }catch(error){failure(error,()=>loadLesson(isReview,due));}
    finally{if(generation===ownerGeneration){busy=false;for(const id of ["vocab-new","vocab-review"])$(id).disabled=false;}}
  }
  function renderCard(){
@@ -155,9 +172,9 @@
    set("vocab-direction",current.direction==="gr-target"?"Ελληνικά → ?":"? → Ελληνικά");
    const choices=$("vocab-choices");choices.replaceChildren();choices.classList.add("vocab-answer-container");
    const form=node("form"),fieldset=node("fieldset",undefined,"lesson-choices");fieldset.append(node("legend",ui("choose"),"sr-only"));
-   const submit=node("button",ui("check"),"primary");submit.type="submit";submit.id="vocab-submit";submit.disabled=selection===null||Boolean(pending)||Boolean(receipt);
+   const submit=node("button",ui("check"),"primary");submit.type="submit";submit.id=domId("vocab-submit");submit.disabled=selection===null||Boolean(pending)||Boolean(receipt);
    current.choices.forEach((choice,index)=>{
-     const label=node("label",undefined,"lesson-choice"),radio=node("input");radio.type="radio";radio.name="vocab-answer";radio.value=String(index);radio.checked=selection===index;radio.disabled=Boolean(pending)||Boolean(receipt);
+     const label=node("label",undefined,"lesson-choice"),radio=node("input");radio.type="radio";radio.name=domId("vocab-answer");radio.value=String(index);radio.checked=selection===index;radio.disabled=Boolean(pending)||Boolean(receipt);
      const copy=node("span",current.direction==="gr-target"?englishHint(choice,current.choicesEn?.[index]):choice);
      copy.lang=current.direction==="gr-target"?current.untranslated?"en":lessonLang:"el";copy.dir=copy.lang==="ar"?"rtl":"ltr";
      radio.addEventListener("change",()=>{selection=index;submit.disabled=false;save();});label.append(radio,copy);fieldset.append(label);
@@ -170,11 +187,12 @@
  }
  function renderFeedback(result){
    const panel=$("vocab-feedback");panel.replaceChildren();panel.hidden=false;panel.className="feedback "+(result.correct?"good":"bad");panel.setAttribute("role","status");panel.setAttribute("aria-live","polite");
-   const heading=node("h3",ui(result.correct?"correct":result.unverified?"unverified":"wrong"));heading.id="vocab-result-heading";panel.append(heading);
+   const heading=node("h3",ui(result.correct?"correct":result.unverified?"unverified":"wrong"));heading.id=domId("vocab-result-heading");panel.append(heading);
    const at=current.choices.indexOf(result.answer),answer=current.direction==="gr-target"?englishHint(result.answer,current.choicesEn?.[at]):result.answer;
    if(!result.correct){const line=node("p",ui("correction")+": "+answer);line.dir="auto";panel.append(line);}
    for(const key of ["explanation","orthographyNote"]){if(result[key])panel.append(node("p",result[key]));}
    if(result.greekVariants?.length){const line=node("p",ui("alternatives")+": "+result.greekVariants.join(" / "));line.dir="auto";panel.append(line);}
+   if(isCulture&&result.example){const example=node("p",result.example);example.lang="el";panel.append(example,node("p",result.exampleTranslation));}
    panel.append(node("p",ui("finalAnswer"),"quiet"));
    $("vocab-choices").querySelectorAll("input,button").forEach(control=>control.disabled=true);
    $("vocab-choices").querySelectorAll(".lesson-choice").forEach((label,index)=>{
@@ -182,13 +200,13 @@
      if(index===selection&&!result.correct)label.classList.add("is-wrong");
    });
    set("vocab-next",pos===words.length-1?tr("done"):tr("next"));show("vocab-next",true);
-   $("vocab-next").setAttribute("aria-describedby","vocab-result-heading");$("vocab-back").disabled=false;focus($("vocab-next"));
+   $("vocab-next").setAttribute("aria-describedby",domId("vocab-result-heading"));$("vocab-back").disabled=false;focus($("vocab-next"));
  }
  async function choose(){
    if(busy||!current||receipt)return;
    if(!pending){
      if(selection===null)return;
-     pending={owner:window.LexiApp?.accountKey(),body:{id:current.id,lang:lessonLang,direction:current.direction,selected:current.choices[selection],requestId:uuid()},pos};
+     pending={owner:window.LexiApp?.accountKey(),body:{id:current.id,lang:lessonLang,direction:current.direction,selected:current.choices[selection],requestId:uuid(),...(isCulture?{scope:"culture",srsOptIn:lessonSrs}: {})},pos};
      save();
    }
    return sendPending();
@@ -218,17 +236,20 @@
  }
  async function onOpen(){
    if(window.LexiApp?.loggedIn()===false)return;restore();
-   if(!meta)await loadMeta();else renderMeta();
+   if(isCulture){
+     show("vocab-lesson",false);show("vocab-controls",true);await loadMeta();if(!meta)return;
+   }else if(!meta)await loadMeta();else renderMeta();
    if(words.length){if(preview)renderPreview();else renderCard();}
  }
  function onLanguageChange(){
    if(meta)renderMeta();if(words.length&&visible()){if(preview)renderPreview();else renderCard();}
  }
- window.lexiVocab={onOpen,onLanguageChange,onLeave:()=>{window.LexiWordAudio?.stop();save();}};
+ const controller={onOpen,onLanguageChange,onLeave:()=>{window.LexiWordAudio?.stop();save();},review:()=>loadLesson(true)};
  document.addEventListener("lexi:logout",()=>{
    ownerGeneration++;busy=false;words=[];pending=null;receipt=null;current=null;loadedOwner=null;meta=null;
    for(const id of ["vocab-new","vocab-review"])$(id).disabled=false;
-   $("vocab-progress").replaceChildren();
+   $("vocab-progress").replaceChildren();sessionStorage.removeItem(storageKey);
+   show("vocab-lesson",false);show("vocab-controls",true);
  });
  document.addEventListener("visibilitychange",()=>{if(document.hidden)window.LexiWordAudio?.stop();});
  $("vocab-new").addEventListener("click",()=>loadLesson(false));
@@ -239,4 +260,27 @@
  $("vocab-next").addEventListener("click",next);
  $("vocab-back").addEventListener("click",back);
  $("vocab-again").addEventListener("click",()=>loadLesson(false));
+ if(isCulture)$("vocab-due").addEventListener("click",()=>loadLesson(false,true));
+ return controller;
+ }
+ window.lexiVocab=createVocabulary();
+ // One template/controller, two isolated corpora inside their existing sections.
+ const clone=byId("vocab-view").cloneNode(true);
+ for(const element of [clone,...clone.querySelectorAll("*")]){
+   for(const attr of ["id","for","aria-labelledby","aria-describedby"]){
+     if(element.hasAttribute(attr))element.setAttribute(attr,element.getAttribute(attr).replace(/\bvocab-/g,"culture-vocab-"));
+   }
+ }
+ clone.querySelector(".eyebrow").textContent="Λέξη · Cyprus Culture";
+ byId("culture-vocabulary-host").append(clone);
+ byId("culture-vocab-level").parentElement.hidden=true;
+ const settings=clone.querySelector(".vocab-settings");
+ const collection=document.createElement("div"),label=document.createElement("label"),select=document.createElement("select");
+ label.id="culture-vocab-collection-label";label.htmlFor="culture-vocab-collection";
+ select.id="culture-vocab-collection";
+ for(const value of ["all","saved"]){const option=document.createElement("option");option.value=value;select.append(option);}
+ collection.append(label,select);settings.append(collection);
+ const due=document.createElement("button");due.id="culture-vocab-due";due.type="button";due.className="secondary";
+ byId("culture-vocab-new").parentElement.append(due);
+ window.lexiCultureVocab=createVocabulary({scope:"culture",prefix:"culture-vocab-"});
 })();

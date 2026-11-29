@@ -1,0 +1,1116 @@
+[
+  {
+    "id": "cyv_gov_0051",
+    "topic": "GOV",
+    "lemma_el": "το παράπονο",
+    "translations": {
+      "ru": "жалоба",
+      "en": "complaint"
+    },
+    "example_el": "Ο Επίτροπος Διοικήσεως διερευνά παράπονα για κακοδιοίκηση. Ο πολίτης ζητά την αποκατάσταση του προβλήματος.",
+    "example_translations": {
+      "ru": "Омбудсмен расследует жалобы на ненадлежащее управление. Гражданин добивается устранения проблемы.",
+      "en": "The ombudsman investigates complaints about maladministration. The citizen seeks redress for the problem."
+    },
+    "question_ids": [
+      "cyq_gov_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0052",
+    "topic": "GOV",
+    "lemma_el": "ο επίτροπος διοικήσεως",
+    "translations": {
+      "ru": "омбудсмен",
+      "en": "ombudsman"
+    },
+    "example_el": "Ο Επίτροπος Διοικήσεως διερευνά παράπονα για κακοδιοίκηση. Ο πολίτης ζητά την αποκατάσταση του προβλήματος.",
+    "example_translations": {
+      "ru": "Омбудсмен расследует жалобы на ненадлежащее управление. Гражданин добивается устранения проблемы.",
+      "en": "The ombudsman investigates complaints about maladministration. The citizen seeks redress for the problem."
+    },
+    "question_ids": [
+      "cyq_gov_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0053",
+    "topic": "GOV",
+    "lemma_el": "η κακοδιοίκηση",
+    "translations": {
+      "ru": "ненадлежащее управление",
+      "en": "maladministration"
+    },
+    "example_el": "Ο Επίτροπος Διοικήσεως διερευνά παράπονα για κακοδιοίκηση. Ο πολίτης ζητά την αποκατάσταση του προβλήματος.",
+    "example_translations": {
+      "ru": "Омбудсмен расследует жалобы на ненадлежащее управление. Гражданин добивается устранения проблемы.",
+      "en": "The ombudsman investigates complaints about maladministration. The citizen seeks redress for the problem."
+    },
+    "question_ids": [
+      "cyq_gov_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0054",
+    "topic": "GOV",
+    "lemma_el": "διερευνώ",
+    "translations": {
+      "ru": "расследовать",
+      "en": "investigate"
+    },
+    "example_el": "Ο Επίτροπος Διοικήσεως διερευνά παράπονα για κακοδιοίκηση. Ο πολίτης ζητά την αποκατάσταση του προβλήματος.",
+    "example_translations": {
+      "ru": "Омбудсмен расследует жалобы на ненадлежащее управление. Гражданин добивается устранения проблемы.",
+      "en": "The ombudsman investigates complaints about maladministration. The citizen seeks redress for the problem."
+    },
+    "question_ids": [
+      "cyq_gov_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0055",
+    "topic": "GOV",
+    "lemma_el": "η αποκατάσταση",
+    "translations": {
+      "ru": "восстановление, устранение нарушения",
+      "en": "restoration, redress"
+    },
+    "example_el": "Ο Επίτροπος Διοικήσεως διερευνά παράπονα για κακοδιοίκηση. Ο πολίτης ζητά την αποκατάσταση του προβλήματος.",
+    "example_translations": {
+      "ru": "Омбудсмен расследует жалобы на ненадлежащее управление. Гражданин добивается устранения проблемы.",
+      "en": "The ombudsman investigates complaints about maladministration. The citizen seeks redress for the problem."
+    },
+    "question_ids": [
+      "cyq_gov_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0056",
+    "topic": "GOV",
+    "lemma_el": "το μητρώο",
+    "translations": {
+      "ru": "реестр",
+      "en": "register"
+    },
+    "example_el": "Η γέννηση δηλώνεται στο ληξιαρχείο. Μετά την καταχώριση στο μητρώο εκδίδεται πιστοποιητικό.",
+    "example_translations": {
+      "ru": "Рождение заявляют в орган регистрации актов гражданского состояния. После внесения записи в реестр выдают свидетельство.",
+      "en": "A birth is declared to the civil registry office. After the entry is registered, a certificate is issued."
+    },
+    "question_ids": [
+      "cyq_gov_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0057",
+    "topic": "GOV",
+    "lemma_el": "η γέννηση",
+    "translations": {
+      "ru": "рождение",
+      "en": "birth"
+    },
+    "example_el": "Η γέννηση δηλώνεται στο ληξιαρχείο. Μετά την καταχώριση στο μητρώο εκδίδεται πιστοποιητικό.",
+    "example_translations": {
+      "ru": "Рождение заявляют в орган регистрации актов гражданского состояния. После внесения записи в реестр выдают свидетельство.",
+      "en": "A birth is declared to the civil registry office. After the entry is registered, a certificate is issued."
+    },
+    "question_ids": [
+      "cyq_gov_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0095"
+  },
+  {
+    "id": "cyv_gov_0058",
+    "topic": "GOV",
+    "lemma_el": "το πιστοποιητικό",
+    "translations": {
+      "ru": "свидетельство, сертификат",
+      "en": "certificate"
+    },
+    "example_el": "Η γέννηση δηλώνεται στο ληξιαρχείο. Μετά την καταχώριση στο μητρώο εκδίδεται πιστοποιητικό.",
+    "example_translations": {
+      "ru": "Рождение заявляют в орган регистрации актов гражданского состояния. После внесения записи в реестр выдают свидетельство.",
+      "en": "A birth is declared to the civil registry office. After the entry is registered, a certificate is issued."
+    },
+    "question_ids": [
+      "cyq_gov_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0059",
+    "topic": "GOV",
+    "lemma_el": "η καταχώριση",
+    "translations": {
+      "ru": "внесение записи",
+      "en": "registration of a record"
+    },
+    "example_el": "Η γέννηση δηλώνεται στο ληξιαρχείο. Μετά την καταχώριση στο μητρώο εκδίδεται πιστοποιητικό.",
+    "example_translations": {
+      "ru": "Рождение заявляют в орган регистрации актов гражданского состояния. После внесения записи в реестр выдают свидетельство.",
+      "en": "A birth is declared to the civil registry office. After the entry is registered, a certificate is issued."
+    },
+    "question_ids": [
+      "cyq_gov_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0060",
+    "topic": "GOV",
+    "lemma_el": "το ληξιαρχείο",
+    "translations": {
+      "ru": "орган регистрации актов гражданского состояния",
+      "en": "civil registry office"
+    },
+    "example_el": "Η γέννηση δηλώνεται στο ληξιαρχείο. Μετά την καταχώριση στο μητρώο εκδίδεται πιστοποιητικό.",
+    "example_translations": {
+      "ru": "Рождение заявляют в орган регистрации актов гражданского состояния. После внесения записи в реестр выдают свидетельство.",
+      "en": "A birth is declared to the civil registry office. After the entry is registered, a certificate is issued."
+    },
+    "question_ids": [
+      "cyq_gov_0036"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0061",
+    "topic": "GOV",
+    "lemma_el": "το κτηματολόγιο",
+    "translations": {
+      "ru": "земельный кадастр",
+      "en": "land registry"
+    },
+    "example_el": "Το Κτηματολόγιο παρέχει κτηματικά σχέδια και τίτλους ιδιοκτησίας. Στο σχέδιο φαίνεται το οικόπεδο που αφορά η ιδιοκτησία.",
+    "example_translations": {
+      "ru": "Земельный кадастр предоставляет кадастровые планы и документы о праве собственности. На плане виден соответствующий участок.",
+      "en": "The Land Registry provides cadastral plans and title deeds. The plan shows the plot concerned."
+    },
+    "question_ids": [
+      "cyq_gov_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0062",
+    "topic": "GOV",
+    "lemma_el": "η ιδιοκτησία",
+    "translations": {
+      "ru": "собственность",
+      "en": "property"
+    },
+    "example_el": "Το Κτηματολόγιο παρέχει κτηματικά σχέδια και τίτλους ιδιοκτησίας. Στο σχέδιο φαίνεται το οικόπεδο που αφορά η ιδιοκτησία.",
+    "example_translations": {
+      "ru": "Земельный кадастр предоставляет кадастровые планы и документы о праве собственности. На плане виден соответствующий участок.",
+      "en": "The Land Registry provides cadastral plans and title deeds. The plan shows the plot concerned."
+    },
+    "question_ids": [
+      "cyq_gov_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0063",
+    "topic": "GOV",
+    "lemma_el": "ο τίτλος ιδιοκτησίας",
+    "translations": {
+      "ru": "документ о праве собственности",
+      "en": "title deed"
+    },
+    "example_el": "Το Κτηματολόγιο παρέχει κτηματικά σχέδια και τίτλους ιδιοκτησίας. Στο σχέδιο φαίνεται το οικόπεδο που αφορά η ιδιοκτησία.",
+    "example_translations": {
+      "ru": "Земельный кадастр предоставляет кадастровые планы и документы о праве собственности. На плане виден соответствующий участок.",
+      "en": "The Land Registry provides cadastral plans and title deeds. The plan shows the plot concerned."
+    },
+    "question_ids": [
+      "cyq_gov_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0064",
+    "topic": "GOV",
+    "lemma_el": "το οικόπεδο",
+    "translations": {
+      "ru": "земельный участок",
+      "en": "plot of land"
+    },
+    "example_el": "Το Κτηματολόγιο παρέχει κτηματικά σχέδια και τίτλους ιδιοκτησίας. Στο σχέδιο φαίνεται το οικόπεδο που αφορά η ιδιοκτησία.",
+    "example_translations": {
+      "ru": "Земельный кадастр предоставляет кадастровые планы и документы о праве собственности. На плане виден соответствующий участок.",
+      "en": "The Land Registry provides cadastral plans and title deeds. The plan shows the plot concerned."
+    },
+    "question_ids": [
+      "cyq_gov_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0065",
+    "topic": "GOV",
+    "lemma_el": "το κτηματικό σχέδιο",
+    "translations": {
+      "ru": "кадастровый план",
+      "en": "cadastral plan"
+    },
+    "example_el": "Το Κτηματολόγιο παρέχει κτηματικά σχέδια και τίτλους ιδιοκτησίας. Στο σχέδιο φαίνεται το οικόπεδο που αφορά η ιδιοκτησία.",
+    "example_translations": {
+      "ru": "Земельный кадастр предоставляет кадастровые планы и документы о праве собственности. На плане виден соответствующий участок.",
+      "en": "The Land Registry provides cadastral plans and title deeds. The plan shows the plot concerned."
+    },
+    "question_ids": [
+      "cyq_gov_0037"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0066",
+    "topic": "GOV",
+    "lemma_el": "ο δήμος",
+    "translations": {
+      "ru": "муниципалитет",
+      "en": "municipality"
+    },
+    "example_el": "Ο δήμαρχος και το δημοτικό συμβούλιο συνδέονται με τον δήμο. Η κοινότητα έχει επίσης θεσμούς τοπικής αυτοδιοίκησης.",
+    "example_translations": {
+      "ru": "Мэр и муниципальный совет связаны с муниципалитетом. У общины также есть органы местного самоуправления.",
+      "en": "The mayor and municipal council are associated with the municipality. A community also has local self-government institutions."
+    },
+    "question_ids": [
+      "cyq_gov_0044",
+      "cyq_gov_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0126"
+  },
+  {
+    "id": "cyv_gov_0067",
+    "topic": "GOV",
+    "lemma_el": "ο δήμαρχος",
+    "translations": {
+      "ru": "мэр",
+      "en": "mayor"
+    },
+    "example_el": "Ο δήμαρχος και το δημοτικό συμβούλιο συνδέονται με τον δήμο. Η κοινότητα έχει επίσης θεσμούς τοπικής αυτοδιοίκησης.",
+    "example_translations": {
+      "ru": "Мэр и муниципальный совет связаны с муниципалитетом. У общины также есть органы местного самоуправления.",
+      "en": "The mayor and municipal council are associated with the municipality. A community also has local self-government institutions."
+    },
+    "question_ids": [
+      "cyq_gov_0044",
+      "cyq_gov_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_b4711ecc1dca61556df8"
+  },
+  {
+    "id": "cyv_gov_0068",
+    "topic": "GOV",
+    "lemma_el": "η αυτοδιοίκηση",
+    "translations": {
+      "ru": "самоуправление",
+      "en": "self-government"
+    },
+    "example_el": "Ο δήμαρχος και το δημοτικό συμβούλιο συνδέονται με τον δήμο. Η κοινότητα έχει επίσης θεσμούς τοπικής αυτοδιοίκησης.",
+    "example_translations": {
+      "ru": "Мэр и муниципальный совет связаны с муниципалитетом. У общины также есть органы местного самоуправления.",
+      "en": "The mayor and municipal council are associated with the municipality. A community also has local self-government institutions."
+    },
+    "question_ids": [
+      "cyq_gov_0044",
+      "cyq_gov_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0069",
+    "topic": "GOV",
+    "lemma_el": "η κοινότητα",
+    "translations": {
+      "ru": "община",
+      "en": "community"
+    },
+    "example_el": "Ο δήμαρχος και το δημοτικό συμβούλιο συνδέονται με τον δήμο. Η κοινότητα έχει επίσης θεσμούς τοπικής αυτοδιοίκησης.",
+    "example_translations": {
+      "ru": "Мэр и муниципальный совет связаны с муниципалитетом. У общины также есть органы местного самоуправления.",
+      "en": "The mayor and municipal council are associated with the municipality. A community also has local self-government institutions."
+    },
+    "question_ids": [
+      "cyq_gov_0044",
+      "cyq_gov_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_0bc74d17edd111b99ffe"
+  },
+  {
+    "id": "cyv_gov_0070",
+    "topic": "GOV",
+    "lemma_el": "το συμβούλιο",
+    "translations": {
+      "ru": "совет",
+      "en": "council"
+    },
+    "example_el": "Ο δήμαρχος και το δημοτικό συμβούλιο συνδέονται με τον δήμο. Η κοινότητα έχει επίσης θεσμούς τοπικής αυτοδιοίκησης.",
+    "example_translations": {
+      "ru": "Мэр и муниципальный совет связаны с муниципалитетом. У общины также есть органы местного самоуправления.",
+      "en": "The mayor and municipal council are associated with the municipality. A community also has local self-government institutions."
+    },
+    "question_ids": [
+      "cyq_gov_0044",
+      "cyq_gov_0045"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0071",
+    "topic": "GOV",
+    "lemma_el": "η δημόσια υπηρεσία",
+    "translations": {
+      "ru": "государственная служба",
+      "en": "public service"
+    },
+    "example_el": "Έχω ραντεβού σε δημόσια υπηρεσία. Ο υπάλληλος με εξυπηρετεί και παραλαμβάνει την αίτησή μου.",
+    "example_translations": {
+      "ru": "У меня запись на приём в государственное учреждение. Сотрудник помогает мне и принимает заявление.",
+      "en": "I have an appointment at a public service office. The employee assists me and accepts my application."
+    },
+    "question_ids": [
+      "cyq_gov_0033",
+      "cyq_gov_0035"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0072",
+    "topic": "GOV",
+    "lemma_el": "ο υπάλληλος",
+    "translations": {
+      "ru": "сотрудник",
+      "en": "employee"
+    },
+    "example_el": "Έχω ραντεβού σε δημόσια υπηρεσία. Ο υπάλληλος με εξυπηρετεί και παραλαμβάνει την αίτησή μου.",
+    "example_translations": {
+      "ru": "У меня запись на приём в государственное учреждение. Сотрудник помогает мне и принимает заявление.",
+      "en": "I have an appointment at a public service office. The employee assists me and accepts my application."
+    },
+    "question_ids": [
+      "cyq_gov_0033",
+      "cyq_gov_0035"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0073",
+    "topic": "GOV",
+    "lemma_el": "η αίτηση",
+    "translations": {
+      "ru": "заявление",
+      "en": "application"
+    },
+    "example_el": "Έχω ραντεβού σε δημόσια υπηρεσία. Ο υπάλληλος με εξυπηρετεί και παραλαμβάνει την αίτησή μου.",
+    "example_translations": {
+      "ru": "У меня запись на приём в государственное учреждение. Сотрудник помогает мне и принимает заявление.",
+      "en": "I have an appointment at a public service office. The employee assists me and accepts my application."
+    },
+    "question_ids": [
+      "cyq_gov_0033",
+      "cyq_gov_0035"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0074",
+    "topic": "GOV",
+    "lemma_el": "το ραντεβού",
+    "translations": {
+      "ru": "приём по записи",
+      "en": "appointment"
+    },
+    "example_el": "Έχω ραντεβού σε δημόσια υπηρεσία. Ο υπάλληλος με εξυπηρετεί και παραλαμβάνει την αίτησή μου.",
+    "example_translations": {
+      "ru": "У меня запись на приём в государственное учреждение. Сотрудник помогает мне и принимает заявление.",
+      "en": "I have an appointment at a public service office. The employee assists me and accepts my application."
+    },
+    "question_ids": [
+      "cyq_gov_0033",
+      "cyq_gov_0035"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0075",
+    "topic": "GOV",
+    "lemma_el": "εξυπηρετώ",
+    "translations": {
+      "ru": "обслуживать, помогать",
+      "en": "serve, assist"
+    },
+    "example_el": "Έχω ραντεβού σε δημόσια υπηρεσία. Ο υπάλληλος με εξυπηρετεί και παραλαμβάνει την αίτησή μου.",
+    "example_translations": {
+      "ru": "У меня запись на приём в государственное учреждение. Сотрудник помогает мне и принимает заявление.",
+      "en": "I have an appointment at a public service office. The employee assists me and accepts my application."
+    },
+    "question_ids": [
+      "cyq_gov_0033",
+      "cyq_gov_0035"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

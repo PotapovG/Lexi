@@ -1,0 +1,680 @@
+[
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Entry requirements",
+      "url": "https://www.visitcyprus.com/useful-info/entry-requirements/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0002",
+    "fact_id": "cyf_entry_0002",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια δύο αεροδρόμια αναφέρει η Κυπριακή Δημοκρατία ως αναγνωρισμένα αεροπορικά σημεία εισόδου;",
+    "options_el": [
+      "Κερύνειας και Τροόδους",
+      "Αγίας Νάπας και Λευκάρων",
+      "Λάρνακας και Πάφου",
+      "Λεμεσού και Πόλης"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какие два аэропорта Республика Кипр указывает как признанные воздушные пункты въезда?",
+        "options": [
+          "Кирении и Троодоса",
+          "Айя-Напы и Лефкары",
+          "Ларнаки и Пафоса",
+          "Лимасола и Полиса"
+        ]
+      },
+      "en": {
+        "question": "Which two airports does the Republic of Cyprus list as recognised air entry points?",
+        "options": [
+          "Kyrenia and Troodos",
+          "Ayia Napa and Lefkara",
+          "Larnaca and Paphos",
+          "Limassol and Polis"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Международные аэропорты Ларнаки и Пафоса — признанные пункты въезда Республики.",
+      "en": "Larnaca and Paphos international airports are recognised entry points of the Republic."
+    },
+    "vocab_ids": [
+      "cyv_entry_0006",
+      "cyv_entry_0007",
+      "cyv_entry_0008",
+      "cyv_entry_0009",
+      "cyv_entry_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Entry requirements",
+      "url": "https://www.visitcyprus.com/useful-info/entry-requirements/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0003",
+    "fact_id": "cyf_entry_0003",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο υπουργείο παρέχει επίσημες πληροφορίες για θεωρήσεις εισόδου;",
+    "options_el": [
+      "Το Υπουργείο Ενέργειας",
+      "Το Υπουργείο Εξωτερικών",
+      "Το Υπουργείο Παιδείας",
+      "Το Υπουργείο Γεωργίας"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какое министерство предоставляет официальную информацию о въездных визах?",
+        "options": [
+          "Министерство энергетики",
+          "Министерство иностранных дел",
+          "Министерство образования",
+          "Министерство сельского хозяйства"
+        ]
+      },
+      "en": {
+        "question": "Which ministry provides official information on entry visas?",
+        "options": [
+          "The Ministry of Energy",
+          "The Ministry of Foreign Affairs",
+          "The Ministry of Education",
+          "The Ministry of Agriculture"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Официальную визовую информацию предоставляет Министерство иностранных дел.",
+      "en": "Official visa information is provided by the Ministry of Foreign Affairs."
+    },
+    "vocab_ids": [
+      "cyv_entry_0001",
+      "cyv_entry_0002",
+      "cyv_entry_0003",
+      "cyv_entry_0004",
+      "cyv_entry_0005",
+      "cyv_entry_0011",
+      "cyv_entry_0012",
+      "cyv_entry_0013",
+      "cyv_entry_0014",
+      "cyv_entry_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0004",
+    "fact_id": "cyf_entry_0004",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποια δήλωση για την κυπριακή θεώρηση εισόδου είναι λανθασμένη;",
+    "options_el": [
+      "Εγγυάται άνευ όρων την είσοδο στη χώρα",
+      "Μπορεί να ελεγχθεί ο σκοπός του ταξιδιού στα σύνορα",
+      "Οι αρχές μπορούν να ζητήσουν πρόσθετες πληροφορίες",
+      "Πρέπει να πληρούνται οι προϋποθέσεις εισόδου"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какое утверждение о кипрской въездной визе неверно?",
+        "options": [
+          "Она безусловно гарантирует въезд",
+          "На границе могут проверить цель поездки",
+          "Власти могут запросить дополнительные сведения",
+          "Необходимо соблюдать условия въезда"
+        ]
+      },
+      "en": {
+        "question": "Which statement about a Cypriot entry visa is incorrect?",
+        "options": [
+          "It guarantees entry unconditionally",
+          "The purpose of travel may be checked at the border",
+          "Authorities may request additional information",
+          "Entry conditions must be met"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Наличие визы не даёт автоматического безусловного права на въезд.",
+      "en": "A visa does not provide an automatic, unconditional right of entry."
+    },
+    "vocab_ids": [
+      "cyv_entry_0006",
+      "cyv_entry_0007",
+      "cyv_entry_0008",
+      "cyv_entry_0009",
+      "cyv_entry_0010",
+      "cyv_entry_0011",
+      "cyv_entry_0012",
+      "cyv_entry_0013",
+      "cyv_entry_0014",
+      "cyv_entry_0015"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0005",
+    "fact_id": "cyf_entry_0005",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Κατά την είσοδο ή έξοδο από την Κυπριακή Δημοκρατία, μετρητά συνολικής αξίας ___ ευρώ ή περισσότερο πρέπει να δηλώνονται στο Τελωνείο.",
+    "options_el": [
+      "100",
+      "500",
+      "1.000.000",
+      "10.000"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "При въезде в Республику Кипр или выезде наличные общей стоимостью ___ евро и более нужно декларировать на таможне.",
+        "options": [
+          "100",
+          "500",
+          "1 000 000",
+          "10 000"
+        ]
+      },
+      "en": {
+        "question": "When entering or leaving the Republic of Cyprus, cash totalling ___ euros or more must be declared to Customs.",
+        "options": [
+          "100",
+          "500",
+          "1,000,000",
+          "10,000"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Порог декларирования наличных — 10 000 евро или эквивалент в другой валюте.",
+      "en": "The cash declaration threshold is 10,000 euros or the equivalent in another currency."
+    },
+    "vocab_ids": [
+      "cyv_entry_0016",
+      "cyv_entry_0017",
+      "cyv_entry_0018",
+      "cyv_entry_0019",
+      "cyv_entry_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0006",
+    "fact_id": "cyf_entry_0006",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια υπηρεσία υποβάλλεται η δήλωση μεταφοράς μετρητών στα σύνορα;",
+    "options_el": [
+      "Στο Κτηματολόγιο",
+      "Στο Δημοτικό Θέατρο",
+      "Στο Τελωνείο",
+      "Στη Βιβλιοθήκη"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой службе подают декларацию о перевозимых через границу наличных?",
+        "options": [
+          "Земельному реестру",
+          "Муниципальному театру",
+          "Таможне",
+          "Библиотеке"
+        ]
+      },
+      "en": {
+        "question": "Which authority receives a cross-border cash declaration?",
+        "options": [
+          "The land registry",
+          "The municipal theatre",
+          "Customs",
+          "The library"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Декларацию наличных подают уполномоченному сотруднику таможни.",
+      "en": "Cash declarations are submitted to the competent customs officer."
+    },
+    "vocab_ids": [
+      "cyv_entry_0016",
+      "cyv_entry_0017",
+      "cyv_entry_0018",
+      "cyv_entry_0019",
+      "cyv_entry_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0007",
+    "fact_id": "cyf_entry_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια κρατική υπηρεσία δημοσιεύει τους όρους εισόδου σκύλων και γατών;",
+    "options_el": [
+      "Η Βουλή",
+      "Οι Κτηνιατρικές Υπηρεσίες",
+      "Η Στατιστική Υπηρεσία",
+      "Η Αρχή Ηλεκτρισμού"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какая государственная служба публикует правила ввоза собак и кошек?",
+        "options": [
+          "Парламент",
+          "Ветеринарные службы",
+          "Статистическая служба",
+          "Электроэнергетическое управление"
+        ]
+      },
+      "en": {
+        "question": "Which government service publishes entry requirements for dogs and cats?",
+        "options": [
+          "Parliament",
+          "The Veterinary Services",
+          "The Statistical Service",
+          "The Electricity Authority"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Соответствующие ветеринарные требования публикуют Ветеринарные службы.",
+      "en": "The Veterinary Services publish the relevant animal-health requirements."
+    },
+    "vocab_ids": [
+      "cyv_entry_0021",
+      "cyv_entry_0022",
+      "cyv_entry_0023",
+      "cyv_entry_0024",
+      "cyv_entry_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0008",
+    "fact_id": "cyf_entry_0008",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Στο διαβατήριο κατοικιδίου καταγράφεται ο αριθμός του ___ για την ταυτοποίηση του ζώου.",
+    "options_el": [
+      "μικροτσίπ",
+      "εισιτηρίου λεωφορείου",
+      "δωματίου ξενοδοχείου",
+      "τηλεοπτικού καναλιού"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "В паспорте животного для его идентификации указывается номер ___.",
+        "options": [
+          "микрочипа",
+          "автобусного билета",
+          "номера в гостинице",
+          "телеканала"
+        ]
+      },
+      "en": {
+        "question": "A pet passport records the animal's ___ number for identification.",
+        "options": [
+          "microchip",
+          "bus ticket",
+          "hotel room",
+          "television channel"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Номер микрочипа связывает животное с его документами.",
+      "en": "The microchip number links an animal to its documents."
+    },
+    "vocab_ids": [
+      "cyv_entry_0021",
+      "cyv_entry_0022",
+      "cyv_entry_0023",
+      "cyv_entry_0024",
+      "cyv_entry_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0009",
+    "fact_id": "cyf_entry_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Για ποια ασθένεια καταγράφεται ο εμβολιασμός στο διαβατήριο σκύλου ή γάτας για ταξίδι;",
+    "options_el": [
+      "Για την ηλίαση",
+      "Για το κάταγμα",
+      "Για τη ναυτία ταξιδιού",
+      "Για τη λύσσα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Прививку от какой болезни фиксируют в паспорте собаки или кошки для поездки?",
+        "options": [
+          "От солнечного удара",
+          "От перелома",
+          "От укачивания",
+          "От бешенства"
+        ]
+      },
+      "en": {
+        "question": "Vaccination against which disease is recorded in a dog or cat's passport for travel?",
+        "options": [
+          "Sunstroke",
+          "A fracture",
+          "Travel sickness",
+          "Rabies"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Правила перевозки животных включают требования к вакцинации против бешенства.",
+      "en": "Pet-travel rules include rabies-vaccination requirements."
+    },
+    "vocab_ids": [
+      "cyv_entry_0021",
+      "cyv_entry_0022",
+      "cyv_entry_0023",
+      "cyv_entry_0024",
+      "cyv_entry_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_entry_0010",
+    "fact_id": "cyf_entry_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια αρχή εξετάζει και αποφασίζει για μια αίτηση κυπριακής θεώρησης εισόδου;",
+    "options_el": [
+      "Το ξενοδοχείο του ταξιδιώτη",
+      "Ο οδηγός του ταξί",
+      "Η αρμόδια διπλωματική ή προξενική αρχή",
+      "Η αεροπορική εταιρεία από μόνη της"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой орган рассматривает заявление на кипрскую визу и принимает решение?",
+        "options": [
+          "Отель путешественника",
+          "Водитель такси",
+          "Уполномоченное дипломатическое или консульское учреждение",
+          "Только авиакомпания"
+        ]
+      },
+      "en": {
+        "question": "Which authority examines and decides on a Cypriot visa application?",
+        "options": [
+          "The traveller's hotel",
+          "The taxi driver",
+          "The competent diplomatic or consular authority",
+          "The airline alone"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Решения по визам принимают уполномоченные дипломатические и консульские органы.",
+      "en": "The competent diplomatic and consular authorities decide on visas."
+    },
+    "vocab_ids": [
+      "cyv_entry_0001",
+      "cyv_entry_0002",
+      "cyv_entry_0003",
+      "cyv_entry_0004",
+      "cyv_entry_0005",
+      "cyv_entry_0011",
+      "cyv_entry_0012",
+      "cyv_entry_0013",
+      "cyv_entry_0014",
+      "cyv_entry_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

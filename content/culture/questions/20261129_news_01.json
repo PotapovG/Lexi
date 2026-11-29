@@ -1,0 +1,590 @@
+[
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Commandaria wine, inscription 2025",
+      "url": "https://ich.unesco.org/en/RL/02288"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0003",
+    "fact_id": "cyf_news_0003",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια κυπριακή οινική παράδοση εγγράφηκε στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της UNESCO το 2025;",
+    "options_el": [
+      "Το πόρτο",
+      "Η κουμανδαρία",
+      "Η ρετσίνα",
+      "Η σαμπάνια"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какая кипрская винодельческая традиция вошла в Репрезентативный список нематериального наследия ЮНЕСКО в 2025 году?",
+        "options": [
+          "Портвейн",
+          "Коммандария",
+          "Рецина",
+          "Шампанское"
+        ]
+      },
+      "en": {
+        "question": "Which Cypriot wine tradition entered UNESCO's Representative List of Intangible Cultural Heritage in 2025?",
+        "options": [
+          "Port",
+          "Commandaria",
+          "Retsina",
+          "Champagne"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Традиция коммандарии включена в Репрезентативный список нематериального наследия ЮНЕСКО в 2025 году.",
+      "en": "The Commandaria tradition was inscribed on UNESCO's Representative List of Intangible Cultural Heritage in 2025."
+    },
+    "vocab_ids": [
+      "cyv_news_0001",
+      "cyv_news_0002",
+      "cyv_news_0003",
+      "cyv_news_0004",
+      "cyv_news_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "current",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Official news, checked 29 November 2026",
+      "url": "https://www.gov.cy/en/president-of-the-republic-presidency/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0004",
+    "fact_id": "cyf_news_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος είναι Πρόεδρος της Κυπριακής Δημοκρατίας κατά τον έλεγχο της 29ης Νοεμβρίου 2026;",
+    "options_el": [
+      "Ο Νίκος Χριστοδουλίδης",
+      "Ο Νίκος Αναστασιάδης",
+      "Ο Δημήτρης Χριστόφιας",
+      "Ο Τάσσος Παπαδόπουλος"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Кто является президентом Республики Кипр по состоянию на проверку 29 ноября 2026 года?",
+        "options": [
+          "Никос Христодулидис",
+          "Никос Анастасиадис",
+          "Димитрис Христофиас",
+          "Тассос Пападопулос"
+        ]
+      },
+      "en": {
+        "question": "Who is President of the Republic of Cyprus as checked on 29 November 2026?",
+        "options": [
+          "Nikos Christodoulides",
+          "Nicos Anastasiades",
+          "Demetris Christofias",
+          "Tassos Papadopoulos"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "На дату проверки, 29 ноября 2026 года, президент — Никос Христодулидис. Вопрос требует периодической перепроверки.",
+      "en": "At the check date, 29 November 2026, the President is Nikos Christodoulides. This question requires periodic review."
+    },
+    "vocab_ids": [
+      "cyv_news_0006",
+      "cyv_news_0007",
+      "cyv_news_0008",
+      "cyv_news_0009",
+      "cyv_news_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Irish Council presidency — Ireland in the EU, July–December 2026",
+      "url": "https://irish-presidency.consilium.europa.eu/en/presidency/ireland-in-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0005",
+    "fact_id": "cyf_news_0005",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χώρα ανέλαβε την Προεδρία του Συμβουλίου της ΕΕ μετά την Κύπρο, την 1η Ιουλίου 2026;",
+    "options_el": [
+      "Η Πολωνία",
+      "Η Δανία",
+      "Η Μάλτα",
+      "Η Ιρλανδία"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какая страна приняла председательство в Совете ЕС после Кипра 1 июля 2026 года?",
+        "options": [
+          "Польша",
+          "Дания",
+          "Мальта",
+          "Ирландия"
+        ]
+      },
+      "en": {
+        "question": "Which country took over the Council of the EU presidency from Cyprus on 1 July 2026?",
+        "options": [
+          "Poland",
+          "Denmark",
+          "Malta",
+          "Ireland"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Во втором полугодии 2026 года председательство перешло от Кипра к Ирландии.",
+      "en": "Ireland succeeded Cyprus for the second half of 2026."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "current",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission — Costas Kadis, 2024–2029 portfolio",
+      "url": "https://commission.europa.eu/about/organisation/college-commissioners/costas-kadis_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0006",
+    "fact_id": "cyf_news_0006",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο χαρτοφυλάκιο έχει ο Κύπριος Επίτροπος Κώστας Καδής στην Επιτροπή 2024–2029, κατά τον έλεγχο του Νοεμβρίου 2026;",
+    "options_el": [
+      "Εμπόριο",
+      "Δικαιοσύνη",
+      "Αλιεία και Ωκεανοί",
+      "Ανταγωνισμός"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой портфель у кипрского еврокомиссара Костаса Кадиса в Комиссии 2024–2029 по данным проверки в ноябре 2026 года?",
+        "options": [
+          "Торговля",
+          "Правосудие",
+          "Рыболовство и океаны",
+          "Конкуренция"
+        ]
+      },
+      "en": {
+        "question": "Which portfolio does Cypriot Commissioner Costas Kadis hold in the 2024–2029 Commission, as checked in November 2026?",
+        "options": [
+          "Trade",
+          "Justice",
+          "Fisheries and Oceans",
+          "Competition"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "По состоянию на проверку Костас Кадис отвечает за рыболовство и океаны.",
+      "en": "As of the review date, Costas Kadis is responsible for Fisheries and Oceans."
+    },
+    "vocab_ids": [
+      "cyv_news_0006",
+      "cyv_news_0007",
+      "cyv_news_0008",
+      "cyv_news_0009",
+      "cyv_news_0010",
+      "cyv_news_0011",
+      "cyv_news_0012",
+      "cyv_news_0013",
+      "cyv_news_0014",
+      "cyv_news_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0007",
+    "fact_id": "cyf_news_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια κυπριακή πόλη έχει οριστεί Πολιτιστική Πρωτεύουσα της Ευρώπης για το 2030;",
+    "options_el": [
+      "Η Αγία Νάπα",
+      "Η Λάρνακα",
+      "Η Λεμεσός",
+      "Η Λευκωσία"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой кипрский город назначен культурной столицей Европы на 2030 год?",
+        "options": [
+          "Айя-Напа",
+          "Ларнака",
+          "Лимасол",
+          "Никосия"
+        ]
+      },
+      "en": {
+        "question": "Which Cypriot city has been designated a European Capital of Culture for 2030?",
+        "options": [
+          "Ayia Napa",
+          "Larnaka",
+          "Limassol",
+          "Nicosia"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Назначение Ларнаки подтверждено сообщением Еврокомиссии, опубликованным в июне 2026 года. Это назначение на будущий год, а не уже прошедшее событие.",
+      "en": "Larnaka's designation was confirmed in a Commission communication published in June 2026. This is a designation for a future year, not an event that has already taken place."
+    },
+    "vocab_ids": [
+      "cyv_news_0001",
+      "cyv_news_0002",
+      "cyv_news_0003",
+      "cyv_news_0004",
+      "cyv_news_0005",
+      "cyv_news_0006",
+      "cyv_news_0007",
+      "cyv_news_0008",
+      "cyv_news_0009",
+      "cyv_news_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0008",
+    "fact_id": "cyf_news_0008",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια ημερομηνία έγιναν οι βουλευτικές εκλογές του 2026;",
+    "options_el": [
+      "Στις 24 Μαΐου 2026",
+      "Στις 30 Μαΐου 2021",
+      "Στις 12 Φεβρουαρίου 2023",
+      "Στις 9 Ιουνίου 2024"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какого числа состоялись парламентские выборы 2026 года?",
+        "options": [
+          "24 мая 2026 года",
+          "30 мая 2021 года",
+          "12 февраля 2023 года",
+          "9 июня 2024 года"
+        ]
+      },
+      "en": {
+        "question": "On which date were the 2026 parliamentary elections held?",
+        "options": [
+          "24 May 2026",
+          "30 May 2021",
+          "12 February 2023",
+          "9 June 2024"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Парламентские выборы 2026 года состоялись 24 мая.",
+      "en": "The 2026 parliamentary elections took place on 24 May."
+    },
+    "vocab_ids": [
+      "cyv_news_0001",
+      "cyv_news_0002",
+      "cyv_news_0003",
+      "cyv_news_0004",
+      "cyv_news_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0009",
+    "fact_id": "cyf_news_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο ήταν το σύνθημα της κυπριακής Προεδρίας του Συμβουλίου της ΕΕ το 2026;",
+    "options_el": [
+      "Ευρώπη κοντά στους πολίτες",
+      "Προστατεύοντας το μέλλον της Ευρώπης",
+      "Μαζί για μια ισχυρότερη Ευρώπη",
+      "Μια Αυτόνομη Ένωση. Ανοιχτή στον Κόσμο"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Каков был девиз кипрского председательства в Совете ЕС в 2026 году?",
+        "options": [
+          "Европа рядом с гражданами",
+          "Защищая будущее Европы",
+          "Вместе ради более сильной Европы",
+          "Автономный Союз. Открытый миру"
+        ]
+      },
+      "en": {
+        "question": "What was the motto of the Cypriot Council of the EU presidency in 2026?",
+        "options": [
+          "Europe close to its citizens",
+          "Protecting Europe's future",
+          "Together for a stronger Europe",
+          "An Autonomous Union. Open to the World"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Девиз председательства — «Автономный Союз. Открытый миру».",
+      "en": "The presidency's motto was “An Autonomous Union. Open to the World”."
+    },
+    "vocab_ids": [
+      "cyv_news_0011",
+      "cyv_news_0012",
+      "cyv_news_0013",
+      "cyv_news_0014",
+      "cyv_news_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "NEWS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — Presidency schedule and trios",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_news_0010",
+    "fact_id": "cyf_news_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποιες δύο χώρες σχημάτισε η Κύπρος την τριάδα Προεδριών 2025–2026;",
+    "options_el": [
+      "Με τη Γαλλία και τη Γερμανία",
+      "Με την Ισπανία και την Πορτογαλία",
+      "Με την Πολωνία και τη Δανία",
+      "Με την Ιρλανδία και τη Λιθουανία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "С какими двумя странами Кипр составил тройку председательств 2025–2026?",
+        "options": [
+          "С Францией и Германией",
+          "С Испанией и Португалией",
+          "С Польшей и Данией",
+          "С Ирландией и Литвой"
+        ]
+      },
+      "en": {
+        "question": "With which two countries did Cyprus form the 2025–2026 presidency trio?",
+        "options": [
+          "France and Germany",
+          "Spain and Portugal",
+          "Poland and Denmark",
+          "Ireland and Lithuania"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Польша председательствовала в первом полугодии 2025 года, Дания — во втором, Кипр — в первом полугодии 2026 года.",
+      "en": "Poland held the presidency in the first half of 2025, Denmark in the second, and Cyprus in the first half of 2026."
+    },
+    "vocab_ids": [
+      "cyv_news_0011",
+      "cyv_news_0012",
+      "cyv_news_0013",
+      "cyv_news_0014",
+      "cyv_news_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

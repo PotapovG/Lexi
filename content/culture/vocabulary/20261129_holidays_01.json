@@ -1,0 +1,922 @@
+[
+  {
+    "id": "cyv_holidays_0001",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η αργία",
+    "translations": {
+      "ru": "нерабочий праздничный день",
+      "en": "public holiday"
+    },
+    "example_el": "Μια γιορτή δεν είναι πάντα αργία. Ένα φεστιβάλ ή καρναβάλι μπορεί να περιλαμβάνει παρέλαση.",
+    "example_translations": {
+      "ru": "Праздник не всегда является нерабочим днём. Фестиваль или карнавал может включать шествие.",
+      "en": "A celebration is not always a public holiday. A festival or carnival may include a parade."
+    },
+    "question_ids": [
+      "cyq_holidays_0001",
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0002",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η γιορτή",
+    "translations": {
+      "ru": "праздник",
+      "en": "celebration"
+    },
+    "example_el": "Μια γιορτή δεν είναι πάντα αργία. Ένα φεστιβάλ ή καρναβάλι μπορεί να περιλαμβάνει παρέλαση.",
+    "example_translations": {
+      "ru": "Праздник не всегда является нерабочим днём. Фестиваль или карнавал может включать шествие.",
+      "en": "A celebration is not always a public holiday. A festival or carnival may include a parade."
+    },
+    "question_ids": [
+      "cyq_holidays_0001",
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3206"
+  },
+  {
+    "id": "cyv_holidays_0003",
+    "topic": "HOLIDAYS",
+    "lemma_el": "το φεστιβάλ",
+    "translations": {
+      "ru": "фестиваль",
+      "en": "festival"
+    },
+    "example_el": "Μια γιορτή δεν είναι πάντα αργία. Ένα φεστιβάλ ή καρναβάλι μπορεί να περιλαμβάνει παρέλαση.",
+    "example_translations": {
+      "ru": "Праздник не всегда является нерабочим днём. Фестиваль или карнавал может включать шествие.",
+      "en": "A celebration is not always a public holiday. A festival or carnival may include a parade."
+    },
+    "question_ids": [
+      "cyq_holidays_0001",
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_4754d2a64ff2e6216f18"
+  },
+  {
+    "id": "cyv_holidays_0004",
+    "topic": "HOLIDAYS",
+    "lemma_el": "το καρναβάλι",
+    "translations": {
+      "ru": "карнавал",
+      "en": "carnival"
+    },
+    "example_el": "Μια γιορτή δεν είναι πάντα αργία. Ένα φεστιβάλ ή καρναβάλι μπορεί να περιλαμβάνει παρέλαση.",
+    "example_translations": {
+      "ru": "Праздник не всегда является нерабочим днём. Фестиваль или карнавал может включать шествие.",
+      "en": "A celebration is not always a public holiday. A festival or carnival may include a parade."
+    },
+    "question_ids": [
+      "cyq_holidays_0001",
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0005",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η παρέλαση",
+    "translations": {
+      "ru": "парад, шествие",
+      "en": "parade"
+    },
+    "example_el": "Μια γιορτή δεν είναι πάντα αργία. Ένα φεστιβάλ ή καρναβάλι μπορεί να περιλαμβάνει παρέλαση.",
+    "example_translations": {
+      "ru": "Праздник не всегда является нерабочим днём. Фестиваль или карнавал может включать шествие.",
+      "en": "A celebration is not always a public holiday. A festival or carnival may include a parade."
+    },
+    "question_ids": [
+      "cyq_holidays_0001",
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_fbb5691dc69d691c0282"
+  },
+  {
+    "id": "cyv_holidays_0006",
+    "topic": "HOLIDAYS",
+    "lemma_el": "το Πάσχα",
+    "translations": {
+      "ru": "Пасха",
+      "en": "Easter"
+    },
+    "example_el": "Στο εορτολόγιο βρίσκουμε τα Χριστούγεννα, τα Θεοφάνια, τον Ευαγγελισμό, το Πάσχα και την Πεντηκοστή.",
+    "example_translations": {
+      "ru": "В церковном календаре есть Рождество, Богоявление, Благовещение, Пасха и Пятидесятница.",
+      "en": "The church calendar includes Christmas, Epiphany, the Annunciation, Easter and Pentecost."
+    },
+    "question_ids": [
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0008",
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0007",
+    "topic": "HOLIDAYS",
+    "lemma_el": "τα Χριστούγεννα",
+    "translations": {
+      "ru": "Рождество",
+      "en": "Christmas"
+    },
+    "example_el": "Στο εορτολόγιο βρίσκουμε τα Χριστούγεννα, τα Θεοφάνια, τον Ευαγγελισμό, το Πάσχα και την Πεντηκοστή.",
+    "example_translations": {
+      "ru": "В церковном календаре есть Рождество, Богоявление, Благовещение, Пасха и Пятидесятница.",
+      "en": "The church calendar includes Christmas, Epiphany, the Annunciation, Easter and Pentecost."
+    },
+    "question_ids": [
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0008",
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0008",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η Πεντηκοστή",
+    "translations": {
+      "ru": "Пятидесятница",
+      "en": "Pentecost"
+    },
+    "example_el": "Στο εορτολόγιο βρίσκουμε τα Χριστούγεννα, τα Θεοφάνια, τον Ευαγγελισμό, το Πάσχα και την Πεντηκοστή.",
+    "example_translations": {
+      "ru": "В церковном календаре есть Рождество, Богоявление, Благовещение, Пасха и Пятидесятница.",
+      "en": "The church calendar includes Christmas, Epiphany, the Annunciation, Easter and Pentecost."
+    },
+    "question_ids": [
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0008",
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0009",
+    "topic": "HOLIDAYS",
+    "lemma_el": "τα Θεοφάνια",
+    "translations": {
+      "ru": "Богоявление",
+      "en": "Epiphany"
+    },
+    "example_el": "Στο εορτολόγιο βρίσκουμε τα Χριστούγεννα, τα Θεοφάνια, τον Ευαγγελισμό, το Πάσχα και την Πεντηκοστή.",
+    "example_translations": {
+      "ru": "В церковном календаре есть Рождество, Богоявление, Благовещение, Пасха и Пятидесятница.",
+      "en": "The church calendar includes Christmas, Epiphany, the Annunciation, Easter and Pentecost."
+    },
+    "question_ids": [
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0008",
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0010",
+    "topic": "HOLIDAYS",
+    "lemma_el": "ο Ευαγγελισμός",
+    "translations": {
+      "ru": "Благовещение",
+      "en": "Annunciation"
+    },
+    "example_el": "Στο εορτολόγιο βρίσκουμε τα Χριστούγεννα, τα Θεοφάνια, τον Ευαγγελισμό, το Πάσχα και την Πεντηκοστή.",
+    "example_translations": {
+      "ru": "В церковном календаре есть Рождество, Богоявление, Благовещение, Пасха и Пятидесятница.",
+      "en": "The church calendar includes Christmas, Epiphany, the Annunciation, Easter and Pentecost."
+    },
+    "question_ids": [
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0008",
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0011",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η νηστεία",
+    "translations": {
+      "ru": "пост",
+      "en": "fasting"
+    },
+    "example_el": "Η Καθαρά Δευτέρα συνδέεται με τη νηστεία. Αργότερα έρχονται η Μεγάλη Παρασκευή, η Κυριακή του Πάσχα και η Δευτέρα του Πάσχα.",
+    "example_translations": {
+      "ru": "Чистый понедельник связан с постом. Позже наступают Страстная пятница, Пасхальное воскресенье и Пасхальный понедельник.",
+      "en": "Green Monday is associated with fasting. Later come Good Friday, Easter Sunday and Easter Monday."
+    },
+    "question_ids": [
+      "cyq_holidays_0009",
+      "cyq_holidays_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0012",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η Καθαρά Δευτέρα",
+    "translations": {
+      "ru": "Чистый понедельник",
+      "en": "Green Monday"
+    },
+    "example_el": "Η Καθαρά Δευτέρα συνδέεται με τη νηστεία. Αργότερα έρχονται η Μεγάλη Παρασκευή, η Κυριακή του Πάσχα και η Δευτέρα του Πάσχα.",
+    "example_translations": {
+      "ru": "Чистый понедельник связан с постом. Позже наступают Страстная пятница, Пасхальное воскресенье и Пасхальный понедельник.",
+      "en": "Green Monday is associated with fasting. Later come Good Friday, Easter Sunday and Easter Monday."
+    },
+    "question_ids": [
+      "cyq_holidays_0009",
+      "cyq_holidays_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0013",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η Μεγάλη Παρασκευή",
+    "translations": {
+      "ru": "Страстная пятница",
+      "en": "Good Friday"
+    },
+    "example_el": "Η Καθαρά Δευτέρα συνδέεται με τη νηστεία. Αργότερα έρχονται η Μεγάλη Παρασκευή, η Κυριακή του Πάσχα και η Δευτέρα του Πάσχα.",
+    "example_translations": {
+      "ru": "Чистый понедельник связан с постом. Позже наступают Страстная пятница, Пасхальное воскресенье и Пасхальный понедельник.",
+      "en": "Green Monday is associated with fasting. Later come Good Friday, Easter Sunday and Easter Monday."
+    },
+    "question_ids": [
+      "cyq_holidays_0009",
+      "cyq_holidays_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0014",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η Κυριακή του Πάσχα",
+    "translations": {
+      "ru": "Пасхальное воскресенье",
+      "en": "Easter Sunday"
+    },
+    "example_el": "Η Καθαρά Δευτέρα συνδέεται με τη νηστεία. Αργότερα έρχονται η Μεγάλη Παρασκευή, η Κυριακή του Πάσχα και η Δευτέρα του Πάσχα.",
+    "example_translations": {
+      "ru": "Чистый понедельник связан с постом. Позже наступают Страстная пятница, Пасхальное воскресенье и Пасхальный понедельник.",
+      "en": "Green Monday is associated with fasting. Later come Good Friday, Easter Sunday and Easter Monday."
+    },
+    "question_ids": [
+      "cyq_holidays_0009",
+      "cyq_holidays_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0015",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η Δευτέρα του Πάσχα",
+    "translations": {
+      "ru": "Пасхальный понедельник",
+      "en": "Easter Monday"
+    },
+    "example_el": "Η Καθαρά Δευτέρα συνδέεται με τη νηστεία. Αργότερα έρχονται η Μεγάλη Παρασκευή, η Κυριακή του Πάσχα και η Δευτέρα του Πάσχα.",
+    "example_translations": {
+      "ru": "Чистый понедельник связан с постом. Позже наступают Страстная пятница, Пасхальное воскресенье и Пасхальный понедельник.",
+      "en": "Green Monday is associated with fasting. Later come Good Friday, Easter Sunday and Easter Monday."
+    },
+    "question_ids": [
+      "cyq_holidays_0009",
+      "cyq_holidays_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0016",
+    "topic": "HOLIDAYS",
+    "lemma_el": "ο χορός",
+    "translations": {
+      "ru": "танец",
+      "en": "dance"
+    },
+    "example_el": "Στο πανηγύρι βλέπουμε παραδοσιακές στολές, χορό και θέατρο σκιών. Ακούμε επίσης μουσική.",
+    "example_translations": {
+      "ru": "На народном празднике видим традиционные костюмы, танцы и театр теней. Также слушаем музыку.",
+      "en": "At the fair we see traditional costumes, dancing and shadow theatre. We also hear music."
+    },
+    "question_ids": [
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0189"
+  },
+  {
+    "id": "cyv_holidays_0017",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η μουσική",
+    "translations": {
+      "ru": "музыка",
+      "en": "music"
+    },
+    "example_el": "Στο πανηγύρι βλέπουμε παραδοσιακές στολές, χορό και θέατρο σκιών. Ακούμε επίσης μουσική.",
+    "example_translations": {
+      "ru": "На народном празднике видим традиционные костюмы, танцы и театр теней. Также слушаем музыку.",
+      "en": "At the fair we see traditional costumes, dancing and shadow theatre. We also hear music."
+    },
+    "question_ids": [
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_e0dba48722b6fe"
+  },
+  {
+    "id": "cyv_holidays_0018",
+    "topic": "HOLIDAYS",
+    "lemma_el": "η στολή",
+    "translations": {
+      "ru": "костюм, форма",
+      "en": "costume, uniform"
+    },
+    "example_el": "Στο πανηγύρι βλέπουμε παραδοσιακές στολές, χορό και θέατρο σκιών. Ακούμε επίσης μουσική.",
+    "example_translations": {
+      "ru": "На народном празднике видим традиционные костюмы, танцы и театр теней. Также слушаем музыку.",
+      "en": "At the fair we see traditional costumes, dancing and shadow theatre. We also hear music."
+    },
+    "question_ids": [
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0019",
+    "topic": "HOLIDAYS",
+    "lemma_el": "το πανηγύρι",
+    "translations": {
+      "ru": "традиционная ярмарка, народный праздник",
+      "en": "traditional fair"
+    },
+    "example_el": "Στο πανηγύρι βλέπουμε παραδοσιακές στολές, χορό και θέατρο σκιών. Ακούμε επίσης μουσική.",
+    "example_translations": {
+      "ru": "На народном празднике видим традиционные костюмы, танцы и театр теней. Также слушаем музыку.",
+      "en": "At the fair we see traditional costumes, dancing and shadow theatre. We also hear music."
+    },
+    "question_ids": [
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_holidays_0020",
+    "topic": "HOLIDAYS",
+    "lemma_el": "το θέατρο σκιών",
+    "translations": {
+      "ru": "театр теней",
+      "en": "shadow theatre"
+    },
+    "example_el": "Στο πανηγύρι βλέπουμε παραδοσιακές στολές, χορό και θέατρο σκιών. Ακούμε επίσης μουσική.",
+    "example_translations": {
+      "ru": "На народном празднике видим традиционные костюмы, танцы и театр теней. Также слушаем музыку.",
+      "en": "At the fair we see traditional costumes, dancing and shadow theatre. We also hear music."
+    },
+    "question_ids": [
+      "cyq_holidays_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

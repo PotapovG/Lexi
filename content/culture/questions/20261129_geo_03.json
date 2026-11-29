@@ -1,0 +1,580 @@
+[
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0053",
+    "fact_id": "cyf_geo_0053",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια τριάδα κάστρων βρίσκεται στη βόρεια οροσειρά;",
+    "options_el": [
+      "Κολόσσι, Πάφος και Λάρνακα",
+      "Λεμεσός, Πάφος και Κολόσσι",
+      "Λάρνακα, Λεμεσός και Πάφος",
+      "Άγιος Ιλαρίων, Βουφαβέντο και Καντάρα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какие три замка находятся в северном хребте?",
+        "options": [
+          "Колосси, Пафос и Ларнака",
+          "Лимасол, Пафос и Колосси",
+          "Ларнака, Лимасол и Пафос",
+          "Святой Иларион, Буффавенто и Кантара"
+        ]
+      },
+      "en": {
+        "question": "Which three castles are in the northern range?",
+        "options": [
+          "Kolossi, Paphos and Larnaca",
+          "Limassol, Paphos and Kolossi",
+          "Larnaca, Limassol and Paphos",
+          "St Hilarion, Buffavento and Kantara"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Замки Святого Илариона, Буффавенто и Кантара расположены в северном хребте.",
+      "en": "St Hilarion, Buffavento and Kantara lie in the northern range."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0054",
+    "fact_id": "cyf_geo_0054",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο άκρο της Κύπρου καταλαμβάνει η χερσόνησος του Ακάμα;",
+    "options_el": [
+      "Το νοτιοανατολικό",
+      "Το κεντρικό ορεινό τμήμα",
+      "Το βορειοδυτικό",
+      "Το βορειοανατολικό"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какую оконечность Кипра занимает полуостров Акамас?",
+        "options": [
+          "Юго-восточную",
+          "Центральную горную часть",
+          "Северо-западную",
+          "Северо-восточную"
+        ]
+      },
+      "en": {
+        "question": "Which corner of Cyprus does the Akamas peninsula occupy?",
+        "options": [
+          "The southeast",
+          "The central mountains",
+          "The northwest",
+          "The northeast"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Акамас занимает северо-западную оконечность острова.",
+      "en": "Akamas occupies the island's northwestern corner."
+    },
+    "vocab_ids": [
+      "cyv_geo_0021",
+      "cyv_geo_0022",
+      "cyv_geo_0023",
+      "cyv_geo_0024",
+      "cyv_geo_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0055",
+    "fact_id": "cyf_geo_0055",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Το ακρωτήριο Αρναούτης βρίσκεται στη χερσόνησο του ___.",
+    "options_el": [
+      "Πηλίου",
+      "Ακάμα",
+      "Ακρωτηρίου",
+      "Σινά"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Мыс Арнаутис находится на полуострове ___.",
+        "options": [
+          "Пелион",
+          "Акамас",
+          "Акротири",
+          "Синай"
+        ]
+      },
+      "en": {
+        "question": "Cape Arnaoutis is on the ___ peninsula.",
+        "options": [
+          "Pelion",
+          "Akamas",
+          "Akrotiri",
+          "Sinai"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Арнаутис — мыс полуострова Акамас.",
+      "en": "Arnaoutis is a cape on the Akamas peninsula."
+    },
+    "vocab_ids": [
+      "cyv_geo_0021",
+      "cyv_geo_0022",
+      "cyv_geo_0023",
+      "cyv_geo_0024",
+      "cyv_geo_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+      "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0056",
+    "fact_id": "cyf_geo_0056",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιο ευρωπαϊκό δίκτυο προστατευόμενων περιοχών εντάσσεται ο Ακάμας;",
+    "options_el": [
+      "Στο Natura 2000",
+      "Στην Ευρωζώνη ως δασικό δίκτυο",
+      "Στο διαστημικό πρόγραμμα Galileo",
+      "Στο σιδηροδρομικό δίκτυο Eurostar"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "В какую европейскую сеть охраняемых территорий входит Акамас?",
+        "options": [
+          "В Natura 2000",
+          "В еврозону как лесную сеть",
+          "В космическую программу Galileo",
+          "В железнодорожную сеть Eurostar"
+        ]
+      },
+      "en": {
+        "question": "Which European network of protected areas includes Akamas?",
+        "options": [
+          "Natura 2000",
+          "The euro area as a forest network",
+          "The Galileo space programme",
+          "The Eurostar railway network"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Акамас входит в сеть Natura 2000.",
+      "en": "Akamas forms part of Natura 2000."
+    },
+    "vocab_ids": [
+      "cyv_geo_0071",
+      "cyv_geo_0072",
+      "cyv_geo_0073",
+      "cyv_geo_0074",
+      "cyv_geo_0075"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0057",
+    "fact_id": "cyf_geo_0057",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιον ποταμό κατασκευάστηκε το φράγμα του Κούρη;",
+    "options_el": [
+      "Στον Πεδιαίο",
+      "Στον Καρκώτη",
+      "Στον Γιαλιά",
+      "Στον Κούρη"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "На какой реке построена плотина Курис?",
+        "options": [
+          "На Педиеосе",
+          "На Каркотисе",
+          "На Ялиасе",
+          "На Курисе"
+        ]
+      },
+      "en": {
+        "question": "On which river was Kouris Dam built?",
+        "options": [
+          "The Pedieos",
+          "The Karkotis",
+          "The Yialias",
+          "The Kouris"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Плотина Курис построена на одноимённой реке.",
+      "en": "Kouris Dam was built on the river of the same name."
+    },
+    "vocab_ids": [
+      "cyv_geo_0041",
+      "cyv_geo_0042",
+      "cyv_geo_0043",
+      "cyv_geo_0044",
+      "cyv_geo_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Water Development Department — Catalogue of reservoirs",
+      "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0058",
+    "fact_id": "cyf_geo_0058",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Το φράγμα του Ασπρόκρεμμου κατασκευάστηκε στον ___.",
+    "options_el": [
+      "Καρκώτη",
+      "Σερράχη",
+      "Ξερό Ποταμό",
+      "Πεδιαίο"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Плотина Аспрокреммос построена на реке ___.",
+        "options": [
+          "Каркотис",
+          "Серрахис",
+          "Ксерос",
+          "Педиеос"
+        ]
+      },
+      "en": {
+        "question": "Asprokremmos Dam was built on the ___.",
+        "options": [
+          "Karkotis",
+          "Serrachis",
+          "Xeros Potamos",
+          "Pedieos"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Аспрокреммос — плотина на реке Ксерос.",
+      "en": "Asprokremmos is a dam on the Xeros Potamos."
+    },
+    "vocab_ids": [
+      "cyv_geo_0041",
+      "cyv_geo_0042",
+      "cyv_geo_0043",
+      "cyv_geo_0044",
+      "cyv_geo_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Troodos ophiolite",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page47_en/page47_en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0059",
+    "fact_id": "cyf_geo_0059",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι αντιπροσωπεύει γεωλογικά ο οφιόλιθος του Τροόδους;",
+    "options_el": [
+      "Κοραλλιογενές νησί που δημιουργήθηκε τον περασμένο αιώνα",
+      "Τμήμα αρχαίου ωκεάνιου φλοιού",
+      "Σύγχρονο παγετώνα",
+      "Τεχνητό φράγμα"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Что представляет собой офиолит Троодоса с геологической точки зрения?",
+        "options": [
+          "Коралловый остров, возникший в прошлом веке",
+          "Фрагмент древней океанической коры",
+          "Современный ледник",
+          "Искусственную плотину"
+        ]
+      },
+      "en": {
+        "question": "What does the Troodos ophiolite represent geologically?",
+        "options": [
+          "A coral island formed last century",
+          "A fragment of ancient oceanic crust",
+          "A modern glacier",
+          "An artificial dam"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Троодос включает поднявшийся фрагмент древней океанической коры.",
+      "en": "Troodos includes an uplifted fragment of ancient oceanic crust."
+    },
+    "vocab_ids": [
+      "cyv_geo_0066",
+      "cyv_geo_0067",
+      "cyv_geo_0068",
+      "cyv_geo_0069",
+      "cyv_geo_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Geological Survey Department — Mineral wealth",
+      "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page52_en/page52_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0060",
+    "fact_id": "cyf_geo_0060",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο μέταλλο συνδέεται ιδιαίτερα με τα κοιτάσματα του Τροόδους και την αρχαία οικονομία της Κύπρου;",
+    "options_el": [
+      "Ο χαλκός",
+      "Το αλουμίνιο",
+      "Το τιτάνιο",
+      "Το λίθιο"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какой металл особенно связан с месторождениями Троодоса и древней экономикой Кипра?",
+        "options": [
+          "Медь",
+          "Алюминий",
+          "Титан",
+          "Литий"
+        ]
+      },
+      "en": {
+        "question": "Which metal is particularly associated with Troodos deposits and Cyprus's ancient economy?",
+        "options": [
+          "Copper",
+          "Aluminium",
+          "Titanium",
+          "Lithium"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Разработка меди на Кипре восходит к бронзовому веку.",
+      "en": "Copper production in Cyprus dates back to the Bronze Age."
+    },
+    "vocab_ids": [
+      "cyv_geo_0066",
+      "cyv_geo_0067",
+      "cyv_geo_0068",
+      "cyv_geo_0069",
+      "cyv_geo_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

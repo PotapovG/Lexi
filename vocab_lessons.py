@@ -7,9 +7,12 @@ import hashlib
 import json
 import random
 import datetime as dt
+import unicodedata
 from pathlib import Path
 from catalog_v2 import ALL
 import topics_verbs
+import culture_adapter
+import learning_engine
 
 # Additional original teaching entries: topic|level|Greek|Russian|English.
 # Greek headwords (including noun article) are counted once, not per inflected form.
@@ -317,6 +320,69 @@ for _lang in ("ar","zh","es","pt"):
 VOCAB_BY_ID={w["id"]:w for w in VOCAB}
 THEMES=[dict(id=k,ru=r,en=e) for k,r,e,_ in topics_verbs.THEMES]+[dict(id="everyday",ru="Повседневные слова",en="Everyday words")]
 
+# A second corpus in the SAME vocabulary lesson/scoring/storage engine. The
+# frozen A1/A2 atlas above and all its IDs remain authoritative and unchanged.
+_CULTURE_CONFIG, _CULTURE_ENTRIES, CULTURE_LESSONS = culture_adapter.resources(Path(__file__).parent)
+CULTURE_VOCAB = [dict(id=w["id"],gr=w["lemma_el"],ru=w["translations"]["ru"],en=w["translations"]["en"],
+    topics=[w["topic"]],level="culture",source="source_checked_beta",resource=w) for w in _CULTURE_ENTRIES]
+CULTURE_VOCAB_BY_ID = {w["id"]:w for w in CULTURE_VOCAB}
+CULTURE_THEMES = [dict(id=t["code"],ru=t["ru"],en=t["en"]) for t in _CULTURE_CONFIG["topics"]]
+
+
+def corpus(scope="greek"):
+    if scope == "greek":return VOCAB, VOCAB_BY_ID, THEMES
+    if scope != "culture":raise ValueError("invalid vocabulary scope")
+    words=[w for w in CULTURE_VOCAB if culture_adapter.resource_current(w["resource"])]
+    return words, {w["id"]:w for w in words}, CULTURE_THEMES
+
+
+def saved_ids(db,user):
+    row=db.execute("SELECT words_json FROM vocab_batches WHERE user_id=? AND scope='culture:saved'",(user,)).fetchone()
+    return set(json.loads(row["words_json"])) if row else set()
+
+
+def save_word(db,user,body):
+    if body.get("scope")!="culture" or type(body.get("saved")) is not bool:
+        raise ValueError("invalid saved word")
+    _,by_id,_=corpus("culture");wid=body.get("id")
+    if not isinstance(wid,str) or wid not in by_id:raise ValueError("invalid word")
+    selected=saved_ids(db,user)
+    if body["saved"]:selected.add(wid)
+    else:selected.discard(wid)
+    db.execute("""INSERT INTO vocab_batches(user_id,scope,words_json,created_at) VALUES(?, 'culture:saved',?,?)
+        ON CONFLICT(user_id,scope) DO UPDATE SET words_json=excluded.words_json,created_at=excluded.created_at""",
+        (user,json.dumps(sorted(selected)),dt.datetime.now(dt.timezone.utc).isoformat()))
+    return dict(id=wid,saved=wid in selected,count=len(selected))
+
+
+def culture_word_view(w,lang,*,saved=False,known=False):
+    row=w["resource"]
+    return dict(id=w["id"],gr=w["gr"],translation=w[lang],english=w["en"],topic=w["topics"][0],
+        example=row["example_el"],exampleTranslation=row["example_translations"][lang],
+        questionIds=list(row.get("question_ids",[])),source=row["source"],
+        baseWordId=row.get("base_word_id"),knownFromGreek=known,saved=saved)
+
+
+def dictionary(db,user,lang,query="",topic="all",saved=False,offset=0,limit=50,*,ids=""):
+    if lang not in ("ru","en") or not isinstance(query,str) or len(query)>120:
+        raise ValueError("invalid dictionary query")
+    if type(offset) is not int or offset<0 or type(limit) is not int or not 1<=limit<=100:
+        raise ValueError("invalid dictionary page")
+    words,_,themes=corpus("culture")
+    if not isinstance(ids,str) or len(ids)>2500:raise ValueError("invalid vocabulary IDs")
+    wanted=set(ids.split(",")) if ids else set()
+    if wanted-set(CULTURE_VOCAB_BY_ID):raise ValueError("invalid vocabulary IDs")
+    if topic not in {t["id"] for t in themes}|{"all"}:raise ValueError("invalid topic")
+    selected=saved_ids(db,user)
+    known={r["word_id"] for r in db.execute("SELECT word_id FROM vocab_progress WHERE user_id=? AND correct>0 AND miss_debt=0",(user,))}
+    def norm(value):return ''.join(c for c in unicodedata.normalize('NFD',value.casefold()) if not unicodedata.combining(c))
+    needle=norm(query.strip())
+    matches=[w for w in words if (topic=="all" or topic in w["topics"]) and (not wanted or w["id"] in wanted) and (not saved or w["id"] in selected)
+        and (not needle or needle in norm(' '.join((w["gr"],w["ru"],w["en"],w["resource"]["example_el"],*w["resource"]["example_translations"].values()))))]
+    matches.sort(key=lambda w:(w["topics"][0],w["gr"]))
+    return dict(words=[culture_word_view(w,lang,saved=w["id"] in selected,known=w["resource"].get("base_word_id") in known)
+        for w in matches[offset:offset+limit]],total=len(matches),offset=offset,limit=limit,savedCount=len(selected))
+
 def visible_translation(w,lang):
     s=w.get(lang,"")
     if not s:return w["en"], True
@@ -347,40 +413,53 @@ def schema(db):
     );
     """)
 
-def lesson(db,user,topic,level,lang,review=False):
-    if topic not in {w["id"] for w in THEMES}|{"all"}:raise ValueError("invalid topic")
-    if level not in ("A1","A2","all"):raise ValueError("invalid level")
-    if lang not in ("ru","en","zh","ar","es","pt"):raise ValueError("invalid language")
-    words=scoped(topic,level,lang)
+def lesson(db,user,topic,level,lang,review=False,*,scope="greek",collection="all",due=False):
+    atlas,by_id,themes=corpus(scope)
+    if topic not in {w["id"] for w in themes}|{"all"}:raise ValueError("invalid topic")
+    if level not in (("all",) if scope=="culture" else ("A1","A2","all")):raise ValueError("invalid level")
+    if lang not in (("ru","en") if scope=="culture" else ("ru","en","zh","ar","es","pt")):raise ValueError("invalid language")
+    if collection not in ("all","saved") or (scope!="culture" and (collection!="all" or due)):
+        raise ValueError("invalid vocabulary collection")
+    saved=saved_ids(db,user) if scope=="culture" else set()
+    words=[w for w in atlas if (topic=="all" or topic in w["topics"]) and
+        (level=="all" or level==w["level"]) and (collection!="saved" or w["id"] in saved)]
     prog={r["word_id"]:r for r in db.execute("SELECT word_id,attempts,correct,miss_debt FROM vocab_progress WHERE user_id=?",(user,))}
     count_learned=sum(bool(prog.get(w["id"])) for w in words)
     weak=sum(bool(prog.get(w["id"]) and prog[w["id"]]["miss_debt"]>0) for w in words)
-    if review:
+    if due:
+        available={w["id"]:w for w in words}
+        selected=[]
+        for row in learning_engine.iter_due_entries(db,user,scope="culture"):
+            wid=row["card_key"].split(":",1)[0]
+            if wid in available and available[wid] not in selected:selected.append(available[wid])
+            if len(selected)==10:break
+    elif review:
         selected=[w for w in words if prog.get(w["id"]) and prog[w["id"]]["miss_debt"]>0]
         selected.sort(key=lambda w:(-prog[w["id"]]["miss_debt"],w["gr"]))
         selected=selected[:10]
     else:
-        scope=f"{topic}:{level}"
-        stored=db.execute("SELECT words_json FROM vocab_batches WHERE user_id=? AND scope=?",(user,scope)).fetchone()
+        batch_scope=f"{topic}:{level}" if scope=="greek" else f"culture:{topic}:{level}:{collection}"
+        stored=db.execute("SELECT words_json FROM vocab_batches WHERE user_id=? AND scope=?",(user,batch_scope)).fetchone()
         original=json.loads(stored["words_json"]) if stored else []
         remaining={w["id"] for w in words if w["id"] not in prog}
         # Keep an interrupted batch until all its words have been practised.
         if original and any(wid in remaining for wid in original):
-            selected=[VOCAB_BY_ID[x] for x in original if x in VOCAB_BY_ID]
+            allowed={w["id"] for w in words}
+            selected=[by_id[x] for x in original if x in by_id and x in allowed]
         else:
-            pool=[w for w in words if w["id"] not in prog]
+            pool=[w for w in words if collection=="saved" or w["id"] not in prog]
             # Deterministic per-user ordering, stable across page reloads.
-            pool.sort(key=lambda w:hashlib.sha256((user+w["id"]).encode()).digest())
+            pool.sort(key=lambda w:((prog[w["id"]]["attempts"] if collection=="saved" and w["id"] in prog else 0),hashlib.sha256((user+w["id"]).encode()).digest()))
             selected=pool[:10]
             db.execute("""INSERT INTO vocab_batches(user_id,scope,words_json,created_at)
               VALUES(?,?,?,?) ON CONFLICT(user_id,scope) DO UPDATE SET
               words_json=excluded.words_json,created_at=excluded.created_at""",
-              (user,scope,json.dumps([w["id"] for w in selected]),dt.datetime.now(dt.timezone.utc).isoformat()))
+              (user,batch_scope,json.dumps([w["id"] for w in selected]),dt.datetime.now(dt.timezone.utc).isoformat()))
     output=[]
     for i,w in enumerate(selected):
         translation,missing=visible_translation(w,lang)
         candidates=[v for v in words if v["id"]!=w["id"] and visible_translation(v,lang)[0]!=translation and not lexical_overlap.overlaps(w,v)]
-        if len(candidates)<7:candidates=[v for v in VOCAB if v["id"]!=w["id"] and visible_translation(v,lang)[0]!=translation and not lexical_overlap.overlaps(w,v)]
+        if len(candidates)<7:candidates=[v for v in atlas if v["id"]!=w["id"] and visible_translation(v,lang)[0]!=translation and not lexical_overlap.overlaps(w,v)]
         rand=random.Random(user+w["id"]+lang)
         rand.shuffle(candidates)
         direction="gr-target" if i%2==0 else "target-gr"
@@ -398,17 +477,23 @@ def lesson(db,user,topic,level,lang,review=False):
                            untranslated=missing,level=w["level"],direction=direction,
                            choices=[p[0] for p in pairs],choicesEn=[p[1] for p in pairs],
                            topic=w["topics"][0]))
-    return dict(words=output,mode="review" if review else "new",total=len(words),
+        if scope=="culture":
+            base=prog.get(w["resource"].get("base_word_id"))
+            output[-1].update(culture_word_view(w,lang,saved=w["id"] in saved,known=bool(base and base["correct"]>0 and base["miss_debt"]==0)))
+    return dict(words=output,mode="due" if due else "review" if review else "new",total=len(words),
                 learned=count_learned,weak=weak,remaining=max(0,len(words)-count_learned),
                 count=len(output),translated=sum(not x["untranslated"] for x in output))
 
 def answer(db,user,body):
+    scope=body.get("scope","greek")
+    _,by_id,_=corpus(scope)
     wid=body.get("id")
-    if not isinstance(wid,str) or wid not in VOCAB_BY_ID:raise ValueError("invalid word")
-    w=VOCAB_BY_ID[wid]
+    if not isinstance(wid,str) or wid not in by_id:raise ValueError("invalid word")
+    w=by_id[wid]
     lang=body.get("lang","ru")
     direction=body.get("direction")
-    if lang not in ("ru","en","zh","ar","es","pt") or direction not in ("gr-target","target-gr"):raise ValueError("invalid answer")
+    if lang not in (("ru","en") if scope=="culture" else ("ru","en","zh","ar","es","pt")) or direction not in ("gr-target","target-gr"):raise ValueError("invalid answer")
+    if scope=="culture" and type(body.get("srsOptIn",False)) is not bool:raise ValueError("invalid SRS opt-in")
     text,missing=visible_translation(w,lang)
     expected=text if direction=="gr-target" else w["gr"]
     selected=body.get("selected")
@@ -423,6 +508,11 @@ def answer(db,user,body):
       attempts=attempts+1,correct=correct+excluded.correct,
       miss_debt=excluded.miss_debt,updated_at=excluded.updated_at""",
       (user,wid,1,int(correct),debt,now))
-    return dict(correct=correct,answer=expected,acceptedAnswers=accepted,
+    output=dict(correct=correct,answer=expected,acceptedAnswers=accepted,
                 greekVariants=greek_variants.variants(w["gr"]),
                 missDebt=debt,untranslated=missing)
+    if scope=="culture":
+        _,srs=learning_engine.record_attempt(db,user,wid+":vocab_select","culture",-100,correct,now,srs=body.get("srsOptIn") is True)
+        output.update(example=w["resource"]["example_el"],exampleTranslation=w["resource"]["example_translations"][lang])
+        if srs:output.update(srs)
+    return output
