@@ -1,0 +1,1173 @@
+[
+  {
+    "id": "cyv_transport_0001",
+    "topic": "TRANSPORT",
+    "lemma_el": "το όχημα",
+    "translations": {
+      "ru": "транспортное средство",
+      "en": "vehicle"
+    },
+    "example_el": "Στον δρόμο κινούνται διάφορα οχήματα: αυτοκίνητα, λεωφορεία, ταξί και μοτοσικλέτες.",
+    "example_translations": {
+      "ru": "По дороге движутся разные транспортные средства: автомобили, автобусы, такси и мотоциклы.",
+      "en": "Different vehicles travel on the road: cars, buses, taxis and motorcycles."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0002",
+      "cyq_transport_0003",
+      "cyq_transport_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_ced8719e56e4560216dd"
+  },
+  {
+    "id": "cyv_transport_0002",
+    "topic": "TRANSPORT",
+    "lemma_el": "το αυτοκίνητο",
+    "translations": {
+      "ru": "автомобиль",
+      "en": "car"
+    },
+    "example_el": "Στον δρόμο κινούνται διάφορα οχήματα: αυτοκίνητα, λεωφορεία, ταξί και μοτοσικλέτες.",
+    "example_translations": {
+      "ru": "По дороге движутся разные транспортные средства: автомобили, автобусы, такси и мотоциклы.",
+      "en": "Different vehicles travel on the road: cars, buses, taxis and motorcycles."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0002",
+      "cyq_transport_0003",
+      "cyq_transport_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0003",
+    "topic": "TRANSPORT",
+    "lemma_el": "το λεωφορείο",
+    "translations": {
+      "ru": "автобус",
+      "en": "bus"
+    },
+    "example_el": "Στον δρόμο κινούνται διάφορα οχήματα: αυτοκίνητα, λεωφορεία, ταξί και μοτοσικλέτες.",
+    "example_translations": {
+      "ru": "По дороге движутся разные транспортные средства: автомобили, автобусы, такси и мотоциклы.",
+      "en": "Different vehicles travel on the road: cars, buses, taxis and motorcycles."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0002",
+      "cyq_transport_0003",
+      "cyq_transport_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0004",
+    "topic": "TRANSPORT",
+    "lemma_el": "το ταξί",
+    "translations": {
+      "ru": "такси",
+      "en": "taxi"
+    },
+    "example_el": "Στον δρόμο κινούνται διάφορα οχήματα: αυτοκίνητα, λεωφορεία, ταξί και μοτοσικλέτες.",
+    "example_translations": {
+      "ru": "По дороге движутся разные транспортные средства: автомобили, автобусы, такси и мотоциклы.",
+      "en": "Different vehicles travel on the road: cars, buses, taxis and motorcycles."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0002",
+      "cyq_transport_0003",
+      "cyq_transport_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0005",
+    "topic": "TRANSPORT",
+    "lemma_el": "η μοτοσικλέτα",
+    "translations": {
+      "ru": "мотоцикл",
+      "en": "motorcycle"
+    },
+    "example_el": "Στον δρόμο κινούνται διάφορα οχήματα: αυτοκίνητα, λεωφορεία, ταξί και μοτοσικλέτες.",
+    "example_translations": {
+      "ru": "По дороге движутся разные транспортные средства: автомобили, автобусы, такси и мотоциклы.",
+      "en": "Different vehicles travel on the road: cars, buses, taxis and motorcycles."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0002",
+      "cyq_transport_0003",
+      "cyq_transport_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0025"
+  },
+  {
+    "id": "cyv_transport_0006",
+    "topic": "TRANSPORT",
+    "lemma_el": "οδηγώ",
+    "translations": {
+      "ru": "водить",
+      "en": "drive"
+    },
+    "example_el": "Ο οδηγός έχει άδεια οδήγησης και ασφάλιση για το όχημα. Φορά ζώνη ασφαλείας όταν οδηγεί.",
+    "example_translations": {
+      "ru": "У водителя есть водительское удостоверение и страховка на машину. Во время вождения он пристёгивает ремень.",
+      "en": "The driver has a driving licence and vehicle insurance. The driver wears a seat belt while driving."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0010",
+      "cyq_transport_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0007",
+    "topic": "TRANSPORT",
+    "lemma_el": "ο οδηγός",
+    "translations": {
+      "ru": "водитель",
+      "en": "driver"
+    },
+    "example_el": "Ο οδηγός έχει άδεια οδήγησης και ασφάλιση για το όχημα. Φορά ζώνη ασφαλείας όταν οδηγεί.",
+    "example_translations": {
+      "ru": "У водителя есть водительское удостоверение и страховка на машину. Во время вождения он пристёгивает ремень.",
+      "en": "The driver has a driving licence and vehicle insurance. The driver wears a seat belt while driving."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0010",
+      "cyq_transport_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0008",
+    "topic": "TRANSPORT",
+    "lemma_el": "η άδεια οδήγησης",
+    "translations": {
+      "ru": "водительское удостоверение",
+      "en": "driving licence"
+    },
+    "example_el": "Ο οδηγός έχει άδεια οδήγησης και ασφάλιση για το όχημα. Φορά ζώνη ασφαλείας όταν οδηγεί.",
+    "example_translations": {
+      "ru": "У водителя есть водительское удостоверение и страховка на машину. Во время вождения он пристёгивает ремень.",
+      "en": "The driver has a driving licence and vehicle insurance. The driver wears a seat belt while driving."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0010",
+      "cyq_transport_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0032"
+  },
+  {
+    "id": "cyv_transport_0009",
+    "topic": "TRANSPORT",
+    "lemma_el": "η ασφάλιση",
+    "translations": {
+      "ru": "страхование",
+      "en": "insurance"
+    },
+    "example_el": "Ο οδηγός έχει άδεια οδήγησης και ασφάλιση για το όχημα. Φορά ζώνη ασφαλείας όταν οδηγεί.",
+    "example_translations": {
+      "ru": "У водителя есть водительское удостоверение и страховка на машину. Во время вождения он пристёгивает ремень.",
+      "en": "The driver has a driving licence and vehicle insurance. The driver wears a seat belt while driving."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0010",
+      "cyq_transport_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_824b337984f4d7f3bc08"
+  },
+  {
+    "id": "cyv_transport_0010",
+    "topic": "TRANSPORT",
+    "lemma_el": "η ζώνη ασφαλείας",
+    "translations": {
+      "ru": "ремень безопасности",
+      "en": "seat belt"
+    },
+    "example_el": "Ο οδηγός έχει άδεια οδήγησης και ασφάλιση για το όχημα. Φορά ζώνη ασφαλείας όταν οδηγεί.",
+    "example_translations": {
+      "ru": "У водителя есть водительское удостоверение и страховка на машину. Во время вождения он пристёгивает ремень.",
+      "en": "The driver has a driving licence and vehicle insurance. The driver wears a seat belt while driving."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0010",
+      "cyq_transport_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0011",
+    "topic": "TRANSPORT",
+    "lemma_el": "ο δρόμος",
+    "translations": {
+      "ru": "дорога",
+      "en": "road"
+    },
+    "example_el": "Στον δρόμο υπάρχει κυκλοφορία και διάβαση πεζών. Ο αυτοκινητόδρομος είναι διαφορετικός τύπος δρόμου.",
+    "example_translations": {
+      "ru": "На дороге есть движение и пешеходный переход. Автомагистраль — другой тип дороги.",
+      "en": "The road has traffic and a pedestrian crossing. A motorway is a different type of road."
+    },
+    "question_ids": [
+      "cyq_transport_0008",
+      "cyq_transport_0009",
+      "cyq_transport_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0012",
+    "topic": "TRANSPORT",
+    "lemma_el": "η κυκλοφορία",
+    "translations": {
+      "ru": "дорожное движение",
+      "en": "traffic"
+    },
+    "example_el": "Στον δρόμο υπάρχει κυκλοφορία και διάβαση πεζών. Ο αυτοκινητόδρομος είναι διαφορετικός τύπος δρόμου.",
+    "example_translations": {
+      "ru": "На дороге есть движение и пешеходный переход. Автомагистраль — другой тип дороги.",
+      "en": "The road has traffic and a pedestrian crossing. A motorway is a different type of road."
+    },
+    "question_ids": [
+      "cyq_transport_0008",
+      "cyq_transport_0009",
+      "cyq_transport_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0028"
+  },
+  {
+    "id": "cyv_transport_0013",
+    "topic": "TRANSPORT",
+    "lemma_el": "ο αυτοκινητόδρομος",
+    "translations": {
+      "ru": "автомагистраль",
+      "en": "motorway"
+    },
+    "example_el": "Στον δρόμο υπάρχει κυκλοφορία και διάβαση πεζών. Ο αυτοκινητόδρομος είναι διαφορετικός τύπος δρόμου.",
+    "example_translations": {
+      "ru": "На дороге есть движение и пешеходный переход. Автомагистраль — другой тип дороги.",
+      "en": "The road has traffic and a pedestrian crossing. A motorway is a different type of road."
+    },
+    "question_ids": [
+      "cyq_transport_0008",
+      "cyq_transport_0009",
+      "cyq_transport_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_e6b5c52e06be649e5c45"
+  },
+  {
+    "id": "cyv_transport_0014",
+    "topic": "TRANSPORT",
+    "lemma_el": "η διάβαση",
+    "translations": {
+      "ru": "переход",
+      "en": "crossing"
+    },
+    "example_el": "Στον δρόμο υπάρχει κυκλοφορία και διάβαση πεζών. Ο αυτοκινητόδρομος είναι διαφορετικός τύπος δρόμου.",
+    "example_translations": {
+      "ru": "На дороге есть движение и пешеходный переход. Автомагистраль — другой тип дороги.",
+      "en": "The road has traffic and a pedestrian crossing. A motorway is a different type of road."
+    },
+    "question_ids": [
+      "cyq_transport_0008",
+      "cyq_transport_0009",
+      "cyq_transport_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0037"
+  },
+  {
+    "id": "cyv_transport_0015",
+    "topic": "TRANSPORT",
+    "lemma_el": "ο πεζός",
+    "translations": {
+      "ru": "пешеход",
+      "en": "pedestrian"
+    },
+    "example_el": "Στον δρόμο υπάρχει κυκλοφορία και διάβαση πεζών. Ο αυτοκινητόδρομος είναι διαφορετικός τύπος δρόμου.",
+    "example_translations": {
+      "ru": "На дороге есть движение и пешеходный переход. Автомагистраль — другой тип дороги.",
+      "en": "The road has traffic and a pedestrian crossing. A motorway is a different type of road."
+    },
+    "question_ids": [
+      "cyq_transport_0008",
+      "cyq_transport_0009",
+      "cyq_transport_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0036"
+  },
+  {
+    "id": "cyv_transport_0016",
+    "topic": "TRANSPORT",
+    "lemma_el": "η ταχύτητα",
+    "translations": {
+      "ru": "скорость",
+      "en": "speed"
+    },
+    "example_el": "Η πινακίδα δείχνει το όριο ταχύτητας. Άλλες πινακίδες αφορούν τη στάθμευση και την προσπέραση.",
+    "example_translations": {
+      "ru": "Знак показывает ограничение скорости. Другие знаки относятся к парковке и обгону.",
+      "en": "The sign shows the speed limit. Other signs concern parking and overtaking."
+    },
+    "question_ids": [
+      "cyq_transport_0006",
+      "cyq_transport_0008",
+      "cyq_transport_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0026"
+  },
+  {
+    "id": "cyv_transport_0017",
+    "topic": "TRANSPORT",
+    "lemma_el": "το όριο",
+    "translations": {
+      "ru": "предел, ограничение",
+      "en": "limit"
+    },
+    "example_el": "Η πινακίδα δείχνει το όριο ταχύτητας. Άλλες πινακίδες αφορούν τη στάθμευση και την προσπέραση.",
+    "example_translations": {
+      "ru": "Знак показывает ограничение скорости. Другие знаки относятся к парковке и обгону.",
+      "en": "The sign shows the speed limit. Other signs concern parking and overtaking."
+    },
+    "question_ids": [
+      "cyq_transport_0006",
+      "cyq_transport_0008",
+      "cyq_transport_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0018",
+    "topic": "TRANSPORT",
+    "lemma_el": "η πινακίδα",
+    "translations": {
+      "ru": "знак, табличка",
+      "en": "sign"
+    },
+    "example_el": "Η πινακίδα δείχνει το όριο ταχύτητας. Άλλες πινακίδες αφορούν τη στάθμευση και την προσπέραση.",
+    "example_translations": {
+      "ru": "Знак показывает ограничение скорости. Другие знаки относятся к парковке и обгону.",
+      "en": "The sign shows the speed limit. Other signs concern parking and overtaking."
+    },
+    "question_ids": [
+      "cyq_transport_0006",
+      "cyq_transport_0008",
+      "cyq_transport_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0019",
+    "topic": "TRANSPORT",
+    "lemma_el": "η στάθμευση",
+    "translations": {
+      "ru": "парковка",
+      "en": "parking"
+    },
+    "example_el": "Η πινακίδα δείχνει το όριο ταχύτητας. Άλλες πινακίδες αφορούν τη στάθμευση και την προσπέραση.",
+    "example_translations": {
+      "ru": "Знак показывает ограничение скорости. Другие знаки относятся к парковке и обгону.",
+      "en": "The sign shows the speed limit. Other signs concern parking and overtaking."
+    },
+    "question_ids": [
+      "cyq_transport_0006",
+      "cyq_transport_0008",
+      "cyq_transport_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0035"
+  },
+  {
+    "id": "cyv_transport_0020",
+    "topic": "TRANSPORT",
+    "lemma_el": "η προσπέραση",
+    "translations": {
+      "ru": "обгон",
+      "en": "overtaking"
+    },
+    "example_el": "Η πινακίδα δείχνει το όριο ταχύτητας. Άλλες πινακίδες αφορούν τη στάθμευση και την προσπέραση.",
+    "example_translations": {
+      "ru": "Знак показывает ограничение скорости. Другие знаки относятся к парковке и обгону.",
+      "en": "The sign shows the speed limit. Other signs concern parking and overtaking."
+    },
+    "question_ids": [
+      "cyq_transport_0006",
+      "cyq_transport_0008",
+      "cyq_transport_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_b6351a7d66dc3b7de06e"
+  },
+  {
+    "id": "cyv_transport_0021",
+    "topic": "TRANSPORT",
+    "lemma_el": "το δρομολόγιο",
+    "translations": {
+      "ru": "маршрут, рейс",
+      "en": "route, scheduled service"
+    },
+    "example_el": "Ελέγχω το ωράριο και το δρομολόγιο του υπεραστικού λεωφορείου. Αγοράζω εισιτήριο και περιμένω στη στάση.",
+    "example_translations": {
+      "ru": "Проверяю расписание и маршрут междугороднего автобуса. Покупаю билет и жду на остановке.",
+      "en": "I check the intercity bus timetable and route. I buy a ticket and wait at the stop."
+    },
+    "question_ids": [
+      "cyq_transport_0003",
+      "cyq_transport_0004",
+      "cyq_transport_0014",
+      "cyq_transport_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0022",
+    "topic": "TRANSPORT",
+    "lemma_el": "το ωράριο",
+    "translations": {
+      "ru": "расписание работы",
+      "en": "timetable, opening hours"
+    },
+    "example_el": "Ελέγχω το ωράριο και το δρομολόγιο του υπεραστικού λεωφορείου. Αγοράζω εισιτήριο και περιμένω στη στάση.",
+    "example_translations": {
+      "ru": "Проверяю расписание и маршрут междугороднего автобуса. Покупаю билет и жду на остановке.",
+      "en": "I check the intercity bus timetable and route. I buy a ticket and wait at the stop."
+    },
+    "question_ids": [
+      "cyq_transport_0003",
+      "cyq_transport_0004",
+      "cyq_transport_0014",
+      "cyq_transport_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0023",
+    "topic": "TRANSPORT",
+    "lemma_el": "το εισιτήριο",
+    "translations": {
+      "ru": "билет",
+      "en": "ticket"
+    },
+    "example_el": "Ελέγχω το ωράριο και το δρομολόγιο του υπεραστικού λεωφορείου. Αγοράζω εισιτήριο και περιμένω στη στάση.",
+    "example_translations": {
+      "ru": "Проверяю расписание и маршрут междугороднего автобуса. Покупаю билет и жду на остановке.",
+      "en": "I check the intercity bus timetable and route. I buy a ticket and wait at the stop."
+    },
+    "question_ids": [
+      "cyq_transport_0003",
+      "cyq_transport_0004",
+      "cyq_transport_0014",
+      "cyq_transport_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0024",
+    "topic": "TRANSPORT",
+    "lemma_el": "η στάση",
+    "translations": {
+      "ru": "остановка",
+      "en": "stop"
+    },
+    "example_el": "Ελέγχω το ωράριο και το δρομολόγιο του υπεραστικού λεωφορείου. Αγοράζω εισιτήριο και περιμένω στη στάση.",
+    "example_translations": {
+      "ru": "Проверяю расписание и маршрут междугороднего автобуса. Покупаю билет и жду на остановке.",
+      "en": "I check the intercity bus timetable and route. I buy a ticket and wait at the stop."
+    },
+    "question_ids": [
+      "cyq_transport_0003",
+      "cyq_transport_0004",
+      "cyq_transport_0014",
+      "cyq_transport_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_transport_0025",
+    "topic": "TRANSPORT",
+    "lemma_el": "υπεραστικός",
+    "translations": {
+      "ru": "междугородний",
+      "en": "intercity"
+    },
+    "example_el": "Ελέγχω το ωράριο και το δρομολόγιο του υπεραστικού λεωφορείου. Αγοράζω εισιτήριο και περιμένω στη στάση.",
+    "example_translations": {
+      "ru": "Проверяю расписание и маршрут междугороднего автобуса. Покупаю билет и жду на остановке.",
+      "en": "I check the intercity bus timetable and route. I buy a ticket and wait at the stop."
+    },
+    "question_ids": [
+      "cyq_transport_0003",
+      "cyq_transport_0004",
+      "cyq_transport_0014",
+      "cyq_transport_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

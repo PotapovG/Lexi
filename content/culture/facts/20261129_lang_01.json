@@ -1,0 +1,272 @@
+[
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0002",
+    "statement_el": "Οι επίσημες γλώσσες της Δημοκρατίας είναι η ελληνική και η τουρκική."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0003",
+    "statement_el": "Η αγγλική χρησιμοποιείται ευρέως, ιδίως στον τουρισμό."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0004",
+    "statement_el": "Οι περισσότεροι Ελληνοκύπριοι είναι ορθόδοξοι χριστιανοί."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0005",
+    "statement_el": "Η πλειονότητα των Τουρκοκυπρίων είναι μουσουλμάνοι."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0006",
+    "statement_el": "Το Σύνταγμα αναγνωρίζει τις ομάδες των Αρμενίων, των Μαρωνιτών και των Λατίνων."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0007",
+    "statement_el": "Ο Χάρτης καλύπτει στην Κύπρο την αρμενική και την κυπριακή μαρωνιτική αραβική."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance (2018), stable cultural facts only",
+      "url": "https://publications.gov.cy/en/assets/user/publications/GAAG/CAAG_EN_2018/files/assets/common/downloads/Cyprus%20at%20a%20Glance_AR.pdf?uni=3c14eb97fcd21de4b5094111a1935290"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0008",
+    "statement_el": "Η Εκκλησία της Κύπρου είναι αυτοκέφαλη, δηλαδή έχει δική της εκκλησιαστική διοίκηση."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0009",
+    "statement_el": "Στην Κύπρο υπάρχει ελευθερία θρησκευτικής λατρείας και διαφορετικές θρησκευτικές κοινότητες."
+  },
+  {
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Press and Information Office — Cyprus at a Glance (2018), stable cultural facts only",
+      "url": "https://publications.gov.cy/en/assets/user/publications/GAAG/CAAG_EN_2018/files/assets/common/downloads/Cyprus%20at%20a%20Glance_AR.pdf?uni=3c14eb97fcd21de4b5094111a1935290"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_lang_0010",
+    "statement_el": "Οι Λατίνοι της Κύπρου ανήκουν στη Ρωμαιοκαθολική Εκκλησία."
+  }
+]

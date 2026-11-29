@@ -608,6 +608,11 @@ def make_culture_quiz(user_id,params,lang,mode,count,exclude):
         raise ValueError("invalid culture practice mode")
     topics=set(params.get("topics",[""])[0].split(",")) & {t["code"] for t in CULTURE_CONFIG["topics"]}
     cards=[c for c in _culture.current_cards(CULTURE_BY_ID).values() if not topics or c["topic"] in topics]
+    requested=params.get("ids",[""])[0]
+    if requested:
+        ids=requested.split(",")
+        if len(ids)>100 or any(cid not in CULTURE_BY_ID for cid in ids):raise ValueError("invalid culture IDs")
+        cards=[c for c in cards if c["id"] in ids]
     with conn() as db:
         records=db.execute("""SELECT card_key,miss_debt,attempts FROM progress
              WHERE user_id=? AND substr(card_key,1,4)='cyq_'""",(user_id,)).fetchall()
@@ -864,7 +869,6 @@ def mark(user_id,body,injected_db=None):
     if "assisted" in body and type(body["assisted"]) is not bool:
         raise ValueError("invalid assisted flag")
     assisted=card["kind"]=="culture" and body.get("assisted") is True
-    progress_correct=correct and not assisted
     key=card_key(card,direction,lang)
     now=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     if injected_db is None:
@@ -873,21 +877,8 @@ def mark(user_id,body,injected_db=None):
     db=injected_db
     if card["kind"]=="culture" and _culture_exam.has_live_exam(db,user_id):
         raise ValueError("active_culture_exam")
-    row=db.execute("SELECT attempts,correct,miss_debt FROM progress WHERE user_id=? AND card_key=?",
-                   (user_id,key)).fetchone()
-    if row:
-        miss_debt=(row["miss_debt"] if assisted else
-                   max(0,row["miss_debt"]-1) if correct else min(7,row["miss_debt"]+2))
-        db.execute("""UPDATE progress SET attempts=attempts+1,correct=correct+?,miss_debt=?,updated_at=?
-                       WHERE user_id=? AND card_key=?""",(int(progress_correct),miss_debt,now,user_id,key))
-    else:
-        miss_debt=0 if progress_correct or assisted else 2
-        db.execute("""INSERT INTO progress(user_id,card_key,attempts,correct,miss_debt,updated_at)
-                      VALUES(?,?,?,?,?,?)""",(user_id,key,1,int(progress_correct),miss_debt,now))
-    db.execute("""INSERT INTO attempts(user_id,card_key,kind,unit,correct,created_at,assisted)
-                  VALUES(?,?,?,?,?,?,?)""",(user_id,key,card["kind"],card["unit"],int(correct),now,int(assisted)))
-    srs_info=(learning_engine.update(db,user_id,key,correct,now)
-              if body.get('srsOptIn') is True and not assisted else None)
+    miss_debt,srs_info=learning_engine.record_attempt(db,user_id,key,card["kind"],
+        card["unit"],correct,now,assisted=assisted,srs=body.get('srsOptIn') is True)
     # For genuine alternatives, return the student's accepted wording.
     # The client fills the dialogue with result.answer after scoring.
     shown_answer = selected if dialogue_valid is not None and correct else correct_answer
@@ -990,7 +981,7 @@ def culture_stats(user_id):
     """Filtered view of the same attempts/progress/SRS ledger as A1/A2."""
     with conn() as db:
         rows=db.execute("""SELECT card_key,correct,assisted,created_at
-          FROM attempts WHERE user_id=? AND kind='culture'
+          FROM attempts WHERE user_id=? AND kind='culture' AND substr(card_key,1,4)='cyq_'
           ORDER BY id DESC LIMIT 20000""",(user_id,)).fetchall()
         progress=db.execute("""SELECT card_key,attempts,correct,miss_debt
           FROM progress WHERE user_id=? AND substr(card_key,1,4)='cyq_'""",
@@ -1159,8 +1150,15 @@ def life_settings_write(db,uid,body):
 
 
 def vocabulary_write(db,uid,body):
+    if body.get("scope")=="culture" or str(body.get("id","")).startswith("cyv_"):
+        if not db.in_transaction:db.execute("BEGIN IMMEDIATE")
+        culture_study_access(db,uid)  # Also before an old receipt can disclose its answer.
     return _receipts.commit(db,uid,"vocabulary",body,
                            lambda token:(vocab.answer(db,uid,body),None))
+
+
+def culture_study_access(db,uid):
+    if _culture_exam.has_live_exam(db,uid):raise ValueError("active_culture_exam")
 
 
 def progress_scopes(db,uid):
@@ -1586,16 +1584,47 @@ class Handler(BaseHTTPRequestHandler):
                  nickname=account["nickname"] if account else None,
                  accountKey=profile_owner_key(uid) if account else None,
                  avatar=pseudonym(uid)["avatar"] if account else None),new,token)
-        if path in ("/api/culture/exam","/api/quiz","/api/capacity","/api/stats","/api/leaderboard","/api/vocab/lesson","/api/personalized/status","/api/srs/status","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board","/api/weak") and not account:
+        if path in ("/api/culture/exam","/api/culture/materials","/api/culture/hint","/api/vocab/words","/api/quiz","/api/capacity","/api/stats","/api/leaderboard","/api/vocab/lesson","/api/personalized/status","/api/srs/status","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board","/api/weak") and not account:
             return self.send_json(401,{"error":"login_required"},new,token)
+        if path in ("/api/culture/materials","/api/culture/hint","/api/vocab/words"):
+            qp=parse_qs(urlparse(self.path).query)
+            try:
+                lang=qp.get("lang",["ru"])[0]
+                if lang not in ("ru","en"):raise ValueError("invalid language")
+                with conn() as db:
+                    db.execute("BEGIN IMMEDIATE")
+                    culture_study_access(db,uid)
+                    if path=="/api/vocab/words":
+                        if qp.get("scope")!=["culture"]:raise ValueError("invalid scope")
+                        output=vocab.dictionary(db,uid,lang,qp.get("q",[""])[0],qp.get("topic",["all"])[0],
+                            qp.get("saved")==["1"],int(qp.get("offset",["0"])[0]),ids=qp.get("ids",[""])[0])
+                        for word in output["words"]:word["wordAudio"]=_word_audio.lookup(word["gr"],listening)
+                    elif path=="/api/culture/materials":
+                        eligible=set(_culture.current_cards(CULTURE_BY_ID))
+                        output=dict(lessons=[dict(id=r["id"],topic=r["topic"],title=r["title"][lang],body=r["body"][lang],
+                            greek=r.get("body_el",""),questionIds=[qid for qid in r["question_ids"] if qid in eligible],
+                            sources=r.get("additional_sources",[r["source"]]),verifiedAt=r["verified_at"])
+                            for r in vocab.CULTURE_LESSONS if _culture.resource_current(r)],lang=lang)
+                    else:
+                        card=_culture.current_cards(CULTURE_BY_ID).get(qp.get("id",[""])[0])
+                        if not card:raise ValueError("invalid question")
+                        tr=card["translations"][lang]
+                        output=dict(id=card["id"],translation=tr["question"],lang=lang,assisted=True,
+                            optionTranslations=[dict(el=el,translation=gloss) for el,gloss in zip(card["options"],tr["options"])],
+                            vocabIds=list(card["vocabIds"]))
+                return self.send_json(200,output,new,uid)
+            except ValueError as error:
+                active=str(error)=="active_culture_exam"
+                return self.send_json(409 if active else 400,{"error":"active_culture_exam" if active else "invalid culture query"},new,uid)
         if path=="/api/culture/exam":
             qp=parse_qs(urlparse(self.path).query)
             try:
                 with conn() as db:
                     output=_culture_exam.get(db,uid,qp.get("sessionId",[None])[0])
                 return self.send_json(200,output,new,uid)
-            except ValueError:
-                return self.send_json(400,{"error":"invalid exam request"},new,uid)
+            except ValueError as error:
+                active=str(error)=="active_culture_exam"
+                return self.send_json(409 if active else 400,{"error":"active_culture_exam" if active else "invalid exam request"},new,uid)
         if path in ("/api/board","/api/weak"):
             qp=parse_qs(urlparse(self.path).query)
             language=qp.get("lang",["ru"])[0]
@@ -1642,6 +1671,23 @@ class Handler(BaseHTTPRequestHandler):
             except ValueError as e:return self.send_json(403,{"error":str(e)},new,uid)
             return self.send_json(200,result,new,uid)
         if path=="/api/vocab/meta":
+            scope=parse_qs(urlparse(self.path).query).get("scope",["greek"])[0]
+            if scope=="culture":
+                if not account:return self.send_json(401,{"error":"login_required"},new,token)
+                with conn() as db:
+                    db.execute("BEGIN IMMEDIATE")
+                    if _culture_exam.has_live_exam(db,uid):return self.send_json(409,{"error":"active_culture_exam"},new,uid)
+                    words,_,themes=vocab.corpus("culture")
+                    saved=vocab.saved_ids(db,uid)
+                    progress=db.execute("SELECT word_id,correct,miss_debt FROM vocab_progress WHERE user_id=? AND substr(word_id,1,4)='cyv_'",(uid,)).fetchall()
+                    active_ids={w["id"] for w in words};progress=[r for r in progress if r["word_id"] in active_ids]
+                    due=sum(r["card_key"].split(":",1)[0] in active_ids for r in learning_engine.iter_due_entries(db,uid,scope="culture"))
+                return self.send_json(200,dict(scope="culture",count=len(words),levels={"culture":len(words)},
+                    topics=[dict(t,count=sum(t["id"] in w["topics"] for w in words)) for t in themes],
+                    learned=len(progress),remaining=len(words)-len(progress),weak=sum(r["miss_debt"]>0 for r in progress),
+                    savedCount=len(saved & active_ids),due=due,languages=["ru","en"],
+                    audioMode="pocket_offline_only",microphoneEnabled=False),new,uid)
+            if scope!="greek":return self.send_json(400,{"error":"invalid vocabulary scope"},new,token)
             groups=[dict(**t, count=sum(t["id"] in w["topics"] for w in vocab.VOCAB),
                   a1=sum(t["id"] in w["topics"] and w["level"]=="A1" for w in vocab.VOCAB),
                   a2=sum(t["id"] in w["topics"] and w["level"]=="A2" for w in vocab.VOCAB))
@@ -1652,13 +1698,20 @@ class Handler(BaseHTTPRequestHandler):
         if path=="/api/vocab/lesson":
             try:
                 qp=parse_qs(urlparse(self.path).query)
+                scope=qp.get("scope",["greek"])[0]
                 with conn() as db:
-                    output=vocab.lesson(db,uid,qp.get("topic",["all"])[0],qp.get("level",["A1"])[0],
-                      qp.get("lang",["ru"])[0],qp.get("review",["0"])[0]=="1")
+                    if scope=="culture":
+                        db.execute("BEGIN IMMEDIATE")
+                        culture_study_access(db,uid)
+                    output=vocab.lesson(db,uid,qp.get("topic",["all"])[0],qp.get("level",["all" if scope=="culture" else "A1"])[0],
+                      qp.get("lang",["ru"])[0],qp.get("review",["0"])[0]=="1",scope=scope,
+                      collection=qp.get("collection",["all"])[0],due=qp.get("due")==["1"])
                 for word in output['words']:
                     word['wordAudio']=_word_audio.lookup(word['gr'],listening)
                 return self.send_json(200,output,new,token)
-            except ValueError:return self.send_json(400,{"error":"invalid lesson query"},new,token)
+            except ValueError as error:
+                active=str(error)=="active_culture_exam"
+                return self.send_json(409 if active else 400,{"error":"active_culture_exam" if active else "invalid lesson query"},new,token)
         if path=="/api/capacity":
             try:
                 return self.send_json(200,estimate_capacity(uid,parse_qs(urlparse(self.path).query)),new,uid)
@@ -1740,7 +1793,7 @@ class Handler(BaseHTTPRequestHandler):
             return _ai_routes.post(self,sys.modules[__name__],path)
         if path not in ("/api/culture/exam","/api/answer","/api/leaderboard/join","/api/leaderboard/leave",
                          "/api/auth/register","/api/auth/login","/api/auth/logout",
-                         "/api/vocab/answer","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board","/api/weak"):
+                         "/api/vocab/answer","/api/vocab/save","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board","/api/weak"):
             self.close_connection=True  # Avoid leaving unread POST bodies on reused HTTP/1.1 connections.
             return self.send_json(404,{"error":"not found"})
         if self.headers.get("Origin") != ORIGIN:
@@ -1811,6 +1864,12 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_json(200,response,new,uid)
             if path=="/api/vocab/answer":
                 with conn() as db:response=vocabulary_write(db,uid,body)
+                return self.send_json(200,response,new,uid)
+            if path=="/api/vocab/save":
+                with conn() as db:
+                    db.execute("BEGIN IMMEDIATE")
+                    culture_study_access(db,uid)
+                    response=_receipts.commit(db,uid,"vocabulary_saved",body,lambda token:(vocab.save_word(db,uid,body),None))
                 return self.send_json(200,response,new,uid)
             if path in ("/api/leaderboard/join","/api/leaderboard/leave"):
                 with conn() as db:

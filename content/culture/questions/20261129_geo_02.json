@@ -1,0 +1,1804 @@
+[
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0028",
+    "fact_id": "cyf_geo_0028",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια δύο νησιά της Μεσογείου είναι μεγαλύτερα από την Κύπρο;",
+    "options_el": [
+      "Η Σικελία και η Σαρδηνία",
+      "Η Μάλτα και η Ρόδος",
+      "Η Κέρκυρα και η Σάμος",
+      "Η Μύκονος και η Σαντορίνη"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какие два средиземноморских острова больше Кипра?",
+        "options": [
+          "Сицилия и Сардиния",
+          "Мальта и Родос",
+          "Корфу и Самос",
+          "Миконос и Санторини"
+        ]
+      },
+      "en": {
+        "question": "Which two Mediterranean islands are larger than Cyprus?",
+        "options": [
+          "Sicily and Sardinia",
+          "Malta and Rhodes",
+          "Corfu and Samos",
+          "Mykonos and Santorini"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипр — третий по величине остров Средиземноморья после Сицилии и Сардинии.",
+      "en": "Cyprus is the third-largest Mediterranean island after Sicily and Sardinia."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0029",
+    "fact_id": "cyf_geo_0029",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια κοιλάδα βρίσκεται η Κακοπετριά;",
+    "options_el": [
+      "Στην κοιλάδα του Νείλου",
+      "Στην κοιλάδα του Ευρώτα",
+      "Στην κοιλάδα των Τεμπών",
+      "Στην κοιλάδα της Σολέας"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В какой долине находится Какопетрия?",
+        "options": [
+          "В долине Нила",
+          "В долине Эврота",
+          "В долине Темпе",
+          "В долине Солеа"
+        ]
+      },
+      "en": {
+        "question": "In which valley is Kakopetria?",
+        "options": [
+          "The Nile Valley",
+          "The Eurotas Valley",
+          "The Vale of Tempe",
+          "Solea Valley"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Какопетрия находится в долине Солеа.",
+      "en": "Kakopetria is in Solea Valley."
+    },
+    "vocab_ids": [
+      "cyv_geo_0016",
+      "cyv_geo_0017",
+      "cyv_geo_0018",
+      "cyv_geo_0019",
+      "cyv_geo_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0030",
+    "fact_id": "cyf_geo_0030",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο Καλοπαναγιώτης και ο Πεδουλάς βρίσκονται στην κοιλάδα της ___.",
+    "options_el": [
+      "Πεδιάδας",
+      "Λάρας",
+      "Μαραθάσας",
+      "Μεσαορίας"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Калопанайотис и Педулас находятся в долине ___.",
+        "options": [
+          "Педиада",
+          "Лара",
+          "Марафаса",
+          "Месаория"
+        ]
+      },
+      "en": {
+        "question": "Kalopanagiotis and Pedoulas lie in ___ Valley.",
+        "options": [
+          "Pediada",
+          "Lara",
+          "Marathasa",
+          "Mesaoria"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Калопанайотис и Педулас — деревни Марафасы.",
+      "en": "Kalopanagiotis and Pedoulas are villages in Marathasa."
+    },
+    "vocab_ids": [
+      "cyv_geo_0016",
+      "cyv_geo_0017",
+      "cyv_geo_0018",
+      "cyv_geo_0019",
+      "cyv_geo_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0031",
+    "fact_id": "cyf_geo_0031",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια επαρχία ανήκουν οι Πλάτρες;",
+    "options_el": [
+      "Στην επαρχία Κερύνειας",
+      "Στην επαρχία Λεμεσού",
+      "Στην επαρχία Λάρνακας",
+      "Στην επαρχία Αμμοχώστου"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "К какому району относится Платрес?",
+        "options": [
+          "К району Кирения",
+          "К району Лимасол",
+          "К району Ларнака",
+          "К району Фамагуста"
+        ]
+      },
+      "en": {
+        "question": "Which district does Platres belong to?",
+        "options": [
+          "Kyrenia district",
+          "Limassol district",
+          "Larnaca district",
+          "Famagusta district"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Платрес — горная деревня района Лимасол.",
+      "en": "Platres is a mountain village in Limassol district."
+    },
+    "vocab_ids": [
+      "cyv_geo_0036",
+      "cyv_geo_0037",
+      "cyv_geo_0038",
+      "cyv_geo_0039",
+      "cyv_geo_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0032",
+    "fact_id": "cyf_geo_0032",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Κυπερούντα βρίσκεται στην ορεινή περιοχή της ___.",
+    "options_el": [
+      "Πιτσιλιάς",
+      "Καρπασίας",
+      "Μεσαορίας",
+      "Λάρας"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Киперунда находится в горной местности ___.",
+        "options": [
+          "Пицилия",
+          "Карпасия",
+          "Месаория",
+          "Лара"
+        ]
+      },
+      "en": {
+        "question": "Kyperounta is in the mountain region of ___.",
+        "options": [
+          "Pitsilia",
+          "Karpasia",
+          "Mesaoria",
+          "Lara"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Киперунда — деревня в Пицилии.",
+      "en": "Kyperounta is a village in Pitsilia."
+    },
+    "vocab_ids": [
+      "cyv_geo_0076",
+      "cyv_geo_0077",
+      "cyv_geo_0078",
+      "cyv_geo_0079",
+      "cyv_geo_0080"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0033",
+    "fact_id": "cyf_geo_0033",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Κοντά σε ποιο ορεινό θέρετρο βρίσκεται ο καταρράκτης των Καληδονιών;",
+    "options_el": [
+      "Στην Αγία Νάπα",
+      "Στον Πρωταρά",
+      "Στο Λατσί",
+      "Στις Πλάτρες"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Рядом с каким горным курортом находится водопад Каледония?",
+        "options": [
+          "Айя-Напа",
+          "Протарас",
+          "Лачи",
+          "Платрес"
+        ]
+      },
+      "en": {
+        "question": "Near which mountain resort is the Caledonia waterfall?",
+        "options": [
+          "Ayia Napa",
+          "Protaras",
+          "Latchi",
+          "Platres"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Водопад Каледония находится в окрестностях Платреса.",
+      "en": "The Caledonia waterfall is in the Platres area."
+    },
+    "vocab_ids": [
+      "cyv_geo_0076",
+      "cyv_geo_0077",
+      "cyv_geo_0078",
+      "cyv_geo_0079",
+      "cyv_geo_0080"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Avakas Gorge",
+      "url": "https://www.visitpafos.org.cy/?page_id=18147"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0034",
+    "fact_id": "cyf_geo_0034",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Κοντά σε ποια χερσόνησο βρίσκεται το φαράγγι του Άβακα;",
+    "options_el": [
+      "Στη Σιθωνία",
+      "Στην Αττική",
+      "Στον Ακάμα",
+      "Στην Καρπασία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "У какого полуострова находится ущелье Авакас?",
+        "options": [
+          "Ситония",
+          "Аттика",
+          "Акамас",
+          "Карпасия"
+        ]
+      },
+      "en": {
+        "question": "Near which peninsula is Avakas Gorge?",
+        "options": [
+          "Sithonia",
+          "Attica",
+          "Akamas",
+          "Karpasia"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Ущелье Авакас расположено у начала полуострова Акамас.",
+      "en": "Avakas Gorge lies at the start of the Akamas peninsula."
+    },
+    "vocab_ids": [
+      "cyv_geo_0016",
+      "cyv_geo_0017",
+      "cyv_geo_0018",
+      "cyv_geo_0019",
+      "cyv_geo_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0035",
+    "fact_id": "cyf_geo_0035",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιο θέρετρο βρίσκεται η παραλία Νησί;",
+    "options_el": [
+      "Στην Πάφο",
+      "Στην Αγία Νάπα",
+      "Στην Πόλη Χρυσοχούς",
+      "Στο Πισσούρι"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "На каком курорте находится пляж Нисси?",
+        "options": [
+          "В Пафосе",
+          "В Айя-Напе",
+          "В Полисе Хрисохусе",
+          "В Писсури"
+        ]
+      },
+      "en": {
+        "question": "In which resort is Nissi Beach?",
+        "options": [
+          "Paphos",
+          "Ayia Napa",
+          "Polis Chrysochous",
+          "Pissouri"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Пляж Нисси находится в Айя-Напе.",
+      "en": "Nissi Beach is in Ayia Napa."
+    },
+    "vocab_ids": [
+      "cyv_geo_0001",
+      "cyv_geo_0002",
+      "cyv_geo_0003",
+      "cyv_geo_0004",
+      "cyv_geo_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0036",
+    "fact_id": "cyf_geo_0036",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο Κόλπος της Συκιάς, γνωστός ως Fig Tree Bay, βρίσκεται στον ___.",
+    "options_el": [
+      "Πρωταρά",
+      "Ακάμα",
+      "Πεδουλά",
+      "Αγρό"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Бухта Фигового дерева, известная как Fig Tree Bay, находится в ___.",
+        "options": [
+          "Протарасе",
+          "Акамасе",
+          "Педуласе",
+          "Агросе"
+        ]
+      },
+      "en": {
+        "question": "Fig Tree Bay is in ___.",
+        "options": [
+          "Protaras",
+          "Akamas",
+          "Pedoulas",
+          "Agros"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Бухта Фигового дерева — пляж Протараса.",
+      "en": "Fig Tree Bay is a beach in Protaras."
+    },
+    "vocab_ids": [
+      "cyv_geo_0001",
+      "cyv_geo_0002",
+      "cyv_geo_0003",
+      "cyv_geo_0004",
+      "cyv_geo_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0037",
+    "fact_id": "cyf_geo_0037",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια περιοχή βρίσκεται ο Κόλπος των Κοραλλίων, Coral Bay;",
+    "options_el": [
+      "Στην περιοχή Λάρνακας",
+      "Στην περιοχή Λευκωσίας",
+      "Στην περιοχή Αμμοχώστου",
+      "Στην περιοχή Πάφου"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В каком районе находится Коралловая бухта, Coral Bay?",
+        "options": [
+          "В районе Ларнаки",
+          "В районе Никосии",
+          "В районе Фамагусты",
+          "В районе Пафоса"
+        ]
+      },
+      "en": {
+        "question": "In which region is Coral Bay?",
+        "options": [
+          "Larnaca",
+          "Nicosia",
+          "Famagusta",
+          "Paphos"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Коралловая бухта находится в районе Пафоса.",
+      "en": "Coral Bay is in the Paphos region."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0038",
+    "fact_id": "cyf_geo_0038",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια πόλη έχει την παραλία Μακένζι;",
+    "options_el": [
+      "Η Πάφος",
+      "Η Κερύνεια",
+      "Η Λάρνακα",
+      "Η Λευκωσία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "В каком городе находится пляж Маккензи?",
+        "options": [
+          "Пафос",
+          "Кирения",
+          "Ларнака",
+          "Никосия"
+        ]
+      },
+      "en": {
+        "question": "Which town has Mackenzie Beach?",
+        "options": [
+          "Paphos",
+          "Kyrenia",
+          "Larnaca",
+          "Nicosia"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Пляж Маккензи находится в Ларнаке.",
+      "en": "Mackenzie Beach is in Larnaca."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0039",
+    "fact_id": "cyf_geo_0039",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η παραλία Lady's Mile βρίσκεται στην περιοχή της ___.",
+    "options_el": [
+      "Πόλης Χρυσοχούς",
+      "Λεμεσού",
+      "Λευκωσίας",
+      "Αμμοχώστου"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Пляж Lady's Mile находится в районе ___.",
+        "options": [
+          "Полиса Хрисохуса",
+          "Лимасола",
+          "Никосии",
+          "Фамагусты"
+        ]
+      },
+      "en": {
+        "question": "Lady's Mile Beach is in the ___ area.",
+        "options": [
+          "Polis Chrysochous",
+          "Limassol",
+          "Nicosia",
+          "Famagusta"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Lady's Mile — пляж в районе Лимасола.",
+      "en": "Lady's Mile is a beach in the Limassol area."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0040",
+    "fact_id": "cyf_geo_0040",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια ακτή της Κύπρου βρίσκεται ο κόλπος Πισσουρίου;",
+    "options_el": [
+      "Στη νότια ακτή",
+      "Στη βόρεια ακτή",
+      "Στη βορειοανατολική άκρη",
+      "Στο εσωτερικό του νησιού"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "На каком побережье Кипра находится бухта Писсури?",
+        "options": [
+          "На южном",
+          "На северном",
+          "На северо-восточной оконечности",
+          "В глубине острова"
+        ]
+      },
+      "en": {
+        "question": "On which coast of Cyprus is Pissouri Bay?",
+        "options": [
+          "The south coast",
+          "The north coast",
+          "The northeastern tip",
+          "The island's interior"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Бухта Писсури находится на южном побережье.",
+      "en": "Pissouri Bay is on the south coast."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0041",
+    "fact_id": "cyf_geo_0041",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χώρα βρίσκεται βόρεια της Κύπρου, πέρα από τη θάλασσα;",
+    "options_el": [
+      "Η Αίγυπτος",
+      "Η Λιβύη",
+      "Η Τυνησία",
+      "Η Τουρκία"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какая страна находится к северу от Кипра, через море?",
+        "options": [
+          "Египет",
+          "Ливия",
+          "Тунис",
+          "Турция"
+        ]
+      },
+      "en": {
+        "question": "Which country lies across the sea to the north of Cyprus?",
+        "options": [
+          "Egypt",
+          "Libya",
+          "Tunisia",
+          "Turkey"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Турция находится к северу от Кипра.",
+      "en": "Turkey lies north of Cyprus."
+    },
+    "vocab_ids": [
+      "cyv_geo_0006",
+      "cyv_geo_0007",
+      "cyv_geo_0008",
+      "cyv_geo_0009",
+      "cyv_geo_0010",
+      "cyv_geo_0031",
+      "cyv_geo_0032",
+      "cyv_geo_0033",
+      "cyv_geo_0034",
+      "cyv_geo_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0042",
+    "fact_id": "cyf_geo_0042",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Αίγυπτος βρίσκεται κυρίως ___ της Κύπρου.",
+    "options_el": [
+      "βορειοανατολικά",
+      "βορειοδυτικά",
+      "νότια",
+      "βόρεια"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Египет находится главным образом ___ Кипра.",
+        "options": [
+          "к северо-востоку от",
+          "к северо-западу от",
+          "к югу от",
+          "к северу от"
+        ]
+      },
+      "en": {
+        "question": "Egypt lies mainly ___ of Cyprus.",
+        "options": [
+          "northeast",
+          "northwest",
+          "south",
+          "north"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Египет расположен к югу и юго-западу от Кипра.",
+      "en": "Egypt lies south and southwest of Cyprus."
+    },
+    "vocab_ids": [
+      "cyv_geo_0006",
+      "cyv_geo_0007",
+      "cyv_geo_0008",
+      "cyv_geo_0009",
+      "cyv_geo_0010",
+      "cyv_geo_0031",
+      "cyv_geo_0032",
+      "cyv_geo_0033",
+      "cyv_geo_0034",
+      "cyv_geo_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0043",
+    "fact_id": "cyf_geo_0043",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χώρα βρίσκεται ανατολικά της Κύπρου;",
+    "options_el": [
+      "Το Μαρόκο",
+      "Ο Λίβανος",
+      "Η Ισπανία",
+      "Η Πορτογαλία"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какая страна находится к востоку от Кипра?",
+        "options": [
+          "Марокко",
+          "Ливан",
+          "Испания",
+          "Португалия"
+        ]
+      },
+      "en": {
+        "question": "Which country lies east of Cyprus?",
+        "options": [
+          "Morocco",
+          "Lebanon",
+          "Spain",
+          "Portugal"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Ливан находится к востоку от Кипра.",
+      "en": "Lebanon lies east of Cyprus."
+    },
+    "vocab_ids": [
+      "cyv_geo_0006",
+      "cyv_geo_0007",
+      "cyv_geo_0008",
+      "cyv_geo_0009",
+      "cyv_geo_0010",
+      "cyv_geo_0031",
+      "cyv_geo_0032",
+      "cyv_geo_0033",
+      "cyv_geo_0034",
+      "cyv_geo_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0044",
+    "fact_id": "cyf_geo_0044",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Συρία βρίσκεται ___ της Κύπρου.",
+    "options_el": [
+      "βορειοανατολικά",
+      "νοτιοδυτικά",
+      "βορειοδυτικά",
+      "δυτικά"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Сирия находится ___ Кипра.",
+        "options": [
+          "к северо-востоку от",
+          "к юго-западу от",
+          "к северо-западу от",
+          "к западу от"
+        ]
+      },
+      "en": {
+        "question": "Syria lies ___ of Cyprus.",
+        "options": [
+          "northeast",
+          "southwest",
+          "northwest",
+          "west"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Сирия находится к северо-востоку от Кипра.",
+      "en": "Syria lies northeast of Cyprus."
+    },
+    "vocab_ids": [
+      "cyv_geo_0006",
+      "cyv_geo_0007",
+      "cyv_geo_0008",
+      "cyv_geo_0009",
+      "cyv_geo_0010",
+      "cyv_geo_0031",
+      "cyv_geo_0032",
+      "cyv_geo_0033",
+      "cyv_geo_0034",
+      "cyv_geo_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0045",
+    "fact_id": "cyf_geo_0045",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Προς ποια κατεύθυνση βρίσκεται το Ισραήλ σε σχέση με την Κύπρο;",
+    "options_el": [
+      "Προς τα βορειοδυτικά",
+      "Προς τα βόρεια",
+      "Προς τα δυτικά",
+      "Προς τα νοτιοανατολικά"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В каком направлении от Кипра находится Израиль?",
+        "options": [
+          "К северо-западу",
+          "К северу",
+          "К западу",
+          "К юго-востоку"
+        ]
+      },
+      "en": {
+        "question": "In which direction from Cyprus is Israel?",
+        "options": [
+          "Northwest",
+          "North",
+          "West",
+          "Southeast"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Израиль расположен к юго-востоку от Кипра.",
+      "en": "Israel lies southeast of Cyprus."
+    },
+    "vocab_ids": [
+      "cyv_geo_0006",
+      "cyv_geo_0007",
+      "cyv_geo_0008",
+      "cyv_geo_0009",
+      "cyv_geo_0010",
+      "cyv_geo_0031",
+      "cyv_geo_0032",
+      "cyv_geo_0033",
+      "cyv_geo_0034",
+      "cyv_geo_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0046",
+    "fact_id": "cyf_geo_0046",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πόσο είναι περίπου το μέγιστο μήκος της Κύπρου από ανατολή σε δύση;",
+    "options_el": [
+      "2.400 χιλιόμετρα",
+      "100 χιλιόμετρα",
+      "240 χιλιόμετρα",
+      "24 χιλιόμετρα"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какова примерно наибольшая протяжённость Кипра с востока на запад?",
+        "options": [
+          "2 400 километров",
+          "100 километров",
+          "240 километров",
+          "24 километра"
+        ]
+      },
+      "en": {
+        "question": "What is the approximate maximum length of Cyprus from east to west?",
+        "options": [
+          "2,400 kilometres",
+          "100 kilometres",
+          "240 kilometres",
+          "24 kilometres"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Остров протянулся примерно на 240 километров с востока на запад.",
+      "en": "The island extends about 240 kilometres from east to west."
+    },
+    "vocab_ids": [
+      "cyv_geo_0026",
+      "cyv_geo_0027",
+      "cyv_geo_0028",
+      "cyv_geo_0029",
+      "cyv_geo_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+      "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0047",
+    "fact_id": "cyf_geo_0047",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια ακτή βρίσκεται η πόλη της Πάφου;",
+    "options_el": [
+      "Στη χερσόνησο της Καρπασίας",
+      "Στη δυτική ακτή",
+      "Στη βόρεια ακτή",
+      "Στην ανατολική ακτή"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "На каком побережье находится город Пафос?",
+        "options": [
+          "На полуострове Карпасия",
+          "На западном",
+          "На северном",
+          "На восточном"
+        ]
+      },
+      "en": {
+        "question": "On which coast is the town of Paphos?",
+        "options": [
+          "The Karpasia peninsula",
+          "The west coast",
+          "The north coast",
+          "The east coast"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Пафос находится на западном побережье Кипра.",
+      "en": "Paphos lies on Cyprus's west coast."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+      "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0048",
+    "fact_id": "cyf_geo_0048",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Λεμεσός είναι παραθαλάσσια πόλη στη ___ ακτή.",
+    "options_el": [
+      "νότια",
+      "βόρεια",
+      "βορειοανατολική",
+      "βορειοδυτική"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Лимасол — приморский город на ___ побережье.",
+        "options": [
+          "южном",
+          "северном",
+          "северо-восточном",
+          "северо-западном"
+        ]
+      },
+      "en": {
+        "question": "Limassol is a seaside city on the ___ coast.",
+        "options": [
+          "south",
+          "north",
+          "northeast",
+          "northwest"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Лимасол расположен на южном побережье Кипра.",
+      "en": "Limassol is on Cyprus's south coast."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+      "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0049",
+    "fact_id": "cyf_geo_0049",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια πόλη βρίσκεται στη νοτιοανατολική ακτή της Κύπρου;",
+    "options_el": [
+      "Η Πάφος",
+      "Η Κερύνεια",
+      "Η Λευκωσία",
+      "Η Λάρνακα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какой город находится на юго-восточном побережье Кипра?",
+        "options": [
+          "Пафос",
+          "Кирения",
+          "Никосия",
+          "Ларнака"
+        ]
+      },
+      "en": {
+        "question": "Which town is on Cyprus's southeastern coast?",
+        "options": [
+          "Paphos",
+          "Kyrenia",
+          "Nicosia",
+          "Larnaca"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Ларнака находится на юго-восточном побережье.",
+      "en": "Larnaca lies on the southeastern coast."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0050",
+    "fact_id": "cyf_geo_0050",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο πέτρωμα χαρακτηρίζει κυρίως την οροσειρά της Κερύνειας;",
+    "options_el": [
+      "Το ορυκτό αλάτι",
+      "Ο άνθρακας",
+      "Ο ασβεστόλιθος",
+      "Ο πάγος"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какая порода в основном характерна для Киренийского хребта?",
+        "options": [
+          "Каменная соль",
+          "Уголь",
+          "Известняк",
+          "Лёд"
+        ]
+      },
+      "en": {
+        "question": "Which rock mainly characterises the Kyrenia range?",
+        "options": [
+          "Rock salt",
+          "Coal",
+          "Limestone",
+          "Ice"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Северный хребет сложен главным образом известняками.",
+      "en": "The northern range consists mainly of limestone."
+    },
+    "vocab_ids": [
+      "cyv_geo_0066",
+      "cyv_geo_0067",
+      "cyv_geo_0068",
+      "cyv_geo_0069",
+      "cyv_geo_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0051",
+    "fact_id": "cyf_geo_0051",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η χερσόνησος της Καρπασίας εκτείνεται προς τα ___ του νησιού.",
+    "options_el": [
+      "δυτικά",
+      "βορειοανατολικά",
+      "νοτιοδυτικά",
+      "νότια"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Полуостров Карпасия тянется к ___ острова.",
+        "options": [
+          "западу",
+          "северо-востоку",
+          "юго-западу",
+          "югу"
+        ]
+      },
+      "en": {
+        "question": "The Karpasia peninsula extends towards the island's ___.",
+        "options": [
+          "west",
+          "northeast",
+          "southwest",
+          "south"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Карпасия — северо-восточная часть Кипра.",
+      "en": "Karpasia is the northeastern part of Cyprus."
+    },
+    "vocab_ids": [
+      "cyv_geo_0021",
+      "cyv_geo_0022",
+      "cyv_geo_0023",
+      "cyv_geo_0024",
+      "cyv_geo_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_geo_0052",
+    "fact_id": "cyf_geo_0052",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια κορυφή είναι η ψηλότερη της οροσειράς της Κερύνειας;",
+    "options_el": [
+      "Το Κυπαρισσόβουνο",
+      "Ο Όλυμπος του Τροόδους",
+      "Η Μαδαρή",
+      "Η Παπούτσα"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какая вершина самая высокая в Киренийском хребте?",
+        "options": [
+          "Кипариссовуно",
+          "Олимп в Троодосе",
+          "Мадари",
+          "Папуца"
+        ]
+      },
+      "en": {
+        "question": "Which is the highest peak of the Kyrenia range?",
+        "options": [
+          "Kyparissovouno",
+          "Mount Olympus in Troodos",
+          "Madari",
+          "Papoutsa"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипариссовуно — самая высокая вершина северного хребта.",
+      "en": "Kyparissovouno is the highest peak of the northern range."
+    },
+    "vocab_ids": [
+      "cyv_geo_0011",
+      "cyv_geo_0012",
+      "cyv_geo_0013",
+      "cyv_geo_0014",
+      "cyv_geo_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

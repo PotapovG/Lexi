@@ -1,0 +1,572 @@
+[
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0002",
+    "statement_el": "Ο τριτογενής τομέας, δηλαδή οι υπηρεσίες, είχε το μεγαλύτερο μερίδιο."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0003",
+    "statement_el": "Τα ξενοδοχεία και η εστίαση εντάσσονται στις υπηρεσίες."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0004",
+    "statement_el": "Το κυπριακό νηολόγιο υπάγεται στο Υφυπουργείο Ναυτιλίας."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Public Works Department — National Land Transport Strategy, December 2025, page 27",
+      "url": "https://www.mcw.gov.cy/mtcw/pwd/pwd.nsf/657C6CBA3FCA3041C2258A1B00306323/%24file/National%20Land%20Transport%20Strategy_Final%20-%20Dec2025_.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0005",
+    "statement_el": "Η στρατηγική χαρακτηρίζει το λιμάνι Λεμεσού ως το κύριο λιμάνι της Κύπρου."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Foreign trade statistics, January–August 2026 domestic exports",
+      "url": "https://www.gov.cy/en/economy-and-finance/foreign-trade-statistics-provisional-data-for-september-2026-and-final-data-for-august-2026/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0006",
+    "statement_el": "Το χαλλούμι περιλαμβάνεται στις κύριες κατηγορίες εγχώριων εξαγωγών που αναφέρει η CYSTAT."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — ECB, ESCB and the Eurosystem",
+      "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0007",
+    "statement_el": "Το Ευρωσύστημα αποτελείται από την ΕΚΤ και τις εθνικές κεντρικές τράπεζες των χωρών του ευρώ."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0008",
+    "statement_el": "Η εναρμονισμένη μεθοδολογία επιτρέπει συγκρίσεις του πληθωρισμού μεταξύ χωρών."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — GDP for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/gross-domestic-product"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0009",
+    "statement_el": "Το ΑΕΠ είναι βασικό μέτρο του μεγέθους μιας οικονομίας."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0010",
+    "statement_el": "Ο πληθωρισμός αφορά γενική άνοδο τιμών, όχι απλώς ένα ακριβότερο προϊόν."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0011",
+    "statement_el": "Όταν αυξάνονται οι τιμές, ένα σταθερό χρηματικό ποσό αγοράζει λιγότερα."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "current",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0012",
+    "statement_el": "Ο κανονικός συντελεστής είναι 19%· υπάρχουν και ειδικοί συντελεστές ή απαλλαγές."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Gov.cy — Value added tax services",
+      "url": "https://www.gov.cy/services/periousia-kai-forologia/emmesh-forologia-fpa/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0013",
+    "statement_el": "ΦΠΑ σημαίνει Φόρος Προστιθέμενης Αξίας."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0014",
+    "statement_el": "Η καλλιέργεια φυτών είναι γεωργική δραστηριότητα."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0015",
+    "statement_el": "Η αμπελουργία είναι η καλλιέργεια του αμπελιού."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Milk and milk products methodology",
+      "url": "https://ec.europa.eu/eurostat/cache/metadata/EN/apro_mk_esqrs.htm"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0016",
+    "statement_el": "Η παραγωγή τυριού μεταποιεί το γάλα σε νέο προϊόν."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0017",
+    "statement_el": "Η CYSTAT μετρά έσοδα από τους τουρίστες κατά την επίσκεψή τους στην Κύπρο."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0018",
+    "statement_el": "Η αποστολή αγαθών σε άλλη χώρα στο παράδειγμα είναι εξαγωγή."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0019",
+    "statement_el": "Η παραλαβή αγαθών από άλλη χώρα στο παράδειγμα είναι εισαγωγή."
+  },
+  {
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_econ_0020",
+    "statement_el": "Στο υποθετικό παράδειγμα, εξαγωγές μείον εισαγωγές ισούνται με −6 δισ. ευρώ."
+  }
+]

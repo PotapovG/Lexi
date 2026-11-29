@@ -1,0 +1,923 @@
+[
+  {
+    "id": "cyv_his_0026",
+    "topic": "HIS",
+    "lemma_el": "ο ειρηνευτής",
+    "translations": {
+      "ru": "миротворец",
+      "en": "peacekeeper"
+    },
+    "example_el": "Το Συμβούλιο Ασφαλείας των Ηνωμένων Εθνών υιοθετεί ψήφισμα για μια αποστολή. Οι ειρηνευτές εργάζονται στο πλαίσιό της.",
+    "example_translations": {
+      "ru": "Совет Безопасности ООН принимает резолюцию о миссии. Миротворцы работают в её рамках.",
+      "en": "The United Nations Security Council adopts a resolution on a mission. Peacekeepers work within it."
+    },
+    "question_ids": [
+      "cyq_his_0014",
+      "cyq_his_0015",
+      "cyq_his_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0027",
+    "topic": "HIS",
+    "lemma_el": "η αποστολή",
+    "translations": {
+      "ru": "миссия",
+      "en": "mission"
+    },
+    "example_el": "Το Συμβούλιο Ασφαλείας των Ηνωμένων Εθνών υιοθετεί ψήφισμα για μια αποστολή. Οι ειρηνευτές εργάζονται στο πλαίσιό της.",
+    "example_translations": {
+      "ru": "Совет Безопасности ООН принимает резолюцию о миссии. Миротворцы работают в её рамках.",
+      "en": "The United Nations Security Council adopts a resolution on a mission. Peacekeepers work within it."
+    },
+    "question_ids": [
+      "cyq_his_0014",
+      "cyq_his_0015",
+      "cyq_his_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_b50c9a4d590be0e34941"
+  },
+  {
+    "id": "cyv_his_0028",
+    "topic": "HIS",
+    "lemma_el": "το ψήφισμα",
+    "translations": {
+      "ru": "резолюция",
+      "en": "resolution"
+    },
+    "example_el": "Το Συμβούλιο Ασφαλείας των Ηνωμένων Εθνών υιοθετεί ψήφισμα για μια αποστολή. Οι ειρηνευτές εργάζονται στο πλαίσιό της.",
+    "example_translations": {
+      "ru": "Совет Безопасности ООН принимает резолюцию о миссии. Миротворцы работают в её рамках.",
+      "en": "The United Nations Security Council adopts a resolution on a mission. Peacekeepers work within it."
+    },
+    "question_ids": [
+      "cyq_his_0014",
+      "cyq_his_0015",
+      "cyq_his_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0029",
+    "topic": "HIS",
+    "lemma_el": "το συμβούλιο ασφαλείας",
+    "translations": {
+      "ru": "совет безопасности",
+      "en": "security council"
+    },
+    "example_el": "Το Συμβούλιο Ασφαλείας των Ηνωμένων Εθνών υιοθετεί ψήφισμα για μια αποστολή. Οι ειρηνευτές εργάζονται στο πλαίσιό της.",
+    "example_translations": {
+      "ru": "Совет Безопасности ООН принимает резолюцию о миссии. Миротворцы работают в её рамках.",
+      "en": "The United Nations Security Council adopts a resolution on a mission. Peacekeepers work within it."
+    },
+    "question_ids": [
+      "cyq_his_0014",
+      "cyq_his_0015",
+      "cyq_his_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0030",
+    "topic": "HIS",
+    "lemma_el": "τα Ηνωμένα Έθνη",
+    "translations": {
+      "ru": "Организация Объединённых Наций",
+      "en": "United Nations"
+    },
+    "example_el": "Το Συμβούλιο Ασφαλείας των Ηνωμένων Εθνών υιοθετεί ψήφισμα για μια αποστολή. Οι ειρηνευτές εργάζονται στο πλαίσιό της.",
+    "example_translations": {
+      "ru": "Совет Безопасности ООН принимает резолюцию о миссии. Миротворцы работают в её рамках.",
+      "en": "The United Nations Security Council adopts a resolution on a mission. Peacekeepers work within it."
+    },
+    "question_ids": [
+      "cyq_his_0014",
+      "cyq_his_0015",
+      "cyq_his_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0031",
+    "topic": "HIS",
+    "lemma_el": "η διαπραγμάτευση",
+    "translations": {
+      "ru": "переговоры",
+      "en": "negotiation"
+    },
+    "example_el": "Οι διαπραγματεύσεις και οι διασκέψεις αφορούν την αναζήτηση λύσης. Στο κυπριακό ζήτημα συζητούνται η ομοσπονδία και η επανένωση.",
+    "example_translations": {
+      "ru": "Переговоры и конференции посвящены поиску решения. В кипрском вопросе обсуждают федерацию и воссоединение.",
+      "en": "Negotiations and conferences concern the search for a solution. Federation and reunification are discussed in the Cyprus question."
+    },
+    "question_ids": [
+      "cyq_his_0026",
+      "cyq_his_0027",
+      "cyq_his_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0032",
+    "topic": "HIS",
+    "lemma_el": "η διάσκεψη",
+    "translations": {
+      "ru": "конференция",
+      "en": "conference"
+    },
+    "example_el": "Οι διαπραγματεύσεις και οι διασκέψεις αφορούν την αναζήτηση λύσης. Στο κυπριακό ζήτημα συζητούνται η ομοσπονδία και η επανένωση.",
+    "example_translations": {
+      "ru": "Переговоры и конференции посвящены поиску решения. В кипрском вопросе обсуждают федерацию и воссоединение.",
+      "en": "Negotiations and conferences concern the search for a solution. Federation and reunification are discussed in the Cyprus question."
+    },
+    "question_ids": [
+      "cyq_his_0026",
+      "cyq_his_0027",
+      "cyq_his_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0033",
+    "topic": "HIS",
+    "lemma_el": "η ομοσπονδία",
+    "translations": {
+      "ru": "федерация",
+      "en": "federation"
+    },
+    "example_el": "Οι διαπραγματεύσεις και οι διασκέψεις αφορούν την αναζήτηση λύσης. Στο κυπριακό ζήτημα συζητούνται η ομοσπονδία και η επανένωση.",
+    "example_translations": {
+      "ru": "Переговоры и конференции посвящены поиску решения. В кипрском вопросе обсуждают федерацию и воссоединение.",
+      "en": "Negotiations and conferences concern the search for a solution. Federation and reunification are discussed in the Cyprus question."
+    },
+    "question_ids": [
+      "cyq_his_0026",
+      "cyq_his_0027",
+      "cyq_his_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0034",
+    "topic": "HIS",
+    "lemma_el": "η λύση",
+    "translations": {
+      "ru": "решение проблемы",
+      "en": "solution"
+    },
+    "example_el": "Οι διαπραγματεύσεις και οι διασκέψεις αφορούν την αναζήτηση λύσης. Στο κυπριακό ζήτημα συζητούνται η ομοσπονδία και η επανένωση.",
+    "example_translations": {
+      "ru": "Переговоры и конференции посвящены поиску решения. В кипрском вопросе обсуждают федерацию и воссоединение.",
+      "en": "Negotiations and conferences concern the search for a solution. Federation and reunification are discussed in the Cyprus question."
+    },
+    "question_ids": [
+      "cyq_his_0026",
+      "cyq_his_0027",
+      "cyq_his_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0035",
+    "topic": "HIS",
+    "lemma_el": "η επανένωση",
+    "translations": {
+      "ru": "воссоединение",
+      "en": "reunification"
+    },
+    "example_el": "Οι διαπραγματεύσεις και οι διασκέψεις αφορούν την αναζήτηση λύσης. Στο κυπριακό ζήτημα συζητούνται η ομοσπονδία και η επανένωση.",
+    "example_translations": {
+      "ru": "Переговоры и конференции посвящены поиску решения. В кипрском вопросе обсуждают федерацию и воссоединение.",
+      "en": "Negotiations and conferences concern the search for a solution. Federation and reunification are discussed in the Cyprus question."
+    },
+    "question_ids": [
+      "cyq_his_0026",
+      "cyq_his_0027",
+      "cyq_his_0028"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0036",
+    "topic": "HIS",
+    "lemma_el": "το δημοψήφισμα",
+    "translations": {
+      "ru": "референдум",
+      "en": "referendum"
+    },
+    "example_el": "Σε ένα δημοψήφισμα, η πλειοψηφία εγκρίνει ή απορρίπτει ένα σχέδιο.",
+    "example_translations": {
+      "ru": "На референдуме большинство одобряет или отклоняет план.",
+      "en": "In a referendum, the majority approves or rejects a plan."
+    },
+    "question_ids": [
+      "cyq_his_0024",
+      "cyq_his_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0037",
+    "topic": "HIS",
+    "lemma_el": "απορρίπτω",
+    "translations": {
+      "ru": "отклонять",
+      "en": "reject"
+    },
+    "example_el": "Σε ένα δημοψήφισμα, η πλειοψηφία εγκρίνει ή απορρίπτει ένα σχέδιο.",
+    "example_translations": {
+      "ru": "На референдуме большинство одобряет или отклоняет план.",
+      "en": "In a referendum, the majority approves or rejects a plan."
+    },
+    "question_ids": [
+      "cyq_his_0024",
+      "cyq_his_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0038",
+    "topic": "HIS",
+    "lemma_el": "εγκρίνω",
+    "translations": {
+      "ru": "одобрять",
+      "en": "approve"
+    },
+    "example_el": "Σε ένα δημοψήφισμα, η πλειοψηφία εγκρίνει ή απορρίπτει ένα σχέδιο.",
+    "example_translations": {
+      "ru": "На референдуме большинство одобряет или отклоняет план.",
+      "en": "In a referendum, the majority approves or rejects a plan."
+    },
+    "question_ids": [
+      "cyq_his_0024",
+      "cyq_his_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0039",
+    "topic": "HIS",
+    "lemma_el": "το σχέδιο",
+    "translations": {
+      "ru": "план",
+      "en": "plan"
+    },
+    "example_el": "Σε ένα δημοψήφισμα, η πλειοψηφία εγκρίνει ή απορρίπτει ένα σχέδιο.",
+    "example_translations": {
+      "ru": "На референдуме большинство одобряет или отклоняет план.",
+      "en": "In a referendum, the majority approves or rejects a plan."
+    },
+    "question_ids": [
+      "cyq_his_0024",
+      "cyq_his_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0040",
+    "topic": "HIS",
+    "lemma_el": "η πλειοψηφία",
+    "translations": {
+      "ru": "большинство",
+      "en": "majority"
+    },
+    "example_el": "Σε ένα δημοψήφισμα, η πλειοψηφία εγκρίνει ή απορρίπτει ένα σχέδιο.",
+    "example_translations": {
+      "ru": "На референдуме большинство одобряет или отклоняет план.",
+      "en": "In a referendum, the majority approves or rejects a plan."
+    },
+    "question_ids": [
+      "cyq_his_0024",
+      "cyq_his_0025"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0041",
+    "topic": "HIS",
+    "lemma_el": "η ένταξη",
+    "translations": {
+      "ru": "вступление, включение",
+      "en": "accession, inclusion"
+    },
+    "example_el": "Η ένταξη στην ΕΕ είναι ιστορικό ορόσημο. Η χρονολογική σειρά βοηθά να θυμόμαστε τη χρονολογία κάθε διεύρυνσης.",
+    "example_translations": {
+      "ru": "Вступление в ЕС — важный исторический этап. Хронологическая последовательность помогает помнить даты расширений.",
+      "en": "EU accession is a historical milestone. Chronological order helps us remember the date of each enlargement."
+    },
+    "question_ids": [
+      "cyq_his_0009",
+      "cyq_his_0010",
+      "cyq_his_0011",
+      "cyq_his_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0042",
+    "topic": "HIS",
+    "lemma_el": "η διεύρυνση",
+    "translations": {
+      "ru": "расширение",
+      "en": "enlargement"
+    },
+    "example_el": "Η ένταξη στην ΕΕ είναι ιστορικό ορόσημο. Η χρονολογική σειρά βοηθά να θυμόμαστε τη χρονολογία κάθε διεύρυνσης.",
+    "example_translations": {
+      "ru": "Вступление в ЕС — важный исторический этап. Хронологическая последовательность помогает помнить даты расширений.",
+      "en": "EU accession is a historical milestone. Chronological order helps us remember the date of each enlargement."
+    },
+    "question_ids": [
+      "cyq_his_0009",
+      "cyq_his_0010",
+      "cyq_his_0011",
+      "cyq_his_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0043",
+    "topic": "HIS",
+    "lemma_el": "το ορόσημο",
+    "translations": {
+      "ru": "важный этап",
+      "en": "milestone"
+    },
+    "example_el": "Η ένταξη στην ΕΕ είναι ιστορικό ορόσημο. Η χρονολογική σειρά βοηθά να θυμόμαστε τη χρονολογία κάθε διεύρυνσης.",
+    "example_translations": {
+      "ru": "Вступление в ЕС — важный исторический этап. Хронологическая последовательность помогает помнить даты расширений.",
+      "en": "EU accession is a historical milestone. Chronological order helps us remember the date of each enlargement."
+    },
+    "question_ids": [
+      "cyq_his_0009",
+      "cyq_his_0010",
+      "cyq_his_0011",
+      "cyq_his_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0044",
+    "topic": "HIS",
+    "lemma_el": "η χρονολογία",
+    "translations": {
+      "ru": "год события, датировка",
+      "en": "date, year"
+    },
+    "example_el": "Η ένταξη στην ΕΕ είναι ιστορικό ορόσημο. Η χρονολογική σειρά βοηθά να θυμόμαστε τη χρονολογία κάθε διεύρυνσης.",
+    "example_translations": {
+      "ru": "Вступление в ЕС — важный исторический этап. Хронологическая последовательность помогает помнить даты расширений.",
+      "en": "EU accession is a historical milestone. Chronological order helps us remember the date of each enlargement."
+    },
+    "question_ids": [
+      "cyq_his_0009",
+      "cyq_his_0010",
+      "cyq_his_0011",
+      "cyq_his_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_his_0045",
+    "topic": "HIS",
+    "lemma_el": "χρονολογικός",
+    "translations": {
+      "ru": "хронологический",
+      "en": "chronological"
+    },
+    "example_el": "Η ένταξη στην ΕΕ είναι ιστορικό ορόσημο. Η χρονολογική σειρά βοηθά να θυμόμαστε τη χρονολογία κάθε διεύρυνσης.",
+    "example_translations": {
+      "ru": "Вступление в ЕС — важный исторический этап. Хронологическая последовательность помогает помнить даты расширений.",
+      "en": "EU accession is a historical milestone. Chronological order helps us remember the date of each enlargement."
+    },
+    "question_ids": [
+      "cyq_his_0009",
+      "cyq_his_0010",
+      "cyq_his_0011",
+      "cyq_his_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

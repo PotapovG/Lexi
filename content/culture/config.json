@@ -104,6 +104,7 @@
   "publication": {
     "channel": "beta",
     "owner_authorized_at": "2026-11-29",
-    "audit": "docs/CULTURE_BATCH01_REVIEW.md"
+    "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+    "additional_audits": ["docs/CULTURE_RELEASE_REVIEW.md"]
   }
 }

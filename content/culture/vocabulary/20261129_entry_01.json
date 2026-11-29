@@ -1,0 +1,1150 @@
+[
+  {
+    "id": "cyv_entry_0001",
+    "topic": "ENTRY",
+    "lemma_el": "το διαβατήριο",
+    "translations": {
+      "ru": "паспорт",
+      "en": "passport"
+    },
+    "example_el": "Ρωτώ το προξενείο αν χρειάζομαι θεώρηση. Ελέγχω το διαβατήριο, το δελτίο ταυτότητας και την άδεια διαμονής μου.",
+    "example_translations": {
+      "ru": "Спрашиваю в консульстве, нужна ли мне виза. Проверяю паспорт, удостоверение личности и вид на жительство.",
+      "en": "I ask the consulate whether I need a visa. I check my passport, identity card and residence permit."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0002",
+    "topic": "ENTRY",
+    "lemma_el": "το δελτίο ταυτότητας",
+    "translations": {
+      "ru": "удостоверение личности",
+      "en": "identity card"
+    },
+    "example_el": "Ρωτώ το προξενείο αν χρειάζομαι θεώρηση. Ελέγχω το διαβατήριο, το δελτίο ταυτότητας και την άδεια διαμονής μου.",
+    "example_translations": {
+      "ru": "Спрашиваю в консульстве, нужна ли мне виза. Проверяю паспорт, удостоверение личности и вид на жительство.",
+      "en": "I ask the consulate whether I need a visa. I check my passport, identity card and residence permit."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0003",
+    "topic": "ENTRY",
+    "lemma_el": "η θεώρηση",
+    "translations": {
+      "ru": "виза",
+      "en": "visa"
+    },
+    "example_el": "Ρωτώ το προξενείο αν χρειάζομαι θεώρηση. Ελέγχω το διαβατήριο, το δελτίο ταυτότητας και την άδεια διαμονής μου.",
+    "example_translations": {
+      "ru": "Спрашиваю в консульстве, нужна ли мне виза. Проверяю паспорт, удостоверение личности и вид на жительство.",
+      "en": "I ask the consulate whether I need a visa. I check my passport, identity card and residence permit."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0004",
+    "topic": "ENTRY",
+    "lemma_el": "η άδεια διαμονής",
+    "translations": {
+      "ru": "вид на жительство",
+      "en": "residence permit"
+    },
+    "example_el": "Ρωτώ το προξενείο αν χρειάζομαι θεώρηση. Ελέγχω το διαβατήριο, το δελτίο ταυτότητας και την άδεια διαμονής μου.",
+    "example_translations": {
+      "ru": "Спрашиваю в консульстве, нужна ли мне виза. Проверяю паспорт, удостоверение личности и вид на жительство.",
+      "en": "I ask the consulate whether I need a visa. I check my passport, identity card and residence permit."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0005",
+    "topic": "ENTRY",
+    "lemma_el": "το προξενείο",
+    "translations": {
+      "ru": "консульство",
+      "en": "consulate"
+    },
+    "example_el": "Ρωτώ το προξενείο αν χρειάζομαι θεώρηση. Ελέγχω το διαβατήριο, το δελτίο ταυτότητας και την άδεια διαμονής μου.",
+    "example_translations": {
+      "ru": "Спрашиваю в консульстве, нужна ли мне виза. Проверяю паспорт, удостоверение личности и вид на жительство.",
+      "en": "I ask the consulate whether I need a visa. I check my passport, identity card and residence permit."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0006",
+    "topic": "ENTRY",
+    "lemma_el": "το ταξίδι",
+    "translations": {
+      "ru": "поездка",
+      "en": "journey"
+    },
+    "example_el": "Πριν από το ταξίδι ελέγχω τον προορισμό και τις ώρες αναχώρησης και άφιξης. Στο αεροδρόμιο περνώ από συνοριακό έλεγχο.",
+    "example_translations": {
+      "ru": "Перед поездкой проверяю пункт назначения и время отправления и прибытия. В аэропорту прохожу пограничный контроль.",
+      "en": "Before the journey I check the destination and departure and arrival times. At the airport I pass through border control."
+    },
+    "question_ids": [
+      "cyq_entry_0002",
+      "cyq_entry_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0007",
+    "topic": "ENTRY",
+    "lemma_el": "η άφιξη",
+    "translations": {
+      "ru": "прибытие",
+      "en": "arrival"
+    },
+    "example_el": "Πριν από το ταξίδι ελέγχω τον προορισμό και τις ώρες αναχώρησης και άφιξης. Στο αεροδρόμιο περνώ από συνοριακό έλεγχο.",
+    "example_translations": {
+      "ru": "Перед поездкой проверяю пункт назначения и время отправления и прибытия. В аэропорту прохожу пограничный контроль.",
+      "en": "Before the journey I check the destination and departure and arrival times. At the airport I pass through border control."
+    },
+    "question_ids": [
+      "cyq_entry_0002",
+      "cyq_entry_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0008",
+    "topic": "ENTRY",
+    "lemma_el": "η αναχώρηση",
+    "translations": {
+      "ru": "отправление",
+      "en": "departure"
+    },
+    "example_el": "Πριν από το ταξίδι ελέγχω τον προορισμό και τις ώρες αναχώρησης και άφιξης. Στο αεροδρόμιο περνώ από συνοριακό έλεγχο.",
+    "example_translations": {
+      "ru": "Перед поездкой проверяю пункт назначения и время отправления и прибытия. В аэропорту прохожу пограничный контроль.",
+      "en": "Before the journey I check the destination and departure and arrival times. At the airport I pass through border control."
+    },
+    "question_ids": [
+      "cyq_entry_0002",
+      "cyq_entry_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0009",
+    "topic": "ENTRY",
+    "lemma_el": "ο προορισμός",
+    "translations": {
+      "ru": "пункт назначения",
+      "en": "destination"
+    },
+    "example_el": "Πριν από το ταξίδι ελέγχω τον προορισμό και τις ώρες αναχώρησης και άφιξης. Στο αεροδρόμιο περνώ από συνοριακό έλεγχο.",
+    "example_translations": {
+      "ru": "Перед поездкой проверяю пункт назначения и время отправления и прибытия. В аэропорту прохожу пограничный контроль.",
+      "en": "Before the journey I check the destination and departure and arrival times. At the airport I pass through border control."
+    },
+    "question_ids": [
+      "cyq_entry_0002",
+      "cyq_entry_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0010",
+    "topic": "ENTRY",
+    "lemma_el": "ο συνοριακός έλεγχος",
+    "translations": {
+      "ru": "пограничный контроль",
+      "en": "border control"
+    },
+    "example_el": "Πριν από το ταξίδι ελέγχω τον προορισμό και τις ώρες αναχώρησης και άφιξης. Στο αεροδρόμιο περνώ από συνοριακό έλεγχο.",
+    "example_translations": {
+      "ru": "Перед поездкой проверяю пункт назначения и время отправления и прибытия. В аэропорту прохожу пограничный контроль.",
+      "en": "Before the journey I check the destination and departure and arrival times. At the airport I pass through border control."
+    },
+    "question_ids": [
+      "cyq_entry_0002",
+      "cyq_entry_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0011",
+    "topic": "ENTRY",
+    "lemma_el": "έγκυρος",
+    "translations": {
+      "ru": "действительный",
+      "en": "valid"
+    },
+    "example_el": "Ελέγχω τις προϋποθέσεις και τα δικαιολογητικά, καθώς και την ταξιδιωτική ασφάλιση. Το διαβατήριο πρέπει να είναι έγκυρο, όχι ληγμένο.",
+    "example_translations": {
+      "ru": "Проверяю требования, подтверждающие документы и туристическую страховку. Паспорт должен быть действительным, а не просроченным.",
+      "en": "I check the requirements, supporting documents and travel insurance. The passport must be valid, not expired."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0004",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0012",
+    "topic": "ENTRY",
+    "lemma_el": "ληγμένος",
+    "translations": {
+      "ru": "истёкший, просроченный",
+      "en": "expired"
+    },
+    "example_el": "Ελέγχω τις προϋποθέσεις και τα δικαιολογητικά, καθώς και την ταξιδιωτική ασφάλιση. Το διαβατήριο πρέπει να είναι έγκυρο, όχι ληγμένο.",
+    "example_translations": {
+      "ru": "Проверяю требования, подтверждающие документы и туристическую страховку. Паспорт должен быть действительным, а не просроченным.",
+      "en": "I check the requirements, supporting documents and travel insurance. The passport must be valid, not expired."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0004",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0013",
+    "topic": "ENTRY",
+    "lemma_el": "η προϋπόθεση",
+    "translations": {
+      "ru": "условие, требование",
+      "en": "condition, requirement"
+    },
+    "example_el": "Ελέγχω τις προϋποθέσεις και τα δικαιολογητικά, καθώς και την ταξιδιωτική ασφάλιση. Το διαβατήριο πρέπει να είναι έγκυρο, όχι ληγμένο.",
+    "example_translations": {
+      "ru": "Проверяю требования, подтверждающие документы и туристическую страховку. Паспорт должен быть действительным, а не просроченным.",
+      "en": "I check the requirements, supporting documents and travel insurance. The passport must be valid, not expired."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0004",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0014",
+    "topic": "ENTRY",
+    "lemma_el": "το δικαιολογητικό",
+    "translations": {
+      "ru": "подтверждающий документ",
+      "en": "supporting document"
+    },
+    "example_el": "Ελέγχω τις προϋποθέσεις και τα δικαιολογητικά, καθώς και την ταξιδιωτική ασφάλιση. Το διαβατήριο πρέπει να είναι έγκυρο, όχι ληγμένο.",
+    "example_translations": {
+      "ru": "Проверяю требования, подтверждающие документы и туристическую страховку. Паспорт должен быть действительным, а не просроченным.",
+      "en": "I check the requirements, supporting documents and travel insurance. The passport must be valid, not expired."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0004",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0015",
+    "topic": "ENTRY",
+    "lemma_el": "η ταξιδιωτική ασφάλιση",
+    "translations": {
+      "ru": "страхование путешествий",
+      "en": "travel insurance"
+    },
+    "example_el": "Ελέγχω τις προϋποθέσεις και τα δικαιολογητικά, καθώς και την ταξιδιωτική ασφάλιση. Το διαβατήριο πρέπει να είναι έγκυρο, όχι ληγμένο.",
+    "example_translations": {
+      "ru": "Проверяю требования, подтверждающие документы и туристическую страховку. Паспорт должен быть действительным, а не просроченным.",
+      "en": "I check the requirements, supporting documents and travel insurance. The passport must be valid, not expired."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0003",
+      "cyq_entry_0004",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0016",
+    "topic": "ENTRY",
+    "lemma_el": "το τελωνείο",
+    "translations": {
+      "ru": "таможня",
+      "en": "customs"
+    },
+    "example_el": "Στο τελωνείο μπορεί να ελεγχθεί η αποσκευή. Η δήλωση μετρητών αναφέρει το ποσό που μεταφέρει ο ταξιδιώτης.",
+    "example_translations": {
+      "ru": "На таможне могут проверить багаж. Декларация наличных указывает сумму, которую перевозит путешественник.",
+      "en": "Customs may check luggage. A cash declaration states the amount carried by the traveller."
+    },
+    "question_ids": [
+      "cyq_entry_0005",
+      "cyq_entry_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3246"
+  },
+  {
+    "id": "cyv_entry_0017",
+    "topic": "ENTRY",
+    "lemma_el": "η δήλωση",
+    "translations": {
+      "ru": "декларация, заявление",
+      "en": "declaration"
+    },
+    "example_el": "Στο τελωνείο μπορεί να ελεγχθεί η αποσκευή. Η δήλωση μετρητών αναφέρει το ποσό που μεταφέρει ο ταξιδιώτης.",
+    "example_translations": {
+      "ru": "На таможне могут проверить багаж. Декларация наличных указывает сумму, которую перевозит путешественник.",
+      "en": "Customs may check luggage. A cash declaration states the amount carried by the traveller."
+    },
+    "question_ids": [
+      "cyq_entry_0005",
+      "cyq_entry_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0018",
+    "topic": "ENTRY",
+    "lemma_el": "η αποσκευή",
+    "translations": {
+      "ru": "багажное место",
+      "en": "piece of luggage"
+    },
+    "example_el": "Στο τελωνείο μπορεί να ελεγχθεί η αποσκευή. Η δήλωση μετρητών αναφέρει το ποσό που μεταφέρει ο ταξιδιώτης.",
+    "example_translations": {
+      "ru": "На таможне могут проверить багаж. Декларация наличных указывает сумму, которую перевозит путешественник.",
+      "en": "Customs may check luggage. A cash declaration states the amount carried by the traveller."
+    },
+    "question_ids": [
+      "cyq_entry_0005",
+      "cyq_entry_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0019",
+    "topic": "ENTRY",
+    "lemma_el": "τα μετρητά",
+    "translations": {
+      "ru": "наличные",
+      "en": "cash"
+    },
+    "example_el": "Στο τελωνείο μπορεί να ελεγχθεί η αποσκευή. Η δήλωση μετρητών αναφέρει το ποσό που μεταφέρει ο ταξιδιώτης.",
+    "example_translations": {
+      "ru": "На таможне могут проверить багаж. Декларация наличных указывает сумму, которую перевозит путешественник.",
+      "en": "Customs may check luggage. A cash declaration states the amount carried by the traveller."
+    },
+    "question_ids": [
+      "cyq_entry_0005",
+      "cyq_entry_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0020",
+    "topic": "ENTRY",
+    "lemma_el": "το ποσό",
+    "translations": {
+      "ru": "сумма",
+      "en": "amount"
+    },
+    "example_el": "Στο τελωνείο μπορεί να ελεγχθεί η αποσκευή. Η δήλωση μετρητών αναφέρει το ποσό που μεταφέρει ο ταξιδιώτης.",
+    "example_translations": {
+      "ru": "На таможне могут проверить багаж. Декларация наличных указывает сумму, которую перевозит путешественник.",
+      "en": "Customs may check luggage. A cash declaration states the amount carried by the traveller."
+    },
+    "question_ids": [
+      "cyq_entry_0005",
+      "cyq_entry_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Customs — Cash controls",
+      "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3166"
+  },
+  {
+    "id": "cyv_entry_0021",
+    "topic": "ENTRY",
+    "lemma_el": "το κατοικίδιο",
+    "translations": {
+      "ru": "домашнее животное",
+      "en": "pet"
+    },
+    "example_el": "Ο κτηνίατρος ελέγχει το μικροτσίπ του κατοικιδίου. Στο διαβατήριο ζώου καταγράφεται ο εμβολιασμός.",
+    "example_translations": {
+      "ru": "Ветеринар проверяет микрочип домашнего животного. В паспорте животного записывают сведения о вакцинации.",
+      "en": "The veterinarian checks the pet's microchip. Vaccination is recorded in the pet passport."
+    },
+    "question_ids": [
+      "cyq_entry_0007",
+      "cyq_entry_0008",
+      "cyq_entry_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_f2902657b1839db0bd2e"
+  },
+  {
+    "id": "cyv_entry_0022",
+    "topic": "ENTRY",
+    "lemma_el": "το μικροτσίπ",
+    "translations": {
+      "ru": "микрочип",
+      "en": "microchip"
+    },
+    "example_el": "Ο κτηνίατρος ελέγχει το μικροτσίπ του κατοικιδίου. Στο διαβατήριο ζώου καταγράφεται ο εμβολιασμός.",
+    "example_translations": {
+      "ru": "Ветеринар проверяет микрочип домашнего животного. В паспорте животного записывают сведения о вакцинации.",
+      "en": "The veterinarian checks the pet's microchip. Vaccination is recorded in the pet passport."
+    },
+    "question_ids": [
+      "cyq_entry_0007",
+      "cyq_entry_0008",
+      "cyq_entry_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0023",
+    "topic": "ENTRY",
+    "lemma_el": "ο εμβολιασμός",
+    "translations": {
+      "ru": "вакцинация",
+      "en": "vaccination"
+    },
+    "example_el": "Ο κτηνίατρος ελέγχει το μικροτσίπ του κατοικιδίου. Στο διαβατήριο ζώου καταγράφεται ο εμβολιασμός.",
+    "example_translations": {
+      "ru": "Ветеринар проверяет микрочип домашнего животного. В паспорте животного записывают сведения о вакцинации.",
+      "en": "The veterinarian checks the pet's microchip. Vaccination is recorded in the pet passport."
+    },
+    "question_ids": [
+      "cyq_entry_0007",
+      "cyq_entry_0008",
+      "cyq_entry_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0024",
+    "topic": "ENTRY",
+    "lemma_el": "ο κτηνίατρος",
+    "translations": {
+      "ru": "ветеринар",
+      "en": "veterinarian"
+    },
+    "example_el": "Ο κτηνίατρος ελέγχει το μικροτσίπ του κατοικιδίου. Στο διαβατήριο ζώου καταγράφεται ο εμβολιασμός.",
+    "example_translations": {
+      "ru": "Ветеринар проверяет микрочип домашнего животного. В паспорте животного записывают сведения о вакцинации.",
+      "en": "The veterinarian checks the pet's microchip. Vaccination is recorded in the pet passport."
+    },
+    "question_ids": [
+      "cyq_entry_0007",
+      "cyq_entry_0008",
+      "cyq_entry_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_entry_0025",
+    "topic": "ENTRY",
+    "lemma_el": "το διαβατήριο ζώου",
+    "translations": {
+      "ru": "паспорт животного",
+      "en": "pet passport"
+    },
+    "example_el": "Ο κτηνίατρος ελέγχει το μικροτσίπ του κατοικιδίου. Στο διαβατήριο ζώου καταγράφεται ο εμβολιασμός.",
+    "example_translations": {
+      "ru": "Ветеринар проверяет микрочип домашнего животного. В паспорте животного записывают сведения о вакцинации.",
+      "en": "The veterinarian checks the pet's microchip. Vaccination is recorded in the pet passport."
+    },
+    "question_ids": [
+      "cyq_entry_0007",
+      "cyq_entry_0008",
+      "cyq_entry_0009"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Veterinary Services — Non-commercial movements of pet animals",
+      "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

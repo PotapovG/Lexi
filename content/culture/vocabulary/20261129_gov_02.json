@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "cyv_gov_0026",
+    "topic": "GOV",
+    "lemma_el": "η εξουσία",
+    "translations": {
+      "ru": "власть",
+      "en": "power"
+    },
+    "example_el": "Η διάκριση των εξουσιών αφορά την εκτελεστική, τη νομοθετική και τη δικαστική εξουσία.",
+    "example_translations": {
+      "ru": "Разделение властей относится к исполнительной, законодательной и судебной власти.",
+      "en": "The separation of powers concerns executive, legislative and judicial power."
+    },
+    "question_ids": [
+      "cyq_gov_0007",
+      "cyq_gov_0008",
+      "cyq_gov_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0027",
+    "topic": "GOV",
+    "lemma_el": "εκτελεστικός",
+    "translations": {
+      "ru": "исполнительный",
+      "en": "executive"
+    },
+    "example_el": "Η διάκριση των εξουσιών αφορά την εκτελεστική, τη νομοθετική και τη δικαστική εξουσία.",
+    "example_translations": {
+      "ru": "Разделение властей относится к исполнительной, законодательной и судебной власти.",
+      "en": "The separation of powers concerns executive, legislative and judicial power."
+    },
+    "question_ids": [
+      "cyq_gov_0007",
+      "cyq_gov_0008",
+      "cyq_gov_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0028",
+    "topic": "GOV",
+    "lemma_el": "νομοθετικός",
+    "translations": {
+      "ru": "законодательный",
+      "en": "legislative"
+    },
+    "example_el": "Η διάκριση των εξουσιών αφορά την εκτελεστική, τη νομοθετική και τη δικαστική εξουσία.",
+    "example_translations": {
+      "ru": "Разделение властей относится к исполнительной, законодательной и судебной власти.",
+      "en": "The separation of powers concerns executive, legislative and judicial power."
+    },
+    "question_ids": [
+      "cyq_gov_0007",
+      "cyq_gov_0008",
+      "cyq_gov_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0029",
+    "topic": "GOV",
+    "lemma_el": "δικαστικός",
+    "translations": {
+      "ru": "судебный",
+      "en": "judicial"
+    },
+    "example_el": "Η διάκριση των εξουσιών αφορά την εκτελεστική, τη νομοθετική και τη δικαστική εξουσία.",
+    "example_translations": {
+      "ru": "Разделение властей относится к исполнительной, законодательной и судебной власти.",
+      "en": "The separation of powers concerns executive, legislative and judicial power."
+    },
+    "question_ids": [
+      "cyq_gov_0007",
+      "cyq_gov_0008",
+      "cyq_gov_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0030",
+    "topic": "GOV",
+    "lemma_el": "η διάκριση",
+    "translations": {
+      "ru": "разделение, различение",
+      "en": "separation, distinction"
+    },
+    "example_el": "Η διάκριση των εξουσιών αφορά την εκτελεστική, τη νομοθετική και τη δικαστική εξουσία.",
+    "example_translations": {
+      "ru": "Разделение властей относится к исполнительной, законодательной и судебной власти.",
+      "en": "The separation of powers concerns executive, legislative and judicial power."
+    },
+    "question_ids": [
+      "cyq_gov_0007",
+      "cyq_gov_0008",
+      "cyq_gov_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0031",
+    "topic": "GOV",
+    "lemma_el": "το δικαστήριο",
+    "translations": {
+      "ru": "суд",
+      "en": "court"
+    },
+    "example_el": "Ο δικαστής εξετάζει την υπόθεση στο δικαστήριο. Η ανεξαρτησία της δικαιοσύνης είναι σημαντική για τη δίκη.",
+    "example_translations": {
+      "ru": "Судья рассматривает дело в суде. Независимость правосудия важна для судебного разбирательства.",
+      "en": "The judge examines the case in court. Judicial independence matters for the trial."
+    },
+    "question_ids": [
+      "cyq_gov_0012",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_760e4f0c374407c9cf0a"
+  },
+  {
+    "id": "cyv_gov_0032",
+    "topic": "GOV",
+    "lemma_el": "ο δικαστής",
+    "translations": {
+      "ru": "судья",
+      "en": "judge"
+    },
+    "example_el": "Ο δικαστής εξετάζει την υπόθεση στο δικαστήριο. Η ανεξαρτησία της δικαιοσύνης είναι σημαντική για τη δίκη.",
+    "example_translations": {
+      "ru": "Судья рассматривает дело в суде. Независимость правосудия важна для судебного разбирательства.",
+      "en": "The judge examines the case in court. Judicial independence matters for the trial."
+    },
+    "question_ids": [
+      "cyq_gov_0012",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0033",
+    "topic": "GOV",
+    "lemma_el": "η δικαιοσύνη",
+    "translations": {
+      "ru": "правосудие, справедливость",
+      "en": "justice"
+    },
+    "example_el": "Ο δικαστής εξετάζει την υπόθεση στο δικαστήριο. Η ανεξαρτησία της δικαιοσύνης είναι σημαντική για τη δίκη.",
+    "example_translations": {
+      "ru": "Судья рассматривает дело в суде. Независимость правосудия важна для судебного разбирательства.",
+      "en": "The judge examines the case in court. Judicial independence matters for the trial."
+    },
+    "question_ids": [
+      "cyq_gov_0012",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0034",
+    "topic": "GOV",
+    "lemma_el": "η δίκη",
+    "translations": {
+      "ru": "судебное разбирательство",
+      "en": "trial"
+    },
+    "example_el": "Ο δικαστής εξετάζει την υπόθεση στο δικαστήριο. Η ανεξαρτησία της δικαιοσύνης είναι σημαντική για τη δίκη.",
+    "example_translations": {
+      "ru": "Судья рассматривает дело в суде. Независимость правосудия важна для судебного разбирательства.",
+      "en": "The judge examines the case in court. Judicial independence matters for the trial."
+    },
+    "question_ids": [
+      "cyq_gov_0012",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0035",
+    "topic": "GOV",
+    "lemma_el": "η ανεξαρτησία",
+    "translations": {
+      "ru": "независимость",
+      "en": "independence"
+    },
+    "example_el": "Ο δικαστής εξετάζει την υπόθεση στο δικαστήριο. Η ανεξαρτησία της δικαιοσύνης είναι σημαντική για τη δίκη.",
+    "example_translations": {
+      "ru": "Судья рассматривает дело в суде. Независимость правосудия важна для судебного разбирательства.",
+      "en": "The judge examines the case in court. Judicial independence matters for the trial."
+    },
+    "question_ids": [
+      "cyq_gov_0012",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0036",
+    "topic": "GOV",
+    "lemma_el": "το δικαίωμα",
+    "translations": {
+      "ru": "право",
+      "en": "right"
+    },
+    "example_el": "Ο πολίτης έχει δικαιώματα και υποχρεώσεις. Η ελευθερία και η ισότητα είναι βασικές συνταγματικές έννοιες.",
+    "example_translations": {
+      "ru": "У гражданина есть права и обязанности. Свобода и равенство — основные конституционные понятия.",
+      "en": "A citizen has rights and obligations. Freedom and equality are fundamental constitutional concepts."
+    },
+    "question_ids": [
+      "cyq_gov_0013",
+      "cyq_gov_0047"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0037",
+    "topic": "GOV",
+    "lemma_el": "η υποχρέωση",
+    "translations": {
+      "ru": "обязанность",
+      "en": "obligation"
+    },
+    "example_el": "Ο πολίτης έχει δικαιώματα και υποχρεώσεις. Η ελευθερία και η ισότητα είναι βασικές συνταγματικές έννοιες.",
+    "example_translations": {
+      "ru": "У гражданина есть права и обязанности. Свобода и равенство — основные конституционные понятия.",
+      "en": "A citizen has rights and obligations. Freedom and equality are fundamental constitutional concepts."
+    },
+    "question_ids": [
+      "cyq_gov_0013",
+      "cyq_gov_0047"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_7e9fff73575e35628984"
+  },
+  {
+    "id": "cyv_gov_0038",
+    "topic": "GOV",
+    "lemma_el": "η ελευθερία",
+    "translations": {
+      "ru": "свобода",
+      "en": "freedom"
+    },
+    "example_el": "Ο πολίτης έχει δικαιώματα και υποχρεώσεις. Η ελευθερία και η ισότητα είναι βασικές συνταγματικές έννοιες.",
+    "example_translations": {
+      "ru": "У гражданина есть права и обязанности. Свобода и равенство — основные конституционные понятия.",
+      "en": "A citizen has rights and obligations. Freedom and equality are fundamental constitutional concepts."
+    },
+    "question_ids": [
+      "cyq_gov_0013",
+      "cyq_gov_0047"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_859bb9cdab4f84a99309"
+  },
+  {
+    "id": "cyv_gov_0039",
+    "topic": "GOV",
+    "lemma_el": "η ισότητα",
+    "translations": {
+      "ru": "равенство",
+      "en": "equality"
+    },
+    "example_el": "Ο πολίτης έχει δικαιώματα και υποχρεώσεις. Η ελευθερία και η ισότητα είναι βασικές συνταγματικές έννοιες.",
+    "example_translations": {
+      "ru": "У гражданина есть права и обязанности. Свобода и равенство — основные конституционные понятия.",
+      "en": "A citizen has rights and obligations. Freedom and equality are fundamental constitutional concepts."
+    },
+    "question_ids": [
+      "cyq_gov_0013",
+      "cyq_gov_0047"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0040",
+    "topic": "GOV",
+    "lemma_el": "ο πολίτης",
+    "translations": {
+      "ru": "гражданин",
+      "en": "citizen"
+    },
+    "example_el": "Ο πολίτης έχει δικαιώματα και υποχρεώσεις. Η ελευθερία και η ισότητα είναι βασικές συνταγματικές έννοιες.",
+    "example_translations": {
+      "ru": "У гражданина есть права и обязанности. Свобода и равенство — основные конституционные понятия.",
+      "en": "A citizen has rights and obligations. Freedom and equality are fundamental constitutional concepts."
+    },
+    "question_ids": [
+      "cyq_gov_0013",
+      "cyq_gov_0047"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0041",
+    "topic": "GOV",
+    "lemma_el": "η σημαία",
+    "translations": {
+      "ru": "флаг",
+      "en": "flag"
+    },
+    "example_el": "Στην κυπριακή σημαία βλέπουμε κλαδιά ελιάς. Στον θυρεό υπάρχει περιστέρι, σύμβολο ειρήνης.",
+    "example_translations": {
+      "ru": "На кипрском флаге изображены оливковые ветви. На гербе есть голубь — символ мира.",
+      "en": "The Cypriot flag shows olive branches. The coat of arms contains a dove, a symbol of peace."
+    },
+    "question_ids": [
+      "cyq_gov_0022",
+      "cyq_gov_0024",
+      "cyq_gov_0026"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0042",
+    "topic": "GOV",
+    "lemma_el": "ο θυρεός",
+    "translations": {
+      "ru": "герб",
+      "en": "coat of arms"
+    },
+    "example_el": "Στην κυπριακή σημαία βλέπουμε κλαδιά ελιάς. Στον θυρεό υπάρχει περιστέρι, σύμβολο ειρήνης.",
+    "example_translations": {
+      "ru": "На кипрском флаге изображены оливковые ветви. На гербе есть голубь — символ мира.",
+      "en": "The Cypriot flag shows olive branches. The coat of arms contains a dove, a symbol of peace."
+    },
+    "question_ids": [
+      "cyq_gov_0022",
+      "cyq_gov_0024",
+      "cyq_gov_0026"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0043",
+    "topic": "GOV",
+    "lemma_el": "το περιστέρι",
+    "translations": {
+      "ru": "голубь",
+      "en": "dove"
+    },
+    "example_el": "Στην κυπριακή σημαία βλέπουμε κλαδιά ελιάς. Στον θυρεό υπάρχει περιστέρι, σύμβολο ειρήνης.",
+    "example_translations": {
+      "ru": "На кипрском флаге изображены оливковые ветви. На гербе есть голубь — символ мира.",
+      "en": "The Cypriot flag shows olive branches. The coat of arms contains a dove, a symbol of peace."
+    },
+    "question_ids": [
+      "cyq_gov_0022",
+      "cyq_gov_0024",
+      "cyq_gov_0026"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0044",
+    "topic": "GOV",
+    "lemma_el": "η ελιά",
+    "translations": {
+      "ru": "оливковое дерево, олива",
+      "en": "olive tree"
+    },
+    "example_el": "Στην κυπριακή σημαία βλέπουμε κλαδιά ελιάς. Στον θυρεό υπάρχει περιστέρι, σύμβολο ειρήνης.",
+    "example_translations": {
+      "ru": "На кипрском флаге изображены оливковые ветви. На гербе есть голубь — символ мира.",
+      "en": "The Cypriot flag shows olive branches. The coat of arms contains a dove, a symbol of peace."
+    },
+    "question_ids": [
+      "cyq_gov_0022",
+      "cyq_gov_0024",
+      "cyq_gov_0026"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_793602cc30d1e5ca2bcc"
+  },
+  {
+    "id": "cyv_gov_0045",
+    "topic": "GOV",
+    "lemma_el": "η ειρήνη",
+    "translations": {
+      "ru": "мир, отсутствие войны",
+      "en": "peace"
+    },
+    "example_el": "Στην κυπριακή σημαία βλέπουμε κλαδιά ελιάς. Στον θυρεό υπάρχει περιστέρι, σύμβολο ειρήνης.",
+    "example_translations": {
+      "ru": "На кипрском флаге изображены оливковые ветви. На гербе есть голубь — символ мира.",
+      "en": "The Cypriot flag shows olive branches. The coat of arms contains a dove, a symbol of peace."
+    },
+    "question_ids": [
+      "cyq_gov_0022",
+      "cyq_gov_0024",
+      "cyq_gov_0026"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — State symbols",
+      "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0046",
+    "topic": "GOV",
+    "lemma_el": "ο προϋπολογισμός",
+    "translations": {
+      "ru": "бюджет",
+      "en": "budget"
+    },
+    "example_el": "Ο έλεγχος του προϋπολογισμού και των δημόσιων πόρων στηρίζει τη διαφάνεια και τη λογοδοσία.",
+    "example_translations": {
+      "ru": "Аудит бюджета и государственных ресурсов поддерживает прозрачность и подотчётность.",
+      "en": "Auditing the budget and public resources supports transparency and accountability."
+    },
+    "question_ids": [
+      "cyq_gov_0010",
+      "cyq_gov_0029"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_c1f1b93bc56f092c5ece"
+  },
+  {
+    "id": "cyv_gov_0047",
+    "topic": "GOV",
+    "lemma_el": "οι δημόσιοι πόροι",
+    "translations": {
+      "ru": "государственные ресурсы",
+      "en": "public resources"
+    },
+    "example_el": "Ο έλεγχος του προϋπολογισμού και των δημόσιων πόρων στηρίζει τη διαφάνεια και τη λογοδοσία.",
+    "example_translations": {
+      "ru": "Аудит бюджета и государственных ресурсов поддерживает прозрачность и подотчётность.",
+      "en": "Auditing the budget and public resources supports transparency and accountability."
+    },
+    "question_ids": [
+      "cyq_gov_0010",
+      "cyq_gov_0029"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0048",
+    "topic": "GOV",
+    "lemma_el": "ο έλεγχος",
+    "translations": {
+      "ru": "проверка, аудит",
+      "en": "check, audit"
+    },
+    "example_el": "Ο έλεγχος του προϋπολογισμού και των δημόσιων πόρων στηρίζει τη διαφάνεια και τη λογοδοσία.",
+    "example_translations": {
+      "ru": "Аудит бюджета и государственных ресурсов поддерживает прозрачность и подотчётность.",
+      "en": "Auditing the budget and public resources supports transparency and accountability."
+    },
+    "question_ids": [
+      "cyq_gov_0010",
+      "cyq_gov_0029"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0049",
+    "topic": "GOV",
+    "lemma_el": "η διαφάνεια",
+    "translations": {
+      "ru": "прозрачность",
+      "en": "transparency"
+    },
+    "example_el": "Ο έλεγχος του προϋπολογισμού και των δημόσιων πόρων στηρίζει τη διαφάνεια και τη λογοδοσία.",
+    "example_translations": {
+      "ru": "Аудит бюджета и государственных ресурсов поддерживает прозрачность и подотчётность.",
+      "en": "Auditing the budget and public resources supports transparency and accountability."
+    },
+    "question_ids": [
+      "cyq_gov_0010",
+      "cyq_gov_0029"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0050",
+    "topic": "GOV",
+    "lemma_el": "η λογοδοσία",
+    "translations": {
+      "ru": "подотчётность",
+      "en": "accountability"
+    },
+    "example_el": "Ο έλεγχος του προϋπολογισμού και των δημόσιων πόρων στηρίζει τη διαφάνεια και τη λογοδοσία.",
+    "example_translations": {
+      "ru": "Аудит бюджета и государственных ресурсов поддерживает прозрачность и подотчётность.",
+      "en": "Auditing the budget and public resources supports transparency and accountability."
+    },
+    "question_ids": [
+      "cyq_gov_0010",
+      "cyq_gov_0029"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

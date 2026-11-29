@@ -1,0 +1,1139 @@
+[
+  {
+    "id": "cyv_trad_0001",
+    "topic": "TRAD",
+    "lemma_el": "ο πολιτισμός",
+    "translations": {
+      "ru": "культура",
+      "en": "culture"
+    },
+    "example_el": "Ο πολιτισμός συνδέεται με την ταυτότητα μιας κοινότητας. Οι παραδόσεις και τα έθιμα αποτελούν μέρος της κληρονομιάς της.",
+    "example_translations": {
+      "ru": "Культура связана с идентичностью общины. Традиции и обычаи составляют часть её наследия.",
+      "en": "Culture is connected with a community's identity. Traditions and customs form part of its heritage."
+    },
+    "question_ids": [
+      "cyq_trad_0002",
+      "cyq_trad_0003",
+      "cyq_trad_0008",
+      "cyq_trad_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_8c146f1c9eb9406b04c3"
+  },
+  {
+    "id": "cyv_trad_0002",
+    "topic": "TRAD",
+    "lemma_el": "η κληρονομιά",
+    "translations": {
+      "ru": "наследие",
+      "en": "heritage"
+    },
+    "example_el": "Ο πολιτισμός συνδέεται με την ταυτότητα μιας κοινότητας. Οι παραδόσεις και τα έθιμα αποτελούν μέρος της κληρονομιάς της.",
+    "example_translations": {
+      "ru": "Культура связана с идентичностью общины. Традиции и обычаи составляют часть её наследия.",
+      "en": "Culture is connected with a community's identity. Traditions and customs form part of its heritage."
+    },
+    "question_ids": [
+      "cyq_trad_0002",
+      "cyq_trad_0003",
+      "cyq_trad_0008",
+      "cyq_trad_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0003",
+    "topic": "TRAD",
+    "lemma_el": "η παράδοση",
+    "translations": {
+      "ru": "традиция",
+      "en": "tradition"
+    },
+    "example_el": "Ο πολιτισμός συνδέεται με την ταυτότητα μιας κοινότητας. Οι παραδόσεις και τα έθιμα αποτελούν μέρος της κληρονομιάς της.",
+    "example_translations": {
+      "ru": "Культура связана с идентичностью общины. Традиции и обычаи составляют часть её наследия.",
+      "en": "Culture is connected with a community's identity. Traditions and customs form part of its heritage."
+    },
+    "question_ids": [
+      "cyq_trad_0002",
+      "cyq_trad_0003",
+      "cyq_trad_0008",
+      "cyq_trad_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0004",
+    "topic": "TRAD",
+    "lemma_el": "το έθιμο",
+    "translations": {
+      "ru": "обычай",
+      "en": "custom"
+    },
+    "example_el": "Ο πολιτισμός συνδέεται με την ταυτότητα μιας κοινότητας. Οι παραδόσεις και τα έθιμα αποτελούν μέρος της κληρονομιάς της.",
+    "example_translations": {
+      "ru": "Культура связана с идентичностью общины. Традиции и обычаи составляют часть её наследия.",
+      "en": "Culture is connected with a community's identity. Traditions and customs form part of its heritage."
+    },
+    "question_ids": [
+      "cyq_trad_0002",
+      "cyq_trad_0003",
+      "cyq_trad_0008",
+      "cyq_trad_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0005",
+    "topic": "TRAD",
+    "lemma_el": "η ταυτότητα",
+    "translations": {
+      "ru": "идентичность",
+      "en": "identity"
+    },
+    "example_el": "Ο πολιτισμός συνδέεται με την ταυτότητα μιας κοινότητας. Οι παραδόσεις και τα έθιμα αποτελούν μέρος της κληρονομιάς της.",
+    "example_translations": {
+      "ru": "Культура связана с идентичностью общины. Традиции и обычаи составляют часть её наследия.",
+      "en": "Culture is connected with a community's identity. Traditions and customs form part of its heritage."
+    },
+    "question_ids": [
+      "cyq_trad_0002",
+      "cyq_trad_0003",
+      "cyq_trad_0008",
+      "cyq_trad_0012"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0006",
+    "topic": "TRAD",
+    "lemma_el": "η χειροτεχνία",
+    "translations": {
+      "ru": "ручное ремесло",
+      "en": "handicraft"
+    },
+    "example_el": "Στη χειροτεχνία συναντούμε κέντημα και δαντέλα. Στην υφαντική χρησιμοποιείται ο αργαλειός.",
+    "example_translations": {
+      "ru": "Среди ручных ремёсел есть вышивка и кружевоплетение. В ткачестве используют ткацкий станок.",
+      "en": "Handicrafts include embroidery and lace. Weaving uses a loom."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0007",
+    "topic": "TRAD",
+    "lemma_el": "το κέντημα",
+    "translations": {
+      "ru": "вышивка",
+      "en": "embroidery"
+    },
+    "example_el": "Στη χειροτεχνία συναντούμε κέντημα και δαντέλα. Στην υφαντική χρησιμοποιείται ο αργαλειός.",
+    "example_translations": {
+      "ru": "Среди ручных ремёсел есть вышивка и кружевоплетение. В ткачестве используют ткацкий станок.",
+      "en": "Handicrafts include embroidery and lace. Weaving uses a loom."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0008",
+    "topic": "TRAD",
+    "lemma_el": "η δαντέλα",
+    "translations": {
+      "ru": "кружево",
+      "en": "lace"
+    },
+    "example_el": "Στη χειροτεχνία συναντούμε κέντημα και δαντέλα. Στην υφαντική χρησιμοποιείται ο αργαλειός.",
+    "example_translations": {
+      "ru": "Среди ручных ремёсел есть вышивка и кружевоплетение. В ткачестве используют ткацкий станок.",
+      "en": "Handicrafts include embroidery and lace. Weaving uses a loom."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0009",
+    "topic": "TRAD",
+    "lemma_el": "η υφαντική",
+    "translations": {
+      "ru": "ткачество",
+      "en": "weaving"
+    },
+    "example_el": "Στη χειροτεχνία συναντούμε κέντημα και δαντέλα. Στην υφαντική χρησιμοποιείται ο αργαλειός.",
+    "example_translations": {
+      "ru": "Среди ручных ремёсел есть вышивка и кружевоплетение. В ткачестве используют ткацкий станок.",
+      "en": "Handicrafts include embroidery and lace. Weaving uses a loom."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0010",
+    "topic": "TRAD",
+    "lemma_el": "ο αργαλειός",
+    "translations": {
+      "ru": "ткацкий станок",
+      "en": "loom"
+    },
+    "example_el": "Στη χειροτεχνία συναντούμε κέντημα και δαντέλα. Στην υφαντική χρησιμοποιείται ο αργαλειός.",
+    "example_translations": {
+      "ru": "Среди ручных ремёсел есть вышивка и кружевоплетение. В ткачестве используют ткацкий станок.",
+      "en": "Handicrafts include embroidery and lace. Weaving uses a loom."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0004"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0011",
+    "topic": "TRAD",
+    "lemma_el": "η αγγειοπλαστική",
+    "translations": {
+      "ru": "гончарное дело",
+      "en": "pottery making"
+    },
+    "example_el": "Στο εργαστήριο αγγειοπλαστικής, ο τεχνίτης δίνει σχήμα στον πηλό και φτιάχνει ένα αγγείο.",
+    "example_translations": {
+      "ru": "В гончарной мастерской ремесленник придаёт форму глине и делает сосуд.",
+      "en": "In the pottery workshop, the craftsperson shapes the clay and makes a vessel."
+    },
+    "question_ids": [
+      "cyq_trad_0005",
+      "cyq_trad_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0012",
+    "topic": "TRAD",
+    "lemma_el": "ο πηλός",
+    "translations": {
+      "ru": "глина",
+      "en": "clay"
+    },
+    "example_el": "Στο εργαστήριο αγγειοπλαστικής, ο τεχνίτης δίνει σχήμα στον πηλό και φτιάχνει ένα αγγείο.",
+    "example_translations": {
+      "ru": "В гончарной мастерской ремесленник придаёт форму глине и делает сосуд.",
+      "en": "In the pottery workshop, the craftsperson shapes the clay and makes a vessel."
+    },
+    "question_ids": [
+      "cyq_trad_0005",
+      "cyq_trad_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0013",
+    "topic": "TRAD",
+    "lemma_el": "το αγγείο",
+    "translations": {
+      "ru": "сосуд",
+      "en": "vessel"
+    },
+    "example_el": "Στο εργαστήριο αγγειοπλαστικής, ο τεχνίτης δίνει σχήμα στον πηλό και φτιάχνει ένα αγγείο.",
+    "example_translations": {
+      "ru": "В гончарной мастерской ремесленник придаёт форму глине и делает сосуд.",
+      "en": "In the pottery workshop, the craftsperson shapes the clay and makes a vessel."
+    },
+    "question_ids": [
+      "cyq_trad_0005",
+      "cyq_trad_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0014",
+    "topic": "TRAD",
+    "lemma_el": "το εργαστήριο",
+    "translations": {
+      "ru": "мастерская",
+      "en": "workshop"
+    },
+    "example_el": "Στο εργαστήριο αγγειοπλαστικής, ο τεχνίτης δίνει σχήμα στον πηλό και φτιάχνει ένα αγγείο.",
+    "example_translations": {
+      "ru": "В гончарной мастерской ремесленник придаёт форму глине и делает сосуд.",
+      "en": "In the pottery workshop, the craftsperson shapes the clay and makes a vessel."
+    },
+    "question_ids": [
+      "cyq_trad_0005",
+      "cyq_trad_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0015",
+    "topic": "TRAD",
+    "lemma_el": "ο τεχνίτης",
+    "translations": {
+      "ru": "ремесленник",
+      "en": "craftsperson"
+    },
+    "example_el": "Στο εργαστήριο αγγειοπλαστικής, ο τεχνίτης δίνει σχήμα στον πηλό και φτιάχνει ένα αγγείο.",
+    "example_translations": {
+      "ru": "В гончарной мастерской ремесленник придаёт форму глине и делает сосуд.",
+      "en": "In the pottery workshop, the craftsperson shapes the clay and makes a vessel."
+    },
+    "question_ids": [
+      "cyq_trad_0005",
+      "cyq_trad_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0016",
+    "topic": "TRAD",
+    "lemma_el": "το καλάθι",
+    "translations": {
+      "ru": "корзина",
+      "en": "basket"
+    },
+    "example_el": "Ένα καλάθι μπορεί να πλεχτεί από καλάμι ή άχυρο. Για το κέντημα χρησιμοποιούμε κλωστή και βελόνα.",
+    "example_translations": {
+      "ru": "Корзину можно сплести из тростника или соломы. Для вышивки используют нить и иглу.",
+      "en": "A basket can be woven from reed or straw. Embroidery uses thread and a needle."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0017",
+    "topic": "TRAD",
+    "lemma_el": "το άχυρο",
+    "translations": {
+      "ru": "солома",
+      "en": "straw"
+    },
+    "example_el": "Ένα καλάθι μπορεί να πλεχτεί από καλάμι ή άχυρο. Για το κέντημα χρησιμοποιούμε κλωστή και βελόνα.",
+    "example_translations": {
+      "ru": "Корзину можно сплести из тростника или соломы. Для вышивки используют нить и иглу.",
+      "en": "A basket can be woven from reed or straw. Embroidery uses thread and a needle."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0018",
+    "topic": "TRAD",
+    "lemma_el": "το καλάμι",
+    "translations": {
+      "ru": "тростник",
+      "en": "reed"
+    },
+    "example_el": "Ένα καλάθι μπορεί να πλεχτεί από καλάμι ή άχυρο. Για το κέντημα χρησιμοποιούμε κλωστή και βελόνα.",
+    "example_translations": {
+      "ru": "Корзину можно сплести из тростника или соломы. Для вышивки используют нить и иглу.",
+      "en": "A basket can be woven from reed or straw. Embroidery uses thread and a needle."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0019",
+    "topic": "TRAD",
+    "lemma_el": "η κλωστή",
+    "translations": {
+      "ru": "нить",
+      "en": "thread"
+    },
+    "example_el": "Ένα καλάθι μπορεί να πλεχτεί από καλάμι ή άχυρο. Για το κέντημα χρησιμοποιούμε κλωστή και βελόνα.",
+    "example_translations": {
+      "ru": "Корзину можно сплести из тростника или соломы. Для вышивки используют нить и иглу.",
+      "en": "A basket can be woven from reed or straw. Embroidery uses thread and a needle."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0020",
+    "topic": "TRAD",
+    "lemma_el": "η βελόνα",
+    "translations": {
+      "ru": "игла",
+      "en": "needle"
+    },
+    "example_el": "Ένα καλάθι μπορεί να πλεχτεί από καλάμι ή άχυρο. Για το κέντημα χρησιμοποιούμε κλωστή και βελόνα.",
+    "example_translations": {
+      "ru": "Корзину можно сплести из тростника или соломы. Для вышивки используют нить и иглу.",
+      "en": "A basket can be woven from reed or straw. Embroidery uses thread and a needle."
+    },
+    "question_ids": [
+      "cyq_trad_0003",
+      "cyq_trad_0006"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0021",
+    "topic": "TRAD",
+    "lemma_el": "η ποίηση",
+    "translations": {
+      "ru": "поэзия",
+      "en": "poetry"
+    },
+    "example_el": "Στην προφορική ποίηση, ο ποιητής αυτοσχεδιάζει στίχους με ομοιοκαταληξία. Η ψαλτική είναι διαφορετική, εκκλησιαστική μουσική παράδοση.",
+    "example_translations": {
+      "ru": "В устной поэзии поэт импровизирует рифмованные строки. Церковное пение — другая, богослужебная музыкальная традиция.",
+      "en": "In oral poetry, the poet improvises rhyming lines. Chanting is a different, ecclesiastical musical tradition."
+    },
+    "question_ids": [
+      "cyq_trad_0008",
+      "cyq_trad_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_841872bac091b85e526e"
+  },
+  {
+    "id": "cyv_trad_0022",
+    "topic": "TRAD",
+    "lemma_el": "ο στίχος",
+    "translations": {
+      "ru": "стихотворная строка",
+      "en": "verse line"
+    },
+    "example_el": "Στην προφορική ποίηση, ο ποιητής αυτοσχεδιάζει στίχους με ομοιοκαταληξία. Η ψαλτική είναι διαφορετική, εκκλησιαστική μουσική παράδοση.",
+    "example_translations": {
+      "ru": "В устной поэзии поэт импровизирует рифмованные строки. Церковное пение — другая, богослужебная музыкальная традиция.",
+      "en": "In oral poetry, the poet improvises rhyming lines. Chanting is a different, ecclesiastical musical tradition."
+    },
+    "question_ids": [
+      "cyq_trad_0008",
+      "cyq_trad_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0023",
+    "topic": "TRAD",
+    "lemma_el": "η ομοιοκαταληξία",
+    "translations": {
+      "ru": "рифма",
+      "en": "rhyme"
+    },
+    "example_el": "Στην προφορική ποίηση, ο ποιητής αυτοσχεδιάζει στίχους με ομοιοκαταληξία. Η ψαλτική είναι διαφορετική, εκκλησιαστική μουσική παράδοση.",
+    "example_translations": {
+      "ru": "В устной поэзии поэт импровизирует рифмованные строки. Церковное пение — другая, богослужебная музыкальная традиция.",
+      "en": "In oral poetry, the poet improvises rhyming lines. Chanting is a different, ecclesiastical musical tradition."
+    },
+    "question_ids": [
+      "cyq_trad_0008",
+      "cyq_trad_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0024",
+    "topic": "TRAD",
+    "lemma_el": "αυτοσχεδιάζω",
+    "translations": {
+      "ru": "импровизировать",
+      "en": "improvise"
+    },
+    "example_el": "Στην προφορική ποίηση, ο ποιητής αυτοσχεδιάζει στίχους με ομοιοκαταληξία. Η ψαλτική είναι διαφορετική, εκκλησιαστική μουσική παράδοση.",
+    "example_translations": {
+      "ru": "В устной поэзии поэт импровизирует рифмованные строки. Церковное пение — другая, богослужебная музыкальная традиция.",
+      "en": "In oral poetry, the poet improvises rhyming lines. Chanting is a different, ecclesiastical musical tradition."
+    },
+    "question_ids": [
+      "cyq_trad_0008",
+      "cyq_trad_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_trad_0025",
+    "topic": "TRAD",
+    "lemma_el": "η ψαλτική",
+    "translations": {
+      "ru": "церковное пение",
+      "en": "chanting"
+    },
+    "example_el": "Στην προφορική ποίηση, ο ποιητής αυτοσχεδιάζει στίχους με ομοιοκαταληξία. Η ψαλτική είναι διαφορετική, εκκλησιαστική μουσική παράδοση.",
+    "example_translations": {
+      "ru": "В устной поэзии поэт импровизирует рифмованные строки. Церковное пение — другая, богослужебная музыкальная традиция.",
+      "en": "In oral poetry, the poet improvises rhyming lines. Chanting is a different, ecclesiastical musical tradition."
+    },
+    "question_ids": [
+      "cyq_trad_0008",
+      "cyq_trad_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

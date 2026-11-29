@@ -52,6 +52,7 @@ jobs:
       - name: Cyprus Culture integration with existing quiz and SQLite/SRS
         run: |
           python3 qa_culture_integration.py
+          python3 qa_culture_complete.py
           python3 qa_culture_exam.py
           python3 qa_culture_exam_ui.py
           python3 qa_culture_ui.py

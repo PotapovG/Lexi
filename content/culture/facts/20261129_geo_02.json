@@ -1,0 +1,752 @@
+[
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0028",
+    "statement_el": "Η Κύπρος είναι το τρίτο μεγαλύτερο νησί της Μεσογείου μετά τη Σικελία και τη Σαρδηνία."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0029",
+    "statement_el": "Η Κακοπετριά βρίσκεται στην κοιλάδα της Σολέας."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0030",
+    "statement_el": "Ο Καλοπαναγιώτης και ο Πεδουλάς είναι χωριά της Μαραθάσας."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0031",
+    "statement_el": "Οι Πλάτρες είναι ορεινό χωριό της επαρχίας Λεμεσού."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0032",
+    "statement_el": "Η Κυπερούντα είναι χωριό της Πιτσιλιάς."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0033",
+    "statement_el": "Ο καταρράκτης των Καληδονιών βρίσκεται στην περιοχή των Πλατρών."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Pafos Regional Board of Tourism — Avakas Gorge",
+      "url": "https://www.visitpafos.org.cy/?page_id=18147"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0034",
+    "statement_el": "Το φαράγγι του Άβακα βρίσκεται στην αρχή της χερσονήσου του Ακάμα."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0035",
+    "statement_el": "Η παραλία Νησί βρίσκεται στην Αγία Νάπα."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0036",
+    "statement_el": "Ο Κόλπος της Συκιάς είναι παραλία του Πρωταρά."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0037",
+    "statement_el": "Ο Κόλπος των Κοραλλίων βρίσκεται στην περιοχή Πάφου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0038",
+    "statement_el": "Η παραλία Μακένζι βρίσκεται στη Λάρνακα."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0039",
+    "statement_el": "Το Lady's Mile είναι παραλία στην περιοχή Λεμεσού."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0040",
+    "statement_el": "Ο κόλπος Πισσουρίου βρίσκεται στη νότια ακτή."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0041",
+    "statement_el": "Η Τουρκία βρίσκεται βόρεια της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0042",
+    "statement_el": "Η Αίγυπτος βρίσκεται νότια και νοτιοδυτικά της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0043",
+    "statement_el": "Ο Λίβανος βρίσκεται ανατολικά της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0044",
+    "statement_el": "Η Συρία βρίσκεται βορειοανατολικά της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+      "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0045",
+    "statement_el": "Το Ισραήλ βρίσκεται νοτιοανατολικά της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0046",
+    "statement_el": "Το νησί εκτείνεται περίπου 240 χιλιόμετρα από ανατολή σε δύση."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+      "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0047",
+    "statement_el": "Η Πάφος βρίσκεται στη δυτική ακτή της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+      "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0048",
+    "statement_el": "Η Λεμεσός βρίσκεται στη νότια ακτή της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+      "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0049",
+    "statement_el": "Η Λάρνακα βρίσκεται στη νοτιοανατολική ακτή."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0050",
+    "statement_el": "Η βόρεια οροσειρά αποτελείται κυρίως από ασβεστολιθικά πετρώματα."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0051",
+    "statement_el": "Η Καρπασία είναι το βορειοανατολικό τμήμα της Κύπρου."
+  },
+  {
+    "topic": "GEO",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_geo_0052",
+    "statement_el": "Το Κυπαρισσόβουνο είναι η ψηλότερη κορυφή της βόρειας οροσειράς."
+  }
+]

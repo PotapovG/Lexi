@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "cyv_econ_0001",
+    "topic": "ECON",
+    "lemma_el": "η οικονομία",
+    "translations": {
+      "ru": "экономика",
+      "en": "economy"
+    },
+    "example_el": "Η οικονομία περιλαμβάνει διαφορετικούς τομείς παραγωγής και υπηρεσιών. Η ανάπτυξη δεν είναι ίδια σε κάθε τομέα.",
+    "example_translations": {
+      "ru": "Экономика включает разные секторы производства и услуг. Рост в каждом секторе различается.",
+      "en": "The economy includes different production and service sectors. Growth differs between sectors."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3164"
+  },
+  {
+    "id": "cyv_econ_0002",
+    "topic": "ECON",
+    "lemma_el": "ο τομέας",
+    "translations": {
+      "ru": "сектор",
+      "en": "sector"
+    },
+    "example_el": "Η οικονομία περιλαμβάνει διαφορετικούς τομείς παραγωγής και υπηρεσιών. Η ανάπτυξη δεν είναι ίδια σε κάθε τομέα.",
+    "example_translations": {
+      "ru": "Экономика включает разные секторы производства и услуг. Рост в каждом секторе различается.",
+      "en": "The economy includes different production and service sectors. Growth differs between sectors."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0003",
+    "topic": "ECON",
+    "lemma_el": "η υπηρεσία",
+    "translations": {
+      "ru": "услуга",
+      "en": "service"
+    },
+    "example_el": "Η οικονομία περιλαμβάνει διαφορετικούς τομείς παραγωγής και υπηρεσιών. Η ανάπτυξη δεν είναι ίδια σε κάθε τομέα.",
+    "example_translations": {
+      "ru": "Экономика включает разные секторы производства и услуг. Рост в каждом секторе различается.",
+      "en": "The economy includes different production and service sectors. Growth differs between sectors."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0004",
+    "topic": "ECON",
+    "lemma_el": "η παραγωγή",
+    "translations": {
+      "ru": "производство",
+      "en": "production"
+    },
+    "example_el": "Η οικονομία περιλαμβάνει διαφορετικούς τομείς παραγωγής και υπηρεσιών. Η ανάπτυξη δεν είναι ίδια σε κάθε τομέα.",
+    "example_translations": {
+      "ru": "Экономика включает разные секторы производства и услуг. Рост в каждом секторе различается.",
+      "en": "The economy includes different production and service sectors. Growth differs between sectors."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0005",
+    "topic": "ECON",
+    "lemma_el": "η ανάπτυξη",
+    "translations": {
+      "ru": "развитие, рост",
+      "en": "development, growth"
+    },
+    "example_el": "Η οικονομία περιλαμβάνει διαφορετικούς τομείς παραγωγής και υπηρεσιών. Η ανάπτυξη δεν είναι ίδια σε κάθε τομέα.",
+    "example_translations": {
+      "ru": "Экономика включает разные секторы производства и услуг. Рост в каждом секторе различается.",
+      "en": "The economy includes different production and service sectors. Growth differs between sectors."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0006",
+    "topic": "ECON",
+    "lemma_el": "η επιχείρηση",
+    "translations": {
+      "ru": "предприятие",
+      "en": "business"
+    },
+    "example_el": "Ο επιχειρηματίας δημιουργεί μια εταιρεία. Η επιχείρηση προσφέρει απασχόληση σε εργαζομένους.",
+    "example_translations": {
+      "ru": "Предприниматель создаёт компанию. Предприятие предоставляет работникам занятость.",
+      "en": "The entrepreneur creates a company. The business provides employment for workers."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx3143"
+  },
+  {
+    "id": "cyv_econ_0007",
+    "topic": "ECON",
+    "lemma_el": "η εταιρεία",
+    "translations": {
+      "ru": "компания",
+      "en": "company"
+    },
+    "example_el": "Ο επιχειρηματίας δημιουργεί μια εταιρεία. Η επιχείρηση προσφέρει απασχόληση σε εργαζομένους.",
+    "example_translations": {
+      "ru": "Предприниматель создаёт компанию. Предприятие предоставляет работникам занятость.",
+      "en": "The entrepreneur creates a company. The business provides employment for workers."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0008",
+    "topic": "ECON",
+    "lemma_el": "ο επιχειρηματίας",
+    "translations": {
+      "ru": "предприниматель",
+      "en": "entrepreneur"
+    },
+    "example_el": "Ο επιχειρηματίας δημιουργεί μια εταιρεία. Η επιχείρηση προσφέρει απασχόληση σε εργαζομένους.",
+    "example_translations": {
+      "ru": "Предприниматель создаёт компанию. Предприятие предоставляет работникам занятость.",
+      "en": "The entrepreneur creates a company. The business provides employment for workers."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0009",
+    "topic": "ECON",
+    "lemma_el": "ο εργαζόμενος",
+    "translations": {
+      "ru": "работник",
+      "en": "worker"
+    },
+    "example_el": "Ο επιχειρηματίας δημιουργεί μια εταιρεία. Η επιχείρηση προσφέρει απασχόληση σε εργαζομένους.",
+    "example_translations": {
+      "ru": "Предприниматель создаёт компанию. Предприятие предоставляет работникам занятость.",
+      "en": "The entrepreneur creates a company. The business provides employment for workers."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0010",
+    "topic": "ECON",
+    "lemma_el": "η απασχόληση",
+    "translations": {
+      "ru": "занятость",
+      "en": "employment"
+    },
+    "example_el": "Ο επιχειρηματίας δημιουργεί μια εταιρεία. Η επιχείρηση προσφέρει απασχόληση σε εργαζομένους.",
+    "example_translations": {
+      "ru": "Предприниматель создаёт компанию. Предприятие предоставляет работникам занятость.",
+      "en": "The entrepreneur creates a company. The business provides employment for workers."
+    },
+    "question_ids": [
+      "cyq_econ_0002",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0011",
+    "topic": "ECON",
+    "lemma_el": "ο τουρισμός",
+    "translations": {
+      "ru": "туризм",
+      "en": "tourism"
+    },
+    "example_el": "Ο τουρισμός συνδέεται με υπηρεσίες προς επισκέπτες. Ο τουρίστας μένει σε ξενοδοχείο και τρώει σε εστιατόριο.",
+    "example_translations": {
+      "ru": "Туризм связан с услугами для приезжих. Турист живёт в гостинице и ест в ресторане.",
+      "en": "Tourism involves services for visitors. A tourist stays in a hotel and eats in a restaurant."
+    },
+    "question_ids": [
+      "cyq_econ_0001",
+      "cyq_econ_0003",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_73b815b2b2a0d3e57246"
+  },
+  {
+    "id": "cyv_econ_0012",
+    "topic": "ECON",
+    "lemma_el": "ο τουρίστας",
+    "translations": {
+      "ru": "турист",
+      "en": "tourist"
+    },
+    "example_el": "Ο τουρισμός συνδέεται με υπηρεσίες προς επισκέπτες. Ο τουρίστας μένει σε ξενοδοχείο και τρώει σε εστιατόριο.",
+    "example_translations": {
+      "ru": "Туризм связан с услугами для приезжих. Турист живёт в гостинице и ест в ресторане.",
+      "en": "Tourism involves services for visitors. A tourist stays in a hotel and eats in a restaurant."
+    },
+    "question_ids": [
+      "cyq_econ_0001",
+      "cyq_econ_0003",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0013",
+    "topic": "ECON",
+    "lemma_el": "το ξενοδοχείο",
+    "translations": {
+      "ru": "гостиница",
+      "en": "hotel"
+    },
+    "example_el": "Ο τουρισμός συνδέεται με υπηρεσίες προς επισκέπτες. Ο τουρίστας μένει σε ξενοδοχείο και τρώει σε εστιατόριο.",
+    "example_translations": {
+      "ru": "Туризм связан с услугами для приезжих. Турист живёт в гостинице и ест в ресторане.",
+      "en": "Tourism involves services for visitors. A tourist stays in a hotel and eats in a restaurant."
+    },
+    "question_ids": [
+      "cyq_econ_0001",
+      "cyq_econ_0003",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0014",
+    "topic": "ECON",
+    "lemma_el": "το εστιατόριο",
+    "translations": {
+      "ru": "ресторан",
+      "en": "restaurant"
+    },
+    "example_el": "Ο τουρισμός συνδέεται με υπηρεσίες προς επισκέπτες. Ο τουρίστας μένει σε ξενοδοχείο και τρώει σε εστιατόριο.",
+    "example_translations": {
+      "ru": "Туризм связан с услугами для приезжих. Турист живёт в гостинице и ест в ресторане.",
+      "en": "Tourism involves services for visitors. A tourist stays in a hotel and eats in a restaurant."
+    },
+    "question_ids": [
+      "cyq_econ_0001",
+      "cyq_econ_0003",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0015",
+    "topic": "ECON",
+    "lemma_el": "ο επισκέπτης",
+    "translations": {
+      "ru": "посетитель",
+      "en": "visitor"
+    },
+    "example_el": "Ο τουρισμός συνδέεται με υπηρεσίες προς επισκέπτες. Ο τουρίστας μένει σε ξενοδοχείο και τρώει σε εστιατόριο.",
+    "example_translations": {
+      "ru": "Туризм связан с услугами для приезжих. Турист живёт в гостинице и ест в ресторане.",
+      "en": "Tourism involves services for visitors. A tourist stays in a hotel and eats in a restaurant."
+    },
+    "question_ids": [
+      "cyq_econ_0001",
+      "cyq_econ_0003",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Tourism statistics 2025, methodology",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_10be371406917098112d"
+  },
+  {
+    "id": "cyv_econ_0016",
+    "topic": "ECON",
+    "lemma_el": "η ναυτιλία",
+    "translations": {
+      "ru": "судоходство",
+      "en": "shipping"
+    },
+    "example_el": "Το πλοίο είναι γραμμένο σε νηολόγιο και μεταφέρει εμπορεύματα στο λιμάνι. Η ναυτιλία περιλαμβάνει τέτοιες δραστηριότητες.",
+    "example_translations": {
+      "ru": "Судно внесено в судовой реестр и перевозит товары в порт. Судоходство включает такую деятельность.",
+      "en": "The ship is entered in a registry and carries goods to the port. Shipping includes such activities."
+    },
+    "question_ids": [
+      "cyq_econ_0004",
+      "cyq_econ_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0017",
+    "topic": "ECON",
+    "lemma_el": "το πλοίο",
+    "translations": {
+      "ru": "судно",
+      "en": "ship"
+    },
+    "example_el": "Το πλοίο είναι γραμμένο σε νηολόγιο και μεταφέρει εμπορεύματα στο λιμάνι. Η ναυτιλία περιλαμβάνει τέτοιες δραστηριότητες.",
+    "example_translations": {
+      "ru": "Судно внесено в судовой реестр и перевозит товары в порт. Судоходство включает такую деятельность.",
+      "en": "The ship is entered in a registry and carries goods to the port. Shipping includes such activities."
+    },
+    "question_ids": [
+      "cyq_econ_0004",
+      "cyq_econ_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0018",
+    "topic": "ECON",
+    "lemma_el": "το λιμάνι",
+    "translations": {
+      "ru": "порт",
+      "en": "port"
+    },
+    "example_el": "Το πλοίο είναι γραμμένο σε νηολόγιο και μεταφέρει εμπορεύματα στο λιμάνι. Η ναυτιλία περιλαμβάνει τέτοιες δραστηριότητες.",
+    "example_translations": {
+      "ru": "Судно внесено в судовой реестр и перевозит товары в порт. Судоходство включает такую деятельность.",
+      "en": "The ship is entered in a registry and carries goods to the port. Shipping includes such activities."
+    },
+    "question_ids": [
+      "cyq_econ_0004",
+      "cyq_econ_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0019",
+    "topic": "ECON",
+    "lemma_el": "το νηολόγιο",
+    "translations": {
+      "ru": "судовой реестр",
+      "en": "ship registry"
+    },
+    "example_el": "Το πλοίο είναι γραμμένο σε νηολόγιο και μεταφέρει εμπορεύματα στο λιμάνι. Η ναυτιλία περιλαμβάνει τέτοιες δραστηριότητες.",
+    "example_translations": {
+      "ru": "Судно внесено в судовой реестр и перевозит товары в порт. Судоходство включает такую деятельность.",
+      "en": "The ship is entered in a registry and carries goods to the port. Shipping includes such activities."
+    },
+    "question_ids": [
+      "cyq_econ_0004",
+      "cyq_econ_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0020",
+    "topic": "ECON",
+    "lemma_el": "το εμπόρευμα",
+    "translations": {
+      "ru": "товар, груз",
+      "en": "merchandise, goods"
+    },
+    "example_el": "Το πλοίο είναι γραμμένο σε νηολόγιο και μεταφέρει εμπορεύματα στο λιμάνι. Η ναυτιλία περιλαμβάνει τέτοιες δραστηριότητες.",
+    "example_translations": {
+      "ru": "Судно внесено в судовой реестр и перевозит товары в порт. Судоходство включает такую деятельность.",
+      "en": "The ship is entered in a registry and carries goods to the port. Shipping includes such activities."
+    },
+    "question_ids": [
+      "cyq_econ_0004",
+      "cyq_econ_0005"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Shipping Deputy Ministry — Types of registration",
+      "url": "https://www.gov.cy/dms/en/types-of-registration/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0021",
+    "topic": "ECON",
+    "lemma_el": "η εξαγωγή",
+    "translations": {
+      "ru": "экспорт",
+      "en": "export"
+    },
+    "example_el": "Στο εμπόριο συγκρίνουμε εξαγωγές και εισαγωγές. Όταν οι εισαγωγές υπερβαίνουν τις εξαγωγές, το ισοζύγιο παρουσιάζει έλλειμμα.",
+    "example_translations": {
+      "ru": "В торговле сравнивают экспорт и импорт. Когда импорт превышает экспорт, баланс имеет дефицит.",
+      "en": "In trade we compare exports and imports. When imports exceed exports, the balance shows a deficit."
+    },
+    "question_ids": [
+      "cyq_econ_0018",
+      "cyq_econ_0019",
+      "cyq_econ_0020"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0022",
+    "topic": "ECON",
+    "lemma_el": "η εισαγωγή",
+    "translations": {
+      "ru": "импорт",
+      "en": "import"
+    },
+    "example_el": "Στο εμπόριο συγκρίνουμε εξαγωγές και εισαγωγές. Όταν οι εισαγωγές υπερβαίνουν τις εξαγωγές, το ισοζύγιο παρουσιάζει έλλειμμα.",
+    "example_translations": {
+      "ru": "В торговле сравнивают экспорт и импорт. Когда импорт превышает экспорт, баланс имеет дефицит.",
+      "en": "In trade we compare exports and imports. When imports exceed exports, the balance shows a deficit."
+    },
+    "question_ids": [
+      "cyq_econ_0018",
+      "cyq_econ_0019",
+      "cyq_econ_0020"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0023",
+    "topic": "ECON",
+    "lemma_el": "το εμπόριο",
+    "translations": {
+      "ru": "торговля",
+      "en": "trade"
+    },
+    "example_el": "Στο εμπόριο συγκρίνουμε εξαγωγές και εισαγωγές. Όταν οι εισαγωγές υπερβαίνουν τις εξαγωγές, το ισοζύγιο παρουσιάζει έλλειμμα.",
+    "example_translations": {
+      "ru": "В торговле сравнивают экспорт и импорт. Когда импорт превышает экспорт, баланс имеет дефицит.",
+      "en": "In trade we compare exports and imports. When imports exceed exports, the balance shows a deficit."
+    },
+    "question_ids": [
+      "cyq_econ_0018",
+      "cyq_econ_0019",
+      "cyq_econ_0020"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0024",
+    "topic": "ECON",
+    "lemma_el": "το ισοζύγιο",
+    "translations": {
+      "ru": "баланс, сальдо",
+      "en": "balance"
+    },
+    "example_el": "Στο εμπόριο συγκρίνουμε εξαγωγές και εισαγωγές. Όταν οι εισαγωγές υπερβαίνουν τις εξαγωγές, το ισοζύγιο παρουσιάζει έλλειμμα.",
+    "example_translations": {
+      "ru": "В торговле сравнивают экспорт и импорт. Когда импорт превышает экспорт, баланс имеет дефицит.",
+      "en": "In trade we compare exports and imports. When imports exceed exports, the balance shows a deficit."
+    },
+    "question_ids": [
+      "cyq_econ_0018",
+      "cyq_econ_0019",
+      "cyq_econ_0020"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0025",
+    "topic": "ECON",
+    "lemma_el": "το έλλειμμα",
+    "translations": {
+      "ru": "дефицит",
+      "en": "deficit"
+    },
+    "example_el": "Στο εμπόριο συγκρίνουμε εξαγωγές και εισαγωγές. Όταν οι εισαγωγές υπερβαίνουν τις εξαγωγές, το ισοζύγιο παρουσιάζει έλλειμμα.",
+    "example_translations": {
+      "ru": "В торговле сравнивают экспорт и импорт. Когда импорт превышает экспорт, баланс имеет дефицит.",
+      "en": "In trade we compare exports and imports. When imports exceed exports, the balance shows a deficit."
+    },
+    "question_ids": [
+      "cyq_econ_0018",
+      "cyq_econ_0019",
+      "cyq_econ_0020"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Eurostat — Trade in goods for beginners",
+      "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

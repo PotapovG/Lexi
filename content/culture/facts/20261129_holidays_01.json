@@ -1,0 +1,422 @@
+[
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0002",
+    "statement_el": "Τα Θεοφάνια γιορτάζονται στις 6 Ιανουαρίου."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Interior — national anniversaries of 25 March 1821 and 1 April 1955",
+      "url": "https://www.gov.cy/esoterika-themata/panigyrikos-logos-tou-ypourgou-esoterikon-k-konstantinou-ioannou-stous-eortasmous-ton-ethnikon-epeteion-tis-25is-martiou-1821-kai-tis-1is-apriliou-1955-sti-larnaka/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0003",
+    "statement_el": "Η 25η Μαρτίου είναι η ελληνική εθνική επέτειος του 1821."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Interior — national anniversaries of 25 March 1821 and 1 April 1955",
+      "url": "https://www.gov.cy/esoterika-themata/panigyrikos-logos-tou-ypourgou-esoterikon-k-konstantinou-ioannou-stous-eortasmous-ton-ethnikon-epeteion-tis-25is-martiou-1821-kai-tis-1is-apriliou-1955-sti-larnaka/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0004",
+    "statement_el": "Η 1η Απριλίου είναι η επέτειος έναρξης του αγώνα της ΕΟΚΑ το 1955."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0005",
+    "statement_el": "Η Εργατική Πρωτομαγιά είναι αργία την 1η Μαΐου."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0006",
+    "statement_el": "Στις 15 Αυγούστου γιορτάζεται η Κοίμηση της Θεοτόκου."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "National Guard — commemoration of 28 October 1940",
+      "url": "https://www.gov.cy/army/mi-katigoriopoiimeno/imerisia-diatagi-archigoy-ethnikis-froyras-tis-28is-okt-2025/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0007",
+    "statement_el": "Η 28η Οκτωβρίου είναι η επέτειος του «Όχι» του 1940."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0008",
+    "statement_el": "Τα Χριστούγεννα είναι αργία στις 25 Δεκεμβρίου."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0009",
+    "statement_el": "Η ημερομηνία της Καθαράς Δευτέρας εξαρτάται από το ορθόδοξο Πάσχα."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0010",
+    "statement_el": "Ο Κατακλυσμός συνδέεται με τη Δευτέρα του Αγίου Πνεύματος."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0011",
+    "statement_el": "Η Μεγάλη Παρασκευή προηγείται της Κυριακής και της Δευτέρας του Πάσχα."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0012",
+    "statement_el": "Η χειμερινή ώρα της Κύπρου είναι δύο ώρες μπροστά από το UTC."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0013",
+    "statement_el": "Την τελευταία Κυριακή του Μαρτίου τα ρολόγια προχωρούν μία ώρα."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0014",
+    "statement_el": "Την τελευταία Κυριακή του Οκτωβρίου τα ρολόγια πηγαίνουν μία ώρα πίσω."
+  },
+  {
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_holidays_0015",
+    "statement_el": "Τα ωράρια των καταστημάτων ποικίλλουν."
+  }
+]

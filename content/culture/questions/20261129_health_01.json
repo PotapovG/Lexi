@@ -1,0 +1,1034 @@
+[
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0002",
+    "fact_id": "cyf_health_0002",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος αριθμός χρησιμοποιείται για ασθενοφόρο, πυροσβεστική ή αστυνομία σε επείγουσα ανάγκη;",
+    "options_el": [
+      "555",
+      "8888",
+      "112",
+      "12345"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "По какому номеру вызывают скорую, пожарных или полицию в экстренной ситуации?",
+        "options": [
+          "555",
+          "8888",
+          "112",
+          "12345"
+        ]
+      },
+      "en": {
+        "question": "Which number is used for an ambulance, fire service or police in an emergency?",
+        "options": [
+          "555",
+          "8888",
+          "112",
+          "12345"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "112 — экстренный номер скорой помощи, пожарной службы и полиции.",
+      "en": "112 is an emergency number for ambulance, fire and police services."
+    },
+    "vocab_ids": [
+      "cyv_health_0016",
+      "cyv_health_0017",
+      "cyv_health_0018",
+      "cyv_health_0019",
+      "cyv_health_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0003",
+    "fact_id": "cyf_health_0003",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Τα φαρμακεία αναγνωρίζονται συνήθως από έναν ___ σταυρό.",
+    "options_el": [
+      "μωβ",
+      "πράσινο",
+      "μαύρο",
+      "πορτοκαλί"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Аптеки обычно обозначены ___ крестом.",
+        "options": [
+          "фиолетовым",
+          "зелёным",
+          "чёрным",
+          "оранжевым"
+        ]
+      },
+      "en": {
+        "question": "Pharmacies are usually identified by a ___ cross.",
+        "options": [
+          "purple",
+          "green",
+          "black",
+          "orange"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Зелёный крест — характерный знак аптеки.",
+      "en": "A green cross is the identifying sign of a pharmacy."
+    },
+    "vocab_ids": [
+      "cyv_health_0011",
+      "cyv_health_0012",
+      "cyv_health_0013",
+      "cyv_health_0014",
+      "cyv_health_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0004",
+    "fact_id": "cyf_health_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πώς βρίσκουμε φαρμακείο εκτός του συνηθισμένου ωραρίου;",
+    "options_el": [
+      "Ελέγχουμε τον κατάλογο των εφημερευόντων φαρμακείων",
+      "Υποθέτουμε ότι όλα είναι ανοιχτά όλη τη νύχτα",
+      "Πηγαίνουμε μόνο στο ταχυδρομείο",
+      "Χρησιμοποιούμε το πρόγραμμα των πλοίων"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Как найти аптеку вне обычных часов работы?",
+        "options": [
+          "Проверяем список дежурных аптек",
+          "Считаем, что все открыты всю ночь",
+          "Идём только на почту",
+          "Используем расписание судов"
+        ]
+      },
+      "en": {
+        "question": "How can you find a pharmacy outside normal opening hours?",
+        "options": [
+          "Check the duty-pharmacy list",
+          "Assume all are open all night",
+          "Go only to a post office",
+          "Use a shipping timetable"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Для вечеров и праздничных дней публикуют списки дежурных аптек.",
+      "en": "Duty-pharmacy lists cover evenings and public holidays."
+    },
+    "vocab_ids": [
+      "cyv_health_0011",
+      "cyv_health_0012",
+      "cyv_health_0013",
+      "cyv_health_0014",
+      "cyv_health_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0005",
+    "fact_id": "cyf_health_0005",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι σημαίνει η συντομογραφία ΤΑΕΠ σε ένα νοσοκομείο;",
+    "options_el": [
+      "Τμήμα Αεροπορικών Εισιτηρίων",
+      "Ταμείο Αγροτικών Επιδοτήσεων",
+      "Τμήμα Αθλητικών Εκδηλώσεων",
+      "Τμήμα Ατυχημάτων και Επειγόντων Περιστατικών"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Что означает аббревиатура ΤΑΕΠ в больнице?",
+        "options": [
+          "Отдел авиабилетов",
+          "Фонд сельскохозяйственных субсидий",
+          "Отдел спортивных мероприятий",
+          "Отделение несчастных случаев и неотложной помощи"
+        ]
+      },
+      "en": {
+        "question": "What does the abbreviation ΤΑΕΠ mean at a hospital?",
+        "options": [
+          "Airline Ticket Department",
+          "Agricultural Subsidies Fund",
+          "Sports Events Department",
+          "Accident and Emergency Department"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "ΤΑΕΠ оказывает помощь при несчастных случаях и неотложных состояниях.",
+      "en": "ΤΑΕΠ handles accidents and emergencies."
+    },
+    "vocab_ids": [
+      "cyv_health_0001",
+      "cyv_health_0002",
+      "cyv_health_0003",
+      "cyv_health_0004",
+      "cyv_health_0005",
+      "cyv_health_0016",
+      "cyv_health_0017",
+      "cyv_health_0018",
+      "cyv_health_0019",
+      "cyv_health_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0006",
+    "fact_id": "cyf_health_0006",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποια δήλωση για τις υπηρεσίες υγείας στην Κύπρο είναι λανθασμένη;",
+    "options_el": [
+      "Υπάρχουν ιδιωτικές κλινικές",
+      "Υπάρχουν κέντρα υγείας στην ύπαιθρο",
+      "Υπάρχουν μόνο ιδιωτικά νοσοκομεία",
+      "Υπάρχουν δημόσια νοσοκομεία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какое утверждение о медицинских услугах на Кипре неверно?",
+        "options": [
+          "Есть частные клиники",
+          "В сельской местности есть медицинские центры",
+          "Существуют только частные больницы",
+          "Есть государственные больницы"
+        ]
+      },
+      "en": {
+        "question": "Which statement about healthcare in Cyprus is incorrect?",
+        "options": [
+          "There are private clinics",
+          "There are rural health centres",
+          "Only private hospitals exist",
+          "There are public hospitals"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "На Кипре работают государственные и частные медицинские учреждения.",
+      "en": "Cyprus has both public and private healthcare facilities."
+    },
+    "vocab_ids": [
+      "cyv_health_0001",
+      "cyv_health_0002",
+      "cyv_health_0003",
+      "cyv_health_0004",
+      "cyv_health_0005"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      true,
+      true,
+      false,
+      true
+    ]
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0007",
+    "fact_id": "cyf_health_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος οργανισμός διαχειρίζεται το ΓεΣΥ;",
+    "options_el": [
+      "Η Αρχή Λιμένων Κύπρου",
+      "Ο Οργανισμός Ασφάλισης Υγείας",
+      "Η Κεντρική Τράπεζα της Κύπρου",
+      "Το Τμήμα Οδικών Μεταφορών"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какая организация управляет ГеСИ?",
+        "options": [
+          "Портовое управление Кипра",
+          "Организация медицинского страхования",
+          "Центральный банк Кипра",
+          "Департамент дорожного транспорта"
+        ]
+      },
+      "en": {
+        "question": "Which organisation manages GeSY?",
+        "options": [
+          "The Cyprus Ports Authority",
+          "The Health Insurance Organisation",
+          "The Central Bank of Cyprus",
+          "The Road Transport Department"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "За управление ГеСИ отвечает Организация медицинского страхования.",
+      "en": "The Health Insurance Organisation is responsible for managing GeSY."
+    },
+    "vocab_ids": [
+      "cyv_health_0021",
+      "cyv_health_0022",
+      "cyv_health_0023",
+      "cyv_health_0024",
+      "cyv_health_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0008",
+    "fact_id": "cyf_health_0008",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Το ΓεΣΥ σημαίνει Γενικό Σύστημα ___.",
+    "options_el": [
+      "Υγείας",
+      "Υδάτων",
+      "Υπολογιστών",
+      "Υποτροφιών"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "ГеСИ означает «Всеобщая система ___».",
+        "options": [
+          "здравоохранения",
+          "водоснабжения",
+          "компьютеров",
+          "стипендий"
+        ]
+      },
+      "en": {
+        "question": "GeSY stands for General ___ System.",
+        "options": [
+          "Healthcare",
+          "Water",
+          "Computer",
+          "Scholarship"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "ГеСИ — Всеобщая система здравоохранения.",
+      "en": "GeSY is the General Healthcare System."
+    },
+    "vocab_ids": [
+      "cyv_health_0021",
+      "cyv_health_0022",
+      "cyv_health_0023",
+      "cyv_health_0024",
+      "cyv_health_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0009",
+    "fact_id": "cyf_health_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος αποτελεί συνήθως το πρώτο σημείο επαφής του δικαιούχου με το ΓεΣΥ;",
+    "options_el": [
+      "Ο υπάλληλος του αεροδρομίου",
+      "Ο δήμαρχος",
+      "Ο ταχυδρόμος",
+      "Ο προσωπικός ιατρός"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Кто обычно является первой точкой обращения участника в ГеСИ?",
+        "options": [
+          "Сотрудник аэропорта",
+          "Мэр",
+          "Почтальон",
+          "Личный врач"
+        ]
+      },
+      "en": {
+        "question": "Who is normally a beneficiary's first point of contact with GeSY?",
+        "options": [
+          "An airport employee",
+          "The mayor",
+          "The postal worker",
+          "The personal doctor"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Личный врач оказывает первичную помощь и направляет пациента дальше при необходимости.",
+      "en": "The personal doctor provides primary care and guidance."
+    },
+    "vocab_ids": [
+      "cyv_health_0006",
+      "cyv_health_0007",
+      "cyv_health_0008",
+      "cyv_health_0009",
+      "cyv_health_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0010",
+    "fact_id": "cyf_health_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι χρειάζεται ένας δικαιούχος για πρόσβαση στις υπηρεσίες του ΓεΣΥ;",
+    "options_el": [
+      "Μόνο κράτηση ξενοδοχείου",
+      "Εγγραφή σε αθλητικό σωματείο",
+      "Εγγραφή στο ΓεΣΥ και σε κατάλογο προσωπικού ιατρού",
+      "Μόνο ένα εισιτήριο λεωφορείου"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Что необходимо участнику для доступа к услугам ГеСИ?",
+        "options": [
+          "Только бронь гостиницы",
+          "Членство в спортивном клубе",
+          "Регистрация в ГеСИ и в списке личного врача",
+          "Только автобусный билет"
+        ]
+      },
+      "en": {
+        "question": "What does an eligible beneficiary need to access GeSY services?",
+        "options": [
+          "Only a hotel booking",
+          "Membership of a sports club",
+          "Enrolment in GeSY and registration with a personal doctor",
+          "Only a bus ticket"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Для доступа участник регистрируется в системе и у личного врача.",
+      "en": "Access requires beneficiary enrolment in the system and registration with a personal doctor."
+    },
+    "vocab_ids": [
+      "cyv_health_0021",
+      "cyv_health_0022",
+      "cyv_health_0023",
+      "cyv_health_0024",
+      "cyv_health_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0011",
+    "fact_id": "cyf_health_0011",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Όταν χρειάζεται ειδικότερη φροντίδα, τι μπορεί να εκδώσει ο προσωπικός ιατρός;",
+    "options_el": [
+      "Εκλογικό βιβλιάριο",
+      "Παραπεμπτικό",
+      "Άδεια οικοδομής",
+      "Διαβατήριο"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Что личный врач может выдать при необходимости специализированной помощи?",
+        "options": [
+          "Книжку избирателя",
+          "Направление",
+          "Разрешение на строительство",
+          "Паспорт"
+        ]
+      },
+      "en": {
+        "question": "What can a personal doctor issue when specialist care is needed?",
+        "options": [
+          "A voting booklet",
+          "A referral",
+          "A building permit",
+          "A passport"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Личный врач может направить участника к специалисту или на другие медицинские услуги.",
+      "en": "A personal doctor can refer a beneficiary to more specialised services."
+    },
+    "vocab_ids": [
+      "cyv_health_0006",
+      "cyv_health_0007",
+      "cyv_health_0008",
+      "cyv_health_0009",
+      "cyv_health_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0012",
+    "fact_id": "cyf_health_0012",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο αριθμός 1441 συνδέεται με το Κέντρο Συντονισμού ___.",
+    "options_el": [
+      "Έρευνας και Διάσωσης",
+      "Τουριστικών Κρατήσεων",
+      "Εκλογικών Αποτελεσμάτων",
+      "Ταχυδρομικών Διανομών"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Номер 1441 связан с Координационным центром ___.",
+        "options": [
+          "поиска и спасения",
+          "туристических бронирований",
+          "результатов выборов",
+          "почтовых доставок"
+        ]
+      },
+      "en": {
+        "question": "The number 1441 is associated with the ___ Coordination Centre.",
+        "options": [
+          "Search and Rescue",
+          "Tourist Reservations",
+          "Election Results",
+          "Postal Deliveries"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "1441 — номер Координационного центра поиска и спасения.",
+      "en": "1441 is a number for the Search and Rescue Coordination Centre."
+    },
+    "vocab_ids": [
+      "cyv_health_0016",
+      "cyv_health_0017",
+      "cyv_health_0018",
+      "cyv_health_0019",
+      "cyv_health_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0013",
+    "fact_id": "cyf_health_0013",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιες υπηρεσίες ελέγχουν την ασφάλεια τροφίμων και την ποιότητα πόσιμου νερού;",
+    "options_el": [
+      "Μόνο οι αεροπορικές εταιρείες",
+      "Μόνο οι αθλητικές ομοσπονδίες",
+      "Μόνο τα τελωνεία των άλλων χωρών",
+      "Οι υγειονομικές υπηρεσίες και οι τοπικές αρχές"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какие службы контролируют безопасность продуктов и качество питьевой воды?",
+        "options": [
+          "Только авиакомпании",
+          "Только спортивные федерации",
+          "Только таможни других стран",
+          "Санитарные службы и местные органы власти"
+        ]
+      },
+      "en": {
+        "question": "Which services monitor food safety and drinking-water quality?",
+        "options": [
+          "Only airlines",
+          "Only sports federations",
+          "Only other countries' customs services",
+          "Public-health services and local authorities"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Соответствующий контроль выполняют санитарные службы и местные органы власти.",
+      "en": "Public-health services and local authorities perform these checks."
+    },
+    "vocab_ids": [
+      "cyv_health_0026",
+      "cyv_health_0027",
+      "cyv_health_0028",
+      "cyv_health_0029",
+      "cyv_health_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0014",
+    "fact_id": "cyf_health_0014",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι πρέπει να επιδεικνύει το πλήρωμα επιβατικού σκάφους για την ασφάλεια των επιβατών;",
+    "options_el": [
+      "Τη διαδικασία εγγραφής σε πανεπιστήμιο",
+      "Τον τρόπο υπολογισμού του φόρου εισοδήματος",
+      "Τη χρήση του σωστικού εξοπλισμού",
+      "Τη διαδικασία έκδοσης διαβατηρίων"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Что экипаж пассажирского судна должен показать для безопасности пассажиров?",
+        "options": [
+          "Порядок поступления в университет",
+          "Расчёт подоходного налога",
+          "Использование спасательного оборудования",
+          "Порядок оформления паспортов"
+        ]
+      },
+      "en": {
+        "question": "What should a passenger-boat crew demonstrate for passenger safety?",
+        "options": [
+          "The university enrolment procedure",
+          "How to calculate income tax",
+          "How to use lifesaving equipment",
+          "The passport-issuing procedure"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Экипаж должен объяснить, как пользоваться спасательным оборудованием.",
+      "en": "The crew should explain how to use lifesaving equipment."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_health_0015",
+    "fact_id": "cyf_health_0015",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια ιατρική μονάδα εξυπηρετεί συνήθως πρωτοβάθμιες ανάγκες σε αγροτικές περιοχές;",
+    "options_el": [
+      "Η αρχή λιμένων",
+      "Το κέντρο υγείας",
+      "Το τελωνείο",
+      "Το επαρχιακό κτηματολόγιο"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какое медицинское учреждение обычно оказывает первичную помощь в сельской местности?",
+        "options": [
+          "Портовое управление",
+          "Медицинский центр",
+          "Таможня",
+          "Районный земельный реестр"
+        ]
+      },
+      "en": {
+        "question": "Which facility commonly provides primary care in rural areas?",
+        "options": [
+          "A ports authority",
+          "A health centre",
+          "A customs office",
+          "A district land registry"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Медицинские центры входят в сеть помощи в сельской местности.",
+      "en": "Health centres form part of the rural healthcare network."
+    },
+    "vocab_ids": [
+      "cyv_health_0001",
+      "cyv_health_0002",
+      "cyv_health_0003",
+      "cyv_health_0004",
+      "cyv_health_0005",
+      "cyv_health_0026",
+      "cyv_health_0027",
+      "cyv_health_0028",
+      "cyv_health_0029",
+      "cyv_health_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

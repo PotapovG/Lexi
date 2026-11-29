@@ -1,0 +1,692 @@
+[
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0028",
+    "statement_el": "Η κουμανδαρία είναι κυπριακό γλυκό κρασί."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Labels of taste: Zivania",
+      "url": "https://publications.gov.cy/assets/user/publications/Labels%20of%20Taste/Labels_of_taste.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0029",
+    "statement_el": "Η ζιβανία είναι απόσταγμα που συνδέεται με το σταφύλι και τα στέμφυλα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0030",
+    "statement_el": "Ο σουτζούκος περιέχει αμύγδαλα ή καρύδια καλυμμένα με μείγμα μούστου."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Seasonal recipes: September, palouzes",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2020/11/english_web_2022.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0031",
+    "statement_el": "Ο παλουζές είναι κρέμα από μούστο και αλεύρι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0032",
+    "statement_el": "Τα χαρούπια είναι γνωστά ως «μαύρο χρυσάφι της Κύπρου»."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional dishes of Cyprus, 2026",
+      "url": "https://publications.gov.cy/en/assets/user/publications/2026/2026_117/HTML/28/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0033",
+    "statement_el": "Τα κουπέπια είναι γεμιστά αμπελόφυλλα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0034",
+    "statement_el": "Τα αφέλια είναι χοιρινό μαγειρεμένο με κόκκινο κρασί και κόλιανδρο."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0035",
+    "statement_el": "Το κλέφτικο είναι αρνί ή κατσίκι ψημένο σε κλειστό φούρνο."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0036",
+    "statement_el": "Οι σεφταλιές είναι παραδοσιακό παρασκεύασμα κιμά με μυρωδικά."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, UNESCO nomination archive",
+      "url": "https://ich.unesco.org/doc/src/16811.pdf?v=1340625542"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0037",
+    "statement_el": "Ο κυπριακός τραχανάς παράγεται από σιτάρι και ξινισμένο γάλα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission — Kolokasi Sotiras specification",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52016XC0319%2801%29"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0038",
+    "statement_el": "Το κολοκάσι είναι το εδώδιμο υπόγειο τμήμα του φυτού τάρο."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0039",
+    "statement_el": "Οι φλαούνες είναι παραδοσιακά πασχαλινά αρτοσκευάσματα με τυρί."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0040",
+    "statement_el": "Οι λουκουμάδες είναι γλυκό από τηγανητή ζύμη με σιρόπι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0041",
+    "statement_el": "Το γλυκό του κουταλιού είναι συνήθως φρούτο διατηρημένο σε σιρόπι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0042",
+    "statement_el": "Ο μεζές είναι ποικιλία μικρών πιάτων που μοιράζονται στο τραπέζι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "academic",
+      "title": "Cyprus Food Virtual Museum — Louvi",
+      "url": "https://www.cyprusfoodmuseum.com/en/sylloges/trofima/louvin"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0043",
+    "statement_el": "Το λουβί είναι μαυρομάτικο φασόλι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0044",
+    "statement_el": "Η σούβλα αποτελείται από μεγάλα κομμάτια κρέατος ψημένα σε σούβλα."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0045",
+    "statement_el": "Ο «σκέτος» κυπριακός καφές δεν έχει ζάχαρη."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Limassol Municipality — Cultural events",
+      "url": "https://www.limassol.org.cy/en/ekdiloseis-dimou"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0046",
+    "statement_el": "Το καρναβάλι είναι σημαντική γιορτή της Λεμεσού."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Limassol Municipality — Wine festival",
+      "url": "https://www.limassol.org.cy/en/wine-festival"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0047",
+    "statement_el": "Η Γιορτή του Κρασιού γίνεται στον Δημοτικό Κήπο της Λεμεσού."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0048",
+    "statement_el": "Ο Κατακλυσμός συνδέεται με έθιμα νερού."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0049",
+    "statement_el": "Ο κυπριακός καφές ετοιμάζεται σε μπρίκι."
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_trad_0050",
+    "statement_el": "Ο Καραγκιόζης είναι ήρωας του θεάτρου σκιών."
+  }
+]

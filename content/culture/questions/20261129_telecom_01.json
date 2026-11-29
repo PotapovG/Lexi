@@ -1,0 +1,665 @@
+[
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0002",
+    "fact_id": "cyf_telecom_0002",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο διεθνής κωδικός κλήσης της Κυπριακής Δημοκρατίας είναι ___.",
+    "options_el": [
+      "+44",
+      "+49",
+      "+357",
+      "+30"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Международный телефонный код Республики Кипр — ___.",
+        "options": [
+          "+44",
+          "+49",
+          "+357",
+          "+30"
+        ]
+      },
+      "en": {
+        "question": "The Republic of Cyprus's international calling code is ___.",
+        "options": [
+          "+44",
+          "+49",
+          "+357",
+          "+30"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Международный код Республики Кипр — +357.",
+      "en": "The Republic of Cyprus's international calling code is +357."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0001",
+      "cyv_telecom_0002",
+      "cyv_telecom_0003",
+      "cyv_telecom_0004",
+      "cyv_telecom_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0003",
+    "fact_id": "cyf_telecom_0003",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πόσα ψηφία έχει ένας συνηθισμένος κυπριακός τηλεφωνικός αριθμός, χωρίς τον διεθνή κωδικό;",
+    "options_el": [
+      "Δώδεκα",
+      "Οκτώ",
+      "Τρία",
+      "Πέντε"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Сколько цифр в обычном кипрском телефонном номере без кода страны?",
+        "options": [
+          "Двенадцать",
+          "Восемь",
+          "Три",
+          "Пять"
+        ]
+      },
+      "en": {
+        "question": "How many digits does an ordinary Cypriot telephone number have, excluding the country code?",
+        "options": [
+          "Twelve",
+          "Eight",
+          "Three",
+          "Five"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Обычные кипрские номера состоят из восьми цифр без +357.",
+      "en": "Ordinary Cypriot numbers have eight digits excluding +357."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0001",
+      "cyv_telecom_0002",
+      "cyv_telecom_0003",
+      "cyv_telecom_0004",
+      "cyv_telecom_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0004",
+    "fact_id": "cyf_telecom_0004",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Για διεθνή κλήση από σταθερό τηλέφωνο, πριν από τον κωδικό χώρας πληκτρολογούμε συνήθως ___.",
+    "options_el": [
+      "00",
+      "112",
+      "9999",
+      "777"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Для международного звонка со стационарного телефона перед кодом страны обычно набирают ___.",
+        "options": [
+          "00",
+          "112",
+          "9999",
+          "777"
+        ]
+      },
+      "en": {
+        "question": "For an international call from a landline, the country code is normally preceded by ___.",
+        "options": [
+          "00",
+          "112",
+          "9999",
+          "777"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "00 — префикс международного вызова.",
+      "en": "00 is the international dialling prefix."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0001",
+      "cyv_telecom_0002",
+      "cyv_telecom_0003",
+      "cyv_telecom_0004",
+      "cyv_telecom_0005"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0005",
+    "fact_id": "cyf_telecom_0005",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο έτος απελευθερώθηκε η αγορά τηλεπικοινωνιών στην Κύπρο;",
+    "options_el": [
+      "Το 1960",
+      "Το 1980",
+      "Το 2025",
+      "Το 2003"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В каком году либерализовали рынок телекоммуникаций Кипра?",
+        "options": [
+          "В 1960 году",
+          "В 1980 году",
+          "В 2025 году",
+          "В 2003 году"
+        ]
+      },
+      "en": {
+        "question": "In which year was Cyprus's telecommunications market liberalised?",
+        "options": [
+          "1960",
+          "1980",
+          "2025",
+          "2003"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Рынок телекоммуникаций был либерализован в 2003 году.",
+      "en": "The telecommunications market was liberalised in 2003."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0006",
+      "cyv_telecom_0007",
+      "cyv_telecom_0008",
+      "cyv_telecom_0009",
+      "cyv_telecom_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0006",
+    "fact_id": "cyf_telecom_0006",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος ρυθμιστικός φορέας εποπτεύει τις ηλεκτρονικές επικοινωνίες και τα ταχυδρομεία;",
+    "options_el": [
+      "Το Τμήμα Δασών",
+      "Η Αρχή Λιμένων",
+      "Το Γραφείο Επιτρόπου Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων",
+      "Το Τμήμα Αρχαιοτήτων"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой регулятор контролирует электронные коммуникации и почту?",
+        "options": [
+          "Департамент лесного хозяйства",
+          "Портовое управление",
+          "Управление комиссара по регулированию электронных коммуникаций и почты",
+          "Департамент древностей"
+        ]
+      },
+      "en": {
+        "question": "Which regulator oversees electronic communications and postal services?",
+        "options": [
+          "The Department of Forests",
+          "The Ports Authority",
+          "The Office of the Commissioner of Electronic Communications and Postal Regulation",
+          "The Department of Antiquities"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Электронные коммуникации и почтовые услуги регулирует специальный независимый орган.",
+      "en": "Electronic communications and postal services have a dedicated independent regulator."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0006",
+      "cyv_telecom_0007",
+      "cyv_telecom_0008",
+      "cyv_telecom_0009",
+      "cyv_telecom_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0007",
+    "fact_id": "cyf_telecom_0007",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Τα δημόσια γραμματοκιβώτια των Κυπριακών Ταχυδρομείων είναι συνήθως ___.",
+    "options_el": [
+      "ροζ",
+      "κίτρινα",
+      "μωβ",
+      "μαύρα"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Почтовые ящики Кипрской почты обычно ___.",
+        "options": [
+          "розовые",
+          "жёлтые",
+          "фиолетовые",
+          "чёрные"
+        ]
+      },
+      "en": {
+        "question": "Cyprus Post's public letter boxes are usually ___.",
+        "options": [
+          "pink",
+          "yellow",
+          "purple",
+          "black"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Характерный цвет общественных почтовых ящиков — жёлтый.",
+      "en": "Yellow is the characteristic colour of public letter boxes."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0011",
+      "cyv_telecom_0012",
+      "cyv_telecom_0013",
+      "cyv_telecom_0014",
+      "cyv_telecom_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0008",
+    "fact_id": "cyf_telecom_0008",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πού μπορεί κάποιος να αγοράσει γραμματόσημα;",
+    "options_el": [
+      "Στα ταχυδρομεία και σε εξουσιοδοτημένα σημεία πώλησης",
+      "Μόνο στη Βουλή",
+      "Μόνο στο αεροδρόμιο Πάφου",
+      "Αποκλειστικά στο εξωτερικό"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Где можно купить почтовые марки?",
+        "options": [
+          "В почтовых отделениях и уполномоченных точках продажи",
+          "Только в парламенте",
+          "Только в аэропорту Пафоса",
+          "Исключительно за границей"
+        ]
+      },
+      "en": {
+        "question": "Where can someone buy postage stamps?",
+        "options": [
+          "At post offices and authorised outlets",
+          "Only at Parliament",
+          "Only at Paphos Airport",
+          "Exclusively abroad"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Марки продаются на почте и у уполномоченных продавцов.",
+      "en": "Stamps are sold by post offices and authorised retailers."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0011",
+      "cyv_telecom_0012",
+      "cyv_telecom_0013",
+      "cyv_telecom_0014",
+      "cyv_telecom_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0009",
+    "fact_id": "cyf_telecom_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια επίσημη υπηρεσία βοηθά να βρούμε τον ταχυδρομικό κώδικα μιας διεύθυνσης;",
+    "options_el": [
+      "Ο πίνακας αφίξεων του αεροδρομίου",
+      "Ο κατάλογος των βουλευτών",
+      "Ο χάρτης του καιρού",
+      "Η αναζήτηση ταχυδρομικών κωδίκων των Κυπριακών Ταχυδρομείων"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какой официальный сервис помогает найти почтовый индекс адреса?",
+        "options": [
+          "Табло прилётов аэропорта",
+          "Список депутатов",
+          "Карта погоды",
+          "Поиск индексов на сайте Кипрской почты"
+        ]
+      },
+      "en": {
+        "question": "Which official service helps find an address's postal code?",
+        "options": [
+          "An airport arrivals board",
+          "The list of MPs",
+          "A weather map",
+          "Cyprus Post's postal-code search"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипрская почта предоставляет официальный поиск почтовых индексов.",
+      "en": "Cyprus Post provides an official postal-code search."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0011",
+      "cyv_telecom_0012",
+      "cyv_telecom_0013",
+      "cyv_telecom_0014",
+      "cyv_telecom_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_telecom_0010",
+    "fact_id": "cyf_telecom_0010",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποια δήλωση για τις τηλεπικοινωνίες στην Κύπρο είναι λανθασμένη;",
+    "options_el": [
+      "Παρέχονται συνδέσεις στο διαδίκτυο",
+      "Η αγορά υπόκειται σε ρύθμιση",
+      "Υπάρχει μόνο ένας αδειοδοτημένος πάροχος",
+      "Λειτουργούν υπηρεσίες κινητής τηλεφωνίας"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какое утверждение о телекоммуникациях на Кипре неверно?",
+        "options": [
+          "Доступны подключения к интернету",
+          "Рынок подлежит регулированию",
+          "Существует только один лицензированный оператор",
+          "Работает мобильная связь"
+        ]
+      },
+      "en": {
+        "question": "Which statement about telecommunications in Cyprus is incorrect?",
+        "options": [
+          "Internet connections are available",
+          "The market is regulated",
+          "There is only one licensed provider",
+          "Mobile telephone services operate"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "На либерализованном рынке работают несколько лицензированных операторов.",
+      "en": "The liberalised market has multiple licensed providers."
+    },
+    "vocab_ids": [
+      "cyv_telecom_0006",
+      "cyv_telecom_0007",
+      "cyv_telecom_0008",
+      "cyv_telecom_0009",
+      "cyv_telecom_0010"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      true,
+      true,
+      false,
+      true
+    ]
+  }
+]

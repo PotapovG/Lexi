@@ -1,0 +1,230 @@
+[
+  {
+    "id": "cyv_health_0026",
+    "topic": "HEALTH",
+    "lemma_el": "το σύμπτωμα",
+    "translations": {
+      "ru": "симптом",
+      "en": "symptom"
+    },
+    "example_el": "Ο ασθενής περιγράφει συμπτώματα όπως πυρετό και πόνο. Η συζήτηση αφορά επίσης την πρόληψη και την υγιεινή.",
+    "example_translations": {
+      "ru": "Пациент описывает симптомы, например температуру и боль. В разговоре также обсуждают профилактику и гигиену.",
+      "en": "The patient describes symptoms such as fever and pain. The discussion also covers prevention and hygiene."
+    },
+    "question_ids": [
+      "cyq_health_0013",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "vx0150"
+  },
+  {
+    "id": "cyv_health_0027",
+    "topic": "HEALTH",
+    "lemma_el": "ο πυρετός",
+    "translations": {
+      "ru": "повышенная температура, лихорадка",
+      "en": "fever"
+    },
+    "example_el": "Ο ασθενής περιγράφει συμπτώματα όπως πυρετό και πόνο. Η συζήτηση αφορά επίσης την πρόληψη και την υγιεινή.",
+    "example_translations": {
+      "ru": "Пациент описывает симптомы, например температуру и боль. В разговоре также обсуждают профилактику и гигиену.",
+      "en": "The patient describes symptoms such as fever and pain. The discussion also covers prevention and hygiene."
+    },
+    "question_ids": [
+      "cyq_health_0013",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_health_0028",
+    "topic": "HEALTH",
+    "lemma_el": "ο πόνος",
+    "translations": {
+      "ru": "боль",
+      "en": "pain"
+    },
+    "example_el": "Ο ασθενής περιγράφει συμπτώματα όπως πυρετό και πόνο. Η συζήτηση αφορά επίσης την πρόληψη και την υγιεινή.",
+    "example_translations": {
+      "ru": "Пациент описывает симптомы, например температуру и боль. В разговоре также обсуждают профилактику и гигиену.",
+      "en": "The patient describes symptoms such as fever and pain. The discussion also covers prevention and hygiene."
+    },
+    "question_ids": [
+      "cyq_health_0013",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "book_2bb4bccb829f12"
+  },
+  {
+    "id": "cyv_health_0029",
+    "topic": "HEALTH",
+    "lemma_el": "η πρόληψη",
+    "translations": {
+      "ru": "профилактика",
+      "en": "prevention"
+    },
+    "example_el": "Ο ασθενής περιγράφει συμπτώματα όπως πυρετό και πόνο. Η συζήτηση αφορά επίσης την πρόληψη και την υγιεινή.",
+    "example_translations": {
+      "ru": "Пациент описывает симптомы, например температуру и боль. В разговоре также обсуждают профилактику и гигиену.",
+      "en": "The patient describes symptoms such as fever and pain. The discussion also covers prevention and hygiene."
+    },
+    "question_ids": [
+      "cyq_health_0013",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_3ee13e0fc461d2441b13"
+  },
+  {
+    "id": "cyv_health_0030",
+    "topic": "HEALTH",
+    "lemma_el": "η υγιεινή",
+    "translations": {
+      "ru": "гигиена",
+      "en": "hygiene"
+    },
+    "example_el": "Ο ασθενής περιγράφει συμπτώματα όπως πυρετό και πόνο. Η συζήτηση αφορά επίσης την πρόληψη και την υγιεινή.",
+    "example_translations": {
+      "ru": "Пациент описывает симптомы, например температуру и боль. В разговоре также обсуждают профилактику и гигиену.",
+      "en": "The patient describes symptoms such as fever and pain. The discussion also covers prevention and hygiene."
+    },
+    "question_ids": [
+      "cyq_health_0013",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Health and safety",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

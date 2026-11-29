@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "cyv_gov_0001",
+    "topic": "GOV",
+    "lemma_el": "το κράτος",
+    "translations": {
+      "ru": "государство",
+      "en": "state"
+    },
+    "example_el": "Το σύνταγμα περιγράφει το πολίτευμα του κράτους. Στη δημοκρατία, η κυβέρνηση λειτουργεί μέσα στο συνταγματικό πλαίσιο.",
+    "example_translations": {
+      "ru": "Конституция описывает государственный строй. В республике правительство действует в конституционных рамках.",
+      "en": "The constitution describes the state's system of government. In a republic, the government operates within the constitutional framework."
+    },
+    "question_ids": [
+      "cyq_gov_0001",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0002",
+    "topic": "GOV",
+    "lemma_el": "η δημοκρατία",
+    "translations": {
+      "ru": "республика, демократия",
+      "en": "republic, democracy"
+    },
+    "example_el": "Το σύνταγμα περιγράφει το πολίτευμα του κράτους. Στη δημοκρατία, η κυβέρνηση λειτουργεί μέσα στο συνταγματικό πλαίσιο.",
+    "example_translations": {
+      "ru": "Конституция описывает государственный строй. В республике правительство действует в конституционных рамках.",
+      "en": "The constitution describes the state's system of government. In a republic, the government operates within the constitutional framework."
+    },
+    "question_ids": [
+      "cyq_gov_0001",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0003",
+    "topic": "GOV",
+    "lemma_el": "το πολίτευμα",
+    "translations": {
+      "ru": "государственный строй",
+      "en": "system of government"
+    },
+    "example_el": "Το σύνταγμα περιγράφει το πολίτευμα του κράτους. Στη δημοκρατία, η κυβέρνηση λειτουργεί μέσα στο συνταγματικό πλαίσιο.",
+    "example_translations": {
+      "ru": "Конституция описывает государственный строй. В республике правительство действует в конституционных рамках.",
+      "en": "The constitution describes the state's system of government. In a republic, the government operates within the constitutional framework."
+    },
+    "question_ids": [
+      "cyq_gov_0001",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0004",
+    "topic": "GOV",
+    "lemma_el": "η κυβέρνηση",
+    "translations": {
+      "ru": "правительство",
+      "en": "government"
+    },
+    "example_el": "Το σύνταγμα περιγράφει το πολίτευμα του κράτους. Στη δημοκρατία, η κυβέρνηση λειτουργεί μέσα στο συνταγματικό πλαίσιο.",
+    "example_translations": {
+      "ru": "Конституция описывает государственный строй. В республике правительство действует в конституционных рамках.",
+      "en": "The constitution describes the state's system of government. In a republic, the government operates within the constitutional framework."
+    },
+    "question_ids": [
+      "cyq_gov_0001",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0005",
+    "topic": "GOV",
+    "lemma_el": "το σύνταγμα",
+    "translations": {
+      "ru": "конституция",
+      "en": "constitution"
+    },
+    "example_el": "Το σύνταγμα περιγράφει το πολίτευμα του κράτους. Στη δημοκρατία, η κυβέρνηση λειτουργεί μέσα στο συνταγματικό πλαίσιο.",
+    "example_translations": {
+      "ru": "Конституция описывает государственный строй. В республике правительство действует в конституционных рамках.",
+      "en": "The constitution describes the state's system of government. In a republic, the government operates within the constitutional framework."
+    },
+    "question_ids": [
+      "cyq_gov_0001",
+      "cyq_gov_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0006",
+    "topic": "GOV",
+    "lemma_el": "ο πρόεδρος",
+    "translations": {
+      "ru": "президент, председатель",
+      "en": "president, chair"
+    },
+    "example_el": "Ο Πρόεδρος διορίζει υπουργούς στο Υπουργικό Συμβούλιο. Ο τίτλος «αντιπρόεδρος» δηλώνει διαφορετικό αξίωμα από τον πρόεδρο.",
+    "example_translations": {
+      "ru": "Президент назначает министров в Совет министров. Титул «вице-президент» обозначает отдельную от президента должность.",
+      "en": "The President appoints ministers to the Council of Ministers. “Vice-President” denotes a different office from President."
+    },
+    "question_ids": [
+      "cyq_gov_0003",
+      "cyq_gov_0006",
+      "cyq_gov_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0007",
+    "topic": "GOV",
+    "lemma_el": "ο αντιπρόεδρος",
+    "translations": {
+      "ru": "вице-президент, заместитель председателя",
+      "en": "vice-president, deputy chair"
+    },
+    "example_el": "Ο Πρόεδρος διορίζει υπουργούς στο Υπουργικό Συμβούλιο. Ο τίτλος «αντιπρόεδρος» δηλώνει διαφορετικό αξίωμα από τον πρόεδρο.",
+    "example_translations": {
+      "ru": "Президент назначает министров в Совет министров. Титул «вице-президент» обозначает отдельную от президента должность.",
+      "en": "The President appoints ministers to the Council of Ministers. “Vice-President” denotes a different office from President."
+    },
+    "question_ids": [
+      "cyq_gov_0003",
+      "cyq_gov_0006",
+      "cyq_gov_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0008",
+    "topic": "GOV",
+    "lemma_el": "ο υπουργός",
+    "translations": {
+      "ru": "министр",
+      "en": "minister"
+    },
+    "example_el": "Ο Πρόεδρος διορίζει υπουργούς στο Υπουργικό Συμβούλιο. Ο τίτλος «αντιπρόεδρος» δηλώνει διαφορετικό αξίωμα από τον πρόεδρο.",
+    "example_translations": {
+      "ru": "Президент назначает министров в Совет министров. Титул «вице-президент» обозначает отдельную от президента должность.",
+      "en": "The President appoints ministers to the Council of Ministers. “Vice-President” denotes a different office from President."
+    },
+    "question_ids": [
+      "cyq_gov_0003",
+      "cyq_gov_0006",
+      "cyq_gov_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0009",
+    "topic": "GOV",
+    "lemma_el": "το υπουργικό συμβούλιο",
+    "translations": {
+      "ru": "совет министров",
+      "en": "council of ministers"
+    },
+    "example_el": "Ο Πρόεδρος διορίζει υπουργούς στο Υπουργικό Συμβούλιο. Ο τίτλος «αντιπρόεδρος» δηλώνει διαφορετικό αξίωμα από τον πρόεδρο.",
+    "example_translations": {
+      "ru": "Президент назначает министров в Совет министров. Титул «вице-президент» обозначает отдельную от президента должность.",
+      "en": "The President appoints ministers to the Council of Ministers. “Vice-President” denotes a different office from President."
+    },
+    "question_ids": [
+      "cyq_gov_0003",
+      "cyq_gov_0006",
+      "cyq_gov_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0010",
+    "topic": "GOV",
+    "lemma_el": "διορίζω",
+    "translations": {
+      "ru": "назначать на должность",
+      "en": "appoint"
+    },
+    "example_el": "Ο Πρόεδρος διορίζει υπουργούς στο Υπουργικό Συμβούλιο. Ο τίτλος «αντιπρόεδρος» δηλώνει διαφορετικό αξίωμα από τον πρόεδρο.",
+    "example_translations": {
+      "ru": "Президент назначает министров в Совет министров. Титул «вице-президент» обозначает отдельную от президента должность.",
+      "en": "The President appoints ministers to the Council of Ministers. “Vice-President” denotes a different office from President."
+    },
+    "question_ids": [
+      "cyq_gov_0003",
+      "cyq_gov_0006",
+      "cyq_gov_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0011",
+    "topic": "GOV",
+    "lemma_el": "η εκλογή",
+    "translations": {
+      "ru": "избрание, выборы",
+      "en": "election"
+    },
+    "example_el": "Στις εκλογές, ο ψηφοφόρος βάζει το ψηφοδέλτιο στην κάλπη. Η ψήφος του είναι μυστική.",
+    "example_translations": {
+      "ru": "На выборах избиратель опускает бюллетень в урну. Его голосование тайное.",
+      "en": "At elections, the voter puts the ballot paper in the ballot box. The vote is secret."
+    },
+    "question_ids": [
+      "cyq_gov_0005",
+      "cyq_gov_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0012",
+    "topic": "GOV",
+    "lemma_el": "η ψήφος",
+    "translations": {
+      "ru": "голос на выборах",
+      "en": "vote"
+    },
+    "example_el": "Στις εκλογές, ο ψηφοφόρος βάζει το ψηφοδέλτιο στην κάλπη. Η ψήφος του είναι μυστική.",
+    "example_translations": {
+      "ru": "На выборах избиратель опускает бюллетень в урну. Его голосование тайное.",
+      "en": "At elections, the voter puts the ballot paper in the ballot box. The vote is secret."
+    },
+    "question_ids": [
+      "cyq_gov_0005",
+      "cyq_gov_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0013",
+    "topic": "GOV",
+    "lemma_el": "ο ψηφοφόρος",
+    "translations": {
+      "ru": "избиратель",
+      "en": "voter"
+    },
+    "example_el": "Στις εκλογές, ο ψηφοφόρος βάζει το ψηφοδέλτιο στην κάλπη. Η ψήφος του είναι μυστική.",
+    "example_translations": {
+      "ru": "На выборах избиратель опускает бюллетень в урну. Его голосование тайное.",
+      "en": "At elections, the voter puts the ballot paper in the ballot box. The vote is secret."
+    },
+    "question_ids": [
+      "cyq_gov_0005",
+      "cyq_gov_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0014",
+    "topic": "GOV",
+    "lemma_el": "η κάλπη",
+    "translations": {
+      "ru": "избирательная урна",
+      "en": "ballot box"
+    },
+    "example_el": "Στις εκλογές, ο ψηφοφόρος βάζει το ψηφοδέλτιο στην κάλπη. Η ψήφος του είναι μυστική.",
+    "example_translations": {
+      "ru": "На выборах избиратель опускает бюллетень в урну. Его голосование тайное.",
+      "en": "At elections, the voter puts the ballot paper in the ballot box. The vote is secret."
+    },
+    "question_ids": [
+      "cyq_gov_0005",
+      "cyq_gov_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0015",
+    "topic": "GOV",
+    "lemma_el": "το ψηφοδέλτιο",
+    "translations": {
+      "ru": "избирательный бюллетень",
+      "en": "ballot paper"
+    },
+    "example_el": "Στις εκλογές, ο ψηφοφόρος βάζει το ψηφοδέλτιο στην κάλπη. Η ψήφος του είναι μυστική.",
+    "example_translations": {
+      "ru": "На выборах избиратель опускает бюллетень в урну. Его голосование тайное.",
+      "en": "At elections, the voter puts the ballot paper in the ballot box. The vote is secret."
+    },
+    "question_ids": [
+      "cyq_gov_0005",
+      "cyq_gov_0014"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency of the Republic — Office and competencies",
+      "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0016",
+    "topic": "GOV",
+    "lemma_el": "η βουλή",
+    "translations": {
+      "ru": "палата представителей, парламент",
+      "en": "house of representatives, parliament"
+    },
+    "example_el": "Οι βουλευτές καταλαμβάνουν έδρες στη Βουλή για μια θητεία. Οι έδρες κατανέμονται σε εκλογικές περιφέρειες.",
+    "example_translations": {
+      "ru": "Депутаты занимают места в Палате представителей на срок полномочий. Места распределяются по избирательным округам.",
+      "en": "Members hold seats in the House for a term of office. Seats are allocated to electoral constituencies."
+    },
+    "question_ids": [
+      "cyq_gov_0002",
+      "cyq_gov_0015",
+      "cyq_gov_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0017",
+    "topic": "GOV",
+    "lemma_el": "ο βουλευτής",
+    "translations": {
+      "ru": "депутат",
+      "en": "member of parliament"
+    },
+    "example_el": "Οι βουλευτές καταλαμβάνουν έδρες στη Βουλή για μια θητεία. Οι έδρες κατανέμονται σε εκλογικές περιφέρειες.",
+    "example_translations": {
+      "ru": "Депутаты занимают места в Палате представителей на срок полномочий. Места распределяются по избирательным округам.",
+      "en": "Members hold seats in the House for a term of office. Seats are allocated to electoral constituencies."
+    },
+    "question_ids": [
+      "cyq_gov_0002",
+      "cyq_gov_0015",
+      "cyq_gov_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0018",
+    "topic": "GOV",
+    "lemma_el": "η έδρα",
+    "translations": {
+      "ru": "место в парламенте",
+      "en": "parliamentary seat"
+    },
+    "example_el": "Οι βουλευτές καταλαμβάνουν έδρες στη Βουλή για μια θητεία. Οι έδρες κατανέμονται σε εκλογικές περιφέρειες.",
+    "example_translations": {
+      "ru": "Депутаты занимают места в Палате представителей на срок полномочий. Места распределяются по избирательным округам.",
+      "en": "Members hold seats in the House for a term of office. Seats are allocated to electoral constituencies."
+    },
+    "question_ids": [
+      "cyq_gov_0002",
+      "cyq_gov_0015",
+      "cyq_gov_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0019",
+    "topic": "GOV",
+    "lemma_el": "η εκλογική περιφέρεια",
+    "translations": {
+      "ru": "избирательный округ",
+      "en": "electoral constituency"
+    },
+    "example_el": "Οι βουλευτές καταλαμβάνουν έδρες στη Βουλή για μια θητεία. Οι έδρες κατανέμονται σε εκλογικές περιφέρειες.",
+    "example_translations": {
+      "ru": "Депутаты занимают места в Палате представителей на срок полномочий. Места распределяются по избирательным округам.",
+      "en": "Members hold seats in the House for a term of office. Seats are allocated to electoral constituencies."
+    },
+    "question_ids": [
+      "cyq_gov_0002",
+      "cyq_gov_0015",
+      "cyq_gov_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0020",
+    "topic": "GOV",
+    "lemma_el": "η θητεία",
+    "translations": {
+      "ru": "срок полномочий",
+      "en": "term of office"
+    },
+    "example_el": "Οι βουλευτές καταλαμβάνουν έδρες στη Βουλή για μια θητεία. Οι έδρες κατανέμονται σε εκλογικές περιφέρειες.",
+    "example_translations": {
+      "ru": "Депутаты занимают места в Палате представителей на срок полномочий. Места распределяются по избирательным округам.",
+      "en": "Members hold seats in the House for a term of office. Seats are allocated to electoral constituencies."
+    },
+    "question_ids": [
+      "cyq_gov_0002",
+      "cyq_gov_0015",
+      "cyq_gov_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0021",
+    "topic": "GOV",
+    "lemma_el": "ο νόμος",
+    "translations": {
+      "ru": "закон",
+      "en": "law"
+    },
+    "example_el": "Η Βουλή εξετάζει ένα νομοσχέδιο και μια τροπολογία. Οι βουλευτές ψηφίζουν για τον νόμο που προστίθεται στη νομοθεσία.",
+    "example_translations": {
+      "ru": "Палата рассматривает законопроект и поправку. Депутаты голосуют по закону, который пополнит законодательство.",
+      "en": "The House examines a bill and an amendment. Members vote on the law that will become part of the legislation."
+    },
+    "question_ids": [
+      "cyq_gov_0008",
+      "cyq_gov_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0022",
+    "topic": "GOV",
+    "lemma_el": "η νομοθεσία",
+    "translations": {
+      "ru": "законодательство",
+      "en": "legislation"
+    },
+    "example_el": "Η Βουλή εξετάζει ένα νομοσχέδιο και μια τροπολογία. Οι βουλευτές ψηφίζουν για τον νόμο που προστίθεται στη νομοθεσία.",
+    "example_translations": {
+      "ru": "Палата рассматривает законопроект и поправку. Депутаты голосуют по закону, который пополнит законодательство.",
+      "en": "The House examines a bill and an amendment. Members vote on the law that will become part of the legislation."
+    },
+    "question_ids": [
+      "cyq_gov_0008",
+      "cyq_gov_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0023",
+    "topic": "GOV",
+    "lemma_el": "το νομοσχέδιο",
+    "translations": {
+      "ru": "законопроект",
+      "en": "bill"
+    },
+    "example_el": "Η Βουλή εξετάζει ένα νομοσχέδιο και μια τροπολογία. Οι βουλευτές ψηφίζουν για τον νόμο που προστίθεται στη νομοθεσία.",
+    "example_translations": {
+      "ru": "Палата рассматривает законопроект и поправку. Депутаты голосуют по закону, который пополнит законодательство.",
+      "en": "The House examines a bill and an amendment. Members vote on the law that will become part of the legislation."
+    },
+    "question_ids": [
+      "cyq_gov_0008",
+      "cyq_gov_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0024",
+    "topic": "GOV",
+    "lemma_el": "η τροπολογία",
+    "translations": {
+      "ru": "поправка",
+      "en": "amendment"
+    },
+    "example_el": "Η Βουλή εξετάζει ένα νομοσχέδιο και μια τροπολογία. Οι βουλευτές ψηφίζουν για τον νόμο που προστίθεται στη νομοθεσία.",
+    "example_translations": {
+      "ru": "Палата рассматривает законопроект и поправку. Депутаты голосуют по закону, который пополнит законодательство.",
+      "en": "The House examines a bill and an amendment. Members vote on the law that will become part of the legislation."
+    },
+    "question_ids": [
+      "cyq_gov_0008",
+      "cyq_gov_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0025",
+    "topic": "GOV",
+    "lemma_el": "ψηφίζω",
+    "translations": {
+      "ru": "голосовать",
+      "en": "vote"
+    },
+    "example_el": "Η Βουλή εξετάζει ένα νομοσχέδιο και μια τροπολογία. Οι βουλευτές ψηφίζουν για τον νόμο που προστίθεται στη νομοθεσία.",
+    "example_translations": {
+      "ru": "Палата рассматривает законопроект и поправку. Депутаты голосуют по закону, который пополнит законодательство.",
+      "en": "The House examines a bill and an amendment. Members vote on the law that will become part of the legislation."
+    },
+    "question_ids": [
+      "cyq_gov_0008",
+      "cyq_gov_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+      "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

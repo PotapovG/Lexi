@@ -1,0 +1,692 @@
+[
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Complaints to the Ombudsman",
+      "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0028",
+    "statement_el": "Ο Επίτροπος Διοικήσεως, γνωστός ως Ombudsman, εξετάζει σχετικές καταγγελίες."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Audit Office — Annual Report 2018, institutional mission",
+      "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0029",
+    "statement_el": "Η Ελεγκτική Υπηρεσία διενεργεί ανεξάρτητους ελέγχους για δημόσια λογοδοσία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0030",
+    "statement_el": "Ο Γενικός Εισαγγελέας ασκεί τον συνταγματικό ρόλο του νομικού συμβούλου."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Central Bank of Cyprus — History and functions",
+      "url": "https://www.centralbank.cy/en/the-bank/general-information-on-the-central-bank-of-cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0031",
+    "statement_el": "Η Κεντρική Τράπεζα έχει ως πρωταρχικό στόχο τη σταθερότητα των τιμών."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0032",
+    "statement_el": "Η CYSTAT παράγει και δημοσιεύει επίσημα στατιστικά στοιχεία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+      "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0033",
+    "statement_el": "Τα Κέντρα Εξυπηρέτησης του Πολίτη συγκεντρώνουν πολλές δημόσιες υπηρεσίες σε ένα σημείο."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — CY Login",
+      "url": "https://cge.cyprus.gov.cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0034",
+    "statement_el": "Το CY Login είναι κοινός μηχανισμός σύνδεσης σε κρατικές ηλεκτρονικές υπηρεσίες."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government of Cyprus — Services directory",
+      "url": "https://www.gov.cy/en/service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0035",
+    "statement_el": "Η πύλη gov.cy συγκεντρώνει κυπριακές κρατικές υπηρεσίες και πληροφορίες."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Issue a birth certificate",
+      "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0036",
+    "statement_el": "Οι σχετικές υπηρεσίες παρέχονται μέσω του Αρχείου Πληθυσμού και των Επαρχιακών Διοικήσεων."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Land registration",
+      "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0037",
+    "statement_el": "Το Κτηματολόγιο παρέχει υπηρεσίες που αφορούν ακίνητη ιδιοκτησία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "National Open Data Portal — Tax Department mission",
+      "url": "https://data.gov.cy/index.php/en/group/52"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0038",
+    "statement_el": "Το Τμήμα Φορολογίας είναι αρμόδιο για την εφαρμογή της φορολογικής νομοθεσίας."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Government services — Apply for statutory pension",
+      "url": "https://www.gov.cy/en/service/statutory-pension-application/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0039",
+    "statement_el": "Η θεσμοθετημένη σύνταξη ανήκει στις υπηρεσίες κοινωνικών ασφαλίσεων."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Justice and Public Order — Responsibilities (functions only)",
+      "url": "https://www.gov.cy/mjpo/en/about/who-we-are/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0040",
+    "statement_el": "Η Αστυνομία διατηρεί τη δημόσια τάξη και προλαμβάνει και διερευνά εγκλήματα."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Justice and Public Order — Responsibilities (functions only)",
+      "url": "https://www.gov.cy/mjpo/en/about/who-we-are/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0041",
+    "statement_el": "Η Πυροσβεστική Υπηρεσία καταστέλλει πυρκαγιές και παρέχει βοήθεια διάσωσης."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Forests — Vision, mission and responsibilities",
+      "url": "https://www.moa.gov.cy/moa/fd/fd.nsf/fd02_en/fd02_en?OpenDocument=&print="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0042",
+    "statement_el": "Το Τμήμα Δασών προστατεύει και διαχειρίζεται τα κρατικά δάση."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Antiquities — Responsibilities",
+      "url": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/DMLdirector_en/DMLdirector_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0043",
+    "statement_el": "Το Τμήμα Αρχαιοτήτων προστατεύει μνημεία και διαχειρίζεται αρχαιολογικά μουσεία."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Election of municipal authorities",
+      "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0044",
+    "statement_el": "Ο δήμαρχος εκλέγεται από τους εκλογείς του οικείου δήμου."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Interior — District local government organisations",
+      "url": "https://www.gov.cy/moi/en/about/directorate-of-local-government/section-of-district-self-government-organizations/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0045",
+    "statement_el": "Η μεταρρύθμιση ανέθεσε στους ΕΟΑ, μεταξύ άλλων, την αδειοδότηση ανάπτυξης."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Union — Cyprus country profile",
+      "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en?prefLang=uk"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0046",
+    "statement_el": "Η Κύπρος εκπροσωπείται από έξι ευρωβουλευτές."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — European citizens voting rights",
+      "url": "https://www.gov.cy/moi-elections/en/documents/european-citizens/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0047",
+    "statement_el": "Οι πολίτες της ΕΕ μπορούν να εγγραφούν στον ειδικό κατάλογο εφόσον πληρούν τις νόμιμες προϋποθέσεις."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0048",
+    "statement_el": "Στο Συμβούλιο της ΕΕ συναντώνται υπουργοί ανάλογα με το θέμα."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0049",
+    "statement_el": "Το Ευρωπαϊκό Συμβούλιο λειτουργεί στο επίπεδο των αρχηγών κρατών ή κυβερνήσεων."
+  },
+  {
+    "topic": "GOV",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Relationship with the European Union",
+      "url": "https://www.coe.int/en/web/portal/european-union"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_gov_0050",
+    "statement_el": "Το Συμβούλιο της Ευρώπης είναι διαφορετικός οργανισμός από την Ευρωπαϊκή Ένωση."
+  }
+]

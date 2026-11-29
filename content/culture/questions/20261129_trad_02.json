@@ -1,0 +1,1667 @@
+[
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local drinks",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0028",
+    "fact_id": "cyf_trad_0028",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι είδους ποτό είναι η κουμανδαρία;",
+    "options_el": [
+      "Γλυκό κρασί",
+      "Μπίρα",
+      "Χυμός ροδιού",
+      "Καφές"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "К какому типу напитков относится коммандария?",
+        "options": [
+          "Сладкое вино",
+          "Пиво",
+          "Гранатовый сок",
+          "Кофе"
+        ]
+      },
+      "en": {
+        "question": "What type of drink is Commandaria?",
+        "options": [
+          "Sweet wine",
+          "Beer",
+          "Pomegranate juice",
+          "Coffee"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Коммандария — традиционное кипрское сладкое вино.",
+      "en": "Commandaria is a traditional Cypriot sweet wine."
+    },
+    "vocab_ids": [
+      "cyv_trad_0046",
+      "cyv_trad_0047",
+      "cyv_trad_0048",
+      "cyv_trad_0049",
+      "cyv_trad_0050"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Labels of taste: Zivania",
+      "url": "https://publications.gov.cy/assets/user/publications/Labels%20of%20Taste/Labels_of_taste.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0029",
+    "fact_id": "cyf_trad_0029",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια διαδικασία χρησιμοποιείται για την παραγωγή της ζιβανίας;",
+    "options_el": [
+      "Ζύμωση κριθαριού για μπίρα",
+      "Καβούρδισμα καφέ",
+      "Πίεση ελιών",
+      "Απόσταξη προϊόντων του σταφυλιού"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какой процесс используют при производстве зивании?",
+        "options": [
+          "Брожение ячменя для пива",
+          "Обжарка кофе",
+          "Отжим оливок",
+          "Перегонка продуктов винограда"
+        ]
+      },
+      "en": {
+        "question": "Which process is used to produce Zivania?",
+        "options": [
+          "Fermentation of barley for beer",
+          "Coffee roasting",
+          "Olive pressing",
+          "Distillation of grape products"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Зивания — традиционный виноградный дистиллят, связанный с использованием виноградных выжимок.",
+      "en": "Zivania is a traditional grape distillate associated with the use of grape pomace."
+    },
+    "vocab_ids": [
+      "cyv_trad_0046",
+      "cyv_trad_0047",
+      "cyv_trad_0048",
+      "cyv_trad_0049",
+      "cyv_trad_0050"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Soutzoukos",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0030",
+    "fact_id": "cyf_trad_0030",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος συνδυασμός περιγράφει τον σουτζούκο;",
+    "options_el": [
+      "Κρέας με πατάτες",
+      "Ψάρι με λεμόνι",
+      "Ξηροί καρποί σε μείγμα μούστου",
+      "Τυρί με αλάτι"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какое сочетание описывает судзукос?",
+        "options": [
+          "Мясо с картофелем",
+          "Рыба с лимоном",
+          "Орехи в загущённом виноградном сусле",
+          "Сыр с солью"
+        ]
+      },
+      "en": {
+        "question": "Which combination describes soutzoukos?",
+        "options": [
+          "Meat with potatoes",
+          "Fish with lemon",
+          "Nuts in a grape-must mixture",
+          "Cheese with salt"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Судзукос делают из нанизанных орехов, покрытых загущённым виноградным суслом.",
+      "en": "Soutzoukos is made from threaded nuts coated in a thickened grape-must mixture."
+    },
+    "vocab_ids": [
+      "cyv_trad_0051",
+      "cyv_trad_0052",
+      "cyv_trad_0053",
+      "cyv_trad_0054",
+      "cyv_trad_0055"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Seasonal recipes: September, palouzes",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2020/11/english_web_2022.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0031",
+    "fact_id": "cyf_trad_0031",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Ο παλουζές είναι γλυκό με βασικό συστατικό τον ___.",
+    "options_el": [
+      "τοματοχυμό",
+      "μούστο",
+      "καφέ",
+      "ζωμό κρέατος"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Основной ингредиент сладкого блюда палузес — ___.",
+        "options": [
+          "томатный сок",
+          "виноградное сусло",
+          "кофе",
+          "мясной бульон"
+        ]
+      },
+      "en": {
+        "question": "The main ingredient of palouzes pudding is ___.",
+        "options": [
+          "tomato juice",
+          "grape must",
+          "coffee",
+          "meat stock"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Палузес — десерт из виноградного сусла, загущённого мукой.",
+      "en": "Palouzes is a dessert made from grape must thickened with flour."
+    },
+    "vocab_ids": [
+      "cyv_trad_0046",
+      "cyv_trad_0047",
+      "cyv_trad_0048",
+      "cyv_trad_0049",
+      "cyv_trad_0050",
+      "cyv_trad_0051",
+      "cyv_trad_0052",
+      "cyv_trad_0053",
+      "cyv_trad_0054",
+      "cyv_trad_0055"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0032",
+    "fact_id": "cyf_trad_0032",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο προϊόν αποκαλούν παραδοσιακά «μαύρο χρυσάφι της Κύπρου»;",
+    "options_el": [
+      "Τα χαρούπια",
+      "Τα λεμόνια",
+      "Τα σταφύλια",
+      "Τα αμύγδαλα"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какой продукт традиционно называют «чёрным золотом Кипра»?",
+        "options": [
+          "Плоды рожкового дерева",
+          "Лимоны",
+          "Виноград",
+          "Миндаль"
+        ]
+      },
+      "en": {
+        "question": "Which product is traditionally called the “black gold of Cyprus”?",
+        "options": [
+          "Carobs",
+          "Lemons",
+          "Grapes",
+          "Almonds"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Так называют плоды рожкового дерева, из которых, среди прочего, делают сироп.",
+      "en": "The name refers to carobs, which are used, among other things, to make syrup."
+    },
+    "vocab_ids": [
+      "cyv_trad_0051",
+      "cyv_trad_0052",
+      "cyv_trad_0053",
+      "cyv_trad_0054",
+      "cyv_trad_0055"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional dishes of Cyprus, 2026",
+      "url": "https://publications.gov.cy/en/assets/user/publications/2026/2026_117/HTML/28/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0033",
+    "fact_id": "cyf_trad_0033",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε τι τυλίγεται συνήθως η γέμιση στα κουπέπια;",
+    "options_el": [
+      "Σε φύλλα μπανάνας",
+      "Σε φύλλα καλαμποκιού",
+      "Σε φύκια",
+      "Σε αμπελόφυλλα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Во что обычно заворачивают начинку купепья?",
+        "options": [
+          "В банановые листья",
+          "В кукурузные листья",
+          "В водоросли",
+          "В виноградные листья"
+        ]
+      },
+      "en": {
+        "question": "What is the filling of koupepia usually wrapped in?",
+        "options": [
+          "Banana leaves",
+          "Corn husks",
+          "Seaweed",
+          "Vine leaves"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Купепья — блюдо из виноградных листьев с начинкой.",
+      "en": "Koupepia are stuffed vine leaves."
+    },
+    "vocab_ids": [
+      "cyv_trad_0056",
+      "cyv_trad_0057",
+      "cyv_trad_0058",
+      "cyv_trad_0059",
+      "cyv_trad_0060"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0034",
+    "fact_id": "cyf_trad_0034",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια υλικά χαρακτηρίζουν τα αφέλια;",
+    "options_el": [
+      "Ρύζι, μέλι και κανέλα",
+      "Αυγά, ζάχαρη και κακάο",
+      "Χοιρινό, κόκκινο κρασί και κόλιανδρος",
+      "Ψάρι, γάλα και βανίλια"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какие ингредиенты характерны для афелья?",
+        "options": [
+          "Рис, мёд и корица",
+          "Яйца, сахар и какао",
+          "Свинина, красное вино и кориандр",
+          "Рыба, молоко и ваниль"
+        ]
+      },
+      "en": {
+        "question": "Which ingredients are characteristic of afelia?",
+        "options": [
+          "Rice, honey and cinnamon",
+          "Eggs, sugar and cocoa",
+          "Pork, red wine and coriander",
+          "Fish, milk and vanilla"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Афелья готовят из свинины с красным вином и кориандром.",
+      "en": "Afelia is pork cooked with red wine and coriander."
+    },
+    "vocab_ids": [
+      "cyv_trad_0056",
+      "cyv_trad_0057",
+      "cyv_trad_0058",
+      "cyv_trad_0059",
+      "cyv_trad_0060"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0035",
+    "fact_id": "cyf_trad_0035",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πώς μαγειρεύεται παραδοσιακά το κλέφτικο;",
+    "options_el": [
+      "Λαχανικά στον ατμό",
+      "Αρνί ή κατσίκι σε κλειστό φούρνο",
+      "Ωμό ψάρι σε ξίδι",
+      "Ρύζι σε γάλα"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Как традиционно готовят клефтико?",
+        "options": [
+          "Овощи на пару",
+          "Баранину или козлятину в закрытой печи",
+          "Сырую рыбу в уксусе",
+          "Рис в молоке"
+        ]
+      },
+      "en": {
+        "question": "How is kleftiko traditionally cooked?",
+        "options": [
+          "Steamed vegetables",
+          "Lamb or goat in a sealed oven",
+          "Raw fish in vinegar",
+          "Rice in milk"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Клефтико традиционно готовят из баранины или козлятины в закрытой печи.",
+      "en": "Kleftiko is traditionally lamb or goat baked in a sealed oven."
+    },
+    "vocab_ids": [
+      "cyv_trad_0056",
+      "cyv_trad_0057",
+      "cyv_trad_0058",
+      "cyv_trad_0059",
+      "cyv_trad_0060"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0036",
+    "fact_id": "cyf_trad_0036",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια περιγραφή ταιριάζει στις σεφταλιές;",
+    "options_el": [
+      "Παρασκεύασμα κιμά με μυρωδικά",
+      "Γλυκό από μούστο",
+      "Σούπα από φακές",
+      "Φρέσκο τυρί από τυρόγαλα"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какое описание соответствует шефталье?",
+        "options": [
+          "Изделие из мясного фарша с зеленью",
+          "Сладость из виноградного сусла",
+          "Чечевичный суп",
+          "Свежий сывороточный сыр"
+        ]
+      },
+      "en": {
+        "question": "Which description fits sheftalia?",
+        "options": [
+          "A minced-meat preparation with herbs",
+          "A grape-must sweet",
+          "Lentil soup",
+          "Fresh whey cheese"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Шефталья — традиционное мясное блюдо из фарша с зеленью.",
+      "en": "Sheftalia is a traditional minced-meat dish with herbs."
+    },
+    "vocab_ids": [
+      "cyv_trad_0056",
+      "cyv_trad_0057",
+      "cyv_trad_0058",
+      "cyv_trad_0059",
+      "cyv_trad_0060"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, UNESCO nomination archive",
+      "url": "https://ich.unesco.org/doc/src/16811.pdf?v=1340625542"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0037",
+    "fact_id": "cyf_trad_0037",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος συνδυασμός αποτελεί τη βάση του κυπριακού τραχανά;",
+    "options_el": [
+      "Ρύζι και χυμός πορτοκαλιού",
+      "Καλαμπόκι και καφές",
+      "Πατάτα και κόκκινο κρασί",
+      "Σιτάρι και ξινισμένο γάλα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какое сочетание составляет основу кипрского трахана?",
+        "options": [
+          "Рис и апельсиновый сок",
+          "Кукуруза и кофе",
+          "Картофель и красное вино",
+          "Пшеница и кислое молоко"
+        ]
+      },
+      "en": {
+        "question": "Which combination forms the basis of Cypriot trahanas?",
+        "options": [
+          "Rice and orange juice",
+          "Corn and coffee",
+          "Potato and red wine",
+          "Wheat and soured milk"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипрский траханас делают из пшеницы и кислого молока; высушенную смесь используют для супа.",
+      "en": "Cypriot trahanas is made from wheat and soured milk; the dried mixture is used for soup."
+    },
+    "vocab_ids": [
+      "cyv_trad_0056",
+      "cyv_trad_0057",
+      "cyv_trad_0058",
+      "cyv_trad_0059",
+      "cyv_trad_0060"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission — Kolokasi Sotiras specification",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52016XC0319%2801%29"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0038",
+    "fact_id": "cyf_trad_0038",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι είναι το κολοκάσι;",
+    "options_el": [
+      "Είδος τυριού",
+      "Ποικιλία σταφυλιού",
+      "Το εδώδιμο υπόγειο τμήμα του φυτού τάρο",
+      "Είδος ψαριού"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Что такое колокаси?",
+        "options": [
+          "Сорт сыра",
+          "Сорт винограда",
+          "Съедобная клубнелуковица таро",
+          "Вид рыбы"
+        ]
+      },
+      "en": {
+        "question": "What is kolokasi?",
+        "options": [
+          "A type of cheese",
+          "A grape variety",
+          "The edible corm of taro",
+          "A type of fish"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Колокаси — съедобная клубнелуковица таро, используемая в кипрской кухне.",
+      "en": "Kolokasi is the edible corm of taro used in Cypriot cooking."
+    },
+    "vocab_ids": [
+      "cyv_trad_0061",
+      "cyv_trad_0062",
+      "cyv_trad_0063",
+      "cyv_trad_0064",
+      "cyv_trad_0065"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0039",
+    "fact_id": "cyf_trad_0039",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποια γιορτή συνδέονται ιδιαίτερα οι φλαούνες;",
+    "options_el": [
+      "Με την Πρωτομαγιά",
+      "Με το Πάσχα",
+      "Με τα Χριστούγεννα",
+      "Με την Πρωτοχρονιά"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "С каким праздником особенно связаны флауны?",
+        "options": [
+          "С Первомаем",
+          "С Пасхой",
+          "С Рождеством",
+          "С Новым годом"
+        ]
+      },
+      "en": {
+        "question": "Which festival are flaounes particularly associated with?",
+        "options": [
+          "May Day",
+          "Easter",
+          "Christmas",
+          "New Year"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Флауны — традиционная пасхальная выпечка с сырной начинкой.",
+      "en": "Flaounes are traditional Easter pastries with a cheese filling."
+    },
+    "vocab_ids": [
+      "cyv_trad_0061",
+      "cyv_trad_0062",
+      "cyv_trad_0063",
+      "cyv_trad_0064",
+      "cyv_trad_0065",
+      "cyv_trad_0066",
+      "cyv_trad_0067",
+      "cyv_trad_0068",
+      "cyv_trad_0069",
+      "cyv_trad_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0040",
+    "fact_id": "cyf_trad_0040",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια περιγραφή ταιριάζει στους λουκουμάδες;",
+    "options_el": [
+      "Τηγανητή ζύμη με σιρόπι",
+      "Ψητό κρέας στη σούβλα",
+      "Αλατισμένο τυρί",
+      "Γεμιστά αμπελόφυλλα"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какое описание соответствует лукумадес?",
+        "options": [
+          "Жареное тесто с сиропом",
+          "Мясо на вертеле",
+          "Солёный сыр",
+          "Виноградные листья с начинкой"
+        ]
+      },
+      "en": {
+        "question": "Which description fits loukoumades?",
+        "options": [
+          "Fried dough with syrup",
+          "Spit-roasted meat",
+          "Salted cheese",
+          "Stuffed vine leaves"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Лукумадес — сладкие изделия из жареного теста, подаваемые с сиропом.",
+      "en": "Loukoumades are sweets made from fried dough served with syrup."
+    },
+    "vocab_ids": [
+      "cyv_trad_0061",
+      "cyv_trad_0062",
+      "cyv_trad_0063",
+      "cyv_trad_0064",
+      "cyv_trad_0065"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0041",
+    "fact_id": "cyf_trad_0041",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι είναι το γλυκό του κουταλιού;",
+    "options_el": [
+      "Αλμυρή σούπα",
+      "Ψητό ψάρι",
+      "Πίτα με κρέας",
+      "Φρούτα ή άλλα φυτικά προϊόντα διατηρημένα σε σιρόπι"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Что такое «глико ту куталью»?",
+        "options": [
+          "Солёный суп",
+          "Жареная рыба",
+          "Пирог с мясом",
+          "Фрукты или другие растительные продукты, консервированные в сиропе"
+        ]
+      },
+      "en": {
+        "question": "What is glyko tou koutaliou, or a spoon sweet?",
+        "options": [
+          "A savoury soup",
+          "Grilled fish",
+          "A meat pie",
+          "Fruit or other plant produce preserved in syrup"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Это сладкое угощение из плодов и других растительных продуктов в густом сиропе.",
+      "en": "It is a sweet preserve made from fruit and other plant produce in thick syrup."
+    },
+    "vocab_ids": [
+      "cyv_trad_0066",
+      "cyv_trad_0067",
+      "cyv_trad_0068",
+      "cyv_trad_0069",
+      "cyv_trad_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Local recipes",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0042",
+    "fact_id": "cyf_trad_0042",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι σημαίνει συνήθως «μεζές» σε μια κυπριακή ταβέρνα;",
+    "options_el": [
+      "Ένα συγκεκριμένο τυρί",
+      "Ένα είδος καφέ",
+      "Ποικιλία μικρών πιάτων",
+      "Ένα μόνο επιδόρπιο"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Что обычно означает «мезе» в кипрской таверне?",
+        "options": [
+          "Один определённый сыр",
+          "Вид кофе",
+          "Набор небольших блюд",
+          "Один десерт"
+        ]
+      },
+      "en": {
+        "question": "What does meze usually mean in a Cypriot taverna?",
+        "options": [
+          "One particular cheese",
+          "A type of coffee",
+          "A variety of small dishes",
+          "A single dessert"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Мезе — набор небольших блюд, которые обычно делят за общим столом.",
+      "en": "Meze is a variety of small dishes usually shared at the table."
+    },
+    "vocab_ids": [
+      "cyv_trad_0066",
+      "cyv_trad_0067",
+      "cyv_trad_0068",
+      "cyv_trad_0069",
+      "cyv_trad_0070"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "academic",
+      "title": "Cyprus Food Virtual Museum — Louvi",
+      "url": "https://www.cyprusfoodmuseum.com/en/sylloges/trofima/louvin"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0043",
+    "fact_id": "cyf_trad_0043",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο όσπριο ονομάζεται «λουβί» στην Κύπρο;",
+    "options_el": [
+      "Τα κουκιά",
+      "Τα μαυρομάτικα φασόλια",
+      "Τα ρεβίθια",
+      "Οι φακές"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какие бобовые на Кипре называют «луви»?",
+        "options": [
+          "Бобы",
+          "Черноглазая фасоль",
+          "Нут",
+          "Чечевица"
+        ]
+      },
+      "en": {
+        "question": "Which legume is called louvi in Cyprus?",
+        "options": [
+          "Broad beans",
+          "Black-eyed beans",
+          "Chickpeas",
+          "Lentils"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Луви — кипрское название черноглазой фасоли.",
+      "en": "Louvi is the Cypriot name for black-eyed beans."
+    },
+    "vocab_ids": [
+      "cyv_trad_0061",
+      "cyv_trad_0062",
+      "cyv_trad_0063",
+      "cyv_trad_0064",
+      "cyv_trad_0065"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+      "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0044",
+    "fact_id": "cyf_trad_0044",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι χαρακτηρίζει τη σούβλα ως φαγητό;",
+    "options_el": [
+      "Μεγάλα κομμάτια κρέατος σε σούβλα",
+      "Μικρά γλυκά με σιρόπι",
+      "Κρύα σούπα γιαουρτιού",
+      "Τυρί τριμμένο στα μακαρόνια"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Что характеризует сувлу как блюдо?",
+        "options": [
+          "Крупные куски мяса на вертеле",
+          "Небольшие сладости с сиропом",
+          "Холодный йогуртовый суп",
+          "Сыр, натёртый на макароны"
+        ]
+      },
+      "en": {
+        "question": "What characterises souvla as a dish?",
+        "options": [
+          "Large pieces of meat on a spit",
+          "Small sweets with syrup",
+          "Cold yoghurt soup",
+          "Cheese grated over pasta"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Сувла — крупные куски мяса, приготовленные на вертеле.",
+      "en": "Souvla consists of large pieces of meat cooked on a spit."
+    },
+    "vocab_ids": [
+      "cyv_trad_0061",
+      "cyv_trad_0062",
+      "cyv_trad_0063",
+      "cyv_trad_0064",
+      "cyv_trad_0065"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0045",
+    "fact_id": "cyf_trad_0045",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πώς ζητάμε κυπριακό καφέ χωρίς ζάχαρη;",
+    "options_el": [
+      "Μέτριο",
+      "Γλυκό",
+      "Με διπλή ζάχαρη",
+      "Σκέτο"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Как заказать кипрский кофе без сахара?",
+        "options": [
+          "«Метрио»",
+          "«Глико»",
+          "С двойным сахаром",
+          "«Скето»"
+        ]
+      },
+      "en": {
+        "question": "How do we order Cypriot coffee without sugar?",
+        "options": [
+          "Metrio",
+          "Glyko",
+          "With double sugar",
+          "Sketo"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "«Скето» означает кофе без сахара.",
+      "en": "Sketo means coffee without sugar."
+    },
+    "vocab_ids": [
+      "cyv_trad_0071",
+      "cyv_trad_0072",
+      "cyv_trad_0073",
+      "cyv_trad_0074",
+      "cyv_trad_0075"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Limassol Municipality — Cultural events",
+      "url": "https://www.limassol.org.cy/en/ekdiloseis-dimou"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0046",
+    "fact_id": "cyf_trad_0046",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποια πόλη συνδέεται ιδιαίτερα το μεγάλο κυπριακό καρναβάλι;",
+    "options_el": [
+      "Με την Αθηένου",
+      "Με τον Στρόβολο",
+      "Με τη Λεμεσό",
+      "Με την Πόλη Χρυσοχούς"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "С каким городом особенно связан крупный кипрский карнавал?",
+        "options": [
+          "С Атиену",
+          "Со Строволосом",
+          "С Лимасолом",
+          "С Полисом Хрисохусом"
+        ]
+      },
+      "en": {
+        "question": "Which city is particularly associated with Cyprus's major carnival?",
+        "options": [
+          "Athienou",
+          "Strovolos",
+          "Limassol",
+          "Polis Chrysochous"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Карнавал — одна из известных традиций Лимасола.",
+      "en": "Carnival is one of Limassol's well-known traditions."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Limassol Municipality — Wine festival",
+      "url": "https://www.limassol.org.cy/en/wine-festival"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0047",
+    "fact_id": "cyf_trad_0047",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πού πραγματοποιείται παραδοσιακά η Γιορτή του Κρασιού της Λεμεσού;",
+    "options_el": [
+      "Στη Χοιροκοιτία",
+      "Στον Δημοτικό Κήπο",
+      "Στο αεροδρόμιο Λάρνακας",
+      "Στο Κάστρο της Κερύνειας"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Где традиционно проходит винный фестиваль Лимасола?",
+        "options": [
+          "В Хирокитии",
+          "В муниципальном саду",
+          "В аэропорту Ларнаки",
+          "В Киренийском замке"
+        ]
+      },
+      "en": {
+        "question": "Where is the Limassol Wine Festival traditionally held?",
+        "options": [
+          "At Choirokoitia",
+          "In the Municipal Gardens",
+          "At Larnaca Airport",
+          "At Kyrenia Castle"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Винный фестиваль традиционно проходит в муниципальном саду Лимасола.",
+      "en": "The Wine Festival is traditionally held in Limassol's Municipal Gardens."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0048",
+    "fact_id": "cyf_trad_0048",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο έθιμο συνδέεται με τον Κατακλυσμό;",
+    "options_el": [
+      "Το ράντισμα με νερό",
+      "Ο στολισμός χριστουγεννιάτικου δέντρου",
+      "Η κοπή βασιλόπιτας",
+      "Το βάψιμο πασχαλινών αυγών"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какой обычай связан с Катаклизмосом?",
+        "options": [
+          "Обливание и окропление водой",
+          "Украшение рождественской ёлки",
+          "Разрезание василопиты",
+          "Окрашивание пасхальных яиц"
+        ]
+      },
+      "en": {
+        "question": "Which custom is associated with Kataklysmos?",
+        "options": [
+          "Sprinkling one another with water",
+          "Decorating a Christmas tree",
+          "Cutting vasilopita",
+          "Dyeing Easter eggs"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Катаклизмос связан с водой, в том числе с обычаем обрызгивать друг друга.",
+      "en": "Kataklysmos is associated with water customs, including sprinkling one another with water."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Cyprus coffee",
+      "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0049",
+    "fact_id": "cyf_trad_0049",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πώς λέγεται το μικρό σκεύος στο οποίο ετοιμάζεται ο κυπριακός καφές;",
+    "options_el": [
+      "Ταψί",
+      "Κόσκινο",
+      "Γουδί",
+      "Μπρίκι"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Как называется маленький сосуд для приготовления кипрского кофе?",
+        "options": [
+          "Противень",
+          "Сито",
+          "Ступка",
+          "Брики"
+        ]
+      },
+      "en": {
+        "question": "What is the small pot used to prepare Cypriot coffee called?",
+        "options": [
+          "Baking tray",
+          "Sieve",
+          "Mortar",
+          "Briki"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипрский кофе готовят в небольшом сосуде с ручкой — брики.",
+      "en": "Cypriot coffee is prepared in a small handled pot called a briki."
+    },
+    "vocab_ids": [
+      "cyv_trad_0071",
+      "cyv_trad_0072",
+      "cyv_trad_0073",
+      "cyv_trad_0074",
+      "cyv_trad_0075"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+      "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0050",
+    "fact_id": "cyf_trad_0050",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποιο είδος παράστασης συνδέεται ο Καραγκιόζης;",
+    "options_el": [
+      "Με την όπερα",
+      "Με το κουκλοθέατρο μαριονέτας",
+      "Με το θέατρο σκιών",
+      "Με το μπαλέτο"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "С каким видом представлений связан Карагиозис?",
+        "options": [
+          "С оперой",
+          "С театром марионеток",
+          "С театром теней",
+          "С балетом"
+        ]
+      },
+      "en": {
+        "question": "Which type of performance is Karagiozis associated with?",
+        "options": [
+          "Opera",
+          "Marionette theatre",
+          "Shadow theatre",
+          "Ballet"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Карагиозис — персонаж традиционного театра теней, представленного и на кипрских праздниках.",
+      "en": "Karagiozis is a character of traditional shadow theatre, also performed at Cypriot festivals."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  }
+]

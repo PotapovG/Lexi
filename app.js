@@ -955,7 +955,7 @@
       document.dispatchEvent(new CustomEvent("lexi:logout"));window.LexiWordAudio?.stop();$("listening-audio").pause();
       clearActiveSession();
       state.exam=null;state.examBusy=false;
-      localStorage.removeItem(ACCESS_CODE_KEY);sessionStorage.removeItem("lexi-board-pending-v1");sessionStorage.removeItem("lexi-life-pending-v1");sessionStorage.removeItem("lexi-life-scene-v1");sessionStorage.removeItem("lexi-life-defer-v1");sessionStorage.removeItem("lexi-vocab-session-v1");state.profile=null;state.loggedIn=false;state.cultureAssisted={};
+      localStorage.removeItem(ACCESS_CODE_KEY);sessionStorage.removeItem("lexi-board-pending-v1");sessionStorage.removeItem("lexi-life-pending-v1");sessionStorage.removeItem("lexi-life-scene-v1");sessionStorage.removeItem("lexi-life-defer-v1");sessionStorage.removeItem("lexi-vocab-session-v1");sessionStorage.removeItem("lexi-culture-vocab-session-v1");state.profile=null;state.loggedIn=false;state.cultureAssisted={};
       showAccountCode("");setPage("practice",{legacyRun:true});show("setup",true);show("quiz",false);show("finished",false);
       clearInterval(state.timer);state.deadline=0;state.finishing=true;
       await loadProfile();
@@ -1255,6 +1255,15 @@
     $("culture-exam-prev").disabled=state.examBusy||state.examIndex===0;
     $("culture-exam-next").disabled=state.examBusy||state.examIndex===24;
     $("culture-exam-flag").disabled=state.examBusy;
+    const grid=$("culture-exam-grid");grid.replaceChildren();
+    state.exam.questions.forEach((q,index)=>{
+      const button=document.createElement("button");button.type="button";
+      button.className="secondary compact"+(q.selectedIndex!==null?" is-answered":"")+(q.flagged?" is-flagged":"");
+      button.textContent=String(index+1)+(q.flagged?" ⚑":"");
+      button.setAttribute("aria-label",String(index+1)+(q.selectedIndex!==null?(state.exam.lang==="ru"?", отвечено":", answered"):(state.exam.lang==="ru"?", без ответа":", unanswered"))+(q.flagged?(state.exam.lang==="ru"?", отмечен":", flagged"):""));
+      if(index===state.examIndex)button.setAttribute("aria-current","step");
+      button.disabled=state.examBusy;button.addEventListener("click",()=>{state.examIndex=index;renderCultureExam();$("question-prompt").tabIndex=-1;$("question-prompt").focus();});grid.append(button);
+    });
     txt("finish-now",ex("submit"));
     txt("resume-message",ex("answered").replace("{n}",state.exam.answered));
     updateTimer();
@@ -1263,7 +1272,7 @@
     state.exam=result;
     state.examSkew=Date.parse(result.serverNow)-Date.now();
     state.examIndex=Math.min(Math.max(0,preferredIndex),24);
-    if(result.status!=="active"){renderCultureExamFinished(result);return true;}
+    if(result.status!=="active"){state.settings={scope:"culture",mode:"exam",lang:result.lang};setPage("practice",{legacyRun:true});renderCultureExamFinished(result);return true;}
     state.settings={scope:"culture",mode:"exam",lang:result.lang,duration:"45"};
     state.mode="exam";
     state.started=Date.parse(result.startedAt);state.deadline=Date.parse(result.deadlineAt);
@@ -1273,6 +1282,7 @@
     show("setup",false);show("finished",false);show("quiz",true);
     setPage("practice",{legacyRun:true});
     renderCultureExam();
+    window.lexiCulture?.ensureTopics().then(()=>{if(state.exam?.sessionId===result.sessionId&&state.exam.status==="active")renderCultureExam();}).catch(()=>{});
     clearInterval(state.timer);
     state.timer=setInterval(updateTimer,1000);
     return true;
@@ -1283,7 +1293,7 @@
     if(state.exam?.status==="active"){enterCultureExam(state.exam,state.examIndex);return true;}
     clearActiveSession(true);
     const result=await examRequest({action:"start",requestId:newRequestId(),
-      lang:$("culture-lang").value,goal:"citizenship"});
+      lang:$("culture-lang").value,goal:"citizenship",srsOptIn:$("culture-srs").checked});
     return enterCultureExam(result);
   }
   async function restoreCultureExam(){
@@ -1353,7 +1363,7 @@
     $("lang").disabled=false;
     show("quiz",false);show("finished",true);show("setup",false);
     show("culture-exam-navigation",false);
-    show("finish-skills",false);show("review",false);
+    show("finish-skills",false);show("review",Boolean(result.progressRecorded&&result.mistakeIds?.length));
     show("culture-exam-review",true);
     txt("finish-title",ex("complete"));
     txt("finish-copy",ex("result").replace("{score}",result.score)
@@ -1395,7 +1405,7 @@
     show("culture-exam-navigation",false);show("culture-exam-review",false);
     show("review",true);
     try{state.settings=cultureOptions?
-      {scope:"culture",mode:cultureOptions.mode==="weak"?"weak":"all",
+      {scope:"culture",mode:["weak","srs_due"].includes(cultureOptions.mode)?cultureOptions.mode:"all",ids:cultureOptions.ids||"",
        topics:cultureOptions.topics,lang:cultureOptions.lang,count:String(cultureOptions.count||25),
        duration:String(cultureOptions.duration||20),srsOptIn:cultureOptions.srsOptIn===true}:
       (due?{mode:"srs_due",lang:$("lang").value,count:"60"}:
@@ -1407,7 +1417,7 @@
     clearActiveSession();
     state.remoteSessionId=newRequestId();
     state.remoteRevision=0;state.remoteEnabled=true;
-    state.mode=cultureOptions?(cultureOptions.mode==="weak"?"weak":"all"):(due?"due":weak?"weak":"all");state.seen=[];state.sessionSkills={};state.cultureAssisted={};state.count=0;state.correct=0;state.wrong=0;
+    state.mode=cultureOptions?(cultureOptions.mode==="srs_due"?"due":cultureOptions.mode==="weak"?"weak":"all"):(due?"due":weak?"weak":"all");state.seen=[];state.sessionSkills={};state.cultureAssisted={};state.count=0;state.correct=0;state.wrong=0;
     state.finishing=false;state.answered=false;state.busy=false;
     try{
       const questions=await loadQuestions();
@@ -1465,13 +1475,20 @@
   function cultureHintAllowed(q){
     return q?.kind==="culture"&&state.settings?.scope==="culture"&&state.settings?.mode!=="exam";
   }
-  function showCultureWording(){
+  async function showCultureWording(){
     if(!cultureHintAllowed(state.current)||state.answered||state.busy)return;
     state.cultureAssisted[state.current.id]=true;
-    txt("culture-wording-text",cultureWordingHint(state.current));
-    show("culture-wording-text",true);
-    $("culture-wording-button").setAttribute("aria-expanded","true");
-    persistActiveSession();
+    const question=state.current,owner=state.profile?.accountKey;
+    txt("culture-wording-text",cultureWordingHint(question));show("culture-wording-text",true);
+    $("culture-wording-button").disabled=true;
+    $("culture-wording-button").setAttribute("aria-expanded","true");persistActiveSession();
+    try{
+      const hint=await api("culture/hint?"+new URLSearchParams({id:question.id,lang:question.lang}));
+      if(state.current!==question||owner!==state.profile?.accountKey)return;
+      const text=cultureWordingHint(question)+"\n\n"+hint.translation+"\n"+question.choices.map(choice=>choice+" — "+(hint.optionTranslations.find(x=>x.el===choice)?.translation||"")).join("\n");
+      state.cultureAssisted[question.id]=text;txt("culture-wording-text",text);persistActiveSession();
+    }catch(error){if(state.current===question)txt("culture-wording-text",cultureWordingHint(question)+"\n"+(question.lang==="ru"?"Перевод сейчас недоступен.":"Translation is unavailable."));}
+    finally{if(state.current===question)$("culture-wording-button").disabled=state.answered;}
   }
   function renderQuestion(){
     if(state.finishing)return;
@@ -1537,9 +1554,9 @@
     show("culture-wording-wrap",showHint);
     $("culture-wording-button").disabled=false;
     $("culture-wording-button").setAttribute("aria-expanded",String(showHint&&!!state.cultureAssisted[q.id]));
-    txt("culture-wording-button",q.lang==="ru"?"Разобрать формулировку (с подсказкой)":"Explain wording (assisted)");
+    txt("culture-wording-button",q.lang==="ru"?"Перевести и разобрать (с подсказкой)":"Translate and explain (assisted)");
     show("culture-wording-text",showHint&&!!state.cultureAssisted[q.id]);
-    txt("culture-wording-text",showHint&&state.cultureAssisted[q.id]?cultureWordingHint(q):"");
+    txt("culture-wording-text",showHint&&state.cultureAssisted[q.id]?(typeof state.cultureAssisted[q.id]==="string"?state.cultureAssisted[q.id]:cultureWordingHint(q)):"");
     show("clock-face",q.kind==="clock");
     if(q.kind==="clock")renderClock(q);
     show("feedback",false);show("next",false);show("verb-reveal",false);
@@ -1965,6 +1982,11 @@
           link.href=result.source.url;link.target="_blank";link.rel="noopener noreferrer";
           link.textContent=language==="ru"?"Источник факта":"Fact source";
           panel.append(link);
+        }
+        if(result.vocabIds?.length){
+          const words=document.createElement("button");words.type="button";words.className="secondary compact";
+          words.textContent=language==="ru"?"Слова к этому вопросу":"Vocabulary for this question";
+          words.addEventListener("click",()=>window.lexiCulture.showWords(result.vocabIds));panel.append(words);
         }
         $("feedback").append(panel);
       }
@@ -2393,7 +2415,13 @@
   window.lexiCultureBridge={
     api,loggedIn:()=>state.loggedIn,
     start:options=>startQuiz(options.mode==="weak",false,options),
-    startExam:()=>startCultureExam()
+    startExam:()=>startCultureExam(),
+    viewExam:async sessionId=>{
+      if(state.deadline&&!state.exam)return false;
+      const result=await api("culture/exam?sessionId="+encodeURIComponent(sessionId));
+      if(!result.exists)return false;
+      clearActiveSession(true);return enterCultureExam(result);
+    }
   };
   async function init(){
     const saved=restoreSettings();

@@ -1,0 +1,272 @@
+[
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0002",
+    "statement_el": "Ο διεθνής κωδικός της Κυπριακής Δημοκρατίας είναι +357."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0003",
+    "statement_el": "Οι συνήθεις κυπριακοί αριθμοί έχουν οκτώ ψηφία χωρίς το +357."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0004",
+    "statement_el": "Το 00 είναι το διεθνές πρόθεμα κλήσης."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0005",
+    "statement_el": "Η αγορά τηλεπικοινωνιών απελευθερώθηκε το 2003."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0006",
+    "statement_el": "Οι ηλεκτρονικές επικοινωνίες και τα ταχυδρομεία έχουν ειδικό ανεξάρτητο ρυθμιστή."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0007",
+    "statement_el": "Το κίτρινο είναι το χαρακτηριστικό χρώμα των δημόσιων γραμματοκιβωτίων."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0008",
+    "statement_el": "Γραμματόσημα διατίθενται από τα ταχυδρομεία και εξουσιοδοτημένους πωλητές."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus Post — Postal code search",
+      "url": "https://www.cypruspost.post/en/find-postal-codes"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0009",
+    "statement_el": "Τα Κυπριακά Ταχυδρομεία παρέχουν επίσημη αναζήτηση ταχυδρομικών κωδίκων."
+  },
+  {
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-29",
+    "valid_until": "2027-05-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyf_telecom_0010",
+    "statement_el": "Η απελευθερωμένη αγορά επιτρέπει τη λειτουργία περισσότερων αδειοδοτημένων παρόχων."
+  }
+]

@@ -1,0 +1,920 @@
+[
+  {
+    "id": "cyv_econ_0026",
+    "topic": "ECON",
+    "lemma_el": "το έσοδο",
+    "translations": {
+      "ru": "доход, поступление",
+      "en": "revenue, receipt"
+    },
+    "example_el": "Η επιχείρηση υπολογίζει έσοδα και δαπάνες, κέρδη ή ζημιές. Εξετάζει επίσης μια νέα επένδυση.",
+    "example_translations": {
+      "ru": "Предприятие подсчитывает доходы и расходы, прибыль или убыток. Оно также рассматривает новую инвестицию.",
+      "en": "The business calculates revenue and expenditure, profits or losses. It also considers a new investment."
+    },
+    "question_ids": [
+      "cyq_econ_0009",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0027",
+    "topic": "ECON",
+    "lemma_el": "η δαπάνη",
+    "translations": {
+      "ru": "расход",
+      "en": "expenditure"
+    },
+    "example_el": "Η επιχείρηση υπολογίζει έσοδα και δαπάνες, κέρδη ή ζημιές. Εξετάζει επίσης μια νέα επένδυση.",
+    "example_translations": {
+      "ru": "Предприятие подсчитывает доходы и расходы, прибыль или убыток. Оно также рассматривает новую инвестицию.",
+      "en": "The business calculates revenue and expenditure, profits or losses. It also considers a new investment."
+    },
+    "question_ids": [
+      "cyq_econ_0009",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0028",
+    "topic": "ECON",
+    "lemma_el": "το κέρδος",
+    "translations": {
+      "ru": "прибыль",
+      "en": "profit"
+    },
+    "example_el": "Η επιχείρηση υπολογίζει έσοδα και δαπάνες, κέρδη ή ζημιές. Εξετάζει επίσης μια νέα επένδυση.",
+    "example_translations": {
+      "ru": "Предприятие подсчитывает доходы и расходы, прибыль или убыток. Оно также рассматривает новую инвестицию.",
+      "en": "The business calculates revenue and expenditure, profits or losses. It also considers a new investment."
+    },
+    "question_ids": [
+      "cyq_econ_0009",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0029",
+    "topic": "ECON",
+    "lemma_el": "η ζημιά",
+    "translations": {
+      "ru": "убыток, ущерб",
+      "en": "loss, damage"
+    },
+    "example_el": "Η επιχείρηση υπολογίζει έσοδα και δαπάνες, κέρδη ή ζημιές. Εξετάζει επίσης μια νέα επένδυση.",
+    "example_translations": {
+      "ru": "Предприятие подсчитывает доходы и расходы, прибыль или убыток. Оно также рассматривает новую инвестицию.",
+      "en": "The business calculates revenue and expenditure, profits or losses. It also considers a new investment."
+    },
+    "question_ids": [
+      "cyq_econ_0009",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_6107178697bde76d9e3d"
+  },
+  {
+    "id": "cyv_econ_0030",
+    "topic": "ECON",
+    "lemma_el": "η επένδυση",
+    "translations": {
+      "ru": "инвестиция",
+      "en": "investment"
+    },
+    "example_el": "Η επιχείρηση υπολογίζει έσοδα και δαπάνες, κέρδη ή ζημιές. Εξετάζει επίσης μια νέα επένδυση.",
+    "example_translations": {
+      "ru": "Предприятие подсчитывает доходы и расходы, прибыль или убыток. Оно также рассматривает новую инвестицию.",
+      "en": "The business calculates revenue and expenditure, profits or losses. It also considers a new investment."
+    },
+    "question_ids": [
+      "cyq_econ_0009",
+      "cyq_econ_0017"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "CYSTAT — Annual national accounts 2025, production categories",
+      "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_70ce0bec58de01ecb759"
+  },
+  {
+    "id": "cyv_econ_0031",
+    "topic": "ECON",
+    "lemma_el": "το ακαθάριστο εγχώριο προϊόν",
+    "translations": {
+      "ru": "валовой внутренний продукт",
+      "en": "gross domestic product"
+    },
+    "example_el": "Το Ακαθάριστο Εγχώριο Προϊόν μετρά την οικονομική παραγωγή. Ο δείκτης τιμών δείχνει αλλαγές στις τιμές, ενώ ο πληθωρισμός μειώνει την αγοραστική δύναμη.",
+    "example_translations": {
+      "ru": "ВВП измеряет экономическое производство. Индекс цен отражает изменения цен, а инфляция снижает покупательную способность.",
+      "en": "GDP measures economic production. The price index shows changes in prices, while inflation reduces purchasing power."
+    },
+    "question_ids": [
+      "cyq_econ_0008",
+      "cyq_econ_0009",
+      "cyq_econ_0010",
+      "cyq_econ_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0032",
+    "topic": "ECON",
+    "lemma_el": "ο πληθωρισμός",
+    "translations": {
+      "ru": "инфляция",
+      "en": "inflation"
+    },
+    "example_el": "Το Ακαθάριστο Εγχώριο Προϊόν μετρά την οικονομική παραγωγή. Ο δείκτης τιμών δείχνει αλλαγές στις τιμές, ενώ ο πληθωρισμός μειώνει την αγοραστική δύναμη.",
+    "example_translations": {
+      "ru": "ВВП измеряет экономическое производство. Индекс цен отражает изменения цен, а инфляция снижает покупательную способность.",
+      "en": "GDP measures economic production. The price index shows changes in prices, while inflation reduces purchasing power."
+    },
+    "question_ids": [
+      "cyq_econ_0008",
+      "cyq_econ_0009",
+      "cyq_econ_0010",
+      "cyq_econ_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0033",
+    "topic": "ECON",
+    "lemma_el": "η αγοραστική δύναμη",
+    "translations": {
+      "ru": "покупательная способность",
+      "en": "purchasing power"
+    },
+    "example_el": "Το Ακαθάριστο Εγχώριο Προϊόν μετρά την οικονομική παραγωγή. Ο δείκτης τιμών δείχνει αλλαγές στις τιμές, ενώ ο πληθωρισμός μειώνει την αγοραστική δύναμη.",
+    "example_translations": {
+      "ru": "ВВП измеряет экономическое производство. Индекс цен отражает изменения цен, а инфляция снижает покупательную способность.",
+      "en": "GDP measures economic production. The price index shows changes in prices, while inflation reduces purchasing power."
+    },
+    "question_ids": [
+      "cyq_econ_0008",
+      "cyq_econ_0009",
+      "cyq_econ_0010",
+      "cyq_econ_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0034",
+    "topic": "ECON",
+    "lemma_el": "η τιμή",
+    "translations": {
+      "ru": "цена",
+      "en": "price"
+    },
+    "example_el": "Το Ακαθάριστο Εγχώριο Προϊόν μετρά την οικονομική παραγωγή. Ο δείκτης τιμών δείχνει αλλαγές στις τιμές, ενώ ο πληθωρισμός μειώνει την αγοραστική δύναμη.",
+    "example_translations": {
+      "ru": "ВВП измеряет экономическое производство. Индекс цен отражает изменения цен, а инфляция снижает покупательную способность.",
+      "en": "GDP measures economic production. The price index shows changes in prices, while inflation reduces purchasing power."
+    },
+    "question_ids": [
+      "cyq_econ_0008",
+      "cyq_econ_0009",
+      "cyq_econ_0010",
+      "cyq_econ_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0035",
+    "topic": "ECON",
+    "lemma_el": "ο δείκτης τιμών",
+    "translations": {
+      "ru": "индекс цен",
+      "en": "price index"
+    },
+    "example_el": "Το Ακαθάριστο Εγχώριο Προϊόν μετρά την οικονομική παραγωγή. Ο δείκτης τιμών δείχνει αλλαγές στις τιμές, ενώ ο πληθωρισμός μειώνει την αγοραστική δύναμη.",
+    "example_translations": {
+      "ru": "ВВП измеряет экономическое производство. Индекс цен отражает изменения цен, а инфляция снижает покупательную способность.",
+      "en": "GDP measures economic production. The price index shows changes in prices, while inflation reduces purchasing power."
+    },
+    "question_ids": [
+      "cyq_econ_0008",
+      "cyq_econ_0009",
+      "cyq_econ_0010",
+      "cyq_econ_0011"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Central Bank — What is inflation?",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0036",
+    "topic": "ECON",
+    "lemma_el": "ο φόρος",
+    "translations": {
+      "ru": "налог",
+      "en": "tax"
+    },
+    "example_el": "Η απόδειξη μπορεί να αναγράφει Φόρο Προστιθέμενης Αξίας και τον συντελεστή του. Η είσπραξη φόρων είναι δημόσια αρμοδιότητα.",
+    "example_translations": {
+      "ru": "В чеке могут быть указаны НДС и его ставка. Взимание налогов — государственное полномочие.",
+      "en": "A receipt may show value added tax and its rate. Tax collection is a public responsibility."
+    },
+    "question_ids": [
+      "cyq_econ_0012",
+      "cyq_econ_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_4a0abeb9650d0e70615d"
+  },
+  {
+    "id": "cyv_econ_0037",
+    "topic": "ECON",
+    "lemma_el": "ο φόρος προστιθέμενης αξίας",
+    "translations": {
+      "ru": "налог на добавленную стоимость",
+      "en": "value added tax"
+    },
+    "example_el": "Η απόδειξη μπορεί να αναγράφει Φόρο Προστιθέμενης Αξίας και τον συντελεστή του. Η είσπραξη φόρων είναι δημόσια αρμοδιότητα.",
+    "example_translations": {
+      "ru": "В чеке могут быть указаны НДС и его ставка. Взимание налогов — государственное полномочие.",
+      "en": "A receipt may show value added tax and its rate. Tax collection is a public responsibility."
+    },
+    "question_ids": [
+      "cyq_econ_0012",
+      "cyq_econ_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0038",
+    "topic": "ECON",
+    "lemma_el": "ο συντελεστής",
+    "translations": {
+      "ru": "ставка, коэффициент",
+      "en": "rate, coefficient"
+    },
+    "example_el": "Η απόδειξη μπορεί να αναγράφει Φόρο Προστιθέμενης Αξίας και τον συντελεστή του. Η είσπραξη φόρων είναι δημόσια αρμοδιότητα.",
+    "example_translations": {
+      "ru": "В чеке могут быть указаны НДС и его ставка. Взимание налогов — государственное полномочие.",
+      "en": "A receipt may show value added tax and its rate. Tax collection is a public responsibility."
+    },
+    "question_ids": [
+      "cyq_econ_0012",
+      "cyq_econ_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0039",
+    "topic": "ECON",
+    "lemma_el": "η είσπραξη",
+    "translations": {
+      "ru": "взимание, получение платежа",
+      "en": "collection of payment"
+    },
+    "example_el": "Η απόδειξη μπορεί να αναγράφει Φόρο Προστιθέμενης Αξίας και τον συντελεστή του. Η είσπραξη φόρων είναι δημόσια αρμοδιότητα.",
+    "example_translations": {
+      "ru": "В чеке могут быть указаны НДС и его ставка. Взимание налогов — государственное полномочие.",
+      "en": "A receipt may show value added tax and its rate. Tax collection is a public responsibility."
+    },
+    "question_ids": [
+      "cyq_econ_0012",
+      "cyq_econ_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0040",
+    "topic": "ECON",
+    "lemma_el": "η απόδειξη",
+    "translations": {
+      "ru": "чек, квитанция",
+      "en": "receipt"
+    },
+    "example_el": "Η απόδειξη μπορεί να αναγράφει Φόρο Προστιθέμενης Αξίας και τον συντελεστή του. Η είσπραξη φόρων είναι δημόσια αρμοδιότητα.",
+    "example_translations": {
+      "ru": "В чеке могут быть указаны НДС и его ставка. Взимание налогов — государственное полномочие.",
+      "en": "A receipt may show value added tax and its rate. Tax collection is a public responsibility."
+    },
+    "question_ids": [
+      "cyq_econ_0012",
+      "cyq_econ_0013"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Tax Department — VAT rates, checked 29 November 2026",
+      "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0041",
+    "topic": "ECON",
+    "lemma_el": "το αμπέλι",
+    "translations": {
+      "ru": "виноградная лоза",
+      "en": "vine"
+    },
+    "example_el": "Η αμπελουργία είναι κλάδος της γεωργίας και αφορά το αμπέλι. Το σταφύλι γίνεται πρώτη ύλη για μεταποίηση.",
+    "example_translations": {
+      "ru": "Виноградарство — отрасль сельского хозяйства, связанная с лозой. Виноград становится сырьём для переработки.",
+      "en": "Viticulture is a branch of agriculture concerned with vines. Grapes become raw material for processing."
+    },
+    "question_ids": [
+      "cyq_econ_0014",
+      "cyq_econ_0015",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0042",
+    "topic": "ECON",
+    "lemma_el": "η αμπελουργία",
+    "translations": {
+      "ru": "виноградарство",
+      "en": "viticulture"
+    },
+    "example_el": "Η αμπελουργία είναι κλάδος της γεωργίας και αφορά το αμπέλι. Το σταφύλι γίνεται πρώτη ύλη για μεταποίηση.",
+    "example_translations": {
+      "ru": "Виноградарство — отрасль сельского хозяйства, связанная с лозой. Виноград становится сырьём для переработки.",
+      "en": "Viticulture is a branch of agriculture concerned with vines. Grapes become raw material for processing."
+    },
+    "question_ids": [
+      "cyq_econ_0014",
+      "cyq_econ_0015",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0043",
+    "topic": "ECON",
+    "lemma_el": "η γεωργία",
+    "translations": {
+      "ru": "сельское хозяйство",
+      "en": "agriculture"
+    },
+    "example_el": "Η αμπελουργία είναι κλάδος της γεωργίας και αφορά το αμπέλι. Το σταφύλι γίνεται πρώτη ύλη για μεταποίηση.",
+    "example_translations": {
+      "ru": "Виноградарство — отрасль сельского хозяйства, связанная с лозой. Виноград становится сырьём для переработки.",
+      "en": "Viticulture is a branch of agriculture concerned with vines. Grapes become raw material for processing."
+    },
+    "question_ids": [
+      "cyq_econ_0014",
+      "cyq_econ_0015",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0044",
+    "topic": "ECON",
+    "lemma_el": "η μεταποίηση",
+    "translations": {
+      "ru": "переработка, обрабатывающее производство",
+      "en": "processing, manufacturing"
+    },
+    "example_el": "Η αμπελουργία είναι κλάδος της γεωργίας και αφορά το αμπέλι. Το σταφύλι γίνεται πρώτη ύλη για μεταποίηση.",
+    "example_translations": {
+      "ru": "Виноградарство — отрасль сельского хозяйства, связанная с лозой. Виноград становится сырьём для переработки.",
+      "en": "Viticulture is a branch of agriculture concerned with vines. Grapes become raw material for processing."
+    },
+    "question_ids": [
+      "cyq_econ_0014",
+      "cyq_econ_0015",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_econ_0045",
+    "topic": "ECON",
+    "lemma_el": "η πρώτη ύλη",
+    "translations": {
+      "ru": "сырьё",
+      "en": "raw material"
+    },
+    "example_el": "Η αμπελουργία είναι κλάδος της γεωργίας και αφορά το αμπέλι. Το σταφύλι γίνεται πρώτη ύλη για μεταποίηση.",
+    "example_translations": {
+      "ru": "Виноградарство — отрасль сельского хозяйства, связанная с лозой. Виноград становится сырьём для переработки.",
+      "en": "Viticulture is a branch of agriculture concerned with vines. Grapes become raw material for processing."
+    },
+    "question_ids": [
+      "cyq_econ_0014",
+      "cyq_econ_0015",
+      "cyq_econ_0016"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Viticulture and oenology",
+      "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

@@ -105,3 +105,8 @@ The 25-question mock remains unavailable: there are only 20 distinct facts.
 This does not fulfil #35's 120-question target, #42's full release gates, a
 native-language review, or any guarantee of official exam coverage. PR #45's
 20 drafts are superseded by this audited beta batch; the broader backlog stays open.
+
+
+## Subsequent full beta
+
+The owner subsequently requested 320 questions and 500 words. [The full release audit](CULTURE_RELEASE_REVIEW.md) documents that expansion and the now-sufficient exam bank. This initial-batch evidence and its original 20 records remain unchanged; the small-bank limitation above describes this batch, not the full release.

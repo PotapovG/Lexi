@@ -1,0 +1,1818 @@
+[
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0003",
+    "fact_id": "cyf_trad_0003",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Για ποια χειροτεχνία είναι γνωστά τα Λεύκαρα;",
+    "options_el": [
+      "Για την υαλουργία",
+      "Για τα λευκαρίτικα κεντήματα",
+      "Για την κατασκευή πλοίων",
+      "Για την κατασκευή χαρτιού"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Каким ремеслом славится Лефкара?",
+        "options": [
+          "Стеклоделием",
+          "Лефкарским кружевом и вышивкой",
+          "Кораблестроением",
+          "Изготовлением бумаги"
+        ]
+      },
+      "en": {
+        "question": "Which craft is Lefkara known for?",
+        "options": [
+          "Glassmaking",
+          "Lefkara lace and embroidery",
+          "Shipbuilding",
+          "Papermaking"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Лефкарская вышивка и кружево — традиционное ручное ремесло Лефкары.",
+      "en": "Lefkara lace and embroidery are traditional handmade crafts associated with Lefkara."
+    },
+    "vocab_ids": [
+      "cyv_trad_0001",
+      "cyv_trad_0002",
+      "cyv_trad_0003",
+      "cyv_trad_0004",
+      "cyv_trad_0005",
+      "cyv_trad_0006",
+      "cyv_trad_0007",
+      "cyv_trad_0008",
+      "cyv_trad_0009",
+      "cyv_trad_0010",
+      "cyv_trad_0016",
+      "cyv_trad_0017",
+      "cyv_trad_0018",
+      "cyv_trad_0019",
+      "cyv_trad_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0004",
+    "fact_id": "cyf_trad_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο χωριό της Πάφου συνδέεται με τα φυθκιώτικα υφαντά;",
+    "options_el": [
+      "Η Φύτη",
+      "Η Πέγεια",
+      "Η Κισσόνεργα",
+      "Η Γεροσκήπου"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "С какой деревней района Пафоса связаны фитийские тканые изделия?",
+        "options": [
+          "Фити",
+          "Пейя",
+          "Киссонерга",
+          "Героскипу"
+        ]
+      },
+      "en": {
+        "question": "Which Paphos village is associated with Fythkiotika woven textiles?",
+        "options": [
+          "Fyti",
+          "Pegeia",
+          "Kissonerga",
+          "Geroskipou"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Фити известна ткачеством с цветными геометрическими узорами.",
+      "en": "Fyti is known for weaving with colourful geometric patterns."
+    },
+    "vocab_ids": [
+      "cyv_trad_0006",
+      "cyv_trad_0007",
+      "cyv_trad_0008",
+      "cyv_trad_0009",
+      "cyv_trad_0010"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0005",
+    "fact_id": "cyf_trad_0005",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο ζεύγος χωριών συνδέονται με την παραδοσιακή αγγειοπλαστική;",
+    "options_el": [
+      "Ο Πρόδρομος και η Δερύνεια",
+      "Η Πύλα και η Σωτήρα",
+      "Το Πισσούρι και ο Πρωταράς",
+      "Ο Κόρνος και το Φοινί"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какая пара деревень связана с традиционным гончарным делом?",
+        "options": [
+          "Продромос и Деринья",
+          "Пила и Сотира",
+          "Писсури и Протарас",
+          "Корнос и Фини"
+        ]
+      },
+      "en": {
+        "question": "Which pair of villages is associated with traditional pottery?",
+        "options": [
+          "Prodromos and Deryneia",
+          "Pyla and Sotira",
+          "Pissouri and Protaras",
+          "Kornos and Foini"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Корнос и Фини связаны с традиционным изготовлением глиняной посуды.",
+      "en": "Kornos and Foini have traditions of making clay pottery."
+    },
+    "vocab_ids": [
+      "cyv_trad_0011",
+      "cyv_trad_0012",
+      "cyv_trad_0013",
+      "cyv_trad_0014",
+      "cyv_trad_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Larnaka Municipality — Folk Creativity Centre",
+      "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0006",
+    "fact_id": "cyf_trad_0006",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Τα Λιβάδια της Λάρνακας συνδέονται ιδιαίτερα με την ___.",
+    "options_el": [
+      "ωρολογοποιία",
+      "υαλουργία",
+      "καλαθοπλεκτική",
+      "τυπογραφία"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Ливадия в районе Ларнаки особенно связана с ___.",
+        "options": [
+          "часовым делом",
+          "стеклоделием",
+          "плетением корзин",
+          "книгопечатанием"
+        ]
+      },
+      "en": {
+        "question": "Livadia in Larnaca is particularly associated with ___.",
+        "options": [
+          "watchmaking",
+          "glassmaking",
+          "basket weaving",
+          "printing"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Плетение корзин — традиционное ремесло Ливадии.",
+      "en": "Basket weaving is a traditional craft of Livadia."
+    },
+    "vocab_ids": [
+      "cyv_trad_0016",
+      "cyv_trad_0017",
+      "cyv_trad_0018",
+      "cyv_trad_0019",
+      "cyv_trad_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0007",
+    "fact_id": "cyf_trad_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια πρώτη ύλη χρησιμοποιείται κυρίως στην αγγειοπλαστική;",
+    "options_el": [
+      "Το ασήμι",
+      "Ο πηλός",
+      "Το μετάξι",
+      "Το βαμβάκι"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой основной материал используют в гончарном деле?",
+        "options": [
+          "Серебро",
+          "Глина",
+          "Шёлк",
+          "Хлопок"
+        ]
+      },
+      "en": {
+        "question": "What is the main raw material used in pottery?",
+        "options": [
+          "Silver",
+          "Clay",
+          "Silk",
+          "Cotton"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "В гончарном деле сосуды и другие изделия формируют из глины.",
+      "en": "Pottery involves shaping clay into vessels and other objects."
+    },
+    "vocab_ids": [
+      "cyv_trad_0011",
+      "cyv_trad_0012",
+      "cyv_trad_0013",
+      "cyv_trad_0014",
+      "cyv_trad_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+      "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0008",
+    "fact_id": "cyf_trad_0008",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι είναι τα τσιαττιστά;",
+    "options_el": [
+      "Αυτοσχέδιες ποιητικές αναμετρήσεις",
+      "Πέτρινα αγροτικά εργαλεία",
+      "Είδος κεντήματος",
+      "Είδος τυριού"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Что такое «тсьяттиста»?",
+        "options": [
+          "Импровизированные поэтические состязания",
+          "Каменные сельскохозяйственные орудия",
+          "Вид вышивки",
+          "Сорт сыра"
+        ]
+      },
+      "en": {
+        "question": "What are tsiattista?",
+        "options": [
+          "Improvised poetic duels",
+          "Stone farming tools",
+          "A type of embroidery",
+          "A type of cheese"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Тсьяттиста — состязание в импровизированных рифмованных стихах на кипрском диалекте греческого.",
+      "en": "Tsiattista are contests of improvised rhyming verse in the Greek Cypriot dialect."
+    },
+    "vocab_ids": [
+      "cyv_trad_0001",
+      "cyv_trad_0002",
+      "cyv_trad_0003",
+      "cyv_trad_0004",
+      "cyv_trad_0005",
+      "cyv_trad_0021",
+      "cyv_trad_0022",
+      "cyv_trad_0023",
+      "cyv_trad_0024",
+      "cyv_trad_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Art of dry stone construction",
+      "url": "https://ich.unesco.org/en/RL/art-of-dry-stone-construction-knowledge-and-techniques-02106"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0009",
+    "fact_id": "cyf_trad_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο χαρακτηριστικό ξεχωρίζει την ξερολιθιά;",
+    "options_el": [
+      "Χρησιμοποιείται μόνο γυαλί",
+      "Οι πέτρες ενώνονται με τσιμέντο",
+      "Χρησιμοποιείται μόνο ξύλο",
+      "Οι πέτρες τοποθετούνται χωρίς συνδετικό υλικό"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Что отличает сухую каменную кладку?",
+        "options": [
+          "Используется только стекло",
+          "Камни соединяют цементом",
+          "Используется только дерево",
+          "Камни укладывают без связующего раствора"
+        ]
+      },
+      "en": {
+        "question": "What distinguishes dry stone construction?",
+        "options": [
+          "Only glass is used",
+          "Stones are joined with cement",
+          "Only wood is used",
+          "Stones are arranged without binding material"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "При сухой каменной кладке камни подбирают и укладывают без связующего раствора.",
+      "en": "Dry stone construction uses carefully selected and arranged stones without binding material."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Cyprus National Commission for UNESCO — Byzantine Chant",
+      "url": "https://www.unesco.org.cy/Programmes-Byzantine_Chant,EN-PROGRAMMES-04-02-03-22,EN"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0010",
+    "fact_id": "cyf_trad_0010",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποια δραστηριότητα συνδέεται η βυζαντινή ψαλτική;",
+    "options_el": [
+      "Με την αμπελουργία",
+      "Με την υφαντική",
+      "Με την εκκλησιαστική μουσική",
+      "Με την κεραμική"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "С какой деятельностью связано византийское пение?",
+        "options": [
+          "С виноградарством",
+          "С ткачеством",
+          "С церковной музыкой",
+          "С керамикой"
+        ]
+      },
+      "en": {
+        "question": "Which activity is Byzantine chant associated with?",
+        "options": [
+          "Vine growing",
+          "Weaving",
+          "Church music",
+          "Pottery"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Византийское пение — музыкальная традиция православного богослужения.",
+      "en": "Byzantine chant is a musical tradition of Orthodox worship."
+    },
+    "vocab_ids": [
+      "cyv_trad_0021",
+      "cyv_trad_0022",
+      "cyv_trad_0023",
+      "cyv_trad_0024",
+      "cyv_trad_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Mediterranean diet",
+      "url": "https://ich.unesco.org/en/lists?RL=00884"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0011",
+    "fact_id": "cyf_trad_0011",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποιο ΔΕΝ περιγράφει τη μεσογειακή διατροφή ως άυλη πολιτιστική κληρονομιά;",
+    "options_el": [
+      "Συνδέεται με το κοινό τραπέζι",
+      "Αφορά μόνο έναν κατάλογο θερμίδων",
+      "Περιλαμβάνει γνώσεις καλλιέργειας",
+      "Περιλαμβάνει την προετοιμασία φαγητού"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Что НЕ описывает средиземноморскую пищевую культуру как нематериальное наследие?",
+        "options": [
+          "Она связана с совместными трапезами",
+          "Она сводится только к списку калорий",
+          "Она включает знания о выращивании продуктов",
+          "Она включает приготовление еды"
+        ]
+      },
+      "en": {
+        "question": "Which does NOT describe the Mediterranean diet as intangible cultural heritage?",
+        "options": [
+          "It is connected with sharing meals",
+          "It is only a list of calories",
+          "It includes knowledge of cultivation",
+          "It includes food preparation"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "ЮНЕСКО рассматривает её как комплекс знаний и традиций, включая приготовление пищи и совместные трапезы, а не просто подсчёт калорий.",
+      "en": "UNESCO treats it as a set of knowledge and traditions, including preparation and shared meals, rather than simply calorie counting."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      true,
+      false,
+      true,
+      true
+    ]
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0012",
+    "fact_id": "cyf_trad_0012",
+    "format": "NEGATIVE",
+    "difficulty": 2,
+    "question_el": "Ποιο από τα παρακάτω ΔΕΝ είναι μία από τις τρεις κυπριακές εγγραφές στον Κατάλογο Παγκόσμιας Κληρονομιάς;",
+    "options_el": [
+      "Τα λευκαρίτικα κεντήματα",
+      "Η Χοιροκοιτία",
+      "Η Πάφος",
+      "Οι τοιχογραφημένες εκκλησίες του Τροόδους"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Что из перечисленного НЕ входит в три кипрских объекта Списка всемирного наследия?",
+        "options": [
+          "Лефкарское кружево",
+          "Хирокития",
+          "Пафос",
+          "Расписные церкви Троодоса"
+        ]
+      },
+      "en": {
+        "question": "Which is NOT one of Cyprus's three World Heritage properties?",
+        "options": [
+          "Lefkara lace",
+          "Choirokoitia",
+          "Paphos",
+          "The Painted Churches in the Troodos Region"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Лефкарское кружево относится к нематериальному наследию. Пафос, Хирокития и расписные церкви Троодоса — объекты Списка всемирного наследия.",
+      "en": "Lefkara lace is intangible heritage. Paphos, Choirokoitia and the Painted Churches in the Troodos Region are World Heritage properties."
+    },
+    "vocab_ids": [
+      "cyv_trad_0001",
+      "cyv_trad_0002",
+      "cyv_trad_0003",
+      "cyv_trad_0004",
+      "cyv_trad_0005"
+    ],
+    "origin": "original",
+    "version": 1,
+    "option_truth": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0013",
+    "fact_id": "cyf_trad_0013",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποια προϊστορική περίοδο συνδέεται ο οικισμός της Χοιροκοιτίας;",
+    "options_el": [
+      "Με τη Ρωμαϊκή Εποχή",
+      "Με τη Φραγκοκρατία",
+      "Με τη Βρετανική Περίοδο",
+      "Με τη Νεολιθική Εποχή"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "К какому доисторическому периоду относится поселение Хирокития?",
+        "options": [
+          "С римским периодом",
+          "С франкским периодом",
+          "С британским периодом",
+          "С неолитом"
+        ]
+      },
+      "en": {
+        "question": "Which prehistoric period is the settlement of Choirokoitia associated with?",
+        "options": [
+          "The Roman period",
+          "The Frankish period",
+          "The British period",
+          "The Neolithic period"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Хирокития — археологический памятник неолитического поселения.",
+      "en": "Choirokoitia is the archaeological site of a Neolithic settlement."
+    },
+    "vocab_ids": [
+      "cyv_trad_0026",
+      "cyv_trad_0027",
+      "cyv_trad_0028",
+      "cyv_trad_0029",
+      "cyv_trad_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Choirokoitia",
+      "url": "https://whc.unesco.org/en/list/848"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0014",
+    "fact_id": "cyf_trad_0014",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι σχήμα έχουν τα χαρακτηριστικά κτίσματα της Χοιροκοιτίας;",
+    "options_el": [
+      "Αστεροειδές",
+      "Οκταγωνικό",
+      "Κυκλικό",
+      "Τριγωνικό"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какую форму имеют характерные постройки Хирокитии?",
+        "options": [
+          "Звездообразную",
+          "Восьмиугольную",
+          "Круглую",
+          "Треугольную"
+        ]
+      },
+      "en": {
+        "question": "What shape are the characteristic buildings at Choirokoitia?",
+        "options": [
+          "Star-shaped",
+          "Octagonal",
+          "Circular",
+          "Triangular"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Для Хирокитии характерны круглые постройки из камня и сырцового кирпича.",
+      "en": "Choirokoitia is characterised by circular buildings of stone and mudbrick."
+    },
+    "vocab_ids": [
+      "cyv_trad_0026",
+      "cyv_trad_0027",
+      "cyv_trad_0028",
+      "cyv_trad_0029",
+      "cyv_trad_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos mosaics",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0015",
+    "fact_id": "cyf_trad_0015",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Για ποιο είδος διακόσμησης είναι γνωστές οι ρωμαϊκές οικίες στο Αρχαιολογικό Πάρκο Κάτω Πάφου;",
+    "options_el": [
+      "Για τις τοιχογραφίες της Αναγέννησης",
+      "Για τα ψηφιδωτά δάπεδα",
+      "Για τα βιτρό",
+      "Για τις ταπετσαρίες"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Каким видом декора известны римские дома в археологическом парке Като-Пафоса?",
+        "options": [
+          "Ренессансными фресками",
+          "Мозаичными полами",
+          "Витражами",
+          "Обоями"
+        ]
+      },
+      "en": {
+        "question": "What decoration are the Roman houses in Kato Paphos Archaeological Park known for?",
+        "options": [
+          "Renaissance frescoes",
+          "Mosaic floors",
+          "Stained glass",
+          "Wallpaper"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Мозаичные полы римских домов Пафоса изображают, среди прочего, сюжеты греческой мифологии.",
+      "en": "The mosaic floors of Paphos's Roman houses depict, among other subjects, scenes from Greek mythology."
+    },
+    "vocab_ids": [
+      "cyv_trad_0031",
+      "cyv_trad_0032",
+      "cyv_trad_0033",
+      "cyv_trad_0034",
+      "cyv_trad_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0016",
+    "fact_id": "cyf_trad_0016",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιοι θάβονταν στους λεγόμενους Τάφους των Βασιλέων στην Πάφο;",
+    "options_el": [
+      "Ανώτεροι αξιωματούχοι και αριστοκράτες",
+      "Μόνο βασιλείς της Κύπρου",
+      "Μόνο Ρωμαίους αυτοκράτορες",
+      "Μόνο Βρετανούς κυβερνήτες"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Кого хоронили в так называемых Царских гробницах Пафоса?",
+        "options": [
+          "Высокопоставленных чиновников и аристократов",
+          "Только королей Кипра",
+          "Только римских императоров",
+          "Только британских губернаторов"
+        ]
+      },
+      "en": {
+        "question": "Who was buried in the so-called Tombs of the Kings in Paphos?",
+        "options": [
+          "High officials and aristocrats",
+          "Only kings of Cyprus",
+          "Only Roman emperors",
+          "Only British governors"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Название связано с величием гробниц; в них хоронили чиновников и аристократов, а не царей.",
+      "en": "The name reflects the grandeur of the tombs; they held officials and aristocrats rather than kings."
+    },
+    "vocab_ids": [
+      "cyv_trad_0036",
+      "cyv_trad_0037",
+      "cyv_trad_0038",
+      "cyv_trad_0039",
+      "cyv_trad_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Theatre of Kourion",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0017",
+    "fact_id": "cyf_trad_0017",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο αρχαίο μνημείο του Κουρίου χρησιμοποιείται και για παραστάσεις;",
+    "options_el": [
+      "Το υδραγωγείο",
+      "Το νεκροταφείο",
+      "Το τείχος",
+      "Το θέατρο"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Какой древний памятник Куриона также используют для представлений?",
+        "options": [
+          "Акведук",
+          "Некрополь",
+          "Крепостная стена",
+          "Театр"
+        ]
+      },
+      "en": {
+        "question": "Which ancient monument at Kourion is also used for performances?",
+        "options": [
+          "The aqueduct",
+          "The cemetery",
+          "The city wall",
+          "The theatre"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Древний театр Куриона также служит площадкой для культурных представлений.",
+      "en": "Kourion's ancient theatre also hosts cultural performances."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0018",
+    "fact_id": "cyf_trad_0018",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποιο μεσαιωνικό τάγμα συνδέεται το Κάστρο του Κολοσσίου;",
+    "options_el": [
+      "Με τους Φραγκισκανούς",
+      "Με τους Βενεδικτίνους",
+      "Με τους Ιωαννίτες Ιππότες",
+      "Με τους Ιησουίτες"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "С каким средневековым орденом связан замок Колосси?",
+        "options": [
+          "С францисканцами",
+          "С бенедиктинцами",
+          "С рыцарями ордена Святого Иоанна",
+          "С иезуитами"
+        ]
+      },
+      "en": {
+        "question": "Which medieval order is associated with Kolossi Castle?",
+        "options": [
+          "The Franciscans",
+          "The Benedictines",
+          "The Knights of St John",
+          "The Jesuits"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Замок Колосси связан с рыцарями ордена Святого Иоанна.",
+      "en": "Kolossi Castle is associated with the Knights of St John."
+    },
+    "vocab_ids": [
+      "cyv_trad_0036",
+      "cyv_trad_0037",
+      "cyv_trad_0038",
+      "cyv_trad_0039",
+      "cyv_trad_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Omodos village",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/omodos-village-3/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0019",
+    "fact_id": "cyf_trad_0019",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο μοναστήρι βρίσκεται στο Όμοδος;",
+    "options_el": [
+      "Η Μονή Μαχαιρά",
+      "Η Μονή Τιμίου Σταυρού",
+      "Η Μονή Κύκκου",
+      "Η Μονή Αγίου Νεοφύτου"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой монастырь находится в Омодосе?",
+        "options": [
+          "Монастырь Махерас",
+          "Монастырь Святого Креста",
+          "Монастырь Киккос",
+          "Монастырь Святого Неофита"
+        ]
+      },
+      "en": {
+        "question": "Which monastery is in Omodos?",
+        "options": [
+          "Machairas Monastery",
+          "The Monastery of the Holy Cross",
+          "Kykkos Monastery",
+          "Agios Neophytos Monastery"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Монастырь Святого Креста находится в Омодосе.",
+      "en": "The Monastery of the Holy Cross is in Omodos."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Pafos mosaics",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0020",
+    "fact_id": "cyf_trad_0020",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια μυθολογική σκηνή έδωσε το όνομά της στην Οικία του Θησέα στην Πάφο;",
+    "options_el": [
+      "Ο Θησέας με τον Μινώταυρο",
+      "Ο Ορφέας με τα ζώα",
+      "Η Λήδα με τον κύκνο",
+      "Ο Απόλλων με τον Μαρσύα"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какой мифологический сюжет дал название Дому Тесея в Пафосе?",
+        "options": [
+          "Тесей с Минотавром",
+          "Орфей со зверями",
+          "Леда с лебедем",
+          "Аполлон с Марсием"
+        ]
+      },
+      "en": {
+        "question": "Which mythological scene gave the House of Theseus in Paphos its name?",
+        "options": [
+          "Theseus with the Minotaur",
+          "Orpheus with the animals",
+          "Leda with the swan",
+          "Apollo with Marsyas"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Дом получил название по мозаике с Тесеем и Минотавром.",
+      "en": "The house was named after its mosaic of Theseus and the Minotaur."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Agios Lazaros Church",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0021",
+    "fact_id": "cyf_trad_0021",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια πόλη βρίσκεται η εκκλησία του Αγίου Λαζάρου;",
+    "options_el": [
+      "Στη Λεμεσό",
+      "Στην Πάφο",
+      "Στην Κερύνεια",
+      "Στη Λάρνακα"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В каком городе находится церковь Святого Лазаря?",
+        "options": [
+          "В Лимасоле",
+          "В Пафосе",
+          "В Кирении",
+          "В Ларнаке"
+        ]
+      },
+      "en": {
+        "question": "In which city is the Church of Saint Lazarus?",
+        "options": [
+          "Limassol",
+          "Paphos",
+          "Kyrenia",
+          "Larnaca"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Церковь Святого Лазаря находится в центре Ларнаки.",
+      "en": "The Church of Saint Lazarus is in central Larnaca."
+    },
+    "vocab_ids": [
+      "cyv_trad_0031",
+      "cyv_trad_0032",
+      "cyv_trad_0033",
+      "cyv_trad_0034",
+      "cyv_trad_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Agios Neophytos Monastery Museum",
+      "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/agios-neophytos-monastery-museum/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0022",
+    "fact_id": "cyf_trad_0022",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Τι είναι η Εγκλείστρα του Αγίου Νεοφύτου;",
+    "options_el": [
+      "Ρωμαϊκό στάδιο",
+      "Νεολιθικός οικισμός",
+      "Ασκητήριο λαξευμένο στον βράχο",
+      "Μεσαιωνικό λιμάνι"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Что такое Энклистра Святого Неофита?",
+        "options": [
+          "Римский стадион",
+          "Неолитическое поселение",
+          "Высеченная в скале обитель отшельника",
+          "Средневековая гавань"
+        ]
+      },
+      "en": {
+        "question": "What is the Enkleistra of Saint Neophytos?",
+        "options": [
+          "A Roman stadium",
+          "A Neolithic settlement",
+          "A hermitage carved into rock",
+          "A medieval harbour"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Энклистра — высеченная в скале обитель Святого Неофита около Пафоса, украшенная фресками.",
+      "en": "The Enkleistra is Saint Neophytos's rock-cut hermitage near Paphos, decorated with frescoes."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0023",
+    "fact_id": "cyf_trad_0023",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Κοντά σε ποιο χωριό βρίσκεται η Παναγία της Ασίνου;",
+    "options_el": [
+      "Στο Πισσούρι",
+      "Στο Νικητάρι",
+      "Στα Λεύκαρα",
+      "Στη Σωτήρα"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "У какой деревни находится церковь Панагия тис Асину?",
+        "options": [
+          "Писсури",
+          "Никитари",
+          "Лефкара",
+          "Сотира"
+        ]
+      },
+      "en": {
+        "question": "Near which village is Panagia tis Asinou?",
+        "options": [
+          "Pissouri",
+          "Nikitari",
+          "Lefkara",
+          "Sotira"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Церковь Панагия тис Асину находится около деревни Никитари.",
+      "en": "Panagia tis Asinou is near Nikitari village."
+    },
+    "vocab_ids": [
+      "cyv_trad_0031",
+      "cyv_trad_0032",
+      "cyv_trad_0033",
+      "cyv_trad_0034",
+      "cyv_trad_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0024",
+    "fact_id": "cyf_trad_0024",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Με ποιο χωριό συνδέεται η εκκλησία του Αγίου Νικολάου της Στέγης;",
+    "options_el": [
+      "Με την Κακοπετριά",
+      "Με τον Πρωταρά",
+      "Με τα Λιβάδια",
+      "Με την Πύλα"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "С какой деревней связана церковь Святого Николая под Крышей?",
+        "options": [
+          "С Какопетрией",
+          "С Протарасом",
+          "С Ливадией",
+          "С Пилой"
+        ]
+      },
+      "en": {
+        "question": "Which village is associated with Agios Nikolaos tis Stegis?",
+        "options": [
+          "Kakopetria",
+          "Protaras",
+          "Livadia",
+          "Pyla"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Церковь Святого Николая под Крышей находится около Какопетрии.",
+      "en": "Agios Nikolaos tis Stegis is near Kakopetria."
+    },
+    "vocab_ids": [
+      "cyv_trad_0031",
+      "cyv_trad_0032",
+      "cyv_trad_0033",
+      "cyv_trad_0034",
+      "cyv_trad_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+      "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0025",
+    "fact_id": "cyf_trad_0025",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποιο χωριό βρίσκονται τα ερείπια του Ιερού της Αφροδίτης στην Παλαίπαφο;",
+    "options_el": [
+      "Στον Κόρνο",
+      "Στη Φύτη",
+      "Στον Πρόδρομο",
+      "Στα Κούκλια"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "У какой деревни находятся руины святилища Афродиты в Палеопафосе?",
+        "options": [
+          "Корнос",
+          "Фити",
+          "Продромос",
+          "Куклия"
+        ]
+      },
+      "en": {
+        "question": "Near which village are the ruins of the Sanctuary of Aphrodite at Palaipafos?",
+        "options": [
+          "Kornos",
+          "Fyti",
+          "Prodromos",
+          "Kouklia"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Руины святилища Афродиты в Палеопафосе находятся у Куклии.",
+      "en": "The ruins of the Sanctuary of Aphrodite at Palaipafos are at Kouklia."
+    },
+    "vocab_ids": [
+      "cyv_trad_0036",
+      "cyv_trad_0037",
+      "cyv_trad_0038",
+      "cyv_trad_0039",
+      "cyv_trad_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0026",
+    "fact_id": "cyf_trad_0026",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο κυπριακό τυρί είναι ιδιαίτερα γνωστό επειδή διατηρεί το σχήμα του στο ψήσιμο;",
+    "options_el": [
+      "Το μπλε τυρί",
+      "Το τυρί κρέμα",
+      "Το χαλλούμι",
+      "Η φρέσκια ανάρη"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какой кипрский сыр особенно известен тем, что сохраняет форму при жарке?",
+        "options": [
+          "Голубой сыр",
+          "Сливочный сыр",
+          "Халлуми",
+          "Свежая анари"
+        ]
+      },
+      "en": {
+        "question": "Which Cypriot cheese is particularly known for keeping its shape when grilled?",
+        "options": [
+          "Blue cheese",
+          "Cream cheese",
+          "Halloumi",
+          "Fresh anari"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Халлуми сохраняет форму при высокой температуре, поэтому его часто готовят на гриле.",
+      "en": "Halloumi keeps its shape at high temperatures and is often grilled."
+    },
+    "vocab_ids": [
+      "cyv_trad_0041",
+      "cyv_trad_0042",
+      "cyv_trad_0043",
+      "cyv_trad_0044",
+      "cyv_trad_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Department of Agriculture — Gastronomical map, March 2025",
+      "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_trad_0027",
+    "fact_id": "cyf_trad_0027",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Από τι παράγεται κυρίως η ανάρη;",
+    "options_el": [
+      "Από πολτό ελιάς",
+      "Από τυρόγαλα",
+      "Από χυμό σταφυλιού",
+      "Από αλεύρι"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Из чего главным образом производят анари?",
+        "options": [
+          "Из оливковой пасты",
+          "Из молочной сыворотки",
+          "Из виноградного сока",
+          "Из муки"
+        ]
+      },
+      "en": {
+        "question": "What is anari mainly made from?",
+        "options": [
+          "Olive paste",
+          "Whey",
+          "Grape juice",
+          "Flour"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Анари — сывороточный сыр, связанный с производством халлуми; бывает свежим и сушёным.",
+      "en": "Anari is a whey cheese associated with halloumi production; it is available fresh or dried."
+    },
+    "vocab_ids": [
+      "cyv_trad_0041",
+      "cyv_trad_0042",
+      "cyv_trad_0043",
+      "cyv_trad_0044",
+      "cyv_trad_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

@@ -1,0 +1,1795 @@
+[
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Presidency — Past Presidents",
+      "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0004",
+    "fact_id": "cyf_his_0004",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος ήταν ο πρώτος Πρόεδρος της Κυπριακής Δημοκρατίας;",
+    "options_el": [
+      "Ο Αρχιεπίσκοπος Μακάριος Γ΄",
+      "Ο Σπύρος Κυπριανού",
+      "Ο Γλαύκος Κληρίδης",
+      "Ο Γιώργος Βασιλείου"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Кто был первым президентом Республики Кипр?",
+        "options": [
+          "Архиепископ Макариос III",
+          "Спирос Киприану",
+          "Глафкос Клеридис",
+          "Георгиос Василиу"
+        ]
+      },
+      "en": {
+        "question": "Who was the first President of the Republic of Cyprus?",
+        "options": [
+          "Archbishop Makarios III",
+          "Spyros Kyprianou",
+          "Glafcos Clerides",
+          "George Vassiliou"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Первым президентом республики стал архиепископ Макариос III.",
+      "en": "Archbishop Makarios III was the republic's first president."
+    },
+    "vocab_ids": [
+      "cyv_his_0011",
+      "cyv_his_0012",
+      "cyv_his_0013",
+      "cyv_his_0014",
+      "cyv_his_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "House of Representatives — Historical review",
+      "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0005",
+    "fact_id": "cyf_his_0005",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιος ανέλαβε ως πρώτος Αντιπρόεδρος της Δημοκρατίας το 1960;",
+    "options_el": [
+      "Ο Ραούφ Ντενκτάς",
+      "Ο Τάσσος Παπαδόπουλος",
+      "Ο Δημήτρης Χριστόφιας",
+      "Ο Φαζίλ Κιουτσούκ"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Кто стал первым вице-президентом республики в 1960 году?",
+        "options": [
+          "Рауф Денкташ",
+          "Тассос Пападопулос",
+          "Димитрис Христофиас",
+          "Фазыл Кючюк"
+        ]
+      },
+      "en": {
+        "question": "Who took office as the republic's first Vice-President in 1960?",
+        "options": [
+          "Rauf Denktaş",
+          "Tassos Papadopoulos",
+          "Demetris Christofias",
+          "Fazıl Küçük"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Фазыл Кючюк вступил в должность первого вице-президента в 1960 году.",
+      "en": "Fazıl Küçük became the first Vice-President in 1960."
+    },
+    "vocab_ids": [
+      "cyv_his_0011",
+      "cyv_his_0012",
+      "cyv_his_0013",
+      "cyv_his_0014",
+      "cyv_his_0015"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "United Nations — Member states and admission dates",
+      "url": "https://www.un.org/en/about-us/member-states"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0006",
+    "fact_id": "cyf_his_0006",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Κυπριακή Δημοκρατία έγινε μέλος του ΟΗΕ στις ___.",
+    "options_el": [
+      "1 Ιανουαρίου 2008",
+      "4 Μαρτίου 1964",
+      "20 Σεπτεμβρίου 1960",
+      "1 Μαΐου 2004"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Республика Кипр стала членом ООН ___.",
+        "options": [
+          "1 января 2008 года",
+          "4 марта 1964 года",
+          "20 сентября 1960 года",
+          "1 мая 2004 года"
+        ]
+      },
+      "en": {
+        "question": "The Republic of Cyprus joined the UN on ___.",
+        "options": [
+          "1 January 2008",
+          "4 March 1964",
+          "20 September 1960",
+          "1 May 2004"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "ООН приняла Кипр в свои члены 20 сентября 1960 года.",
+      "en": "The UN admitted Cyprus on 20 September 1960."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of Europe — Cyprus membership",
+      "url": "https://www.coe.int/en/web/portal/cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0007",
+    "fact_id": "cyf_his_0007",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πότε έγινε η Κύπρος μέλος του Συμβουλίου της Ευρώπης;",
+    "options_el": [
+      "Την 1η Ιανουαρίου 2008",
+      "Στις 24 Μαΐου 1961",
+      "Στις 16 Αυγούστου 1960",
+      "Στις 16 Απριλίου 2003"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Когда Кипр вступил в Совет Европы?",
+        "options": [
+          "1 января 2008 года",
+          "24 мая 1961 года",
+          "16 августа 1960 года",
+          "16 апреля 2003 года"
+        ]
+      },
+      "en": {
+        "question": "When did Cyprus join the Council of Europe?",
+        "options": [
+          "On 1 January 2008",
+          "On 24 May 1961",
+          "On 16 August 1960",
+          "On 16 April 2003"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипр вступил в Совет Европы 24 мая 1961 года. Это отдельная от ЕС организация.",
+      "en": "Cyprus joined the Council of Europe on 24 May 1961. It is a separate organisation from the EU."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Commonwealth — History",
+      "url": "https://thecommonwealth.org/history"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0008",
+    "fact_id": "cyf_his_0008",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια ένωση κρατών εντάχθηκε η Κύπρος τον Μάρτιο του 1961;",
+    "options_el": [
+      "Στην Κοινοπολιτεία",
+      "Στην Ευρωπαϊκή Ένωση",
+      "Στη ζώνη του ευρώ",
+      "Στον ΟΗΕ"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "В какое объединение государств Кипр вступил в марте 1961 года?",
+        "options": [
+          "В Содружество наций",
+          "В Европейский союз",
+          "В еврозону",
+          "В ООН"
+        ]
+      },
+      "en": {
+        "question": "Which association of states did Cyprus join in March 1961?",
+        "options": [
+          "The Commonwealth",
+          "The European Union",
+          "The euro area",
+          "The United Nations"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипр вступил в Содружество наций 13 марта 1961 года.",
+      "en": "Cyprus joined the Commonwealth on 13 March 1961."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0009",
+    "fact_id": "cyf_his_0009",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χρονιά υπέβαλε η Κύπρος αίτηση ένταξης στην τότε Ευρωπαϊκή Οικονομική Κοινότητα;",
+    "options_el": [
+      "Το 1960",
+      "Το 2004",
+      "Το 2008",
+      "Το 1990"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "В каком году Кипр подал заявку на вступление в тогдашнее Европейское экономическое сообщество?",
+        "options": [
+          "В 1960 году",
+          "В 2004 году",
+          "В 2008 году",
+          "В 1990 году"
+        ]
+      },
+      "en": {
+        "question": "In which year did Cyprus apply to join the then European Economic Community?",
+        "options": [
+          "1960",
+          "2004",
+          "2008",
+          "1990"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Заявка на вступление была подана в 1990 году, задолго до самого вступления.",
+      "en": "The application was submitted in 1990, well before accession itself."
+    },
+    "vocab_ids": [
+      "cyv_his_0041",
+      "cyv_his_0042",
+      "cyv_his_0043",
+      "cyv_his_0044",
+      "cyv_his_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0010",
+    "fact_id": "cyf_his_0010",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Οι ενταξιακές διαπραγματεύσεις της Κύπρου με την ΕΕ άρχισαν το ___.",
+    "options_el": [
+      "2012",
+      "2026",
+      "1998",
+      "1964"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Переговоры о вступлении Кипра в ЕС начались в ___ году.",
+        "options": [
+          "2012",
+          "2026",
+          "1998",
+          "1964"
+        ]
+      },
+      "en": {
+        "question": "Cyprus's EU accession negotiations began in ___.",
+        "options": [
+          "2012",
+          "2026",
+          "1998",
+          "1964"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Переговоры о вступлении начались в 1998 году.",
+      "en": "Accession negotiations began in 1998."
+    },
+    "vocab_ids": [
+      "cyv_his_0041",
+      "cyv_his_0042",
+      "cyv_his_0043",
+      "cyv_his_0044",
+      "cyv_his_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0011",
+    "fact_id": "cyf_his_0011",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια πόλη υπογράφηκε η Συνθήκη Προσχώρησης της Κύπρου στην ΕΕ το 2003;",
+    "options_el": [
+      "Στο Παρίσι",
+      "Στην Αθήνα",
+      "Στη Λευκωσία",
+      "Στη Ρώμη"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "В каком городе в 2003 году подписали договор о вступлении Кипра в ЕС?",
+        "options": [
+          "В Париже",
+          "В Афинах",
+          "В Никосии",
+          "В Риме"
+        ]
+      },
+      "en": {
+        "question": "In which city was Cyprus's EU Treaty of Accession signed in 2003?",
+        "options": [
+          "Paris",
+          "Athens",
+          "Nicosia",
+          "Rome"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Договор о вступлении подписали в Афинах 16 апреля 2003 года.",
+      "en": "The Treaty of Accession was signed in Athens on 16 April 2003."
+    },
+    "vocab_ids": [
+      "cyv_his_0041",
+      "cyv_his_0042",
+      "cyv_his_0043",
+      "cyv_his_0044",
+      "cyv_his_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0012",
+    "fact_id": "cyf_his_0012",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια είναι η ημερομηνία ένταξης της Κύπρου στην Ευρωπαϊκή Ένωση;",
+    "options_el": [
+      "1 Μαΐου 2004",
+      "16 Αυγούστου 1960",
+      "1 Ιανουαρίου 2008",
+      "1 Ιουλίου 2012"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какова дата вступления Кипра в Европейский союз?",
+        "options": [
+          "1 мая 2004 года",
+          "16 августа 1960 года",
+          "1 января 2008 года",
+          "1 июля 2012 года"
+        ]
+      },
+      "en": {
+        "question": "What is the date of Cyprus's accession to the European Union?",
+        "options": [
+          "1 May 2004",
+          "16 August 1960",
+          "1 January 2008",
+          "1 July 2012"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Кипр вступил в ЕС 1 мая 2004 года.",
+      "en": "Cyprus became an EU member on 1 May 2004."
+    },
+    "vocab_ids": [
+      "cyv_his_0041",
+      "cyv_his_0042",
+      "cyv_his_0043",
+      "cyv_his_0044",
+      "cyv_his_0045"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0013",
+    "fact_id": "cyf_his_0013",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η Κύπρος υιοθέτησε το ευρώ την ___.",
+    "options_el": [
+      "1η Μαΐου 2004",
+      "16η Αυγούστου 1960",
+      "1η Ιανουαρίου 2012",
+      "1η Ιανουαρίου 2008"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Кипр перешёл на евро ___.",
+        "options": [
+          "1 мая 2004 года",
+          "16 августа 1960 года",
+          "1 января 2012 года",
+          "1 января 2008 года"
+        ]
+      },
+      "en": {
+        "question": "Cyprus adopted the euro on ___.",
+        "options": [
+          "1 May 2004",
+          "16 August 1960",
+          "1 January 2012",
+          "1 January 2008"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Евро ввели 1 января 2008 года, позже вступления Кипра в ЕС.",
+      "en": "The euro was introduced on 1 January 2008, after Cyprus joined the EU."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0014",
+    "fact_id": "cyf_his_0014",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια χρονιά δημιουργήθηκε η ειρηνευτική δύναμη UNFICYP;",
+    "options_el": [
+      "Το 1983",
+      "Το 2004",
+      "Το 1964",
+      "Το 1945"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "В каком году были созданы миротворческие силы UNFICYP?",
+        "options": [
+          "В 1983 году",
+          "В 2004 году",
+          "В 1964 году",
+          "В 1945 году"
+        ]
+      },
+      "en": {
+        "question": "In which year was the UNFICYP peacekeeping force established?",
+        "options": [
+          "1983",
+          "2004",
+          "1964",
+          "1945"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Миротворческие силы ООН на Кипре созданы в 1964 году.",
+      "en": "The UN peacekeeping force in Cyprus was established in 1964."
+    },
+    "vocab_ids": [
+      "cyv_his_0026",
+      "cyv_his_0027",
+      "cyv_his_0028",
+      "cyv_his_0029",
+      "cyv_his_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Establishment",
+      "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0015",
+    "fact_id": "cyf_his_0015",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο όργανο του ΟΗΕ αποφάσισε τη δημιουργία της UNFICYP με το ψήφισμα 186;",
+    "options_el": [
+      "Το Διεθνές Νομισματικό Ταμείο",
+      "Το Συμβούλιο Ασφαλείας",
+      "Η UNESCO",
+      "Ο Παγκόσμιος Οργανισμός Υγείας"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой орган ООН решил создать UNFICYP резолюцией 186?",
+        "options": [
+          "Международный валютный фонд",
+          "Совет Безопасности",
+          "ЮНЕСКО",
+          "Всемирная организация здравоохранения"
+        ]
+      },
+      "en": {
+        "question": "Which UN body established UNFICYP through resolution 186?",
+        "options": [
+          "The International Monetary Fund",
+          "The Security Council",
+          "UNESCO",
+          "The World Health Organization"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Резолюцию 186 принял Совет Безопасности ООН 4 марта 1964 года.",
+      "en": "The UN Security Council adopted resolution 186 on 4 March 1964."
+    },
+    "vocab_ids": [
+      "cyv_his_0026",
+      "cyv_his_0027",
+      "cyv_his_0028",
+      "cyv_his_0029",
+      "cyv_his_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0016",
+    "fact_id": "cyf_his_0016",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια δύναμη επιτηρεί τη νεκρή ζώνη στην Κύπρο;",
+    "options_el": [
+      "Η UNFICYP",
+      "Η Europol",
+      "Η Ευρωπαϊκή Κεντρική Τράπεζα",
+      "Η UNESCO"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Какие силы наблюдают за буферной зоной на Кипре?",
+        "options": [
+          "UNFICYP",
+          "Европол",
+          "Европейский центральный банк",
+          "ЮНЕСКО"
+        ]
+      },
+      "en": {
+        "question": "Which force monitors the buffer zone in Cyprus?",
+        "options": [
+          "UNFICYP",
+          "Europol",
+          "The European Central Bank",
+          "UNESCO"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "UNFICYP наблюдает за буферной зоной и линиями прекращения огня.",
+      "en": "UNFICYP monitors the buffer zone and ceasefire lines."
+    },
+    "vocab_ids": [
+      "cyv_his_0021",
+      "cyv_his_0022",
+      "cyv_his_0023",
+      "cyv_his_0024",
+      "cyv_his_0025",
+      "cyv_his_0026",
+      "cyv_his_0027",
+      "cyv_his_0028",
+      "cyv_his_0029",
+      "cyv_his_0030"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0017",
+    "fact_id": "cyf_his_0017",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πότε έγινε το πραξικόπημα εναντίον του Προέδρου Μακαρίου το 1974;",
+    "options_el": [
+      "Στις 20 Ιουλίου",
+      "Στις 16 Αυγούστου",
+      "Στην 1η Οκτωβρίου",
+      "Στις 15 Ιουλίου"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Когда в 1974 году произошёл переворот против президента Макариоса?",
+        "options": [
+          "20 июля",
+          "16 августа",
+          "1 октября",
+          "15 июля"
+        ]
+      },
+      "en": {
+        "question": "When did the coup against President Makarios take place in 1974?",
+        "options": [
+          "20 July",
+          "16 August",
+          "1 October",
+          "15 July"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Переворот против президента Макариоса произошёл 15 июля 1974 года.",
+      "en": "The coup against President Makarios took place on 15 July 1974."
+    },
+    "vocab_ids": [
+      "cyv_his_0016",
+      "cyv_his_0017",
+      "cyv_his_0018",
+      "cyv_his_0019",
+      "cyv_his_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Events in the summer of 1974",
+      "url": "https://unficyp.unmissions.org/en/node/73113"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0018",
+    "fact_id": "cyf_his_0018",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια ημερομηνία άρχισε η τουρκική εισβολή του 1974;",
+    "options_el": [
+      "Στις 24 Απριλίου",
+      "Στις 10 Ιουνίου",
+      "Στις 20 Ιουλίου",
+      "Στις 15 Ιουλίου"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Какого числа началось турецкое вторжение 1974 года?",
+        "options": [
+          "24 апреля",
+          "10 июня",
+          "20 июля",
+          "15 июля"
+        ]
+      },
+      "en": {
+        "question": "On which date did the 1974 Turkish invasion begin?",
+        "options": [
+          "24 April",
+          "10 June",
+          "20 July",
+          "15 July"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Турецкое вторжение началось 20 июля 1974 года, после переворота 15 июля.",
+      "en": "The Turkish invasion began on 20 July 1974, after the coup on 15 July."
+    },
+    "vocab_ids": [
+      "cyv_his_0016",
+      "cyv_his_0017",
+      "cyv_his_0018",
+      "cyv_his_0019",
+      "cyv_his_0020",
+      "cyv_his_0021",
+      "cyv_his_0022",
+      "cyv_his_0023",
+      "cyv_his_0024",
+      "cyv_his_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — Mandate",
+      "url": "https://unficyp.unmissions.org/en/mandate"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0019",
+    "fact_id": "cyf_his_0019",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποια ημερομηνία κατάπαυσης του πυρός του 1974 αναφέρει η UNFICYP στην περιγραφή της εντολής της;",
+    "options_el": [
+      "25 Δεκεμβρίου 1974",
+      "16 Αυγούστου 1974",
+      "1 Μαΐου 1974",
+      "15 Ιουλίου 1974"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какую дату прекращения огня 1974 года UNFICYP указывает в описании своего мандата?",
+        "options": [
+          "25 декабря 1974 года",
+          "16 августа 1974 года",
+          "1 мая 1974 года",
+          "15 июля 1974 года"
+        ]
+      },
+      "en": {
+        "question": "Which 1974 ceasefire date does UNFICYP give in its description of its mandate?",
+        "options": [
+          "25 December 1974",
+          "16 August 1974",
+          "1 May 1974",
+          "15 July 1974"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "В описании мандата UNFICYP указано прекращение огня 16 августа 1974 года.",
+      "en": "UNFICYP's mandate description refers to the ceasefire of 16 August 1974."
+    },
+    "vocab_ids": [
+      "cyv_his_0016",
+      "cyv_his_0017",
+      "cyv_his_0018",
+      "cyv_his_0019",
+      "cyv_his_0020"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Security Council resolution 541 (1983), PIO reproduction",
+      "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-541-1983/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0020",
+    "fact_id": "cyf_his_0020",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πώς χαρακτήρισε το Συμβούλιο Ασφαλείας τη μονομερή ανακήρυξη του 1983 με το ψήφισμα 541;",
+    "options_el": [
+      "Νομικά άκυρη",
+      "Συνθήκη ένταξης στην ΕΕ",
+      "Απόφαση για το ευρώ",
+      "Συνταγματική αναθεώρηση της Δημοκρατίας"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Как Совет Безопасности охарактеризовал одностороннее провозглашение 1983 года в резолюции 541?",
+        "options": [
+          "Юридически недействительным",
+          "Договором о вступлении в ЕС",
+          "Решением о евро",
+          "Конституционной реформой республики"
+        ]
+      },
+      "en": {
+        "question": "How did the Security Council describe the 1983 unilateral declaration in resolution 541?",
+        "options": [
+          "Legally invalid",
+          "An EU accession treaty",
+          "A decision on the euro",
+          "A constitutional reform of the republic"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Резолюция 541 признала заявление юридически недействительным и потребовала его отозвать.",
+      "en": "Resolution 541 considered the declaration legally invalid and called for its withdrawal."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Security Council resolution 550 (1984), PIO reproduction",
+      "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-550-1984/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0021",
+    "fact_id": "cyf_his_0021",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Για ποια περιοχή το ψήφισμα 550 του 1984 απέρριψε τον εποικισμό από άτομα άλλα από τους κατοίκους της;",
+    "options_el": [
+      "Το Τρόοδος",
+      "Η Πιτσιλιά",
+      "Η Σολέα",
+      "Τα Βαρώσια"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "О каком районе резолюция 550 1984 года заявила, что его заселение людьми, не являющимися его жителями, недопустимо?",
+        "options": [
+          "Троодос",
+          "Пицилия",
+          "Солеа",
+          "Вароша"
+        ]
+      },
+      "en": {
+        "question": "For which area did resolution 550 of 1984 reject settlement by people other than its inhabitants?",
+        "options": [
+          "Troodos",
+          "Pitsilia",
+          "Solea",
+          "Varosha"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Резолюция 550 касается, в частности, недопустимости заселения Вароши людьми, не являющимися её жителями.",
+      "en": "Resolution 550 addresses, among other matters, the inadmissibility of settling Varosha with people other than its inhabitants."
+    },
+    "vocab_ids": [
+      "cyv_his_0021",
+      "cyv_his_0022",
+      "cyv_his_0023",
+      "cyv_his_0024",
+      "cyv_his_0025"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2003/572",
+      "url": "https://unsco.unmissions.org/sites/default/files/2003-05-27-sg-unficyp-report-s-2003-572.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0022",
+    "fact_id": "cyf_his_0022",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πότε άρχισε το άνοιγμα σημείων διέλευσης το 2003, σύμφωνα με την έκθεση του Γενικού Γραμματέα του ΟΗΕ;",
+    "options_el": [
+      "Στις 25 Δεκεμβρίου",
+      "Στις 6 Ιανουαρίου",
+      "Στις 23 Απριλίου",
+      "Στις 16 Αυγούστου"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Когда в 2003 году началось открытие пунктов перехода, согласно докладу Генерального секретаря ООН?",
+        "options": [
+          "25 декабря",
+          "6 января",
+          "23 апреля",
+          "16 августа"
+        ]
+      },
+      "en": {
+        "question": "When did the opening of crossing points begin in 2003, according to the UN Secretary-General's report?",
+        "options": [
+          "25 December",
+          "6 January",
+          "23 April",
+          "16 August"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Доклад ООН датирует начало открытия пунктов перехода 23 апреля 2003 года.",
+      "en": "The UN report dates the initial opening of crossing points to 23 April 2003."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNFICYP — About",
+      "url": "https://unficyp.unmissions.org/en/about-unficyp"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0023",
+    "fact_id": "cyf_his_0023",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο σημείο διέλευσης στο κέντρο της Λευκωσίας άνοιξε στις 3 Απριλίου 2008;",
+    "options_el": [
+      "Η λεωφόρος Μακαρίου",
+      "Η οδός Λήδρας",
+      "Η Πύλη Πάφου",
+      "Η πλατεία Ελευθερίας"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Какой пункт перехода в центре Никосии открылся 3 апреля 2008 года?",
+        "options": [
+          "Проспект Макариоса",
+          "Улица Ледра",
+          "Ворота Пафоса",
+          "Площадь Элефтерия"
+        ]
+      },
+      "en": {
+        "question": "Which crossing in central Nicosia opened on 3 April 2008?",
+        "options": [
+          "Makarios Avenue",
+          "Ledra Street",
+          "Paphos Gate",
+          "Eleftheria Square"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Переход на улице Ледра открылся 3 апреля 2008 года.",
+      "en": "The Ledra Street crossing opened on 3 April 2008."
+    },
+    "vocab_ids": [],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0024",
+    "fact_id": "cyf_his_0024",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Πότε έγιναν τα δύο δημοψηφίσματα για το σχέδιο Ανάν;",
+    "options_el": [
+      "Στις 24 Απριλίου 2004",
+      "Στις 16 Αυγούστου 1960",
+      "Στις 15 Ιουλίου 1974",
+      "Στην 1η Ιανουαρίου 2008"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "Когда состоялись два референдума по плану Аннана?",
+        "options": [
+          "24 апреля 2004 года",
+          "16 августа 1960 года",
+          "15 июля 1974 года",
+          "1 января 2008 года"
+        ]
+      },
+      "en": {
+        "question": "When were the two referendums on the Annan Plan held?",
+        "options": [
+          "24 April 2004",
+          "16 August 1960",
+          "15 July 1974",
+          "1 January 2008"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Оба референдума по плану Аннана состоялись 24 апреля 2004 года.",
+      "en": "Both referendums on the Annan Plan took place on 24 April 2004."
+    },
+    "vocab_ids": [
+      "cyv_his_0036",
+      "cyv_his_0037",
+      "cyv_his_0038",
+      "cyv_his_0039",
+      "cyv_his_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General report S/2004/437",
+      "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0025",
+    "fact_id": "cyf_his_0025",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιο ήταν το αποτέλεσμα των δημοψηφισμάτων του 2004 για το σχέδιο Ανάν;",
+    "options_el": [
+      "Έγκριση και από τις δύο κοινότητες",
+      "Απόρριψη και από τις δύο κοινότητες",
+      "Έγκριση από τους Ελληνοκυπρίους και απόρριψη από τους Τουρκοκυπρίους",
+      "Απόρριψη από τους Ελληνοκυπρίους και έγκριση από τους Τουρκοκυπρίους"
+    ],
+    "correct_index": 3,
+    "translations": {
+      "ru": {
+        "question": "Каков был результат референдумов 2004 года по плану Аннана?",
+        "options": [
+          "Обе общины одобрили",
+          "Обе общины отклонили",
+          "Греки-киприоты одобрили, турки-киприоты отклонили",
+          "Греки-киприоты отклонили, турки-киприоты одобрили"
+        ]
+      },
+      "en": {
+        "question": "What was the result of the 2004 referendums on the Annan Plan?",
+        "options": [
+          "Approved by both communities",
+          "Rejected by both communities",
+          "Approved by Greek Cypriots and rejected by Turkish Cypriots",
+          "Rejected by Greek Cypriots and approved by Turkish Cypriots"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Греко-кипрский электорат отклонил план, турко-кипрский — одобрил. Для его принятия требовалось одобрение обеих сторон.",
+      "en": "The Greek Cypriot electorate rejected the plan; the Turkish Cypriot electorate approved it. Adoption required approval on both sides."
+    },
+    "vocab_ids": [
+      "cyv_his_0036",
+      "cyv_his_0037",
+      "cyv_his_0038",
+      "cyv_his_0039",
+      "cyv_his_0040"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0026",
+    "fact_id": "cyf_his_0026",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Ποιοι κατέληξαν στη Συμφωνία Υψηλού Επιπέδου του 1977;",
+    "options_el": [
+      "Ο Τάσσος Παπαδόπουλος και ο Μεχμέτ Αλί Ταλάτ",
+      "Ο Νίκος Αναστασιάδης και ο Μουσταφά Ακιντζί",
+      "Ο Μακάριος και ο Ραούφ Ντενκτάς",
+      "Ο Σπύρος Κυπριανού και ο Ραούφ Ντενκτάς"
+    ],
+    "correct_index": 2,
+    "translations": {
+      "ru": {
+        "question": "Кто заключил соглашение высокого уровня 1977 года?",
+        "options": [
+          "Тассос Пападопулос и Мехмет Али Талат",
+          "Никос Анастасиадис и Мустафа Акынджи",
+          "Макариос и Рауф Денкташ",
+          "Спирос Киприану и Рауф Денкташ"
+        ]
+      },
+      "en": {
+        "question": "Who reached the 1977 High-Level Agreement?",
+        "options": [
+          "Tassos Papadopoulos and Mehmet Ali Talat",
+          "Nicos Anastasiades and Mustafa Akıncı",
+          "Makarios and Rauf Denktaş",
+          "Spyros Kyprianou and Rauf Denktaş"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Соглашение высокого уровня 1977 года было достигнуто Макариосом и Денкташем.",
+      "en": "The 1977 High-Level Agreement was reached by Makarios and Denktaş."
+    },
+    "vocab_ids": [
+      "cyv_his_0031",
+      "cyv_his_0032",
+      "cyv_his_0033",
+      "cyv_his_0034",
+      "cyv_his_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+      "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0027",
+    "fact_id": "cyf_his_0027",
+    "format": "CLOZE",
+    "difficulty": 2,
+    "question_el": "Η δεύτερη Συμφωνία Υψηλού Επιπέδου, μεταξύ Κυπριανού και Ντενκτάς, έγινε το ___.",
+    "options_el": [
+      "2017",
+      "1979",
+      "1960",
+      "2004"
+    ],
+    "correct_index": 1,
+    "translations": {
+      "ru": {
+        "question": "Второе соглашение высокого уровня, между Киприану и Денкташем, было заключено в ___ году.",
+        "options": [
+          "2017",
+          "1979",
+          "1960",
+          "2004"
+        ]
+      },
+      "en": {
+        "question": "The second High-Level Agreement, between Kyprianou and Denktaş, was reached in ___.",
+        "options": [
+          "2017",
+          "1979",
+          "1960",
+          "2004"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Второе соглашение высокого уровня датируется 1979 годом.",
+      "en": "The second High-Level Agreement dates from 1979."
+    },
+    "vocab_ids": [
+      "cyv_his_0031",
+      "cyv_his_0032",
+      "cyv_his_0033",
+      "cyv_his_0034",
+      "cyv_his_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "topic": "HIS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UN Secretary-General — Closure of the Conference on Cyprus, 7 July 2017",
+      "url": "https://www.un.org/sg/en/content/sg/press-events/2017-07-07/the-secretary-general-remarks-the-closure-of-the-conference-cyprus"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "id": "cyq_his_0028",
+    "fact_id": "cyf_his_0028",
+    "format": "DIRECT",
+    "difficulty": 2,
+    "question_el": "Σε ποια χώρα έγινε η Διάσκεψη για την Κύπρο στο Κραν Μοντανά το 2017;",
+    "options_el": [
+      "Στην Ελβετία",
+      "Στην Ιταλία",
+      "Στην Αυστρία",
+      "Στην Ολλανδία"
+    ],
+    "correct_index": 0,
+    "translations": {
+      "ru": {
+        "question": "В какой стране прошла конференция по Кипру в Кран-Монтане в 2017 году?",
+        "options": [
+          "В Швейцарии",
+          "В Италии",
+          "В Австрии",
+          "В Нидерландах"
+        ]
+      },
+      "en": {
+        "question": "In which country was the 2017 Conference on Cyprus in Crans-Montana held?",
+        "options": [
+          "Switzerland",
+          "Italy",
+          "Austria",
+          "The Netherlands"
+        ]
+      }
+    },
+    "explanation": {
+      "ru": "Конференция прошла в швейцарском Кран-Монтане и завершилась без соглашения в июле 2017 года.",
+      "en": "The conference took place in Crans-Montana, Switzerland, and closed without an agreement in July 2017."
+    },
+    "vocab_ids": [
+      "cyv_his_0031",
+      "cyv_his_0032",
+      "cyv_his_0033",
+      "cyv_his_0034",
+      "cyv_his_0035"
+    ],
+    "origin": "original",
+    "version": 1
+  }
+]

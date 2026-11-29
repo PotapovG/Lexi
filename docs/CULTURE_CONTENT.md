@@ -154,7 +154,7 @@ This narrow route requires `config.publication.channel=beta`,
 review date, audit and completed EL/RU/EN/fact/rights checks. It must never be
 presented as independent human certification. Ordinary human review remains the
 default; changing the channel cannot silently promote these beta records.
-See [the 20-question evidence matrix](CULTURE_BATCH01_REVIEW.md) for precise scope.
+The original batch is documented in [the 20-question evidence matrix](CULTURE_BATCH01_REVIEW.md). The owner subsequently requested the full 320-question / 500-word beta; see [the full release audit](CULTURE_RELEASE_REVIEW.md). `publication.additional_audits` names that audit without rewriting the original records.
 
 The loader validates structure/review but excludes stale individual records;
 strict offline validation continues to report overdue reviews as failures.

@@ -1,0 +1,228 @@
+[
+  {
+    "id": "cyv_geo_0076",
+    "topic": "GEO",
+    "lemma_el": "το μονοπάτι",
+    "translations": {
+      "ru": "тропа",
+      "en": "trail"
+    },
+    "example_el": "Το μονοπάτι από τον ορεινό οικισμό οδηγεί σε καταρράκτη. Ένας παραθαλάσσιος οικισμός βρίσκεται κοντά στη θάλασσα.",
+    "example_translations": {
+      "ru": "Тропа из горного поселения ведёт к водопаду. Приморское поселение находится у моря.",
+      "en": "The trail from the mountain settlement leads to a waterfall. A coastal settlement is near the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0032",
+      "cyq_geo_0033"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0077",
+    "topic": "GEO",
+    "lemma_el": "ο καταρράκτης",
+    "translations": {
+      "ru": "водопад",
+      "en": "waterfall"
+    },
+    "example_el": "Το μονοπάτι από τον ορεινό οικισμό οδηγεί σε καταρράκτη. Ένας παραθαλάσσιος οικισμός βρίσκεται κοντά στη θάλασσα.",
+    "example_translations": {
+      "ru": "Тропа из горного поселения ведёт к водопаду. Приморское поселение находится у моря.",
+      "en": "The trail from the mountain settlement leads to a waterfall. A coastal settlement is near the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0032",
+      "cyq_geo_0033"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_97213a34fa24a9c24b48"
+  },
+  {
+    "id": "cyv_geo_0078",
+    "topic": "GEO",
+    "lemma_el": "ο οικισμός",
+    "translations": {
+      "ru": "поселение",
+      "en": "settlement"
+    },
+    "example_el": "Το μονοπάτι από τον ορεινό οικισμό οδηγεί σε καταρράκτη. Ένας παραθαλάσσιος οικισμός βρίσκεται κοντά στη θάλασσα.",
+    "example_translations": {
+      "ru": "Тропа из горного поселения ведёт к водопаду. Приморское поселение находится у моря.",
+      "en": "The trail from the mountain settlement leads to a waterfall. A coastal settlement is near the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0032",
+      "cyq_geo_0033"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0079",
+    "topic": "GEO",
+    "lemma_el": "ορεινός",
+    "translations": {
+      "ru": "горный",
+      "en": "mountainous"
+    },
+    "example_el": "Το μονοπάτι από τον ορεινό οικισμό οδηγεί σε καταρράκτη. Ένας παραθαλάσσιος οικισμός βρίσκεται κοντά στη θάλασσα.",
+    "example_translations": {
+      "ru": "Тропа из горного поселения ведёт к водопаду. Приморское поселение находится у моря.",
+      "en": "The trail from the mountain settlement leads to a waterfall. A coastal settlement is near the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0032",
+      "cyq_geo_0033"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_geo_0080",
+    "topic": "GEO",
+    "lemma_el": "παραθαλάσσιος",
+    "translations": {
+      "ru": "приморский",
+      "en": "coastal"
+    },
+    "example_el": "Το μονοπάτι από τον ορεινό οικισμό οδηγεί σε καταρράκτη. Ένας παραθαλάσσιος οικισμός βρίσκεται κοντά στη θάλασσα.",
+    "example_translations": {
+      "ru": "Тропа из горного поселения ведёт к водопаду. Приморское поселение находится у моря.",
+      "en": "The trail from the mountain settlement leads to a waterfall. A coastal settlement is near the sea."
+    },
+    "question_ids": [
+      "cyq_geo_0032",
+      "cyq_geo_0033"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Mountain villages",
+      "url": "https://www.visitcyprus.com/places-to-go/villages/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

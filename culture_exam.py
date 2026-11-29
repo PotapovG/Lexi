@@ -13,6 +13,7 @@ import re
 import secrets
 import uuid
 from collections import defaultdict
+import learning_engine
 
 UTC = dt.timezone.utc
 DURATION = dt.timedelta(minutes=45)
@@ -87,6 +88,15 @@ def _finish(db,row,now,reason):
         for q in payload["questions"]
     )
     payload["finishReason"]=reason
+    # Same progress, mistake debt and opt-in SRS as ordinary Culture practice.
+    # BEGIN IMMEDIATE and active -> finished make this exactly-once, including
+    # expiry, retries and concurrent devices. Completed old snapshots stay intact.
+    stamp=iso(now)
+    for q in payload["questions"]:
+        correct=q.get("selectedIndex") is not None and q["selectedIndex"]==q["correctIndex"]
+        learning_engine.record_attempt(db,row["user_id"],q["id"]+":culture_select",
+            "culture",-100,correct,stamp,srs=payload.get("srsOptIn") is True)
+    payload["progressRecorded"]=True
     db.execute("""UPDATE culture_exam_sessions
         SET status='finished',finished_at=?,score=?,revision=revision+1,payload=?
         WHERE session_id=? AND user_id=? AND status='active'""",
@@ -98,6 +108,12 @@ def _finish(db,row,now,reason):
 def _expire(db,row,now):
     if row is not None and row["status"]=="active" and row["deadline_at"]<=iso(now):
         return _finish(db,row,now,"time_expired")
+    return row
+
+
+def _guard_review(db,uid,row,now):
+    if row is not None and row["status"]=="finished" and has_live_exam(db,uid,now):
+        raise ValueError("active_culture_exam")
     return row
 
 
@@ -142,6 +158,8 @@ def _safe_view(row,now):
             passingScore=15 if payload["goal"]=="citizenship" else None,
             reason=payload.get("finishReason","completed"),
             passNote="Study simulator result, not an official examination.",
+            progressRecorded=payload.get("progressRecorded",False),
+            mistakeIds=[q["id"] for q in questions if not q["correct"]],
         )
     return view
 
@@ -234,8 +252,16 @@ def _owned(db,uid,session_id):
 def get(db,uid,session_id=None,now=None):
     now=now_at(now)
     db.execute("BEGIN IMMEDIATE")
-    row=_expire(db,_query(db,uid,session_id),now)
-    return _safe_view(row,now)
+    row=_guard_review(db,uid,_expire(db,_query(db,uid,session_id),now),now)
+    return dict(_safe_view(row,now),history=history(db,uid))
+
+
+def history(db,uid):
+    """Owned summaries only; keys and explanations stay in the sealed snapshot."""
+    return [dict(sessionId=r["session_id"],finishedAt=r["finished_at"],score=r["score"],
+                 total=QUESTION_COUNT,passed=r["score"]>=15)
+            for r in db.execute("""SELECT session_id,finished_at,score FROM culture_exam_sessions
+                WHERE user_id=? AND status='finished' ORDER BY finished_at DESC,session_id DESC LIMIT 10""",(uid,))]
 
 
 def action(db,uid,body,cards,config,now=None,rng=None):
@@ -253,10 +279,12 @@ def action(db,uid,body,cards,config,now=None,rng=None):
         goal=body.get("goal","citizenship")
         if lang not in ("ru","en") or goal!="citizenship":
             raise ValueError("unsupported exam settings")
+        if "srsOptIn" in body and type(body["srsOptIn"]) is not bool:
+            raise ValueError("invalid srs flag")
         previous=db.execute("SELECT * FROM culture_exam_sessions WHERE user_id=? AND start_key=?",
                             (uid,request_id)).fetchone()
         if previous is not None:
-            return _safe_view(_expire(db,previous,now),now)
+            return _safe_view(_guard_review(db,uid,_expire(db,previous,now),now),now)
         current=db.execute("SELECT * FROM culture_exam_sessions WHERE user_id=? AND status='active'",
                            (uid,)).fetchone()
         if current is not None:
@@ -265,7 +293,8 @@ def action(db,uid,body,cards,config,now=None,rng=None):
                 return _safe_view(current,now)
         snapshot=_pick(cards,config,rng,now)
         session_id=str(uuid.uuid4())
-        payload={"lang":lang,"goal":goal,"questions":snapshot,"receipts":{}}
+        payload={"lang":lang,"goal":goal,"questions":snapshot,"receipts":{},
+                 "srsOptIn":body.get("srsOptIn") is True}
         db.execute("""INSERT INTO culture_exam_sessions(
             session_id,user_id,start_key,revision,status,started_at,deadline_at,payload)
             VALUES(?,?,?,?,?,?,?,?)""",
@@ -274,7 +303,7 @@ def action(db,uid,body,cards,config,now=None,rng=None):
         return _safe_view(_owned(db,uid,session_id),now)
 
     session_id=body.get("sessionId")
-    row=_expire(db,_owned(db,uid,session_id),now)
+    row=_guard_review(db,uid,_expire(db,_owned(db,uid,session_id),now),now)
     if row["status"]=="finished":
         return _safe_view(row,now) if op=="finish" else _fail("exam_already_finished")
     if op=="finish":

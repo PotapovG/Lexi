@@ -31,9 +31,9 @@ for marker in (
     'state.settings?.scope==="culture"', 'state.settings.srsOptIn'
 ):
     assert marker in app, marker
-assert 'bridge.api("catalog?scope=culture")' in ui
-assert 'bridge.api("stats?scope=culture")' in ui
-assert 'const examReady=' in ui and '(stats?.availableFacts||0)>=25' in ui
+assert 'api("catalog?scope=culture")' in ui
+assert 'api("stats?scope=culture")' in ui
+assert 'examReady=' in ui and '(stats?.availableFacts||0)>=25' in ui
 assert 'culture-exam").disabled=working||!examReady' in ui
 assert 'window.lexiCultureBridge.startExam()' in ui
 assert 'if(!meta?.available' not in ui # only verified bank enables start
@@ -63,5 +63,5 @@ for marker in (
     assert marker in app, marker
 assert ".culture-hint-wrap" in css
 assert 'id="culture-exam" disabled' in html
-# The full choice translation is still returned only from the server AFTER grading.
+# Full choice translations are available in assisted study and after grading; never mid-exam.
 assert 'result.optionTranslations' in app

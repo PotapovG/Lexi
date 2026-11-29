@@ -1,0 +1,1702 @@
+[
+  {
+    "id": "cyl_geo_0001",
+    "topic": "GEO",
+    "title_el": "Χάρτης και φυσικό περιβάλλον",
+    "title": {
+      "ru": "Карта и природа Кипра",
+      "en": "Map and natural environment"
+    },
+    "body_el": "Η Κύπρος βρίσκεται στην ανατολική Μεσόγειο. Είναι το τρίτο μεγαλύτερο νησί της, μετά τη Σικελία και τη Σαρδηνία. Οι δύο κύριες οροσειρές είναι το Τρόοδος και ο Πενταδάκτυλος, με τη Μεσαορία ανάμεσά τους.\nΞεχώρισε τις έξι διοικητικές επαρχίες από τις πόλεις και από τις περιοχές που ελέγχει σήμερα η Δημοκρατία. Στον χάρτη εντόπισε επίσης τον Ακάμα, την Καρπασία, την Αλυκή Λάρνακας και μεγάλα φράγματα. Τα τοπωνύμια δεν δηλώνουν όλα το ίδιο είδος τόπου.",
+    "body": {
+      "ru": "Кипр находится в восточной части Средиземного моря. Это третий по величине остров моря после Сицилии и Сардинии. Два главных горных хребта — Троодос и Пентадактилос; между ними лежит равнина Месаория.\nРазличайте шесть административных районов, города и территорию, которую сегодня контролирует Республика Кипр. Найдите на карте Акамас, Карпасию, солёное озеро Ларнаки и крупные водохранилища. Название может обозначать город, полуостров, равнину или другой тип местности.",
+      "en": "Cyprus lies in the eastern Mediterranean. It is the sea's third-largest island after Sicily and Sardinia. The two main mountain ranges are Troodos and Pentadaktylos, with the Mesaoria plain between them.\nDistinguish the six administrative districts from cities and from the territory currently controlled by the Republic of Cyprus. Locate Akamas, Karpasia, Larnaca Salt Lake and major reservoirs on a map. A place name may refer to a city, peninsula, plain or another geographical feature."
+    },
+    "question_ids": [
+      "cyq_geo_0001",
+      "cyq_geo_0002",
+      "cyq_geo_0003",
+      "cyq_geo_0004",
+      "cyq_geo_0005",
+      "cyq_geo_0006",
+      "cyq_geo_0007",
+      "cyq_geo_0008",
+      "cyq_geo_0009",
+      "cyq_geo_0010",
+      "cyq_geo_0011",
+      "cyq_geo_0012",
+      "cyq_geo_0013",
+      "cyq_geo_0014",
+      "cyq_geo_0015",
+      "cyq_geo_0016",
+      "cyq_geo_0017",
+      "cyq_geo_0018",
+      "cyq_geo_0019",
+      "cyq_geo_0020",
+      "cyq_geo_0021",
+      "cyq_geo_0022",
+      "cyq_geo_0023",
+      "cyq_geo_0024",
+      "cyq_geo_0025",
+      "cyq_geo_0026",
+      "cyq_geo_0027",
+      "cyq_geo_0028",
+      "cyq_geo_0029",
+      "cyq_geo_0030",
+      "cyq_geo_0031",
+      "cyq_geo_0032",
+      "cyq_geo_0033",
+      "cyq_geo_0034",
+      "cyq_geo_0035",
+      "cyq_geo_0036",
+      "cyq_geo_0037",
+      "cyq_geo_0038",
+      "cyq_geo_0039",
+      "cyq_geo_0040",
+      "cyq_geo_0041",
+      "cyq_geo_0042",
+      "cyq_geo_0043",
+      "cyq_geo_0044",
+      "cyq_geo_0045",
+      "cyq_geo_0046",
+      "cyq_geo_0047",
+      "cyq_geo_0048",
+      "cyq_geo_0049",
+      "cyq_geo_0050",
+      "cyq_geo_0051",
+      "cyq_geo_0052",
+      "cyq_geo_0053",
+      "cyq_geo_0054",
+      "cyq_geo_0055",
+      "cyq_geo_0056",
+      "cyq_geo_0057",
+      "cyq_geo_0058",
+      "cyq_geo_0059",
+      "cyq_geo_0060"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Statistical Abstract 2022, Geography",
+      "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Statistical Service — Statistical Abstract 2022, Geography",
+        "url": "https://library.cystat.gov.cy/NEW/ABSTRACT_2022-EN-060324.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Mountain villages",
+        "url": "https://www.visitcyprus.com/places-to-go/villages/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Pafos Regional Board of Tourism — Avakas Gorge",
+        "url": "https://www.visitpafos.org.cy/?page_id=18147"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+        "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus Law Office — Eastern Mediterranean geographical map (2023)",
+        "url": "https://www.law.gov.cy/Law/law.nsf/0/C86BC1DBEF720A27C22589BE00282C60/%24file/EISAGOGIKH%20DIALEKSI%20TOMEA%20DIETHNOUS%20DIKAIOU_27.04.2023.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Department of Lands and Surveys — Visitor map of Cyprus",
+        "url": "https://www.geoportal.gov.cy/MOI/DLS/geoportal/geoportal.nsf/page14_en/238791E0CE341D04C2257B8700351FE5/%24file/Visitor%27s_Map_2015_En.pdf"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Union — Cyprus country profile",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus District Administration Offices — Who we are",
+        "url": "https://www.gov.cy/moi-districtadm/en/organisation/who-we-are/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Pafos Regional Board of Tourism — Akamas Peninsula",
+        "url": "https://www.visitpafos.org.cy/off-the-beaten-track/akamas-peninsula/"
+      },
+      {
+        "kind": "official",
+        "title": "Water Development Department — Catalogue of reservoirs",
+        "url": "https://www.gov.cy/moa-wdd/en/documents/dams-and-off-stream-ponds/catalogue-of-reservoirs/"
+      },
+      {
+        "kind": "official",
+        "title": "Geological Survey Department — Troodos ophiolite",
+        "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page47_en/page47_en%3FOpenDocument"
+      },
+      {
+        "kind": "official",
+        "title": "Geological Survey Department — Mineral wealth",
+        "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page52_en/page52_en"
+      },
+      {
+        "kind": "official",
+        "title": "Geological Survey Department — Geological introduction",
+        "url": "https://www.moa.gov.cy/moa/gsd/gsd.nsf/page45_en/page45_en"
+      },
+      {
+        "kind": "official",
+        "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+        "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Pafos region",
+        "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/pafos-regions-cities/the-pafos-paphos-region/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Ammochostos region",
+        "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/ammochostos-regions-cities/the-ammochostos-famagusta-region/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Larnaka city",
+        "url": "https://www.visitcyprus.com/discover-cyprus/regions-cities/larnaka-regions-cities/larnaka-larnaca-city/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Larnaka Salt Lake",
+        "url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_gov_0001",
+    "topic": "GOV",
+    "title_el": "Θεσμοί και δημόσιες υπηρεσίες",
+    "title": {
+      "ru": "Государство и государственные службы",
+      "en": "Institutions and public services"
+    },
+    "body_el": "Η Κυπριακή Δημοκρατία έχει προεδρικό πολίτευμα. Ο Πρόεδρος εκλέγεται άμεσα για πέντε χρόνια και διορίζει τους υπουργούς. Η Βουλή ψηφίζει νόμους και προϋπολογισμό, ενώ η δικαστική εξουσία είναι ανεξάρτητη. Οι 80 προβλεπόμενες έδρες περιλαμβάνουν 24 κενές τουρκοκυπριακές έδρες· οι 56 κατανέμονται στην ελληνική κοινότητα.\nΓια καθημερινές συναλλαγές ξεχώρισε τα ΚΕΠ, το Αρχείο Πληθυσμού, το Κτηματολόγιο, το Τμήμα Φορολογίας και τις Κοινωνικές Ασφαλίσεις. Το Συμβούλιο της ΕΕ, το Ευρωπαϊκό Συμβούλιο και το Συμβούλιο της Ευρώπης είναι διαφορετικά όργανα.",
+    "body": {
+      "ru": "Республика Кипр имеет президентскую систему. Президент избирается прямым голосованием на пять лет и назначает министров. Палата представителей принимает законы и бюджет; судебная власть независима. Из 80 предусмотренных мест 24 турко-кипрских остаются вакантными, 56 распределяются в греческой общине.\nДля повседневных задач различайте КЕП, реестр населения, земельный кадастр, налоговую службу и социальное страхование. Совет ЕС, Европейский совет и Совет Европы — разные органы. Вопросы помогают выбрать нужное учреждение, а не запомнить только название.",
+      "en": "Cyprus has a presidential system. The President is directly elected for five years and appoints ministers. The House passes laws and the budget; the judiciary is independent. Of the 80 allocated seats, 24 Turkish Cypriot seats remain vacant and 56 are allocated within the Greek community.\nFor everyday tasks, distinguish Citizen Service Centres, the Civil Registry, Land Registry, Tax Department and Social Insurance Services. The Council of the EU, European Council and Council of Europe are different bodies. Questions help you choose the relevant institution, not simply memorise its name."
+    },
+    "question_ids": [
+      "cyq_gov_0001",
+      "cyq_gov_0002",
+      "cyq_gov_0003",
+      "cyq_gov_0004",
+      "cyq_gov_0005",
+      "cyq_gov_0006",
+      "cyq_gov_0007",
+      "cyq_gov_0008",
+      "cyq_gov_0009",
+      "cyq_gov_0010",
+      "cyq_gov_0011",
+      "cyq_gov_0012",
+      "cyq_gov_0013",
+      "cyq_gov_0014",
+      "cyq_gov_0015",
+      "cyq_gov_0016",
+      "cyq_gov_0017",
+      "cyq_gov_0018",
+      "cyq_gov_0019",
+      "cyq_gov_0020",
+      "cyq_gov_0021",
+      "cyq_gov_0022",
+      "cyq_gov_0023",
+      "cyq_gov_0024",
+      "cyq_gov_0025",
+      "cyq_gov_0026",
+      "cyq_gov_0027",
+      "cyq_gov_0028",
+      "cyq_gov_0029",
+      "cyq_gov_0030",
+      "cyq_gov_0031",
+      "cyq_gov_0032",
+      "cyq_gov_0033",
+      "cyq_gov_0034",
+      "cyq_gov_0035",
+      "cyq_gov_0036",
+      "cyq_gov_0037",
+      "cyq_gov_0038",
+      "cyq_gov_0039",
+      "cyq_gov_0040",
+      "cyq_gov_0041",
+      "cyq_gov_0042",
+      "cyq_gov_0043",
+      "cyq_gov_0044",
+      "cyq_gov_0045",
+      "cyq_gov_0046",
+      "cyq_gov_0047",
+      "cyq_gov_0048",
+      "cyq_gov_0049",
+      "cyq_gov_0050"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+      "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Presidency of the Republic — Office and competencies",
+        "url": "https://www.gov.cy/presidency/en/about/office-and-competencies/"
+      },
+      {
+        "kind": "official",
+        "title": "Central Elections Service — Presidential term of office",
+        "url": "https://www.gov.cy/moi-elections/en/documents/presidential-elections-2023/presidential-term-of-office/"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Parliament — Cyprus House factsheet (2025), institutional functions",
+        "url": "https://www.europarl.europa.eu/cmsdata/300297/NewFactsheet%20-%20RelNatParl_Cyprus_18112025%20DG%20PART.pdf"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Parliamentary Research Service — Cyprus parliament (2026)",
+        "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/779221/EPRS_BRI%282026%29779221_EN.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Press and Information Office — Cyprus at a Glance, stable geographical and natural facts only",
+        "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_pretoria.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Cyprus%20at%20a%20glance%20%282.88%20MB%29.pdf?openelement="
+      },
+      {
+        "kind": "official",
+        "title": "Law Office — Constitution of the Republic, stable constitutional principles",
+        "url": "https://www.law.gov.cy/law/law.nsf/1D2CDD154DCF33C9C225878E0030BA5E/%24file/The%20Constitution%20of%20the%20Republic%20of%20Cyprus.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Central Elections Service — Electoral system (2026)",
+        "url": "https://www.gov.cy/moi-elections/en/documents/parliamentary-elections-2026/electoral-system/"
+      },
+      {
+        "kind": "official",
+        "title": "Presidency of the Republic — State symbols",
+        "url": "https://www.gov.cy/presidency/en/about/state-symbols/"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Union — Cyprus country profile",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en"
+      },
+      {
+        "kind": "official",
+        "title": "Central Electoral Service — Parliamentary Elections",
+        "url": "https://www.gov.cy/moi/en/ministry/departments/civil-registry-section/central-electoral-service/parliamentary-elections/"
+      },
+      {
+        "kind": "official",
+        "title": "Government services — Complaints to the Ombudsman",
+        "url": "https://www.gov.cy/en/service/complaints-related-to-the-violation-of-human-rights/"
+      },
+      {
+        "kind": "official",
+        "title": "Audit Office — Annual Report 2018, institutional mission",
+        "url": "https://www.audit.gov.cy/audit/audit.nsf/All/8AD1711062BFF8AFC22589B4003E4D19/%24file/AG%20Annual%20Report%202018%20ENG.pdf?OpenElement="
+      },
+      {
+        "kind": "official",
+        "title": "Law Office — Attorney General constitutional role",
+        "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+      },
+      {
+        "kind": "institutional",
+        "title": "Central Bank of Cyprus — History and functions",
+        "url": "https://www.centralbank.cy/en/the-bank/general-information-on-the-central-bank-of-cyprus"
+      },
+      {
+        "kind": "official",
+        "title": "Ministry of Finance — Statistical Service",
+        "url": "https://www.gov.cy/mof/en/statistical-service/"
+      },
+      {
+        "kind": "official",
+        "title": "Government of Cyprus — Long-term strategy, citizen service centres",
+        "url": "https://www.gov.cy/media/sites/184/2025/12/LTS-Action-plan-for-the-implementation-of-the-long-term-strategy.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Government of Cyprus — CY Login",
+        "url": "https://cge.cyprus.gov.cy/"
+      },
+      {
+        "kind": "official",
+        "title": "Government of Cyprus — Services directory",
+        "url": "https://www.gov.cy/en/service/"
+      },
+      {
+        "kind": "official",
+        "title": "Government services — Issue a birth certificate",
+        "url": "https://www.gov.cy/en/service/issue-a-birth-certificate/"
+      },
+      {
+        "kind": "official",
+        "title": "Government services — Land registration",
+        "url": "https://www.gov.cy/en/services/periousia-kai-forologia/kthmatologio/"
+      },
+      {
+        "kind": "official",
+        "title": "National Open Data Portal — Tax Department mission",
+        "url": "https://data.gov.cy/index.php/en/group/52"
+      },
+      {
+        "kind": "official",
+        "title": "Government services — Apply for statutory pension",
+        "url": "https://www.gov.cy/en/service/statutory-pension-application/"
+      },
+      {
+        "kind": "official",
+        "title": "Ministry of Justice and Public Order — Responsibilities (functions only)",
+        "url": "https://www.gov.cy/mjpo/en/about/who-we-are/"
+      },
+      {
+        "kind": "official",
+        "title": "Department of Forests — Vision, mission and responsibilities",
+        "url": "https://www.moa.gov.cy/moa/fd/fd.nsf/fd02_en/fd02_en?OpenDocument=&print="
+      },
+      {
+        "kind": "official",
+        "title": "Department of Antiquities — Responsibilities",
+        "url": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/DMLdirector_en/DMLdirector_en"
+      },
+      {
+        "kind": "official",
+        "title": "Central Elections Service — Election of municipal authorities",
+        "url": "https://www.gov.cy/moi-elections/documents/neo-ekloges-archon/dimotikes-ekloges-child/eklogi-dimotikon-archon/"
+      },
+      {
+        "kind": "official",
+        "title": "Ministry of Interior — District local government organisations",
+        "url": "https://www.gov.cy/moi/en/about/directorate-of-local-government/section-of-district-self-government-organizations/"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Union — Cyprus country profile",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en?prefLang=uk"
+      },
+      {
+        "kind": "official",
+        "title": "Central Elections Service — European citizens voting rights",
+        "url": "https://www.gov.cy/moi-elections/en/documents/european-citizens/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Council of the EU — Difference between the two EU councils",
+        "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Council of Europe — Relationship with the European Union",
+        "url": "https://www.coe.int/en/web/portal/european-union"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_his_0001",
+    "topic": "HIS",
+    "title_el": "Χρονολόγιο από το 1960",
+    "title": {
+      "ru": "Хронология с 1960 года",
+      "en": "Timeline from 1960"
+    },
+    "body_el": "Η Δημοκρατία ανακηρύχθηκε στις 16 Αυγούστου 1960. Πρώτος Πρόεδρος ήταν ο Μακάριος Γ΄. Η UNFICYP δημιουργήθηκε το 1964. Το πραξικόπημα έγινε στις 15 Ιουλίου 1974 και η τουρκική εισβολή άρχισε στις 20 Ιουλίου.\nΑργότερα ακολούθησαν συμφωνίες και διαπραγματεύσεις υπό τον ΟΗΕ. Τα δημοψηφίσματα για το σχέδιο Ανάν έγιναν στις 24 Απριλίου 2004. Η Κύπρος εντάχθηκε στην ΕΕ την 1η Μαΐου 2004 και υιοθέτησε το ευρώ την 1η Ιανουαρίου 2008. Ξεχώρισε ημερομηνίες, γεγονότα και πολιτικές εκτιμήσεις.",
+    "body": {
+      "ru": "Республика была провозглашена 16 августа 1960 года. Первым президентом стал Макариос III. UNFICYP создана в 1964 году. Переворот произошёл 15 июля 1974 года, турецкое вторжение началось 20 июля.\nПозднее последовали соглашения и переговоры под эгидой ООН. Референдумы по плану Аннана прошли 24 апреля 2004 года. Кипр вступил в ЕС 1 мая 2004 года и перешёл на евро 1 января 2008 года. Различайте даты, установленные события и политические оценки. Тема также охватывает президентов, университет и значимые общественные события.",
+      "en": "The republic was proclaimed on 16 August 1960. Its first President was Makarios III. UNFICYP was established in 1964. The coup took place on 15 July 1974; the Turkish invasion began on 20 July.\nAgreements and UN-sponsored negotiations followed. The Annan Plan referendums were held on 24 April 2004. Cyprus joined the EU on 1 May 2004 and adopted the euro on 1 January 2008. Distinguish dates, established events and political assessments. The topic also covers Presidents, the university and significant public events."
+    },
+    "question_ids": [
+      "cyq_his_0001",
+      "cyq_his_0002",
+      "cyq_his_0003",
+      "cyq_his_0004",
+      "cyq_his_0005",
+      "cyq_his_0006",
+      "cyq_his_0007",
+      "cyq_his_0008",
+      "cyq_his_0009",
+      "cyq_his_0010",
+      "cyq_his_0011",
+      "cyq_his_0012",
+      "cyq_his_0013",
+      "cyq_his_0014",
+      "cyq_his_0015",
+      "cyq_his_0016",
+      "cyq_his_0017",
+      "cyq_his_0018",
+      "cyq_his_0019",
+      "cyq_his_0020",
+      "cyq_his_0021",
+      "cyq_his_0022",
+      "cyq_his_0023",
+      "cyq_his_0024",
+      "cyq_his_0025",
+      "cyq_his_0026",
+      "cyq_his_0027",
+      "cyq_his_0028",
+      "cyq_his_0029",
+      "cyq_his_0030",
+      "cyq_his_0031",
+      "cyq_his_0032",
+      "cyq_his_0033",
+      "cyq_his_0034",
+      "cyq_his_0035",
+      "cyq_his_0036",
+      "cyq_his_0037",
+      "cyq_his_0038",
+      "cyq_his_0039",
+      "cyq_his_0040"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission Representation — Cyprus in the EU",
+      "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Presidency — Past Presidents",
+        "url": "https://www.gov.cy/presidency/en/about/past-presidents/"
+      },
+      {
+        "kind": "official",
+        "title": "House of Representatives — Historical review",
+        "url": "https://www.parliament.cy/easyconsole.cfm/id/142/lang/en"
+      },
+      {
+        "kind": "official",
+        "title": "United Nations — Member states and admission dates",
+        "url": "https://www.un.org/en/about-us/member-states"
+      },
+      {
+        "kind": "official",
+        "title": "Council of Europe — Cyprus membership",
+        "url": "https://www.coe.int/en/web/portal/cyprus"
+      },
+      {
+        "kind": "official",
+        "title": "Commonwealth — History",
+        "url": "https://thecommonwealth.org/history"
+      },
+      {
+        "kind": "official",
+        "title": "European Commission Representation — Cyprus in the EU",
+        "url": "https://cyprus.representation.ec.europa.eu/about-us/cyprus-eu_en"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Central Bank — Cyprus euro changeover",
+        "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+      },
+      {
+        "kind": "official",
+        "title": "UNFICYP — Establishment",
+        "url": "https://unficyp.unmissions.org/en/establishment-unficyp"
+      },
+      {
+        "kind": "official",
+        "title": "UNFICYP — Mandate",
+        "url": "https://unficyp.unmissions.org/en/mandate"
+      },
+      {
+        "kind": "official",
+        "title": "UNFICYP — Events in the summer of 1974",
+        "url": "https://unficyp.unmissions.org/en/node/73113"
+      },
+      {
+        "kind": "official",
+        "title": "Security Council resolution 541 (1983), PIO reproduction",
+        "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-541-1983/"
+      },
+      {
+        "kind": "official",
+        "title": "Security Council resolution 550 (1984), PIO reproduction",
+        "url": "https://www.gov.cy/pio/en/documents/important-security-council-resolutions/resolution-550-1984/"
+      },
+      {
+        "kind": "official",
+        "title": "UN Secretary-General report S/2003/572",
+        "url": "https://unsco.unmissions.org/sites/default/files/2003-05-27-sg-unficyp-report-s-2003-572.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "UNFICYP — About",
+        "url": "https://unficyp.unmissions.org/en/about-unficyp"
+      },
+      {
+        "kind": "official",
+        "title": "UN Secretary-General report S/2004/437",
+        "url": "https://unscol.unmissions.org/sites/default/files/2004-05-28-sg-go-report-s-2004-437.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Ministry of Foreign Affairs — Efforts to resolve the Cyprus question (agreement dates and parties only)",
+        "url": "https://www.gov.cy/mfa/en/documents/efforts-to-resolve-the-cyprus-question/"
+      },
+      {
+        "kind": "official",
+        "title": "UN Secretary-General — Closure of the Conference on Cyprus, 7 July 2017",
+        "url": "https://www.un.org/sg/en/content/sg/press-events/2017-07-07/the-secretary-general-remarks-the-closure-of-the-conference-cyprus"
+      },
+      {
+        "kind": "official",
+        "title": "Council of Ministers — Background",
+        "url": "https://www.gov.cy/cm/en/council-of-ministers/background/"
+      },
+      {
+        "kind": "official",
+        "title": "Government of Cyprus — The Cyprus Question (2025)",
+        "url": "https://publications.gov.cy/assets/user/publications/2025/2025_151/HTML/index.html"
+      },
+      {
+        "kind": "official",
+        "title": "University of Cyprus — Brief history",
+        "url": "https://www.ucy.ac.cy/governingbodies/brief-history/"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus Olympic Committee — History (2017), page 17",
+        "url": "https://www.olympic.org.cy/pdf/Book-KOE-2017-En.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "House of Representatives — Presidents from 1960",
+        "url": "https://www.parliament.cy/en/general-information/οι-πρόεδροι-της-βουλής-των-αντιπροσώπων-από-το-1960-έως-σήμερα"
+      },
+      {
+        "kind": "institutional",
+        "title": "Central Bank of Cyprus — History and functions",
+        "url": "https://www.centralbank.cy/en/the-bank/general-information-on-the-central-bank-of-cyprus"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_news_0001",
+    "topic": "NEWS",
+    "title_el": "Επικαιρότητα με ημερομηνία",
+    "title": {
+      "ru": "Текущие события с указанием даты",
+      "en": "Current affairs with dates"
+    },
+    "body_el": "Η ενότητα έχει ελεγχθεί στις 29 Νοεμβρίου 2026. Η Κύπρος προήδρευσε του Συμβουλίου της ΕΕ από τον Ιανουάριο έως τον Ιούνιο 2026, στην τριάδα με Πολωνία και Δανία. Την 1η Ιουλίου ακολούθησε η Ιρλανδία.\nΠρόεδρος της Δημοκρατίας είναι ο Νίκος Χριστοδουλίδης και ο Κώστας Καδής έχει το χαρτοφυλάκιο Αλιείας και Ωκεανών στην Ευρωπαϊκή Επιτροπή. Η Λάρνακα έχει οριστεί Πολιτιστική Πρωτεύουσα της Ευρώπης για το 2030. Η μελλοντική διοργάνωση διαφέρει από ένα γεγονός που ήδη έγινε. Τα μεταβαλλόμενα στοιχεία χρειάζονται νέα επαλήθευση.",
+    "body": {
+      "ru": "Раздел проверен 29 ноября 2026 года. Кипр председательствовал в Совете ЕС с января по июнь 2026 года в тройке с Польшей и Данией. С 1 июля председательство перешло к Ирландии.\nПрезидент республики — Никос Христодулидис; Костас Кадис отвечает в Еврокомиссии за рыболовство и океаны. Ларнака назначена культурной столицей Европы на 2030 год. Назначение на будущий год не означает, что мероприятие уже состоялось. Должности и другие меняющиеся сведения имеют срок перепроверки; после него соответствующие вопросы исключаются из новых занятий.",
+      "en": "This section was checked on 29 November 2026. Cyprus chaired the Council of the EU from January to June 2026 in a trio with Poland and Denmark. Ireland took over on 1 July.\nThe republic's President is Nikos Christodoulides; Costas Kadis holds the Fisheries and Oceans portfolio in the Commission. Larnaka has been designated a European Capital of Culture for 2030. A future designation does not mean that the event has already happened. Offices and other changing information have review deadlines; affected questions leave new practice sessions after expiry."
+    },
+    "question_ids": [
+      "cyq_news_0001",
+      "cyq_news_0002",
+      "cyq_news_0003",
+      "cyq_news_0004",
+      "cyq_news_0005",
+      "cyq_news_0006",
+      "cyq_news_0007",
+      "cyq_news_0008",
+      "cyq_news_0009",
+      "cyq_news_0010"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — Presidency schedule and trios",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/"
+    },
+    "additional_sources": [
+      {
+        "kind": "institutional",
+        "title": "Cyprus Presidency — Cyprus in the EU",
+        "url": "https://cyprus-presidency.consilium.europa.eu/en/presidency/cyprus-in-the-eu/"
+      },
+      {
+        "kind": "official",
+        "title": "UNESCO — Commandaria wine, inscription 2025",
+        "url": "https://ich.unesco.org/en/RL/02288"
+      },
+      {
+        "kind": "official",
+        "title": "Presidency of the Republic — Official news, checked 29 November 2026",
+        "url": "https://www.gov.cy/en/president-of-the-republic-presidency/"
+      },
+      {
+        "kind": "official",
+        "title": "Irish Council presidency — Ireland in the EU, July–December 2026",
+        "url": "https://irish-presidency.consilium.europa.eu/en/presidency/ireland-in-the-european-union/"
+      },
+      {
+        "kind": "official",
+        "title": "European Commission — Costas Kadis, 2024–2029 portfolio",
+        "url": "https://commission.europa.eu/about/organisation/college-commissioners/costas-kadis_en"
+      },
+      {
+        "kind": "official",
+        "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+      },
+      {
+        "kind": "official",
+        "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+        "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+      },
+      {
+        "kind": "official",
+        "title": "Council of the EU — List of presidencies, Cyprus 2026",
+        "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+      },
+      {
+        "kind": "official",
+        "title": "Council of the EU — Presidency schedule and trios",
+        "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_trad_0001",
+    "topic": "TRAD",
+    "title_el": "Ζωντανή κληρονομιά και μνημεία",
+    "title": {
+      "ru": "Живое наследие и памятники",
+      "en": "Living heritage and monuments"
+    },
+    "body_el": "Η Πάφος, η Χοιροκοιτία και οι τοιχογραφημένες εκκλησίες του Τροόδους ανήκουν στον Κατάλογο Παγκόσμιας Κληρονομιάς. Τα λευκαρίτικα, τα τσιαττιστά και άλλες ζωντανές παραδόσεις ανήκουν σε διαφορετικό πλαίσιο άυλης κληρονομιάς. Ο εθνικός κατάλογος δεν είναι ίδιος με τον διεθνή.\nΗ τοπική κουζίνα περιλαμβάνει χαλλούμι, ανάρη, κουπέπια, αφέλια και τραχανά. Η κουμανδαρία είναι γλυκό κρασί και η ζιβανία απόσταγμα. Σύνδεσε φαγητά με υλικά και τέχνες με τόπους, χωρίς να αντιμετωπίζεις θρησκευτικούς θρύλους ως αποδεδειγμένα ιστορικά γεγονότα.",
+    "body": {
+      "ru": "Пафос, Хирокития и расписные церкви Троодоса входят в Список всемирного наследия. Лефкарское кружево, тсьяттиста и другие живые традиции относятся к отдельной системе нематериального наследия. Национальный реестр и международный список не совпадают.\nМестная кухня включает халлуми, анари, купепья, афелья и траханас. Коммандария — сладкое вино, зивания — дистиллят. Связывайте блюда с ингредиентами, ремёсла — с местами. Религиозные предания следует отличать от документально подтверждённых исторических событий.",
+      "en": "Paphos, Choirokoitia and the Painted Churches in the Troodos Region are World Heritage properties. Lefkara lace, tsiattista and other living traditions belong to a separate intangible-heritage framework. The national inventory and international list are not the same.\nLocal food includes halloumi, anari, koupepia, afelia and trahanas. Commandaria is a sweet wine; Zivania is a distillate. Connect dishes with ingredients and crafts with places. Distinguish religious traditions from documented historical events."
+    },
+    "question_ids": [
+      "cyq_trad_0001",
+      "cyq_trad_0002",
+      "cyq_trad_0003",
+      "cyq_trad_0004",
+      "cyq_trad_0005",
+      "cyq_trad_0006",
+      "cyq_trad_0007",
+      "cyq_trad_0008",
+      "cyq_trad_0009",
+      "cyq_trad_0010",
+      "cyq_trad_0011",
+      "cyq_trad_0012",
+      "cyq_trad_0013",
+      "cyq_trad_0014",
+      "cyq_trad_0015",
+      "cyq_trad_0016",
+      "cyq_trad_0017",
+      "cyq_trad_0018",
+      "cyq_trad_0019",
+      "cyq_trad_0020",
+      "cyq_trad_0021",
+      "cyq_trad_0022",
+      "cyq_trad_0023",
+      "cyq_trad_0024",
+      "cyq_trad_0025",
+      "cyq_trad_0026",
+      "cyq_trad_0027",
+      "cyq_trad_0028",
+      "cyq_trad_0029",
+      "cyq_trad_0030",
+      "cyq_trad_0031",
+      "cyq_trad_0032",
+      "cyq_trad_0033",
+      "cyq_trad_0034",
+      "cyq_trad_0035",
+      "cyq_trad_0036",
+      "cyq_trad_0037",
+      "cyq_trad_0038",
+      "cyq_trad_0039",
+      "cyq_trad_0040",
+      "cyq_trad_0041",
+      "cyq_trad_0042",
+      "cyq_trad_0043",
+      "cyq_trad_0044",
+      "cyq_trad_0045",
+      "cyq_trad_0046",
+      "cyq_trad_0047",
+      "cyq_trad_0048",
+      "cyq_trad_0049",
+      "cyq_trad_0050"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "UNESCO — Cyprus World Heritage properties",
+      "url": "https://whc.unesco.org/en/statesparties/cy/"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Traditional handicrafts",
+        "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/traditional-handicrafts/"
+      },
+      {
+        "kind": "official",
+        "title": "Larnaka Municipality — Folk Creativity Centre",
+        "url": "https://www.larnaka.org.cy/en/information/cultural-activities-initiatives/folk-creativity-centre/"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus National Commission for UNESCO — Tsiattista description",
+        "url": "https://www.unesco.org.cy/DocumentStream.aspx?ObjectID=4795&ObjectType=Document"
+      },
+      {
+        "kind": "official",
+        "title": "UNESCO — Art of dry stone construction",
+        "url": "https://ich.unesco.org/en/RL/art-of-dry-stone-construction-knowledge-and-techniques-02106"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus National Commission for UNESCO — Byzantine Chant",
+        "url": "https://www.unesco.org.cy/Programmes-Byzantine_Chant,EN-PROGRAMMES-04-02-03-22,EN"
+      },
+      {
+        "kind": "official",
+        "title": "UNESCO — Mediterranean diet",
+        "url": "https://ich.unesco.org/en/lists?RL=00884"
+      },
+      {
+        "kind": "official",
+        "title": "UNESCO — Cyprus World Heritage properties",
+        "url": "https://whc.unesco.org/en/statesparties/cy/"
+      },
+      {
+        "kind": "official",
+        "title": "UNESCO — Choirokoitia",
+        "url": "https://whc.unesco.org/en/list/848"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Pafos mosaics",
+        "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/pafos-paphos-mosaics/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Culture booklet 2026",
+        "url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/Culture-Booklet_ENG_web.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Theatre of Kourion",
+        "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/theatre-of-kourion/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Guide to Cyprus (2026), beaches",
+        "url": "https://www.visitcyprus.com/wp-content/uploads/2026/01/New-Guide-To-Cyprus-Booklet_EN_web.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Omodos village",
+        "url": "https://www.visitcyprus.com/places-to-go/villages/omodos-village-3/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Agios Lazaros Church",
+        "url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Agios Neophytos Monastery Museum",
+        "url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/agios-neophytos-monastery-museum/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Accessible Cyprus, places of worship",
+        "url": "https://www.visitcyprus.com/wp-content/uploads/2025/03/accessible_cyprus.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Department of Agriculture — Gastronomical map, March 2025",
+        "url": "https://www.moa.gov.cy/MOA/DA/DA.NSF/All/462FD98FA2BF29D5C225883300230C96/%24file/GASTRONOMICAL%20_MAP_EN.pdf?OpenElement="
+      },
+      {
+        "kind": "institutional",
+        "title": "European Commission — Implementing Regulation (EU) 2021/591",
+        "url": "https://eur-lex.europa.eu/eli/reg_impl/2021/591/oj"
+      },
+      {
+        "kind": "institutional",
+        "title": "UNESCO — Painted Churches in the Troodos Region, property 351",
+        "url": "https://whc.unesco.org/en/list/351/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Cyprus coffee",
+        "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/"
+      },
+      {
+        "kind": "official",
+        "title": "Department of Agriculture — Labels of taste: Zivania",
+        "url": "https://publications.gov.cy/assets/user/publications/Labels%20of%20Taste/Labels_of_taste.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Soutzoukos",
+        "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce/soutzoukos/"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Seasonal recipes: September, palouzes",
+        "url": "https://www.visitcyprus.com/wp-content/uploads/2020/11/english_web_2022.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Traditional dishes of Cyprus, 2026",
+        "url": "https://publications.gov.cy/en/assets/user/publications/2026/2026_117/HTML/28/"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus Tourism Organisation — Flavours of Cyprus, glossary",
+        "url": "https://www.mfa.gov.cy/mfa/highcom/highcom_newdelhi.nsf/all/3AF861EE6C2042E0C2257A4D0037CD2B/%24file/Flavours%20of%20Cyprus.pdf?openelement="
+      },
+      {
+        "kind": "official",
+        "title": "Department of Agriculture — Gastronomical map, UNESCO nomination archive",
+        "url": "https://ich.unesco.org/doc/src/16811.pdf?v=1340625542"
+      },
+      {
+        "kind": "official",
+        "title": "European Commission — Kolokasi Sotiras specification",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A52016XC0319%2801%29"
+      },
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Local recipes",
+        "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-recipes/"
+      },
+      {
+        "kind": "academic",
+        "title": "Cyprus Food Virtual Museum — Louvi",
+        "url": "https://www.cyprusfoodmuseum.com/en/sylloges/trofima/louvin"
+      },
+      {
+        "kind": "official",
+        "title": "Limassol Municipality — Cultural events",
+        "url": "https://www.limassol.org.cy/en/ekdiloseis-dimou"
+      },
+      {
+        "kind": "official",
+        "title": "Limassol Municipality — Wine festival",
+        "url": "https://www.limassol.org.cy/en/wine-festival"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus National Commission for UNESCO — Kataklysmos national inventory entry",
+        "url": "https://www.unesco.org.cy/Programmes-The_Kataklysmos_Fair_celebrating_Pentecost,EN-PROGRAMMES-04-02-03-12,EN"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_econ_0001",
+    "topic": "ECON",
+    "title_el": "Υπηρεσίες, εμπόριο και βασικοί δείκτες",
+    "title": {
+      "ru": "Услуги, торговля и основные показатели",
+      "en": "Services, trade and basic indicators"
+    },
+    "body_el": "Οι υπηρεσίες έχουν το μεγαλύτερο μερίδιο στην κυπριακή οικονομία. Ο τουρισμός και η ναυτιλία είναι σημαντικές δραστηριότητες. Η γεωργία παράγει προϊόντα και η μεταποίηση τα μετατρέπει σε άλλα, όπως γάλα σε τυρί.\nΕξαγωγές και εισαγωγές περιγράφουν διαφορετικές εμπορικές ροές. Το ΑΕΠ μετρά την παραγωγή της οικονομίας, ενώ ο πληθωρισμός αφορά γενική άνοδο τιμών. Κατά τον έλεγχο της 29ης Νοεμβρίου 2026 ο κανονικός ΦΠΑ είναι 19%, αλλά υπάρχουν άλλοι συντελεστές και απαλλαγές. Το μάθημα εξηγεί έννοιες, όχι τον φόρο συγκεκριμένης συναλλαγής.",
+    "body": {
+      "ru": "Услуги занимают наибольшую долю в экономике Кипра. Среди значимых направлений — туризм и судоходство. Сельское хозяйство производит сырьё, а переработка превращает его в другие продукты, например молоко в сыр.\nЭкспорт и импорт описывают разные торговые потоки. ВВП измеряет производство экономики, инфляция — общий рост цен. На дату проверки, 29 ноября 2026 года, стандартный НДС составляет 19%, но существуют другие ставки и освобождения. Урок объясняет понятия и не определяет налог конкретной сделки.",
+      "en": "Services account for the largest share of Cyprus's economy. Tourism and shipping are significant activities. Agriculture produces raw materials and processing turns them into other products, such as milk into cheese.\nExports and imports describe different trade flows. GDP measures economic production; inflation concerns a broad rise in prices. As checked on 29 November 2026, standard VAT is 19%, with other rates and exemptions also applying. This lesson explains concepts rather than determining the tax on a particular transaction."
+    },
+    "question_ids": [
+      "cyq_econ_0001",
+      "cyq_econ_0002",
+      "cyq_econ_0003",
+      "cyq_econ_0004",
+      "cyq_econ_0005",
+      "cyq_econ_0006",
+      "cyq_econ_0007",
+      "cyq_econ_0008",
+      "cyq_econ_0009",
+      "cyq_econ_0010",
+      "cyq_econ_0011",
+      "cyq_econ_0012",
+      "cyq_econ_0013",
+      "cyq_econ_0014",
+      "cyq_econ_0015",
+      "cyq_econ_0016",
+      "cyq_econ_0017",
+      "cyq_econ_0018",
+      "cyq_econ_0019",
+      "cyq_econ_0020"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+      "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Ministry of Finance — Investor presentation, November 2025, economic structure in 2024",
+        "url": "https://www.mof.gov.cy/mof/pdmo/pdmo.nsf/6B8C5026F3AE168BC2258345003BAFEF/%24file/Investor%20Presentation%20Nov%2025.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Shipping Deputy Ministry — Types of registration",
+        "url": "https://www.gov.cy/dms/en/types-of-registration/"
+      },
+      {
+        "kind": "official",
+        "title": "Public Works Department — National Land Transport Strategy, December 2025, page 27",
+        "url": "https://www.mcw.gov.cy/mtcw/pwd/pwd.nsf/657C6CBA3FCA3041C2258A1B00306323/%24file/National%20Land%20Transport%20Strategy_Final%20-%20Dec2025_.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "CYSTAT — Foreign trade statistics, January–August 2026 domestic exports",
+        "url": "https://www.gov.cy/en/economy-and-finance/foreign-trade-statistics-provisional-data-for-september-2026-and-final-data-for-august-2026/"
+      },
+      {
+        "kind": "official",
+        "title": "European Central Bank — ECB, ESCB and the Eurosystem",
+        "url": "https://www.ecb.europa.eu/ecb/orga/escb/html/index.en.html"
+      },
+      {
+        "kind": "official",
+        "title": "European Central Bank — What is inflation?",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+      },
+      {
+        "kind": "official",
+        "title": "Eurostat — GDP for beginners",
+        "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/gross-domestic-product"
+      },
+      {
+        "kind": "official",
+        "title": "Tax Department — VAT rates, checked 29 November 2026",
+        "url": "https://www.gov.cy/mof-tax/documents/syntelestes-f-p-a/"
+      },
+      {
+        "kind": "official",
+        "title": "Gov.cy — Value added tax services",
+        "url": "https://www.gov.cy/services/periousia-kai-forologia/emmesh-forologia-fpa/"
+      },
+      {
+        "kind": "official",
+        "title": "CYSTAT — Annual national accounts 2025, production categories",
+        "url": "https://library.cystat.gov.cy/NEW/National_Accounts-Annual-2025-EN-020326.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Department of Agriculture — Viticulture and oenology",
+        "url": "https://www.moa.gov.cy/moa/da/da.nsf/viticultureoenology_en/viticultureoenology_en"
+      },
+      {
+        "kind": "official",
+        "title": "Eurostat — Milk and milk products methodology",
+        "url": "https://ec.europa.eu/eurostat/cache/metadata/EN/apro_mk_esqrs.htm"
+      },
+      {
+        "kind": "official",
+        "title": "Statistical Service — Tourism Statistics 2025",
+        "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+      },
+      {
+        "kind": "official",
+        "title": "Eurostat — Trade in goods for beginners",
+        "url": "https://ec.europa.eu/eurostat/web/european-statistics-learning-hub/statistics-for-beginners/trade-in-goods"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_health_0001",
+    "topic": "HEALTH",
+    "title_el": "Πρόσβαση στην υγεία",
+    "title": {
+      "ru": "Доступ к медицинским услугам",
+      "en": "Access to healthcare"
+    },
+    "body_el": "Το ΓεΣΥ σημαίνει Γενικό Σύστημα Υγείας και το διαχειρίζεται ο Οργανισμός Ασφάλισης Υγείας. Η εφαρμογή άρχισε με εξωνοσοκομειακές υπηρεσίες το 2019 και επεκτάθηκε σε ενδονοσοκομειακές το 2020. Ο προσωπικός γιατρός είναι συνήθως το πρώτο σημείο επαφής και μπορεί να δώσει παραπεμπτικό.\nΣε επείγουσα ανάγκη χρησιμοποιείται το 112. Τα φαρμακεία συνδέονται με τον πράσινο σταυρό και οι εφημερίες ελέγχονται στον τρέχοντα κατάλογο. Τα ΤΑΕΠ αφορούν ατυχήματα και επείγοντα περιστατικά. Η ενότητα μαθαίνει υπηρεσίες και όρους, όχι διάγνωση ή θεραπεία.",
+    "body": {
+      "ru": "ГеСИ означает «Общая система здравоохранения»; ею управляет Организация медицинского страхования. Амбулаторный этап начался в 2019 году, стационарный — в 2020-м. Личный врач обычно служит первой точкой обращения и может выдать направление к специалисту.\nПри экстренной ситуации используют 112. Аптеки узнают по зелёному кресту; дежурную аптеку ищут в актуальном расписании. ТАЕП — отделение травм и неотложной помощи. Раздел знакомит с учреждениями и терминами, а не с диагностикой и лечением.",
+      "en": "GeSY means General Healthcare System and is managed by the Health Insurance Organisation. Outpatient services began in 2019 and inpatient services followed in 2020. The personal doctor is usually the first point of contact and can issue a specialist referral.\nUse 112 for emergencies. Pharmacies are associated with a green cross; consult the current roster for an on-duty pharmacy. TAEP means an accident and emergency department. This section teaches services and terminology, not diagnosis or treatment."
+    },
+    "question_ids": [
+      "cyq_health_0001",
+      "cyq_health_0002",
+      "cyq_health_0003",
+      "cyq_health_0004",
+      "cyq_health_0005",
+      "cyq_health_0006",
+      "cyq_health_0007",
+      "cyq_health_0008",
+      "cyq_health_0009",
+      "cyq_health_0010",
+      "cyq_health_0011",
+      "cyq_health_0012",
+      "cyq_health_0013",
+      "cyq_health_0014",
+      "cyq_health_0015"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Health Insurance Organisation — General Healthcare System brochure",
+      "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Health and safety",
+        "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Health Insurance Organisation — General Healthcare System brochure",
+        "url": "https://www.gesy.org.cy/sites/Sites?d=Desktop&locale=en_US&lookuphost=%2Fen-us%2F&lookuppage=annualreport%2Fbasic-brochure-english-0.pdf"
+      },
+      {
+        "kind": "official",
+        "title": "Statistical Service — Health and Hospital Statistics 2024",
+        "url": "https://www.gov.cy/en/economy-and-finance/health-and-hospital-statistics-2024/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_holidays_0001",
+    "topic": "HOLIDAYS",
+    "title_el": "Σταθερές και κινητές αργίες",
+    "title": {
+      "ru": "Постоянные и переходящие праздники",
+      "en": "Fixed and movable holidays"
+    },
+    "body_el": "Η ανακήρυξη της Δημοκρατίας έγινε στις 16 Αυγούστου 1960, αλλά η Ημέρα Ανεξαρτησίας γιορτάζεται την 1η Οκτωβρίου. Σταθερές αργίες είναι τα Θεοφάνια στις 6 Ιανουαρίου, η Πρωτομαγιά και τα Χριστούγεννα στις 25 Δεκεμβρίου.\nΗ Καθαρά Δευτέρα και οι πασχαλινές ημέρες αλλάζουν ημερομηνία. Ο Κατακλυσμός συνδέεται με την Πεντηκοστή και τη Δευτέρα του Αγίου Πνεύματος. Μάθε τη σειρά των ημερών, χωρίς να υποθέτεις ότι κάθε αργία έχει το ίδιο ωράριο για όλα τα καταστήματα.",
+    "body": {
+      "ru": "Республика провозглашена 16 августа 1960 года, но День независимости отмечают 1 октября. Среди праздников с постоянной датой — Богоявление 6 января, Первомай и Рождество 25 декабря.\nЧистый понедельник и пасхальные дни ежегодно меняют дату. Катаклизмос связан с Пятидесятницей и Днём Святого Духа в понедельник. Запомните последовательность: Страстная пятница, Пасхальное воскресенье, Пасхальный понедельник. Не предполагается единое расписание для всех магазинов: часы работы нужно проверять отдельно.",
+      "en": "The republic was proclaimed on 16 August 1960, but Independence Day is celebrated on 1 October. Fixed-date holidays include Epiphany on 6 January, May Day and Christmas on 25 December.\nGreen Monday and Easter holidays move each year. Kataklysmos is associated with Pentecost and Whit Monday. Remember the sequence: Good Friday, Easter Sunday, Easter Monday. Shops do not all share one timetable; check opening hours separately."
+    },
+    "question_ids": [
+      "cyq_holidays_0001",
+      "cyq_holidays_0002",
+      "cyq_holidays_0003",
+      "cyq_holidays_0004",
+      "cyq_holidays_0005",
+      "cyq_holidays_0006",
+      "cyq_holidays_0007",
+      "cyq_holidays_0008",
+      "cyq_holidays_0009",
+      "cyq_holidays_0010",
+      "cyq_holidays_0011",
+      "cyq_holidays_0012",
+      "cyq_holidays_0013",
+      "cyq_holidays_0014",
+      "cyq_holidays_0015"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Time, working hours and holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Public Holidays",
+        "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+      },
+      {
+        "kind": "official",
+        "title": "Ministry of Interior — national anniversaries of 25 March 1821 and 1 April 1955",
+        "url": "https://www.gov.cy/esoterika-themata/panigyrikos-logos-tou-ypourgou-esoterikon-k-konstantinou-ioannou-stous-eortasmous-ton-ethnikon-epeteion-tis-25is-martiou-1821-kai-tis-1is-apriliou-1955-sti-larnaka/"
+      },
+      {
+        "kind": "official",
+        "title": "National Guard — commemoration of 28 October 1940",
+        "url": "https://www.gov.cy/army/mi-katigoriopoiimeno/imerisia-diatagi-archigoy-ethnikis-froyras-tis-28is-okt-2025/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_transport_0001",
+    "topic": "TRANSPORT",
+    "title_el": "Μετακίνηση και οδικοί κανόνες",
+    "title": {
+      "ru": "Транспорт и дорожные правила",
+      "en": "Transport and road rules"
+    },
+    "body_el": "Στην Κύπρο οδηγούμε αριστερά. Οι επιβάτες αυτοκινήτου φορούν ζώνη και οι αναβάτες μοτοσικλέτας κράνος. Τα γενικά ανώτατα όρια είναι 100 χλμ./ώρα στον αυτοκινητόδρομο και 50 σε κατοικημένη περιοχή, εκτός αν η σήμανση ορίζει διαφορετικά.\nΤα υπεραστικά λεωφορεία συνδέουν πόλεις και τα αγροτικά εξυπηρετούν χωριά. Δεν λειτουργεί δημόσιος σιδηρόδρομος. Για σημερινά δρομολόγια ελέγχουμε τον πάροχο. Στα αστικά ταξί χρησιμοποιείται ταξίμετρο. Τα συνήθη ενοικιαζόμενα αυτοκίνητα έχουν κόκκινες πινακίδες.",
+    "body": {
+      "ru": "На Кипре левостороннее движение. Пассажиры автомобиля используют ремни, водитель и пассажир мотоцикла — шлемы. Общие максимальные ограничения: 100 км/ч на автомагистрали и 50 км/ч в населённом пункте, если знаками не установлено иное.\nМеждугородние автобусы соединяют города, сельские линии обслуживают деревни. Действующей общественной железной дороги нет. Актуальные рейсы проверяют у перевозчика. В городских такси используют таксометр; обычные прокатные машины имеют красные номера.",
+      "en": "Cyprus drives on the left. Car occupants wear seat belts; motorcycle riders and passengers wear helmets. General maximum limits are 100 km/h on motorways and 50 km/h in built-up areas unless signs specify otherwise.\nIntercity buses connect towns and rural routes serve villages. There is no operating public railway. Check the operator for current services. Urban taxis use a taximeter; ordinary rental cars have red number plates."
+    },
+    "question_ids": [
+      "cyq_transport_0001",
+      "cyq_transport_0002",
+      "cyq_transport_0003",
+      "cyq_transport_0004",
+      "cyq_transport_0005",
+      "cyq_transport_0006",
+      "cyq_transport_0007",
+      "cyq_transport_0008",
+      "cyq_transport_0009",
+      "cyq_transport_0010",
+      "cyq_transport_0011",
+      "cyq_transport_0012",
+      "cyq_transport_0013",
+      "cyq_transport_0014",
+      "cyq_transport_0015"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Transportation",
+      "url": "https://www.visitcyprus.com/useful-info/transportation/"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Transportation",
+        "url": "https://www.visitcyprus.com/useful-info/transportation/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Visit Cyprus — Health & Safety, driving safely",
+        "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_lang_0001",
+    "topic": "LANG",
+    "title_el": "Γλώσσες και θρησκευτικές κοινότητες",
+    "title": {
+      "ru": "Языки и религиозные общины",
+      "en": "Languages and religious communities"
+    },
+    "body_el": "Οι επίσημες γλώσσες της Δημοκρατίας είναι η ελληνική και η τουρκική. Η αγγλική χρησιμοποιείται ευρέως αλλά δεν είναι επίσημη γλώσσα της Δημοκρατίας. Η ελληνική είναι επίσημη γλώσσα της ΕΕ, η τουρκική όχι.\nΤο Σύνταγμα αναγνωρίζει τις θρησκευτικές ομάδες Αρμενίων, Μαρωνιτών και Λατίνων. Η αρμενική και η κυπριακή μαρωνιτική αραβική καλύπτονται από τον ευρωπαϊκό χάρτη μειονοτικών γλωσσών. Οι Ελληνοκύπριοι είναι κατά πλειονότητα ορθόδοξοι και οι Τουρκοκύπριοι μουσουλμάνοι· αυτό δεν περιγράφει υποχρεωτικά κάθε άτομο.",
+    "body": {
+      "ru": "Официальные языки республики — греческий и турецкий. Английский широко распространён, но не является официальным языком республики. Греческий — официальный язык ЕС, турецкий — нет.\nКонституция признаёт религиозные группы армян, маронитов и латинян. Армянский и кипрский маронитский арабский охватываются Европейской хартией региональных или миноритарных языков. Большинство греков-киприотов православные, большинство турок-киприотов мусульмане; это не определяет убеждения каждого человека.",
+      "en": "The republic's official languages are Greek and Turkish. English is widely used but is not an official language of the republic. Greek is an official EU language; Turkish is not.\nThe Constitution recognises the Armenian, Maronite and Latin religious groups. Armenian and Cypriot Maronite Arabic are covered by the European Charter for Regional or Minority Languages. Most Greek Cypriots are Orthodox Christians and most Turkish Cypriots are Muslims; this does not determine every individual's beliefs."
+    },
+    "question_ids": [
+      "cyq_lang_0001",
+      "cyq_lang_0002",
+      "cyq_lang_0003",
+      "cyq_lang_0004",
+      "cyq_lang_0005",
+      "cyq_lang_0006",
+      "cyq_lang_0007",
+      "cyq_lang_0008",
+      "cyq_lang_0009",
+      "cyq_lang_0010"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Languages and religions",
+        "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+      },
+      {
+        "kind": "institutional",
+        "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+        "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+      },
+      {
+        "kind": "official",
+        "title": "Press and Information Office — Cyprus at a Glance (2018), stable cultural facts only",
+        "url": "https://publications.gov.cy/en/assets/user/publications/GAAG/CAAG_EN_2018/files/assets/common/downloads/Cyprus%20at%20a%20Glance_AR.pdf?uni=3c14eb97fcd21de4b5094111a1935290"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Union — Cyprus country profile",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_entry_0001",
+    "topic": "ENTRY",
+    "title_el": "Έγγραφα και επίσημες πληροφορίες εισόδου",
+    "title": {
+      "ru": "Документы и официальные правила въезда",
+      "en": "Documents and official entry information"
+    },
+    "body_el": "Οι πολίτες της ΕΕ μπορούν να χρησιμοποιούν έγκυρο διαβατήριο ή εθνικό δελτίο ταυτότητας με φωτογραφία και ιθαγένεια. Η ανάγκη θεώρησης εξαρτάται από την περίπτωση και ελέγχεται στο Υπουργείο Εξωτερικών ή στο προξενείο. Η θεώρηση δεν εγγυάται αυτόματα την είσοδο.\nΓια μεταφορά μετρητών συνολικής αξίας 10.000 ευρώ ή περισσότερο απαιτείται τελωνειακή δήλωση κατά την είσοδο ή έξοδο. Για κατοικίδια ελέγχουμε τις Κτηνιατρικές Υπηρεσίες, το μικροτσίπ και τα έγγραφα εμβολιασμού. Οι λεπτομέρειες χρειάζονται επανέλεγχο πριν από πραγματικό ταξίδι.",
+    "body": {
+      "ru": "Граждане ЕС могут использовать действительный паспорт либо национальное удостоверение личности с фотографией и гражданством. Необходимость визы зависит от обстоятельств; сведения проверяют в МИД или консульстве. Виза сама по себе не гарантирует въезд.\nПри ввозе или вывозе наличных общей стоимостью 10 000 евро и более требуется таможенная декларация. Для поездки с животным проверяют требования ветеринарной службы, микрочип и документы о вакцинации. Материал проверен 29 ноября 2026 года; перед реальной поездкой следует сверить действующие требования для своего случая.",
+      "en": "EU citizens may use a valid passport or national identity card showing a photograph and nationality. Visa requirements depend on the circumstances; check the Foreign Ministry or consulate. A visa alone does not guarantee entry.\nCarrying cash worth €10,000 or more into or out of the republic requires a customs declaration. For pets, check Veterinary Services requirements, microchip identification and vaccination documents. This material was checked on 29 November 2026; before an actual journey, verify the current requirements for your circumstances."
+    },
+    "question_ids": [
+      "cyq_entry_0001",
+      "cyq_entry_0002",
+      "cyq_entry_0003",
+      "cyq_entry_0004",
+      "cyq_entry_0005",
+      "cyq_entry_0006",
+      "cyq_entry_0007",
+      "cyq_entry_0008",
+      "cyq_entry_0009",
+      "cyq_entry_0010"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Foreign Affairs — Visas",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Entry requirements",
+        "url": "https://www.visitcyprus.com/useful-info/entry-requirements/"
+      },
+      {
+        "kind": "official",
+        "title": "Gov.cy — Visa requirements and EU citizens",
+        "url": "https://www.gov.cy/en/information/visas/"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus Customs — Cash controls",
+        "url": "https://www.mof.gov.cy/mof/customs/customs.nsf/All/AC17588A160C442BC2258725003108F9?OpenDocument=&print="
+      },
+      {
+        "kind": "official",
+        "title": "Veterinary Services — Non-commercial movements of pet animals",
+        "url": "https://www.moa.gov.cy/moa/VS/vs.nsf/vs07_en/vs07_en?OpenDocument=&print="
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_telecom_0001",
+    "topic": "TELECOM",
+    "title_el": "Τηλέφωνο, διαδίκτυο και ταχυδρομείο",
+    "title": {
+      "ru": "Телефон, интернет и почта",
+      "en": "Phone, internet and post"
+    },
+    "body_el": "Ο διεθνής τηλεφωνικός κωδικός της Κύπρου είναι +357. Ένας συνηθισμένος εθνικός αριθμός έχει οκτώ ψηφία. Από σταθερό τηλέφωνο, για διεθνή κλήση χρησιμοποιείται συνήθως το πρόθεμα 00 πριν από τον κωδικό χώρας.\nΗ CYTA έχει ιστορικό ρόλο αλλά δεν είναι ο μόνος πάροχος. Η αγορά τηλεπικοινωνιών απελευθερώθηκε το 2003. Ο αρμόδιος Επίτροπος εποπτεύει ηλεκτρονικές επικοινωνίες και ταχυδρομεία. Τα δημόσια γραμματοκιβώτια είναι κίτρινα και ο ταχυδρομικός κώδικας ελέγχεται στην επίσημη υπηρεσία των Κυπριακών Ταχυδρομείων.",
+    "body": {
+      "ru": "Международный телефонный код Кипра — +357. Обычный национальный номер содержит восемь цифр. При международном звонке со стационарного телефона перед кодом страны обычно набирают 00.\nCYTA играет историческую роль, но не является единственным провайдером. Рынок телекоммуникаций либерализован в 2003 году. Уполномоченный регулятор отвечает за электронные коммуникации и почтовые услуги. Общедоступные почтовые ящики жёлтые; индекс проверяют через официальный сервис Cyprus Post.",
+      "en": "Cyprus's international calling code is +357. A standard national number has eight digits. International calls from a landline normally use 00 before the country code.\nCYTA has a historic role but is not the only provider. The telecommunications market was liberalised in 2003. The responsible regulator oversees electronic communications and postal services. Public letterboxes are yellow; check postcodes through the official Cyprus Post service."
+    },
+    "question_ids": [
+      "cyq_telecom_0001",
+      "cyq_telecom_0002",
+      "cyq_telecom_0003",
+      "cyq_telecom_0004",
+      "cyq_telecom_0005",
+      "cyq_telecom_0006",
+      "cyq_telecom_0007",
+      "cyq_telecom_0008",
+      "cyq_telecom_0009",
+      "cyq_telecom_0010"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Communications",
+      "url": "https://www.visitcyprus.com/useful-info/communications/"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Communications",
+        "url": "https://www.visitcyprus.com/useful-info/communications/"
+      },
+      {
+        "kind": "official",
+        "title": "Cyprus Post — Postal code search",
+        "url": "https://www.cypruspost.post/en/find-postal-codes"
+      },
+      {
+        "kind": "institutional",
+        "title": "Cyta — Chronology of Telecommunications",
+        "url": "https://www.cyta.com.cy/chronology/en"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_climate_0001",
+    "topic": "CLIMATE",
+    "title_el": "Μεσογειακό κλίμα",
+    "title": {
+      "ru": "Средиземноморский климат",
+      "en": "Mediterranean climate"
+    },
+    "body_el": "Η Κύπρος έχει μακρύ, ξηρό καλοκαίρι και ήπιο, πιο βροχερό χειμώνα. Οι περισσότερες βροχές πέφτουν τον χειμώνα. Στο Τρόοδος μπορεί να χιονίσει και το καλοκαίρι τα βουνά είναι συνήθως πιο δροσερά από τις χαμηλές περιοχές.\nΙούλιος και Αύγουστος είναι συνήθως οι θερμότεροι μήνες, ενώ ο Ιανουάριος ο ψυχρότερος. Η άνοιξη και το φθινόπωρο είναι σχετικά σύντομα. Αυτές είναι κλιματικές τάσεις, όχι πρόγνωση για συγκεκριμένη ημέρα ούτε εγγύηση ότι δεν θα υπάρξουν ακραία φαινόμενα.",
+    "body": {
+      "ru": "Для Кипра характерны долгое сухое лето и мягкая, более дождливая зима. Большая часть дождей выпадает зимой. В Троодосе возможен снег; летом в горах обычно прохладнее, чем в низменных районах.\nИюль и август обычно самые жаркие месяцы, январь — самый холодный. Весна и осень относительно короткие. Это климатические закономерности, а не прогноз на конкретный день и не гарантия отсутствия экстремальной погоды.",
+      "en": "Cyprus has a long, dry summer and a mild, wetter winter. Most rain falls in winter. Snow can occur in Troodos, and mountains are usually cooler than lowland areas in summer.\nJuly and August are normally the hottest months and January the coldest. Spring and autumn are relatively short. These are climate patterns, not a forecast for a particular day or a guarantee against extreme weather."
+    },
+    "question_ids": [
+      "cyq_climate_0001",
+      "cyq_climate_0002",
+      "cyq_climate_0003",
+      "cyq_climate_0004",
+      "cyq_climate_0005",
+      "cyq_climate_0006",
+      "cyq_climate_0007",
+      "cyq_climate_0008",
+      "cyq_climate_0009",
+      "cyq_climate_0010"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Climate and weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "additional_sources": [
+      {
+        "kind": "institutional",
+        "title": "Visit Cyprus — Climate & weather",
+        "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyl_currency_0001",
+    "topic": "CURRENCY",
+    "title_el": "Από τη λίρα στο ευρώ",
+    "title": {
+      "ru": "От фунта к евро",
+      "en": "From the pound to the euro"
+    },
+    "body_el": "Η Κυπριακή Δημοκρατία χρησιμοποιεί το ευρώ από την 1η Ιανουαρίου 2008. Πριν χρησιμοποιούσε την κυπριακή λίρα. Η αμετάκλητη ισοτιμία ήταν 1 ευρώ = 0,585274 κυπριακές λίρες. Ένα ευρώ διαιρείται σε 100 λεπτά.\nΞεχώρισε την ένταξη στην ΕΕ το 2004 από την υιοθέτηση του ευρώ το 2008. Η παλιά ισοτιμία μετατροπής είναι ιστορικό στοιχείο και όχι σημερινή προσφορά συναλλάγματος. Τα τραπεζογραμμάτια και τα κέρματα είναι διαφορετικές μορφές μετρητών.",
+    "body": {
+      "ru": "Республика Кипр использует евро с 1 января 2008 года. Ранее валютой был кипрский фунт. Необратимый курс перехода составлял 1 евро = 0,585274 кипрского фунта. Один евро делится на 100 центов.\nРазличайте вступление в ЕС в 2004 году и введение евро в 2008-м. Старый курс перехода — историческое значение, а не актуальное предложение обмена валют. Банкноты и монеты — разные формы наличных денег.",
+      "en": "The Republic of Cyprus has used the euro since 1 January 2008. Previously it used the Cyprus pound. The irrevocable conversion rate was €1 = CYP 0.585274. One euro is divided into 100 cents.\nDistinguish EU accession in 2004 from euro adoption in 2008. The old conversion rate is a historical figure, not a current foreign-exchange offer. Banknotes and coins are different forms of cash."
+    },
+    "question_ids": [
+      "cyq_currency_0001",
+      "cyq_currency_0002",
+      "cyq_currency_0003",
+      "cyq_currency_0004",
+      "cyq_currency_0005"
+    ],
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-11-29",
+    "valid_until": "2027-11-29",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Central Bank — Cyprus euro changeover",
+      "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+    },
+    "additional_sources": [
+      {
+        "kind": "official",
+        "title": "Deputy Ministry of Tourism — Money and currency",
+        "url": "https://www.visitcyprus.com/useful-info/money-currency/"
+      },
+      {
+        "kind": "institutional",
+        "title": "European Central Bank — Cyprus euro changeover",
+        "url": "https://www.ecb.europa.eu/euro/changeover/cyprus/html/index.en.html"
+      },
+      {
+        "kind": "institutional",
+        "title": "Cyprus EU Council Presidency — Cyprus in the EU",
+        "url": "https://cyprus-presidency.consilium.europa.eu/en/presidency/cyprus-in-the-eu/"
+      }
+    ],
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

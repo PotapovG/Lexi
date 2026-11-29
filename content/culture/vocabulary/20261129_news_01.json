@@ -1,0 +1,692 @@
+[
+  {
+    "id": "cyv_news_0001",
+    "topic": "NEWS",
+    "lemma_el": "η επικαιρότητα",
+    "translations": {
+      "ru": "текущие события",
+      "en": "current affairs"
+    },
+    "example_el": "Στην επικαιρότητα, μια είδηση μπορεί να βασίζεται σε επίσημη ανακοίνωση. Η επαλήθευση της αναφοράς είναι σημαντική.",
+    "example_translations": {
+      "ru": "В текущих событиях новость может основываться на официальном объявлении. Важно проверять ссылку на неё.",
+      "en": "In current affairs, a news item may be based on an official announcement. Verifying the reference matters."
+    },
+    "question_ids": [
+      "cyq_news_0003",
+      "cyq_news_0007",
+      "cyq_news_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0002",
+    "topic": "NEWS",
+    "lemma_el": "η είδηση",
+    "translations": {
+      "ru": "новость",
+      "en": "news item"
+    },
+    "example_el": "Στην επικαιρότητα, μια είδηση μπορεί να βασίζεται σε επίσημη ανακοίνωση. Η επαλήθευση της αναφοράς είναι σημαντική.",
+    "example_translations": {
+      "ru": "В текущих событиях новость может основываться на официальном объявлении. Важно проверять ссылку на неё.",
+      "en": "In current affairs, a news item may be based on an official announcement. Verifying the reference matters."
+    },
+    "question_ids": [
+      "cyq_news_0003",
+      "cyq_news_0007",
+      "cyq_news_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0003",
+    "topic": "NEWS",
+    "lemma_el": "η ανακοίνωση",
+    "translations": {
+      "ru": "объявление",
+      "en": "announcement"
+    },
+    "example_el": "Στην επικαιρότητα, μια είδηση μπορεί να βασίζεται σε επίσημη ανακοίνωση. Η επαλήθευση της αναφοράς είναι σημαντική.",
+    "example_translations": {
+      "ru": "В текущих событиях новость может основываться на официальном объявлении. Важно проверять ссылку на неё.",
+      "en": "In current affairs, a news item may be based on an official announcement. Verifying the reference matters."
+    },
+    "question_ids": [
+      "cyq_news_0003",
+      "cyq_news_0007",
+      "cyq_news_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0004",
+    "topic": "NEWS",
+    "lemma_el": "η αναφορά",
+    "translations": {
+      "ru": "ссылка, упоминание",
+      "en": "reference, mention"
+    },
+    "example_el": "Στην επικαιρότητα, μια είδηση μπορεί να βασίζεται σε επίσημη ανακοίνωση. Η επαλήθευση της αναφοράς είναι σημαντική.",
+    "example_translations": {
+      "ru": "В текущих событиях новость может основываться на официальном объявлении. Важно проверять ссылку на неё.",
+      "en": "In current affairs, a news item may be based on an official announcement. Verifying the reference matters."
+    },
+    "question_ids": [
+      "cyq_news_0003",
+      "cyq_news_0007",
+      "cyq_news_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0005",
+    "topic": "NEWS",
+    "lemma_el": "η επαλήθευση",
+    "translations": {
+      "ru": "проверка достоверности",
+      "en": "verification"
+    },
+    "example_el": "Στην επικαιρότητα, μια είδηση μπορεί να βασίζεται σε επίσημη ανακοίνωση. Η επαλήθευση της αναφοράς είναι σημαντική.",
+    "example_translations": {
+      "ru": "В текущих событиях новость может основываться на официальном объявлении. Важно проверять ссылку на неё.",
+      "en": "In current affairs, a news item may be based on an official announcement. Verifying the reference matters."
+    },
+    "question_ids": [
+      "cyq_news_0003",
+      "cyq_news_0007",
+      "cyq_news_0008"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Central Elections Service — Parliamentary Elections 2026, 22 May announcement",
+      "url": "https://www.gov.cy/en/internal-affairs/parliamentary-elections-2026-prohibition-of-the-distribution-of-leaflets-and-the-writing-of-slogans/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0006",
+    "topic": "NEWS",
+    "lemma_el": "πρόσφατος",
+    "translations": {
+      "ru": "недавний",
+      "en": "recent"
+    },
+    "example_el": "Μια πρόσφατη επίσημη ανακοίνωση ξεχωρίζει τα τρέχοντα γεγονότα από τα προγραμματισμένα. Ορισμένα στοιχεία είναι προσωρινά.",
+    "example_translations": {
+      "ru": "Недавнее официальное объявление отличает текущие события от запланированных. Некоторые данные предварительны.",
+      "en": "A recent official announcement distinguishes current events from scheduled ones. Some figures are provisional."
+    },
+    "question_ids": [
+      "cyq_news_0004",
+      "cyq_news_0006",
+      "cyq_news_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0007",
+    "topic": "NEWS",
+    "lemma_el": "τρέχων",
+    "translations": {
+      "ru": "текущий",
+      "en": "current"
+    },
+    "example_el": "Μια πρόσφατη επίσημη ανακοίνωση ξεχωρίζει τα τρέχοντα γεγονότα από τα προγραμματισμένα. Ορισμένα στοιχεία είναι προσωρινά.",
+    "example_translations": {
+      "ru": "Недавнее официальное объявление отличает текущие события от запланированных. Некоторые данные предварительны.",
+      "en": "A recent official announcement distinguishes current events from scheduled ones. Some figures are provisional."
+    },
+    "question_ids": [
+      "cyq_news_0004",
+      "cyq_news_0006",
+      "cyq_news_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0008",
+    "topic": "NEWS",
+    "lemma_el": "προγραμματισμένος",
+    "translations": {
+      "ru": "запланированный",
+      "en": "scheduled"
+    },
+    "example_el": "Μια πρόσφατη επίσημη ανακοίνωση ξεχωρίζει τα τρέχοντα γεγονότα από τα προγραμματισμένα. Ορισμένα στοιχεία είναι προσωρινά.",
+    "example_translations": {
+      "ru": "Недавнее официальное объявление отличает текущие события от запланированных. Некоторые данные предварительны.",
+      "en": "A recent official announcement distinguishes current events from scheduled ones. Some figures are provisional."
+    },
+    "question_ids": [
+      "cyq_news_0004",
+      "cyq_news_0006",
+      "cyq_news_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0009",
+    "topic": "NEWS",
+    "lemma_el": "επίσημος",
+    "translations": {
+      "ru": "официальный",
+      "en": "official"
+    },
+    "example_el": "Μια πρόσφατη επίσημη ανακοίνωση ξεχωρίζει τα τρέχοντα γεγονότα από τα προγραμματισμένα. Ορισμένα στοιχεία είναι προσωρινά.",
+    "example_translations": {
+      "ru": "Недавнее официальное объявление отличает текущие события от запланированных. Некоторые данные предварительны.",
+      "en": "A recent official announcement distinguishes current events from scheduled ones. Some figures are provisional."
+    },
+    "question_ids": [
+      "cyq_news_0004",
+      "cyq_news_0006",
+      "cyq_news_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0010",
+    "topic": "NEWS",
+    "lemma_el": "προσωρινός",
+    "translations": {
+      "ru": "временный, предварительный",
+      "en": "temporary, provisional"
+    },
+    "example_el": "Μια πρόσφατη επίσημη ανακοίνωση ξεχωρίζει τα τρέχοντα γεγονότα από τα προγραμματισμένα. Ορισμένα στοιχεία είναι προσωρινά.",
+    "example_translations": {
+      "ru": "Недавнее официальное объявление отличает текущие события от запланированных. Некоторые данные предварительны.",
+      "en": "A recent official announcement distinguishes current events from scheduled ones. Some figures are provisional."
+    },
+    "question_ids": [
+      "cyq_news_0004",
+      "cyq_news_0006",
+      "cyq_news_0007"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "European Commission communication C/2026/3217 — European Capitals of Culture 2030",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AC_202603217"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0011",
+    "topic": "NEWS",
+    "lemma_el": "ο διορισμός",
+    "translations": {
+      "ru": "назначение на должность",
+      "en": "appointment to office"
+    },
+    "example_el": "Η ανακοίνωση αναφέρει έναν διορισμό και το σχετικό χαρτοφυλάκιο. Η Προεδρία παρουσιάζει τις προτεραιότητες και το σύνθημά της.",
+    "example_translations": {
+      "ru": "Объявление сообщает о назначении и соответствующем портфеле. Председательство представляет свои приоритеты и девиз.",
+      "en": "The announcement reports an appointment and its portfolio. The presidency presents its priorities and motto."
+    },
+    "question_ids": [
+      "cyq_news_0006",
+      "cyq_news_0009",
+      "cyq_news_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0012",
+    "topic": "NEWS",
+    "lemma_el": "το χαρτοφυλάκιο",
+    "translations": {
+      "ru": "круг обязанностей министра или комиссара",
+      "en": "ministerial or commissioner portfolio"
+    },
+    "example_el": "Η ανακοίνωση αναφέρει έναν διορισμό και το σχετικό χαρτοφυλάκιο. Η Προεδρία παρουσιάζει τις προτεραιότητες και το σύνθημά της.",
+    "example_translations": {
+      "ru": "Объявление сообщает о назначении и соответствующем портфеле. Председательство представляет свои приоритеты и девиз.",
+      "en": "The announcement reports an appointment and its portfolio. The presidency presents its priorities and motto."
+    },
+    "question_ids": [
+      "cyq_news_0006",
+      "cyq_news_0009",
+      "cyq_news_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0013",
+    "topic": "NEWS",
+    "lemma_el": "η προεδρία",
+    "translations": {
+      "ru": "председательство",
+      "en": "presidency"
+    },
+    "example_el": "Η ανακοίνωση αναφέρει έναν διορισμό και το σχετικό χαρτοφυλάκιο. Η Προεδρία παρουσιάζει τις προτεραιότητες και το σύνθημά της.",
+    "example_translations": {
+      "ru": "Объявление сообщает о назначении и соответствующем портфеле. Председательство представляет свои приоритеты и девиз.",
+      "en": "The announcement reports an appointment and its portfolio. The presidency presents its priorities and motto."
+    },
+    "question_ids": [
+      "cyq_news_0006",
+      "cyq_news_0009",
+      "cyq_news_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0014",
+    "topic": "NEWS",
+    "lemma_el": "η προτεραιότητα",
+    "translations": {
+      "ru": "приоритет",
+      "en": "priority"
+    },
+    "example_el": "Η ανακοίνωση αναφέρει έναν διορισμό και το σχετικό χαρτοφυλάκιο. Η Προεδρία παρουσιάζει τις προτεραιότητες και το σύνθημά της.",
+    "example_translations": {
+      "ru": "Объявление сообщает о назначении и соответствующем портфеле. Председательство представляет свои приоритеты и девиз.",
+      "en": "The announcement reports an appointment and its portfolio. The presidency presents its priorities and motto."
+    },
+    "question_ids": [
+      "cyq_news_0006",
+      "cyq_news_0009",
+      "cyq_news_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_news_0015",
+    "topic": "NEWS",
+    "lemma_el": "το σύνθημα",
+    "translations": {
+      "ru": "девиз, лозунг",
+      "en": "motto, slogan"
+    },
+    "example_el": "Η ανακοίνωση αναφέρει έναν διορισμό και το σχετικό χαρτοφυλάκιο. Η Προεδρία παρουσιάζει τις προτεραιότητες και το σύνθημά της.",
+    "example_translations": {
+      "ru": "Объявление сообщает о назначении и соответствующем портфеле. Председательство представляет свои приоритеты и девиз.",
+      "en": "The announcement reports an appointment and its portfolio. The presidency presents its priorities and motto."
+    },
+    "question_ids": [
+      "cyq_news_0006",
+      "cyq_news_0009",
+      "cyq_news_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Council of the EU — List of presidencies, Cyprus 2026",
+      "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/list-of-presidencies-of-the-council-of-the-european-union/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

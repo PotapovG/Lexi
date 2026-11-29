@@ -1,0 +1,705 @@
+[
+  {
+    "id": "cyv_lang_0001",
+    "topic": "LANG",
+    "lemma_el": "η γλώσσα",
+    "translations": {
+      "ru": "язык",
+      "en": "language"
+    },
+    "example_el": "Μαθαίνουμε το αλφάβητο και την προφορά μιας γλώσσας. Ένα γράμμα μπορεί να ακούγεται διαφορετικά σε μια διάλεκτο.",
+    "example_translations": {
+      "ru": "Мы учим алфавит и произношение языка. Буква может звучать иначе в диалекте.",
+      "en": "We learn a language's alphabet and pronunciation. A letter may sound different in a dialect."
+    },
+    "question_ids": [
+      "cyq_lang_0001",
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0002",
+    "topic": "LANG",
+    "lemma_el": "η διάλεκτος",
+    "translations": {
+      "ru": "диалект",
+      "en": "dialect"
+    },
+    "example_el": "Μαθαίνουμε το αλφάβητο και την προφορά μιας γλώσσας. Ένα γράμμα μπορεί να ακούγεται διαφορετικά σε μια διάλεκτο.",
+    "example_translations": {
+      "ru": "Мы учим алфавит и произношение языка. Буква может звучать иначе в диалекте.",
+      "en": "We learn a language's alphabet and pronunciation. A letter may sound different in a dialect."
+    },
+    "question_ids": [
+      "cyq_lang_0001",
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0003",
+    "topic": "LANG",
+    "lemma_el": "η προφορά",
+    "translations": {
+      "ru": "произношение",
+      "en": "pronunciation"
+    },
+    "example_el": "Μαθαίνουμε το αλφάβητο και την προφορά μιας γλώσσας. Ένα γράμμα μπορεί να ακούγεται διαφορετικά σε μια διάλεκτο.",
+    "example_translations": {
+      "ru": "Мы учим алфавит и произношение языка. Буква может звучать иначе в диалекте.",
+      "en": "We learn a language's alphabet and pronunciation. A letter may sound different in a dialect."
+    },
+    "question_ids": [
+      "cyq_lang_0001",
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_6caf84ceccf41875c326"
+  },
+  {
+    "id": "cyv_lang_0004",
+    "topic": "LANG",
+    "lemma_el": "το αλφάβητο",
+    "translations": {
+      "ru": "алфавит",
+      "en": "alphabet"
+    },
+    "example_el": "Μαθαίνουμε το αλφάβητο και την προφορά μιας γλώσσας. Ένα γράμμα μπορεί να ακούγεται διαφορετικά σε μια διάλεκτο.",
+    "example_translations": {
+      "ru": "Мы учим алфавит и произношение языка. Буква может звучать иначе в диалекте.",
+      "en": "We learn a language's alphabet and pronunciation. A letter may sound different in a dialect."
+    },
+    "question_ids": [
+      "cyq_lang_0001",
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0005",
+    "topic": "LANG",
+    "lemma_el": "το γράμμα",
+    "translations": {
+      "ru": "буква",
+      "en": "letter"
+    },
+    "example_el": "Μαθαίνουμε το αλφάβητο και την προφορά μιας γλώσσας. Ένα γράμμα μπορεί να ακούγεται διαφορετικά σε μια διάλεκτο.",
+    "example_translations": {
+      "ru": "Мы учим алфавит и произношение языка. Буква может звучать иначе в диалекте.",
+      "en": "We learn a language's alphabet and pronunciation. A letter may sound different in a dialect."
+    },
+    "question_ids": [
+      "cyq_lang_0001",
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_9b532efbbfb19d461471"
+  },
+  {
+    "id": "cyv_lang_0006",
+    "topic": "LANG",
+    "lemma_el": "η μετάφραση",
+    "translations": {
+      "ru": "перевод",
+      "en": "translation"
+    },
+    "example_el": "Ο δίγλωσσος διερμηνέας μιλά δύο γλώσσες. Η μετάφραση μας βοηθά να κατανοούμε το μήνυμα.",
+    "example_translations": {
+      "ru": "Двуязычный переводчик говорит на двух языках. Перевод помогает нам понимать сообщение.",
+      "en": "The bilingual interpreter speaks two languages. Translation helps us understand the message."
+    },
+    "question_ids": [
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0007",
+    "topic": "LANG",
+    "lemma_el": "ο διερμηνέας",
+    "translations": {
+      "ru": "устный переводчик",
+      "en": "interpreter"
+    },
+    "example_el": "Ο δίγλωσσος διερμηνέας μιλά δύο γλώσσες. Η μετάφραση μας βοηθά να κατανοούμε το μήνυμα.",
+    "example_translations": {
+      "ru": "Двуязычный переводчик говорит на двух языках. Перевод помогает нам понимать сообщение.",
+      "en": "The bilingual interpreter speaks two languages. Translation helps us understand the message."
+    },
+    "question_ids": [
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_050517ae35d88eece92a"
+  },
+  {
+    "id": "cyv_lang_0008",
+    "topic": "LANG",
+    "lemma_el": "κατανοώ",
+    "translations": {
+      "ru": "понимать",
+      "en": "understand"
+    },
+    "example_el": "Ο δίγλωσσος διερμηνέας μιλά δύο γλώσσες. Η μετάφραση μας βοηθά να κατανοούμε το μήνυμα.",
+    "example_translations": {
+      "ru": "Двуязычный переводчик говорит на двух языках. Перевод помогает нам понимать сообщение.",
+      "en": "The bilingual interpreter speaks two languages. Translation helps us understand the message."
+    },
+    "question_ids": [
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0009",
+    "topic": "LANG",
+    "lemma_el": "μιλώ",
+    "translations": {
+      "ru": "говорить",
+      "en": "speak"
+    },
+    "example_el": "Ο δίγλωσσος διερμηνέας μιλά δύο γλώσσες. Η μετάφραση μας βοηθά να κατανοούμε το μήνυμα.",
+    "example_translations": {
+      "ru": "Двуязычный переводчик говорит на двух языках. Перевод помогает нам понимать сообщение.",
+      "en": "The bilingual interpreter speaks two languages. Translation helps us understand the message."
+    },
+    "question_ids": [
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0010",
+    "topic": "LANG",
+    "lemma_el": "δίγλωσσος",
+    "translations": {
+      "ru": "двуязычный",
+      "en": "bilingual"
+    },
+    "example_el": "Ο δίγλωσσος διερμηνέας μιλά δύο γλώσσες. Η μετάφραση μας βοηθά να κατανοούμε το μήνυμα.",
+    "example_translations": {
+      "ru": "Двуязычный переводчик говорит на двух языках. Перевод помогает нам понимать сообщение.",
+      "en": "The bilingual interpreter speaks two languages. Translation helps us understand the message."
+    },
+    "question_ids": [
+      "cyq_lang_0002",
+      "cyq_lang_0003"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Languages and religions",
+      "url": "https://www.visitcyprus.com/useful-info/languages-religions/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0011",
+    "topic": "LANG",
+    "lemma_el": "η θρησκεία",
+    "translations": {
+      "ru": "религия",
+      "en": "religion"
+    },
+    "example_el": "Η θρησκεία και η λατρεία συνδέονται με θρησκευτικές κοινότητες. Οι όροι «ορθόδοξος» και «καθολικός» περιγράφουν διαφορετικές χριστιανικές παραδόσεις.",
+    "example_translations": {
+      "ru": "Религия и богослужение связаны с религиозными общинами. «Православный» и «католический» обозначают разные христианские традиции.",
+      "en": "Religion and worship are connected with religious communities. “Orthodox” and “Catholic” describe different Christian traditions."
+    },
+    "question_ids": [
+      "cyq_lang_0004",
+      "cyq_lang_0005",
+      "cyq_lang_0006",
+      "cyq_lang_0008",
+      "cyq_lang_0009",
+      "cyq_lang_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0012",
+    "topic": "LANG",
+    "lemma_el": "η λατρεία",
+    "translations": {
+      "ru": "религиозное богослужение",
+      "en": "worship"
+    },
+    "example_el": "Η θρησκεία και η λατρεία συνδέονται με θρησκευτικές κοινότητες. Οι όροι «ορθόδοξος» και «καθολικός» περιγράφουν διαφορετικές χριστιανικές παραδόσεις.",
+    "example_translations": {
+      "ru": "Религия и богослужение связаны с религиозными общинами. «Православный» и «католический» обозначают разные христианские традиции.",
+      "en": "Religion and worship are connected with religious communities. “Orthodox” and “Catholic” describe different Christian traditions."
+    },
+    "question_ids": [
+      "cyq_lang_0004",
+      "cyq_lang_0005",
+      "cyq_lang_0006",
+      "cyq_lang_0008",
+      "cyq_lang_0009",
+      "cyq_lang_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0013",
+    "topic": "LANG",
+    "lemma_el": "θρησκευτικός",
+    "translations": {
+      "ru": "религиозный",
+      "en": "religious"
+    },
+    "example_el": "Η θρησκεία και η λατρεία συνδέονται με θρησκευτικές κοινότητες. Οι όροι «ορθόδοξος» και «καθολικός» περιγράφουν διαφορετικές χριστιανικές παραδόσεις.",
+    "example_translations": {
+      "ru": "Религия и богослужение связаны с религиозными общинами. «Православный» и «католический» обозначают разные христианские традиции.",
+      "en": "Religion and worship are connected with religious communities. “Orthodox” and “Catholic” describe different Christian traditions."
+    },
+    "question_ids": [
+      "cyq_lang_0004",
+      "cyq_lang_0005",
+      "cyq_lang_0006",
+      "cyq_lang_0008",
+      "cyq_lang_0009",
+      "cyq_lang_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0014",
+    "topic": "LANG",
+    "lemma_el": "ορθόδοξος",
+    "translations": {
+      "ru": "православный",
+      "en": "Orthodox"
+    },
+    "example_el": "Η θρησκεία και η λατρεία συνδέονται με θρησκευτικές κοινότητες. Οι όροι «ορθόδοξος» και «καθολικός» περιγράφουν διαφορετικές χριστιανικές παραδόσεις.",
+    "example_translations": {
+      "ru": "Религия и богослужение связаны с религиозными общинами. «Православный» и «католический» обозначают разные христианские традиции.",
+      "en": "Religion and worship are connected with religious communities. “Orthodox” and “Catholic” describe different Christian traditions."
+    },
+    "question_ids": [
+      "cyq_lang_0004",
+      "cyq_lang_0005",
+      "cyq_lang_0006",
+      "cyq_lang_0008",
+      "cyq_lang_0009",
+      "cyq_lang_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_lang_0015",
+    "topic": "LANG",
+    "lemma_el": "καθολικός",
+    "translations": {
+      "ru": "католический",
+      "en": "Catholic"
+    },
+    "example_el": "Η θρησκεία και η λατρεία συνδέονται με θρησκευτικές κοινότητες. Οι όροι «ορθόδοξος» και «καθολικός» περιγράφουν διαφορετικές χριστιανικές παραδόσεις.",
+    "example_translations": {
+      "ru": "Религия и богослужение связаны с религиозными общинами. «Православный» и «католический» обозначают разные христианские традиции.",
+      "en": "Religion and worship are connected with religious communities. “Orthodox” and “Catholic” describe different Christian traditions."
+    },
+    "question_ids": [
+      "cyq_lang_0004",
+      "cyq_lang_0005",
+      "cyq_lang_0006",
+      "cyq_lang_0008",
+      "cyq_lang_0009",
+      "cyq_lang_0010"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of Europe — Seventh evaluation report on Cyprus languages (2024)",
+      "url": "https://rm.coe.int/cyprusecrml7-en/1680b4832c"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  }
+]

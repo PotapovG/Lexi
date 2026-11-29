@@ -1,0 +1,674 @@
+[
+  {
+    "id": "cyv_gov_0076",
+    "topic": "GOV",
+    "lemma_el": "ο γενικός εισαγγελέας",
+    "translations": {
+      "ru": "генеральный прокурор",
+      "en": "attorney general"
+    },
+    "example_el": "Ο Γενικός Εισαγγελέας είναι νομικός σύμβουλος της Δημοκρατίας. Μια νομική γνωμάτευση αφορά θέμα μέσα στην αρμοδιότητά του.",
+    "example_translations": {
+      "ru": "Генеральный прокурор — юридический советник республики. Юридическое заключение относится к вопросу в пределах его компетенции.",
+      "en": "The Attorney General is the republic's legal adviser. A legal opinion concerns a matter within that office's competence."
+    },
+    "question_ids": [
+      "cyq_gov_0030"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0077",
+    "topic": "GOV",
+    "lemma_el": "ο νομικός σύμβουλος",
+    "translations": {
+      "ru": "юридический советник",
+      "en": "legal adviser"
+    },
+    "example_el": "Ο Γενικός Εισαγγελέας είναι νομικός σύμβουλος της Δημοκρατίας. Μια νομική γνωμάτευση αφορά θέμα μέσα στην αρμοδιότητά του.",
+    "example_translations": {
+      "ru": "Генеральный прокурор — юридический советник республики. Юридическое заключение относится к вопросу в пределах его компетенции.",
+      "en": "The Attorney General is the republic's legal adviser. A legal opinion concerns a matter within that office's competence."
+    },
+    "question_ids": [
+      "cyq_gov_0030"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0078",
+    "topic": "GOV",
+    "lemma_el": "νομικός",
+    "translations": {
+      "ru": "юридический",
+      "en": "legal"
+    },
+    "example_el": "Ο Γενικός Εισαγγελέας είναι νομικός σύμβουλος της Δημοκρατίας. Μια νομική γνωμάτευση αφορά θέμα μέσα στην αρμοδιότητά του.",
+    "example_translations": {
+      "ru": "Генеральный прокурор — юридический советник республики. Юридическое заключение относится к вопросу в пределах его компетенции.",
+      "en": "The Attorney General is the republic's legal adviser. A legal opinion concerns a matter within that office's competence."
+    },
+    "question_ids": [
+      "cyq_gov_0030"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0079",
+    "topic": "GOV",
+    "lemma_el": "η γνωμάτευση",
+    "translations": {
+      "ru": "заключение специалиста",
+      "en": "expert opinion"
+    },
+    "example_el": "Ο Γενικός Εισαγγελέας είναι νομικός σύμβουλος της Δημοκρατίας. Μια νομική γνωμάτευση αφορά θέμα μέσα στην αρμοδιότητά του.",
+    "example_translations": {
+      "ru": "Генеральный прокурор — юридический советник республики. Юридическое заключение относится к вопросу в пределах его компетенции.",
+      "en": "The Attorney General is the republic's legal adviser. A legal opinion concerns a matter within that office's competence."
+    },
+    "question_ids": [
+      "cyq_gov_0030"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0080",
+    "topic": "GOV",
+    "lemma_el": "η αρμοδιότητα",
+    "translations": {
+      "ru": "полномочие, компетенция",
+      "en": "competence, responsibility"
+    },
+    "example_el": "Ο Γενικός Εισαγγελέας είναι νομικός σύμβουλος της Δημοκρατίας. Μια νομική γνωμάτευση αφορά θέμα μέσα στην αρμοδιότητά του.",
+    "example_translations": {
+      "ru": "Генеральный прокурор — юридический советник республики. Юридическое заключение относится к вопросу в пределах его компетенции.",
+      "en": "The Attorney General is the republic's legal adviser. A legal opinion concerns a matter within that office's competence."
+    },
+    "question_ids": [
+      "cyq_gov_0030"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Law Office — Attorney General constitutional role",
+      "url": "https://www.law.gov.cy/law/law.nsf/adminrecourses-en/adminrecourses-en%3FOpenDocument"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0081",
+    "topic": "GOV",
+    "lemma_el": "η ένωση",
+    "translations": {
+      "ru": "союз",
+      "en": "union"
+    },
+    "example_el": "Τα κράτη μέλη της Ένωσης συνεργάζονται μέσω θεσμών. Οι εκπρόσωποι συζητούν μια πρόταση της Επιτροπής και τη συνεργασία τους.",
+    "example_translations": {
+      "ru": "Государства-члены Союза взаимодействуют через институты. Представители обсуждают предложение Комиссии и сотрудничество.",
+      "en": "The Union's member states work together through institutions. Representatives discuss a Commission proposal and their cooperation."
+    },
+    "question_ids": [
+      "cyq_gov_0048",
+      "cyq_gov_0049",
+      "cyq_gov_0050"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0082",
+    "topic": "GOV",
+    "lemma_el": "το κράτος μέλος",
+    "translations": {
+      "ru": "государство-член",
+      "en": "member state"
+    },
+    "example_el": "Τα κράτη μέλη της Ένωσης συνεργάζονται μέσω θεσμών. Οι εκπρόσωποι συζητούν μια πρόταση της Επιτροπής και τη συνεργασία τους.",
+    "example_translations": {
+      "ru": "Государства-члены Союза взаимодействуют через институты. Представители обсуждают предложение Комиссии и сотрудничество.",
+      "en": "The Union's member states work together through institutions. Representatives discuss a Commission proposal and their cooperation."
+    },
+    "question_ids": [
+      "cyq_gov_0048",
+      "cyq_gov_0049",
+      "cyq_gov_0050"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0083",
+    "topic": "GOV",
+    "lemma_el": "ο εκπρόσωπος",
+    "translations": {
+      "ru": "представитель",
+      "en": "representative"
+    },
+    "example_el": "Τα κράτη μέλη της Ένωσης συνεργάζονται μέσω θεσμών. Οι εκπρόσωποι συζητούν μια πρόταση της Επιτροπής και τη συνεργασία τους.",
+    "example_translations": {
+      "ru": "Государства-члены Союза взаимодействуют через институты. Представители обсуждают предложение Комиссии и сотрудничество.",
+      "en": "The Union's member states work together through institutions. Representatives discuss a Commission proposal and their cooperation."
+    },
+    "question_ids": [
+      "cyq_gov_0048",
+      "cyq_gov_0049",
+      "cyq_gov_0050"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0084",
+    "topic": "GOV",
+    "lemma_el": "η επιτροπή",
+    "translations": {
+      "ru": "комиссия",
+      "en": "commission"
+    },
+    "example_el": "Τα κράτη μέλη της Ένωσης συνεργάζονται μέσω θεσμών. Οι εκπρόσωποι συζητούν μια πρόταση της Επιτροπής και τη συνεργασία τους.",
+    "example_translations": {
+      "ru": "Государства-члены Союза взаимодействуют через институты. Представители обсуждают предложение Комиссии и сотрудничество.",
+      "en": "The Union's member states work together through institutions. Representatives discuss a Commission proposal and their cooperation."
+    },
+    "question_ids": [
+      "cyq_gov_0048",
+      "cyq_gov_0049",
+      "cyq_gov_0050"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0085",
+    "topic": "GOV",
+    "lemma_el": "η συνεργασία",
+    "translations": {
+      "ru": "сотрудничество",
+      "en": "cooperation"
+    },
+    "example_el": "Τα κράτη μέλη της Ένωσης συνεργάζονται μέσω θεσμών. Οι εκπρόσωποι συζητούν μια πρόταση της Επιτροπής και τη συνεργασία τους.",
+    "example_translations": {
+      "ru": "Государства-члены Союза взаимодействуют через институты. Представители обсуждают предложение Комиссии и сотрудничество.",
+      "en": "The Union's member states work together through institutions. Representatives discuss a Commission proposal and their cooperation."
+    },
+    "question_ids": [
+      "cyq_gov_0048",
+      "cyq_gov_0049",
+      "cyq_gov_0050"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Council of the EU — Difference between the two EU councils",
+      "url": "https://www.consilium.europa.eu/en/council-eu/european-council-and-council-of-the-eu-what-s-the-difference/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_b7f25618250cdb2454c2"
+  },
+  {
+    "id": "cyv_gov_0086",
+    "topic": "GOV",
+    "lemma_el": "η στατιστική",
+    "translations": {
+      "ru": "статистика",
+      "en": "statistics"
+    },
+    "example_el": "Η Στατιστική Υπηρεσία δημοσιεύει μια έκθεση. Τα δεδομένα και οι πληροφορίες της βοηθούν στην κατανόηση της χώρας.",
+    "example_translations": {
+      "ru": "Статистическая служба публикует отчёт. Его данные и сведения помогают понять положение в стране.",
+      "en": "The Statistical Service publishes a report. Its data and information help us understand the country."
+    },
+    "question_ids": [
+      "cyq_gov_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0087",
+    "topic": "GOV",
+    "lemma_el": "τα δεδομένα",
+    "translations": {
+      "ru": "данные",
+      "en": "data"
+    },
+    "example_el": "Η Στατιστική Υπηρεσία δημοσιεύει μια έκθεση. Τα δεδομένα και οι πληροφορίες της βοηθούν στην κατανόηση της χώρας.",
+    "example_translations": {
+      "ru": "Статистическая служба публикует отчёт. Его данные и сведения помогают понять положение в стране.",
+      "en": "The Statistical Service publishes a report. Its data and information help us understand the country."
+    },
+    "question_ids": [
+      "cyq_gov_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0088",
+    "topic": "GOV",
+    "lemma_el": "η έκθεση",
+    "translations": {
+      "ru": "отчёт",
+      "en": "report"
+    },
+    "example_el": "Η Στατιστική Υπηρεσία δημοσιεύει μια έκθεση. Τα δεδομένα και οι πληροφορίες της βοηθούν στην κατανόηση της χώρας.",
+    "example_translations": {
+      "ru": "Статистическая служба публикует отчёт. Его данные и сведения помогают понять положение в стране.",
+      "en": "The Statistical Service publishes a report. Its data and information help us understand the country."
+    },
+    "question_ids": [
+      "cyq_gov_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0089",
+    "topic": "GOV",
+    "lemma_el": "δημοσιεύω",
+    "translations": {
+      "ru": "публиковать",
+      "en": "publish"
+    },
+    "example_el": "Η Στατιστική Υπηρεσία δημοσιεύει μια έκθεση. Τα δεδομένα και οι πληροφορίες της βοηθούν στην κατανόηση της χώρας.",
+    "example_translations": {
+      "ru": "Статистическая служба публикует отчёт. Его данные и сведения помогают понять положение в стране.",
+      "en": "The Statistical Service publishes a report. Its data and information help us understand the country."
+    },
+    "question_ids": [
+      "cyq_gov_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1
+  },
+  {
+    "id": "cyv_gov_0090",
+    "topic": "GOV",
+    "lemma_el": "η πληροφορία",
+    "translations": {
+      "ru": "информация, сведение",
+      "en": "information"
+    },
+    "example_el": "Η Στατιστική Υπηρεσία δημοσιεύει μια έκθεση. Τα δεδομένα και οι πληροφορίες της βοηθούν στην κατανόηση της χώρας.",
+    "example_translations": {
+      "ru": "Статистическая служба публикует отчёт. Его данные и сведения помогают понять положение в стране.",
+      "en": "The Statistical Service publishes a report. Its data and information help us understand the country."
+    },
+    "question_ids": [
+      "cyq_gov_0032"
+    ],
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Ministry of Finance — Statistical Service",
+      "url": "https://www.gov.cy/mof/en/statistical-service/"
+    },
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_RELEASE_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    },
+    "origin": "original",
+    "version": 1,
+    "base_word_id": "lexi_7f99c69ec7eb3b2a38d9"
+  }
+]
