@@ -7,6 +7,7 @@ from pathlib import Path
 from urllib.parse import parse_qs,urlparse
 from ai_service import Service,AIError
 import ai_audio
+import ai_access
 
 _lock=threading.Lock()
 # Bound body buffering and decoding across all HTTP handlers in this process.
@@ -26,7 +27,10 @@ def get(handler,app,uid,path,new=False,token=None):
         service=engine(app)
         parts=path.strip("/").split("/")
         query=parse_qs(urlparse(handler.path).query)
-        if path=="/api/ai/capabilities":
+        if path=="/api/ai/access":
+            with service.db() as db:
+                result=ai_access.status(db,service.config,uid,service.clock())
+        elif path=="/api/ai/capabilities":
             result=service.capabilities(uid)
         elif path=="/api/ai/options":
             result=service.options(uid,query.get("runId",[""])[0],query.get("lang",["ru"])[0])
@@ -41,7 +45,7 @@ def get(handler,app,uid,path,new=False,token=None):
         else:
             raise AIError("not_found",404)
         return _reply(handler,200,result,new,token)
-    except AIError as error:
+    except (AIError,ai_access.AccessError) as error:
         return _reply(handler,error.status,{"error":error.code},new,token)
     except (ValueError,TypeError,KeyError):
         return _reply(handler,400,{"error":"invalid_ai_request"},new,token)
@@ -111,7 +115,10 @@ def post(handler,app,path):
             body=json.loads(data)
             if not isinstance(body,dict):
                 raise AIError("body_type")
-            if path=="/api/ai/summary":
+            if path=="/api/ai/access":
+                with service.db(True) as db:
+                    result=ai_access.mutate(db,service.config,uid,body,service.clock())
+            elif path=="/api/ai/summary":
                 result=service.summary(uid,body.get("runId",""),body.get("lang","ru"),
                                        body.get("operationId",""))
             elif path=="/api/ai/conversations":
@@ -144,7 +151,7 @@ def post(handler,app,path):
             else:
                 raise AIError("not_found",404)
         return _reply(handler,200,result,new,token)
-    except AIError as error:
+    except (AIError,ai_access.AccessError) as error:
         handler.close_connection=True
         return _reply(handler,error.status,{"error":error.code},new,token)
     except (ValueError,TypeError,KeyError,TimeoutError,UnicodeError):

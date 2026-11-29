@@ -539,6 +539,8 @@
     ctx.host.append(summary);
     if(!ctx.catalog?.capabilities?.enabled){
       const info=node("p",t("unavailable"),"exam-notice");ctx.host.append(info);
+      if(ctx.catalog?.capabilities?.accessRequests&&window.LexiAiAccess?.link)
+        ctx.host.append(window.LexiAiAccess.link());
     }
     const runs=ctx.catalog?.runs||[];
     if(runs.length){
