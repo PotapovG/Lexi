@@ -32,6 +32,9 @@ def get(handler,app,uid,path,new=False,token=None):
                 result=ai_access.status(db,service.config,uid,service.clock())
         elif path=="/api/ai/capabilities":
             result=service.capabilities(uid)
+        elif path=="/api/ai/budget":
+            result=service.budget(uid)
+            result["accountKey"]=app.profile_owner_key(uid)
         elif path=="/api/ai/options":
             result=service.options(uid,query.get("runId",[""])[0],query.get("lang",["ru"])[0])
         elif len(parts)==4 and parts[:3]==["api","ai","jobs"]:

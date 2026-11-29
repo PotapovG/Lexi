@@ -1368,3 +1368,15 @@ body.lesson-active .site-header{height:70px;border-bottom:0}
 #culture-vocab-view .panel{padding:0;border:0;box-shadow:none;background:transparent}
 .culture-search input[type="search"]{flex:1;min-width:120px;max-width:100%}.culture-search label{display:flex;gap:.5rem;align-items:center}
 @media(max-width:600px){.culture-tabs button{flex:1 1 40%;min-width:0}.culture-word .culture-actions button{white-space:normal}.culture-word,.culture-theory-item{padding:.8rem}.culture-exam-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.ai-budget{margin:0 auto 16px;max-width:1280px;padding:0 16px;color:var(--text);font-size:13px}
+.ai-budget details{border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.ai-budget summary{cursor:pointer;padding:10px 14px;display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;list-style:none}
+.ai-budget summary strong::after{content:"⌄";margin-inline-start:8px}
+.ai-budget summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.ai-budget-chip{font-variant-numeric:tabular-nums}
+.ai-budget-panel{border-top:1px solid var(--line);padding:16px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.ai-budget-panel p{grid-column:1/-1;margin:0;color:var(--muted)}
+.ai-budget-meter{display:grid;gap:6px}
+.ai-budget-meter progress{width:100%;height:8px;accent-color:var(--accent)}
+.ai-budget-panel button{justify-self:start}
+@media(max-width:600px){.ai-budget summary{gap:6px 12px}.ai-budget-chip{flex-basis:100%}.ai-budget-panel{grid-template-columns:1fr}}

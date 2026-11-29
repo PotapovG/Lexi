@@ -119,6 +119,7 @@ recordings, learner identities or a database into GitHub or browser storage.
 | `LEXI_AI_MONTH_USD` | `10` | Global monthly admission budget in USD |
 | `LEXI_AI_DAY_USD` | `0.50` | Per-account UTC calendar-day admission budget |
 | `LEXI_AI_JOB_USD` | `0.10` | Maximum reservation for one job |
+| `LEXI_AI_CREDIT_GRANT` | unset | Optional fixed promotional-credit period and reconciled external usage; see [AI allowance](AI_BUDGET.md) |
 
 The deployment has a maximum of two active provider jobs shared through SQLite,
 a bounded queue of sixteen, forty jobs per account per day and ten dialogue

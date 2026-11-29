@@ -21,6 +21,7 @@ import time
 
 import ai_audio
 import ai_access
+import ai_budget
 import ai_curriculum as curriculum
 import lesson_evidence
 from ai_provider import (OpenAIProvider, ProviderError, TEXT_MODEL, AUDIO_MODEL,
@@ -141,6 +142,7 @@ class Config:
     audio_model: str = AUDIO_MODEL
     timeout: int = 30
     approvers: frozenset = field(default_factory=frozenset)
+    credit_grant: ai_budget.CreditGrant | None = None
 
     @classmethod
     def environment(cls):
@@ -153,6 +155,7 @@ class Config:
             month_limit=_usd(os.getenv("LEXI_AI_MONTH_USD"), 10_000_000),
             day_limit=_usd(os.getenv("LEXI_AI_DAY_USD"), 500_000),
             per_job_limit=_usd(os.getenv("LEXI_AI_JOB_USD"), 100_000),
+            credit_grant=ai_budget.CreditGrant.parse(os.getenv("LEXI_AI_CREDIT_GRANT")),
             approvers=frozenset(filter(None, (part.strip() for part in os.getenv("LEXI_AI_APPROVERS", "").split(",")))))
 
     def permits(self, uid, kind, *, approved=False):
@@ -231,6 +234,10 @@ def shared_ledger_totals(db, uid, now):
 
 def check_shared_budget(db, uid, amount, config, now, owner_queue_limit=2):
     totals = shared_ledger_totals(db, uid, now)
+    if config.credit_grant is not None:
+        usage = ai_budget.grant_usage(db, config.credit_grant, now)
+        if usage is None or usage + amount > config.credit_grant.limit:
+            raise AIError("ai_budget_limit", 429)
     if (amount > config.per_job_limit or totals["month"] + amount > config.month_limit
             or totals["day"] + amount > config.day_limit):
         raise AIError("ai_budget_limit", 429)
@@ -299,6 +306,13 @@ class Service:
                 "limits": {"uploadBytes": ai_audio.MAX_BYTES, "readingSeconds": 90,
                            "dialogueSeconds": 45, "dialogueTurns": [4,5]},
                 "textRetentionDays": 30, "audioRetentionHours": 1}
+
+    def budget(self, uid):
+        with self.db() as db:
+            if not (uid in self.config.approvers or any(
+                    self._permitted(uid, kind, db) for kind in ("summary", "reading", "dialogue"))):
+                return {"visible": False}
+            return ai_budget.snapshot(db, uid, self.config, self.clock())
 
     def _owner_generation(self, uid):
         with self.db() as db:
