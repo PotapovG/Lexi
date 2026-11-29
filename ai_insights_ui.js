@@ -97,7 +97,11 @@
     if(!pending||busy)return;const e=epoch,o=owner,l=lang();busy=true;render();
     try{await app().api("ai/operations/"+encodeURIComponent(pending.body.operationId));
       if(valid(e,o,l)){pending=null;persist();error=null;polls=0;}
-    }catch(failure){if(valid(e,o,l)){if(failure.status===404){pending.missing=true;persist();}else error=errorKey(failure);}}
+    }catch(failure){if(valid(e,o,l)){
+      if(failure.status===404){pending.missing=true;persist();}
+      else if(failure.status===410){pending=null;persist();error="changed";}
+      else error=errorKey(failure);
+    }}
     finally{if(valid(e,o,l)){busy=false;await load();render();}}
   }
   async function mutate(path,body){
@@ -168,7 +172,7 @@
   document.addEventListener("lexi:page-enter",event=>{if(event.detail?.page==="stats"){polls=0;load();}});
   document.addEventListener("lexi:page-leave",()=>clearTimeout(timer));
   document.addEventListener("lexi:logout",reset);
-  document.addEventListener("lexi:ai-erased",()=>{if(owner)try{sessionStorage.removeItem(key());}catch{}reset();load();});
+  document.addEventListener("lexi:ai-erased",()=>{if(owner)try{for(const l of languages)sessionStorage.removeItem("lexi-insights-operation:"+owner+":"+l);}catch{}reset();load();});
   document.addEventListener("visibilitychange",()=>{clearTimeout(timer);if(visible()){polls=0;load();}});
   document.getElementById("lang")?.addEventListener("change",()=>{epoch++;serial++;clearTimeout(timer);data=null;busy=false;error=null;restore();render();load();});
   window.LexiInsights={text};

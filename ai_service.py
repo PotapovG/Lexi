@@ -592,6 +592,8 @@ class Service:
                 if existing:
                     if self._expired(existing):
                         raise AIError("operation_deleted",410)
+                    if kind=="insights" and json.loads(existing["payload"])["evidenceHash"]!=payload["evidenceHash"]:
+                        raise AIError("insights_changed",409)
                     db.execute("INSERT INTO ai_operation_aliases VALUES(?,?,?,?)",
                                (uid,operation_id,existing["id"],self.clock()))
                     return self._public_job(existing)

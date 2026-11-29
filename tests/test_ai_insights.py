@@ -134,6 +134,8 @@ class InsightsTests(IsolatedDatabase):
         self.assertIsNone(self.row(first['id'])['actual']);self.assertTrue(self.options()['canRetry'])
         op=str(uuid4());second=self.generate(op,first['id']);self.assertEqual(self.generate(op,first['id'])['id'],second['id'])
         self.provider.error=None;self.service.process_one();self.assertEqual(self.row(second['id'])['status'],'succeeded')
+        self.seed()
+        with self.assertRaisesRegex(ai_service.AIError,'insights_changed'):self.generate(retry=first['id'])
         self.config.daily_jobs=2;self.seed(3)
         with self.assertRaisesRegex(ai_service.AIError,'ai_daily_limit'):self.generate()
     def test_expiry_erasure_revocation_and_cost_receipt(self):

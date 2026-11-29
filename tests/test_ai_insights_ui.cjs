@@ -68,7 +68,9 @@ const server=http.createServer((req,res)=>{if(['/styles.css','/ai_insights_ui.js
   await click('report');await page.getByText('Report saved',{exact:true}).waitFor();
   state.job={id:'failed-report',status:'unknown'};state.canRetry=true;await click('refresh');await page.getByText(/unknown usage stays reserved/).waitFor();await page.locator('[data-insight-consent]').check();await click('generate');await page.waitForFunction(()=>!document.querySelector('[data-insight-consent]'));assert.equal(posts.at(-1).payload.retryOf,'failed-report');
   fail=true;await click('refresh');await page.waitForFunction(()=>!document.querySelector('.insights-report'));fail=false;await click('refresh');await page.locator('.insights-report').waitFor();
+  await page.evaluate(()=>sessionStorage.setItem('lexi-insights-operation:synthetic-owner:ru',JSON.stringify({owner:'synthetic-owner',lang:'ru',body:{operationId:'old-pending'}})));
   await page.getByText('Retention and deletion',{exact:true}).click();await click('erase');assert.notEqual(posts.at(-1).endpoint,'ai/erase');await click('confirm');await page.waitForFunction(()=>!document.querySelector('.insights-report'));await page.getByText(/evidence: 0 \/ 10/).waitFor();
+  assert.equal(await page.evaluate(()=>sessionStorage.getItem('lexi-insights-operation:synthetic-owner:ru')),null);
   let release;delay=new Promise(r=>release=r);await click('refresh');await page.evaluate(()=>{signedIn=false;document.dispatchEvent(new Event('lexi:logout'));});release();await page.waitForTimeout(100);assert.equal(await body().isVisible(),false);
   await page.evaluate(()=>{signedIn=true;document.dispatchEvent(new CustomEvent('lexi:page-enter',{detail:{page:'stats'}}));});await body().waitFor({state:'visible'});
   state.accountKey='other-account';await click('refresh');await page.waitForFunction(()=>reconciles===1);assert.equal(await body().isVisible(),false);
