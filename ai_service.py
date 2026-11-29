@@ -24,6 +24,8 @@ import ai_access
 import ai_budget
 import ai_curriculum as curriculum
 import lesson_evidence
+import ai_insights
+import ai_insights_service
 from ai_provider import (OpenAIProvider, ProviderError, TEXT_MODEL, AUDIO_MODEL,
                          text_cost, reserve_audio_cost, audio_usage_cost, reserve_text_cost,
                          MAX_OUTPUT_TOKENS, MAX_SUMMARY_OUTPUT_TOKENS)
@@ -163,7 +165,7 @@ class Config:
             return False
         if (self.stage != "enabled" or self.approvers) and uid not in self.cohort and not (self.approvers and approved):
             return False
-        feature = "dialogue" if kind in ("dialogue", "dialogue_edit") else kind
+        feature = "summary" if kind == "insights" else "dialogue" if kind in ("dialogue", "dialogue_edit") else kind
         return feature in self.features and (feature == "summary" or self.speech_validated)
 
 def schema(db):
@@ -335,7 +337,15 @@ class Service:
             raise AIError("lesson_evidence_unavailable",404)
 
     def _expired(self, row):
-        return row["status"] == "deleted" or row["created"] <= self.clock() - TEXT_RETENTION
+        return (row["status"] == "deleted" or row["created"] <= self.clock() - TEXT_RETENTION or
+                "kind" in row.keys() and row["kind"] == "insights" and
+                json.loads(row["payload"] or "{}").get("expiresAt",0) <= self.clock())
+
+    def insights_options(self, uid, lang):
+        return ai_insights_service.options(self,uid,lang)
+
+    def insights(self, uid, lang, operation_id, fingerprint, retry_of=None):
+        return ai_insights_service.generate(self,uid,lang,operation_id,fingerprint,retry_of)
 
     def _context(self, uid, run_id, lang):
         run_id = _id(run_id)
@@ -557,7 +567,7 @@ class Service:
         with self.db(True) as db:
             self._permission(uid,kind,db)
             generation = self._require_generation(db,uid,expected_generation)
-            if expected_generation is not None:
+            if expected_generation is not None and kind!="insights":
                 self._require_evidence(db,uid,run_id)
             existing=self._operation_job(db,uid,operation_id)
             if existing:
@@ -593,6 +603,10 @@ class Service:
                     payload["sourceRevision"],payload["differenceIndex"])
                 if fragment!=payload["fragment"]:
                     raise AIError("reading_fragment_conflict",409)
+            if kind=="insights":
+                reused=ai_insights_service.admission(self,db,uid,payload,operation_id)
+                if reused:
+                    return reused
             if conversation_id:
                 conversation=db.execute("SELECT * FROM ai_conversations WHERE id=? AND owner=?",
                                         (conversation_id,uid)).fetchone()
@@ -1019,8 +1033,9 @@ class Service:
                    actual=CASE WHEN status='queued' THEN 0 ELSE actual END,updated=? WHERE id=?""",
                    (state,"worker_interrupted" if state=="unknown" else "job_expired",now,row["id"]))
                 db.execute("UPDATE ai_conversations SET pending_job=NULL WHERE pending_job=?",(row["id"],))
-            old=db.execute("""SELECT * FROM ai_jobs WHERE created<=? AND status!='deleted'
-                ORDER BY created LIMIT ?""",(now-TEXT_RETENTION,MAINTENANCE_BATCH)).fetchall()
+            old=db.execute("""SELECT * FROM ai_jobs WHERE (created<=? OR
+                (kind='insights' AND json_extract(payload,'$.expiresAt')<=?)) AND status!='deleted'
+                ORDER BY created LIMIT ?""",(now-TEXT_RETENTION,now,MAINTENANCE_BATCH)).fetchall()
             for row in old:
                 db.execute("""UPDATE ai_jobs SET status='deleted',payload=NULL,result=NULL,
                   error_code=NULL,updated=? WHERE id=?""",(now,row["id"]))
@@ -1088,6 +1103,8 @@ class Service:
             current=db.execute("SELECT status,generation,worker_id,lease_until FROM ai_jobs WHERE id=?",(row["id"],)).fetchone()
             generation=db.execute("SELECT generation FROM ai_owner_generation WHERE owner=?",(row["owner"],)).fetchone()
             permitted=self._permitted(row["owner"],row["kind"],db)
+            if row["kind"]=="insights":
+                permitted=permitted and ai_insights.sources_live(db,row["owner"],json.loads(row["payload"]),self.clock())
         return bool(current and generation and current["status"]=="running" and
                     current["worker_id"]==self.worker_id and
                     current["lease_until"] is not None and current["lease_until"]>self.clock() and
@@ -1186,7 +1203,12 @@ class Service:
         status="succeeded"
         started=self.clock()
         try:
-            if row["kind"]=="summary":
+            if row["kind"]=="insights":
+                context=payload["context"]
+                result=self._text_call(ai_insights.INSTRUCTIONS,context,ai_insights.response_schema(context),calls,
+                                       row=row,max_output_tokens=ai_insights.MAX_OUTPUT_TOKENS)
+                result=ai_insights.validate(result,context)
+            elif row["kind"]=="summary":
                 context=payload["context"]
                 current=payload.get("summaryVersion")==curriculum.SUMMARY_VERSION
                 instructions=curriculum.SUMMARY_INSTRUCTIONS if current else curriculum.LEGACY_SUMMARY_INSTRUCTIONS

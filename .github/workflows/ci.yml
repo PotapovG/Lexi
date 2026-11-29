@@ -32,6 +32,7 @@ jobs:
           python3 tests/test_ai_curriculum.py
           python3 tests/test_ai_teaching.py
           python3 tests/test_ai_service.py
+          python3 tests/test_ai_insights.py
           python3 tests/test_ai_budget.py
           python3 tests/test_ai_routes.py
           python3 tests/test_ai_transport.py
@@ -149,6 +150,7 @@ jobs:
           node tests/test_learning_edges.cjs
           node tests/test_greek_input.cjs
           node tests/test_ai_ui.cjs
+          node tests/test_ai_insights_ui.cjs
           node tests/test_ai_budget_ui.cjs
           node tests/test_exam_ui.cjs
       - name: Open navigation contrast, layout and keyboard

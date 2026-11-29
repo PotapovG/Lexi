@@ -66,7 +66,7 @@ function fixture(){
 }
 const html=["<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'>",
   "<style>:root{--bg:#f6f4ed;--panel:#fffdf7;--line:#c7d2cf;--text:#20383f;--muted:#52656a;--accent:#24555b;--accent-text:#fff;--bad:#9b3330}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 sans-serif}main{max-width:720px;padding:16px;margin:auto}[hidden]{display:none!important}button,select,textarea{font:inherit}</style>",
-  "<link rel='stylesheet' href='/ai_ui.css'></head><body><main id='board-view'><h1>Lesson result</h1>",
+  "<link rel='stylesheet' href='/ai_ui.css'></head><body><main id='board-view'><h1>Weak Points speech practice</h1>",
   "<label for='lang'>Interface language</label><select id='lang'>",
   ["ru","en","zh","ar","es","pt"].map(x=>"<option value='"+x+"'>"+x+"</option>").join(""),
   "</select><details id='account-menu'><summary>Account</summary><div class='account-popover'></div></details><section id='lesson-summary-ai'></section><button id='continue-course'>Continue course</button></main>",
@@ -81,7 +81,7 @@ const server=http.createServer((req,res)=>{
 (async()=>{
   await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
   const base="http://127.0.0.1:"+server.address().port;
-  const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+  const browser=await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.LEXI_BROWSER_CHANNEL?{channel:process.env.LEXI_BROWSER_CHANNEL}:{})});
   const allErrors=[],contexts=[];
   async function fresh(config={}){
     const context=await browser.newContext({viewport:{width:360,height:780},locale:"en"});
@@ -230,7 +230,7 @@ const server=http.createServer((req,res)=>{
     await page.locator("#lang").selectOption(config.lang||"en");
     const open=()=>page.evaluate(run=>document.dispatchEvent(new CustomEvent("lexi:lesson-complete",{detail:{runId:run,lesson:{runId:run,chapter:3},chapter:3,lang:document.getElementById("lang").value,board:{}}})),runId);
     await open();
-    if(!config.disabled)await page.locator(".lexi-ai-section").first().waitFor();
+    if(!config.disabled)await page.locator("[data-ai-focus=choose-reading]").waitFor();
     return {page,state,open,close:()=>context.close()};
   }
   const click=(page,key)=>page.locator("[data-ai-focus='"+key+"']").click();
@@ -269,50 +269,6 @@ const server=http.createServer((req,res)=>{
       await noOverflow(owner.page,"owner access UI");
       await owner.close();
       console.log("PASS AI learner request, pending state, owner approve/revoke and logout cleanup without paid calls");
-    }
-    {
-      const {page,state,close}=await fresh();
-      assert.equal(state.calls.filter(x=>x.method==="POST").length,0);
-      await click(page,"create-summary");assert.equal(state.calls.filter(x=>x.method==="POST").length,0);
-      assert.ok((await page.locator(".lexi-ai-dialog").innerText()).includes("OpenAI"));
-      for(let i=0;i<8;i++){await page.keyboard.press("Tab");assert.equal(await page.evaluate(()=>document.querySelector("dialog").contains(document.activeElement)),true);}
-      state.dropAfterCommit=true;await confirm(page);
-      await page.locator("[data-ai-focus='recover-operation']").waitFor();
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/summary"&&x.method==="POST").length,1);
-      await click(page,"recover-operation");await page.locator(".lexi-ai-claim").first().waitFor();
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/summary"&&x.method==="POST").length,1);
-      await click(page,"existing-review");assert.deepEqual(await page.evaluate(()=>window.__reviewCalls),["w001"]);
-      await close();console.log("PASS explicit summary consent, native focus, lost-response operation recovery, existing review");
-    }
-    {
-      const {page,state,close}=await fresh();state.dropBeforeCommit=true;
-      await click(page,"create-summary");await confirm(page);
-      await page.locator("[data-ai-focus='recover-operation']").waitFor();
-      const original=state.calls.find(x=>x.endpoint==="ai/summary").body.operationId;
-      await click(page,"recover-operation");await page.locator("[data-ai-focus='retry-operation']").waitFor();
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/summary").length,1);
-      await click(page,"retry-operation");await page.locator(".lexi-ai-claim").first().waitFor();
-      const posts=state.calls.filter(x=>x.endpoint==="ai/summary");
-      assert.equal(posts.length,2);assert.ok(posts.every(x=>x.body.operationId===original));
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/operations/"+original).length,2);
-      await close();console.log("PASS manual resend checks operation again and retains the same identity");
-    }
-    {
-      const titles=[];const expectedTitles={ru:"Практика с ИИ",en:"Practice with AI",zh:"AI 练习",ar:"تدريب بالذكاء الاصطناعي",es:"Práctica con IA",pt:"Prática com IA"};
-      for(const language of ["ru","en","zh","ar","es","pt"]){
-        const {page,state,open,close}=await fresh({lang:language,cached:true});
-        state.summary.result.observation.text="<img src=x onerror=alert(1)> "+ "Καλημέρα".repeat(30);
-        await open();await page.locator(".lexi-ai-claim").first().waitFor();
-        titles.push(await page.locator("#lexi-ai-title").innerText());assert.equal(titles.at(-1),expectedTitles[language]);
-        assert.equal(await page.locator(".lexi-ai img").count(),0);
-        await page.setViewportSize({width:320,height:780});await noOverflow(page,language);
-        assert.equal(await page.locator("#lesson-summary-ai").getAttribute("dir"),language==="ar"?"rtl":"ltr");
-        await click(page,"choose-reading");
-        assert.equal(await page.locator(".lexi-ai-greek").first().getAttribute("dir"),"ltr");
-        await noOverflow(page,language+" reading");
-        assert.equal(state.calls.filter(x=>x.method==="POST").length,0);await close();
-      }
-      assert.equal(new Set(titles).size,6);console.log("PASS six locale flows at320px, Arabic/Greek direction, cached reuse and model-text escaping");
     }
     {
       const {page,state,close}=await fresh();
@@ -386,42 +342,6 @@ const server=http.createServer((req,res)=>{
       await click(page,"finish-dialogue");await page.waitForFunction(()=>!document.getElementById("ai-typed-answer"));
       assert.equal(c.status,"partial");assert.equal(c.turnCount,0);
       await close();console.log("PASS uncertain recognition keeps the same question, manual partial finish grants no mastery");
-    }
-    {
-      const {page,state,close}=await fresh({fastPoll:true,pendingAlways:true});
-      await click(page,"create-summary");await confirm(page);
-      await page.locator("[data-ai-focus^='check-job']").waitFor();
-      const reads=state.calls.filter(x=>x.endpoint.startsWith("ai/jobs/")&&x.method==="GET").length;
-      assert.equal(reads,30);await page.waitForTimeout(150);
-      assert.equal(state.calls.filter(x=>x.endpoint.startsWith("ai/jobs/")&&x.method==="GET").length,30);
-      await page.locator("[data-ai-focus^='cancel-job']").click();
-      assert.equal(state.summary.status,"cancelled");await close();console.log("PASS bounded job polling and explicit cancellation");
-    }
-    {
-      const {page,state,close}=await fresh({cached:true});
-      await page.locator("[data-ai-focus^='report-']").click();await page.locator(".lexi-ai-dialog select").selectOption("incorrect");await confirm(page);
-      await page.waitForFunction(()=>document.querySelector(".lexi-ai-report")?.textContent.includes("Report saved"));
-      assert.equal(state.calls.filter(x=>x.endpoint.endsWith("/report")).length,1);
-      await page.locator(".lexi-ai-privacy summary").click();await click(page,"erase-ai");
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/erase").length,0);await confirm(page);
-      await page.waitForFunction(()=>document.getElementById("lesson-summary-ai").textContent.includes("AI data erased"));
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/erase").length,1);
-      assert.equal(await page.locator(".lexi-ai-claim").count(),0);
-      await page.evaluate(()=>{window.__loggedIn=false;document.dispatchEvent(new Event("lexi:logout"));});
-      assert.equal(await page.evaluate(()=>sessionStorage.getItem("lexi-ai-pending-v1")),null);
-      assert.equal(await page.evaluate(()=>window.__urls.size),0);
-      await close();console.log("PASS issue report and confirmed erase preserve ordinary course, logout clears local metadata");
-    }
-    {
-      const {page,state,open,close}=await fresh({fastPoll:true});
-      state.dropAfterCommit=true;await click(page,"create-summary");await confirm(page);
-      await page.locator("[data-ai-focus='recover-operation']").waitFor();
-      const op=state.calls.find(x=>x.endpoint==="ai/summary").body.operationId;
-      await page.reload();await page.locator("#lang").selectOption("en");await open();
-      await page.locator(".lexi-ai-claim").first().waitFor();
-      assert.equal(state.calls.filter(x=>x.endpoint==="ai/summary").length,1);
-      assert.ok(state.calls.some(x=>x.endpoint==="ai/operations/"+op));
-      await close();console.log("PASS reload recovers an unacknowledged operation without another paid request");
     }
     {
       const {page,state,open,close}=await fresh({fastPoll:true});
@@ -557,224 +477,6 @@ const server=http.createServer((req,res)=>{
       assert.ok((await page.locator("#lesson-summary-ai").innerText()).includes("This feedback changed"));
       assert.equal(state.readingRepeats.size,0);assert.equal(await page.evaluate(()=>window.__urls.size),0);
       await close();console.log("PASS changed parent rejects stale phrase and discards clip before returning to refreshed whole reading");
-    }
-    {
-      for(const status of ["failed","cancelled","unknown"]){
-        const {page,state,close}=await fresh({summaryStatus:status,fastPoll:true});
-        const previous=state.summary;
-        await page.locator("[data-ai-focus='retry-summary']").waitFor();
-        assert.equal(state.calls.filter(x=>x.method==="POST").length,0);
-        if(status==="unknown")assert.ok((await page.locator("#lesson-summary-ai").innerText()).includes("may incur another charge"));
-        state.dropAfterCommit=status==="unknown";
-        await click(page,"retry-summary");await confirm(page);
-        if(status==="unknown"){
-          await page.locator("[data-ai-focus='recover-operation']").waitFor();
-          await click(page,"recover-operation");
-        }
-        await page.locator(".lexi-ai-claim").first().waitFor();
-        const retries=state.calls.filter(x=>x.method==="POST"&&x.endpoint==="ai/jobs/"+previous.id+"/retry");
-        assert.equal(retries.length,1);
-        assert.ok(retries[0].body.operationId&&retries[0].body.operationId!=="original-summary-operation");
-        assert.notEqual(state.summary.id,previous.id);
-        assert.equal(state.ops.get("original-summary-operation"),previous);
-        assert.equal(previous.status,status);
-        if(status==="unknown"){
-          assert.equal(previous.usageState,"unknown");
-          const check=state.calls.findIndex(x=>x.endpoint==="ai/jobs/"+previous.id&&x.method==="GET");
-          const retry=state.calls.findIndex(x=>x.endpoint==="ai/jobs/"+previous.id+"/retry"&&x.method==="POST");
-          assert.ok(check>=0&&check<retry,"unknown state checked before a fresh paid retry");
-        }
-        assert.equal(await page.locator("[data-ai-focus='retry-summary']").count(),0);
-        await close();
-      }
-      console.log("PASS explicit failed/cancelled/unknown summary retry; fresh operation, warning, old receipt and lost-response recovery");
-    }
-    {
-      const {page,state,close}=await fresh({summaryStatus:"failed",fastPoll:true,retryConflict:true});
-      state.summary={id:"newer-summary",kind:"summary",runId,status:"succeeded",result:copy(summaryResult),reported:false,usageState:"known"};
-      state.jobs.set(state.summary.id,state.summary);
-      await click(page,"retry-summary");await confirm(page);await page.locator(".lexi-ai-claim").first().waitFor();
-      assert.equal(state.calls.filter(x=>x.method==="POST"&&x.endpoint.endsWith("/retry")).length,1);
-      assert.equal(state.calls.filter(x=>x.method==="POST"&&x.endpoint==="ai/summary").length,0);
-      assert.equal(await page.locator("[data-ai-focus='retry-summary']").count(),0);
-      await close();console.log("PASS stale summary retry refreshes the latest server result without another submission");
-    }
-    {
-      const {page,state,close}=await fresh({fastPoll:true});
-      // Load the real board module and its completed-lesson route. Its locale
-      // handler replaces the AI host twice; the standalone fixture alone does not.
-      await page.evaluate(()=>{
-        const root=document.getElementById("board-view"),host=document.getElementById("lesson-summary-ai");
-        const map=document.createElement("div");map.id="board-map";
-        const play=document.createElement("div");play.id="board-play";play.append(host);
-        const message=document.createElement("div");message.id="board-message";root.append(message,map,play);
-        window.LexiUI={lang:()=>document.getElementById("lang").value,t:key=>key};
-      });
-      await page.addScriptTag({url:base+"/board.js"});
-      await page.evaluate(()=>window.lexiBoard.onOpen());
-      await page.locator(".lesson-result-link").click();await page.locator("[data-ai-focus='choose-dialogue']").waitFor();
-      await page.evaluate(()=>{
-        window.__localeRenders=0;window.__localeFinished=0;
-        document.addEventListener("lexi:lesson-complete",()=>window.__localeRenders++);
-        document.getElementById("lang").addEventListener("change",()=>window.lexiBoard.onLanguageChange().then(()=>window.__localeFinished++));
-      });
-      await click(page,"choose-dialogue");await click(page,"start-dialogue");await click(page,"typed-mode");
-      const conversation=[...state.conversations.values()][0];
-      await page.locator("#ai-typed-answer").fill("Μένω στη Λευκωσία.");
-      const callsBefore=state.calls.filter(x=>x.method==="POST").length;
-      await page.evaluate(()=>window.__oldAiHost=document.getElementById("lesson-summary-ai"));
-      await page.locator("#lang").selectOption("ar");await page.waitForFunction(()=>window.__localeFinished===1);
-      assert.equal(await page.evaluate(()=>window.__oldAiHost.isConnected),false);
-      assert.equal(await page.evaluate(()=>window.__localeRenders),2);
-      assert.equal(await page.locator("#ai-typed-answer").inputValue(),"Μένω στη Λευκωσία.");
-      assert.equal(await page.locator("#lesson-summary-ai").getAttribute("dir"),"rtl");
-      assert.equal(state.conversations.size,1);assert.equal(conversation.turnCount,0);
-      assert.equal(state.calls.filter(x=>x.method==="POST").length,callsBefore);
-      await click(page,"send-text");await confirm(page);await page.locator("[data-ai-focus='edit-turn']").waitFor();
-      await click(page,"edit-turn");await page.locator("#ai-transcript-edit").fill("Με λένε Άννα.");
-      const afterAnswer=state.calls.filter(x=>x.method==="POST").length;
-      await page.locator("#lang").selectOption("ru");await page.waitForFunction(()=>window.__localeFinished===2);
-      assert.equal(await page.locator("#ai-transcript-edit").inputValue(),"Με λένε Άννα.");
-      assert.equal(conversation.turnCount,1);assert.equal(state.conversations.size,1);
-      assert.equal(state.calls.filter(x=>x.method==="POST").length,afterAnswer);
-      assert.ok(state.boardReads>=3,"actual board fetch and re-render executed");
-      await close();console.log("PASS real board locale re-renders preserve active dialogue, typed draft, edit draft and operation count");
-    }
-    {
-      const summaryCaps={...copy(caps),features:{summary:true,reading:false,dialogue:false}};
-      const {page,state,open,close}=await fresh({cached:true,cachedResult:summaryV2Result,caps:summaryCaps});
-      await page.locator(".lexi-ai-tutoring").waitFor();
-      assert.equal(await page.locator(".lexi-ai-focus>h4").innerText(),summaryV2Result.focus.title);
-      assert.equal(await page.locator(".lexi-ai-focus>.lexi-ai-explanation").count(),2);
-      assert.equal(await page.locator(".lexi-ai-examples li").count(),2);
-      assert.equal(await page.locator(".lexi-ai-tutoring blockquote").count(),0);
-      assert.equal(await page.locator(".lexi-ai-examples .lexi-ai-greek").first().getAttribute("lang"),"el");
-      assert.equal(await page.locator(".lexi-ai-examples .lexi-ai-greek").first().getAttribute("dir"),"ltr");
-      const introduction=await page.locator(".lexi-ai-header").innerText();
-      assert.ok(!introduction.includes("read aloud")&&!introduction.includes("conversation"));
-      assert.equal(await page.locator("[data-ai-focus='choose-reading']").count(),0);
-      assert.equal(await page.locator("[data-ai-focus='choose-dialogue']").count(),0);
-      assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").count(),0);
-      const group=page.getByRole("group",{name:summaryV2Result.quickCheck.question});
-      assert.equal(await group.getByRole("radio").count(),3);
-      assert.equal(await page.locator("[data-ai-focus='check-summary-answer']").isDisabled(),true);
-      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"");
-      const callsBefore=state.calls.length,receipt=copy(state.summary);
-      await group.getByRole("radio").nth(0).focus();await page.keyboard.press("ArrowDown");
-      assert.equal(await group.getByRole("radio").nth(1).isChecked(),true);
-      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","selection alone does not reveal the answer");
-      await page.keyboard.press("Tab");
-      assert.equal(await page.evaluate(()=>document.activeElement.dataset.aiFocus),"check-summary-answer");
-      await page.keyboard.press("Enter");
-      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("Let's look at the answer"));
-      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("ο φίλος μου"));
-      assert.equal(await page.locator(".lexi-ai-check-feedback").getAttribute("role"),"status");
-      assert.equal(await page.locator(".lexi-ai-check-feedback").getAttribute("aria-live"),"polite");
-      await open();
-      assert.equal(await group.getByRole("radio").nth(1).isChecked(),true);
-      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("ο φίλος μου"));
-      await page.locator("#lang").selectOption("ar");
-      assert.equal(await page.locator(".lexi-ai-check input:checked").count(),0);
-      assert.equal(await page.locator("[data-ai-focus='check-summary-answer']").isDisabled(),true);
-      await page.locator(".lexi-ai-check input").nth(0).check();await click(page,"check-summary-answer");
-      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("صحيح"));
-      await page.locator("#lang").selectOption("en");
-      assert.equal(await group.getByRole("radio").nth(1).isChecked(),true);
-      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("Let's look at the answer"));
-      await group.getByRole("radio").nth(0).check();
-      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","another local attempt can be checked");
-      await click(page,"check-summary-answer");
-      assert.ok((await page.locator(".lexi-ai-check-feedback").innerText()).includes("That's right"));
-      assert.equal(state.calls.length,callsBefore,"local choice, checking and rerenders make no network request");
-      assert.deepEqual(state.summary,receipt,"local practice does not mutate the saved summary");
-      assert.deepEqual(await page.evaluate(()=>window.__reviewCalls),[]);
-      state.summary={...copy(receipt),id:"different-saved-summary"};
-      state.jobs.set(state.summary.id,state.summary);
-      await page.evaluate(()=>{
-        document.dispatchEvent(new Event("lexi:page-leave"));
-        document.dispatchEvent(new CustomEvent("lexi:page-enter",{detail:{page:"board"}}));
-      });
-      await page.waitForFunction(()=>document.querySelector(".lexi-ai-check input")&&!document.querySelector(".lexi-ai-check input:checked"));
-      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","a different job clears local answers");
-      await page.locator(".lexi-ai-check input").nth(0).check();await click(page,"check-summary-answer");
-      await page.evaluate(()=>{
-        document.dispatchEvent(new Event("lexi:logout"));
-        window.__account="another-synthetic-learner";window.__loggedIn=true;
-      });
-      await open();await page.locator(".lexi-ai-tutoring").waitFor();
-      assert.equal(await page.locator(".lexi-ai-check input:checked").count(),0);
-      assert.equal(await page.locator(".lexi-ai-check-feedback").innerText(),"","account changes clear local answers");
-      assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
-      await close();console.log("PASS v2 teaching focus, keyboard local check without network/grading, locale rerenders and job/account isolation");
-    }
-    {
-      const {page,state,close}=await fresh({cached:true,upgradeAvailable:true,generatedSummary:summaryV2Result,fastPoll:true,lang:"ru"});
-      const previous=state.summary;
-      assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").innerText(),"Получить подробный разбор");
-      assert.equal(await page.locator(".lexi-ai-claim").first().innerText().then(text=>text.includes(previous.result.observation.text)),true);
-      assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
-      await click(page,"upgrade-summary");await click(page,"dialog-cancel");
-      assert.equal(state.calls.filter(call=>call.method==="POST").length,0,"cancelled upgrade consent never submits");
-      state.dropAfterCommit=true;
-      await click(page,"upgrade-summary");await confirm(page);
-      await page.locator("[data-ai-focus='recover-operation']").waitFor();
-      assert.equal(await page.locator(".lexi-ai-claim").count()>0,true,"legacy feedback remains available during uncertain submission");
-      await click(page,"recover-operation");await page.locator(".lexi-ai-tutoring").waitFor();
-      const upgrades=state.calls.filter(call=>call.method==="POST"&&call.endpoint==="ai/jobs/"+previous.id+"/retry");
-      assert.equal(upgrades.length,1);
-      assert.ok(upgrades[0].body.operationId&&upgrades[0].body.operationId!=="original-summary-operation");
-      assert.equal(state.calls.filter(call=>call.method==="POST"&&call.endpoint==="ai/summary").length,0);
-      assert.equal(previous.status,"succeeded");assert.equal(previous.result.summaryVersion,undefined);
-      assert.equal(state.ops.get("original-summary-operation"),previous);
-      assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").count(),0);
-      await close();console.log("PASS explicit legacy upgrade consent, preserved receipt, fresh operation and lost-response recovery without another paid submission");
-    }
-    {
-      const examplesLabels={ru:"Примеры для практики",en:"Practice examples",zh:"练习例句",ar:"أمثلة للتدريب",es:"Ejemplos para practicar",pt:"Exemplos para praticar"};
-      const checkLabels={ru:"Проверить",en:"Check answer",zh:"检查答案",ar:"تحقّق من الإجابة",es:"Comprobar respuesta",pt:"Verificar resposta"};
-      for(const language of ["ru","en","zh","ar","es","pt"]){
-        const result=copy(summaryV2Result);
-        result.focus.title="<img src=x onerror=alert(1)> "+result.focus.title;
-        result.focus.explanation+="\n\n"+"μου".repeat(100);
-        result.focus.examples.push({greek:"Αυτή είναι η φίλη μου.",translation:"This is my friend."});
-        result.focus.examples.push({greek:"Αυτή είναι η φίλη σου.",translation:"This is your friend."});
-        const {page,state,close}=await fresh({cached:true,cachedResult:result,lang:language});
-        await page.setViewportSize({width:320,height:780});await noOverflow(page,"v2 light "+language);
-        assert.equal(await page.locator(".lexi-ai-examples h5").innerText(),examplesLabels[language]);
-        assert.equal(await page.locator("[data-ai-focus='check-summary-answer']").innerText(),checkLabels[language]);
-        assert.equal(await page.locator(".lexi-ai-examples li").count(),3);
-        assert.equal(await page.locator(".lexi-ai-tutoring img").count(),0);
-        assert.equal(await page.locator(".lexi-ai-tutoring").innerText().then(text=>text.includes("e1")||text.includes("e2")),false);
-        assert.equal(await page.locator("#lesson-summary-ai").getAttribute("dir"),language==="ar"?"rtl":"ltr");
-        assert.equal(await page.locator(".lexi-ai-examples .lexi-ai-greek").first().getAttribute("dir"),"ltr");
-        if(process.env.LEXI_ARTIFACT_DIR&&["ru","ar"].includes(language))
-          await page.screenshot({path:path.join(process.env.LEXI_ARTIFACT_DIR,"ai_tutoring_"+language+"_320.png"),fullPage:true});
-        await page.evaluate(()=>{
-          const colors={"--bg":"#0c1621","--panel":"#142332","--line":"#3d5261","--text":"#e5efef","--muted":"#aac1c4","--accent":"#83c9c2","--accent-text":"#102a2b"};
-          for(const [name,value] of Object.entries(colors))document.documentElement.style.setProperty(name,value);
-        });
-        await noOverflow(page,"v2 dark "+language);
-        assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
-        await close();
-      }
-      console.log("PASS six v2 locales, escaped provider text, bounded practice examples, 320px light/dark layouts and Greek/Arabic direction");
-    }
-    {
-      for(const [mode,quickCheck] of [
-        ["reinforce",null],
-        ["limited",{...copy(summaryV2Result.quickCheck),answerIndex:8}],
-        ["repair",{...copy(summaryV2Result.quickCheck),choices:["only one"]}]
-      ]){
-        const result=copy(summaryV2Result);result.focus.mode=mode;result.quickCheck=quickCheck;
-        const {page,state,close}=await fresh({cached:true,cachedResult:result});
-        assert.equal(await page.locator(".lexi-ai-check").count(),0);
-        assert.equal(await page.locator(".lexi-ai-focus>h4").innerText(),result.focus.title);
-        assert.equal(await page.locator("[data-ai-focus='existing-review']").count(),mode==="repair"?1:0);
-        assert.equal(await page.locator("[data-ai-focus='upgrade-summary']").count(),0);
-        assert.equal(state.calls.filter(call=>call.method==="POST").length,0);
-        await close();
-      }
-      console.log("PASS optional/malformed local checks suppressed and review remains secondary only when useful");
     }
     assert.deepEqual(allErrors,[]);console.log("PASS no uncaught browser errors; all API/provider work mocked");
   }finally{

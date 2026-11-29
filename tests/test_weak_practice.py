@@ -15,6 +15,28 @@ import weak_practice as weak
 
 
 class WeakPractice(IsolatedDatabase):
+    def test_insight_plan_filters_existing_material_and_restores_parked_work(self):
+        import ai_insights_rules
+        self.action("skill",skill="words");self.action("scope",chapters=[1])
+        original=self.action("lesson_start")["lesson"]["runId"]
+        self.answer(wrong=True)
+        for focus,skill in [("meaning_context","reading"),("life","writing"),("meaning","words"),("dialogue","dialogue")]:
+            view=self.action("plan",skills=[skill],chapters=[1],focus=focus)
+            self.assertEqual(view["focus"],focus);self.assertTrue(view["focusTitle"])
+            self.assertGreater(view["poolSize"],0)
+            with server.conn() as db:
+                state,_=weak._load(db,self.uid);pool,_=weak._pool(state,server._board_materials())
+            self.assertTrue(all(ai_insights_rules.classify(dict(x["card"],kind="life") if x["type"]=="life" else x["card"])[0]==focus for x in pool))
+            self.action("lesson_start");self.answer()
+        restored=self.action("clear_focus")
+        self.assertIsNone(restored["focus"])
+        self.action("skill",skill="words")
+        self.assertEqual(self.read()["lesson"]["runId"],original)
+        self.assertEqual(self.read()["lesson"]["at"],1)
+        before=self.read()["revision"]
+        with self.assertRaisesRegex(ValueError,"focus_unavailable"):self.action("plan",skills=["words"],chapters=[1],focus="made-up")
+        self.assertEqual(self.read()["revision"],before)
+
     def read(self, uid=None, lang="ru"):
         with server.conn() as db:
             return server.board_read(db, uid or self.uid, lang, "weak")

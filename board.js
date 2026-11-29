@@ -121,6 +121,10 @@ function createLessonController(namespace="board") {
   function renderPracticeList(){
     const main=$("board-map");main.replaceChildren();
     main.append(node("h1",t("weakPoints"),"lesson-title"),node("p",t("weakIntro"),"lesson-muted"));
+    if(data.focus){
+      main.append(node("p",window.LexiInsights.text("focused",{title:data.focusTitle||data.focus}),"notice"));
+      main.append(button(window.LexiInsights.text("clearFocus"),()=>sendAction({action:"clear_focus",revision:data.revision,requestId:uuid()},false),"text-button"));
+    }
     const selected=data.selectedSkills||(data.skill?[data.skill]:[]);
     const choices=node("fieldset",undefined,"weak-skills");choices.append(node("legend",t("weakSkill")));
     for(const skill of data.skills.filter(value=>value!=="speech")){
@@ -162,7 +166,7 @@ function createLessonController(namespace="board") {
     panel.append(heading,node("p",t("weakIndependent"),"lesson-muted"));
     if(!speech){statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*lesson.correct/lesson.attempts):null});
       if(data.exhausted)panel.append(node("p",t("weakExhausted")));}
-    practiceAI(panel,lesson);
+    if(speech)practiceAI(panel,lesson);
     const actions=node("div",undefined,"lesson-summary-actions");if(!speech)practiceActions(actions);
     actions.append(button(t("weakBack"),renderList,"secondary"));panel.append(actions);main.append(panel);focusHeading(heading);
   }
@@ -379,12 +383,10 @@ function createLessonController(namespace="board") {
     panel.append(node("span",t("chapter")+" "+(lesson.chapter||Math.floor(lesson.index/8)+1),"lesson-kicker"),title,node("p",t("practised")+": "+(practice?familyName(lesson.family):lesson.name||familyName(lesson.family)),"lesson-muted"));
     statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*(lesson.correct??lesson.attempts-lesson.errors)/lesson.attempts):null},t("lessonResult"));
     if(data.backlog?.due)panel.append(node("p",t("backlogNote"),"lesson-muted"));
-    const ai=node("section");ai.id=domId("lesson-summary-ai");panel.append(ai);
     const actions=node("div",undefined,"lesson-summary-actions");
     if(data.roundReady)actions.append(button(t("continueChapter"),()=>sendAction({action:"continue_round",revision:data.revision},false)));
     else if(data.nodes.some(n=>n.state==="current"))actions.append(button(t("resume"),()=>{renderList();startLesson();}));
     actions.append(button(t("toLessons"),renderList,"secondary"));panel.append(actions);main.append(panel);focusHeading(title);
-    document.dispatchEvent(new CustomEvent("lexi:lesson-complete",{detail:{lesson,runId:lesson.runId,chapter:lesson.chapter,board:data,lang:lang()}}));
   }
   async function reconcile(){
     const latest=await request();data=latest;
@@ -490,7 +492,12 @@ function createLessonController(namespace="board") {
       else renderList();
     }catch(error){errorStatus(error,changeLanguage);}finally{finishWork(generation);}
   }
-  return {onOpen:open,onLeave:leave,onLanguageChange:changeLanguage,refresh:open};
+  return {onOpen:open,onLeave:leave,onLanguageChange:changeLanguage,refresh:open,
+    applyPlan:async plan=>{
+      if(!practice||working||pending)throw Error("practice_busy");
+      const snapshot=await request();
+      return request({action:"plan",...plan,revision:snapshot.revision,requestId:uuid()});
+    }};
 }
 window.lexiBoard=createLessonController("board");
 window.lexiWeak=createLessonController("weak");

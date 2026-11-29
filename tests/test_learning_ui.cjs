@@ -312,7 +312,7 @@ async function testAccountSwitch(browser){
     while(completed<6&&steps++<120){
       if(await page.locator(".lesson-summary").count()){
         completed++;
-        assert.ok(await page.locator("#lesson-summary-ai").count());
+        assert.equal(await page.locator("#lesson-summary-ai").count(),0,"ordinary lesson completion has no AI panel");
         if(completed===1){
           await noOverflow("desktop result");await shot("result-desktop");
           await page.setViewportSize({width:360,height:780});await noOverflow("360px result");await shot("result-360");

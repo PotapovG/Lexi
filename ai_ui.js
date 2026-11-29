@@ -18,7 +18,7 @@
     correctAnswer:["Подходящий ответ: {answer}","Answer: {answer}","答案：{answer}","الإجابة: {answer}","Respuesta: {answer}","Resposta: {answer}"],
     title:["Практика с ИИ","Practice with AI","AI 练习","تدريب بالذكاء الاصطناعي","Práctica con IA","Prática com IA"],
     optional:["По желанию","Optional","自愿使用","اختياري","Opcional","Opcional"],
-    intro:["Разбор урока, чтение вслух и короткий разговор. Оценки урока не меняются.","Reflect on the lesson, read aloud or try a short conversation. Your lesson grades stay the same.","回顾课程、朗读或进行简短对话。不会改变课程成绩。","راجع الدرس أو اقرأ بصوت عالٍ أو جرّب حواراً قصيراً. تبقى درجات الدرس كما هي.","Repasa la lección, lee en voz alta o prueba una conversación breve. Las notas de la lección se conservan.","Revê a lição, lê em voz alta ou experimenta uma conversa breve. As notas da lição mantêm-se."],
+    intro:["Чтение вслух и короткий разговор по пройденному материалу. Оценки урока не меняются.","Read aloud or try a short conversation using completed material. Your lesson grades stay the same.","根据已学内容朗读或进行简短对话。不会改变课程成绩。","اقرأ بصوت عالٍ أو جرّب حوارًا قصيرًا حول ما درسته. تبقى درجات الدرس كما هي.","Lee en voz alta o prueba una conversación breve sobre lo aprendido. Las notas de la lección se conservan.","Lê em voz alta ou experimenta uma conversa breve sobre o que estudaste. As notas da lição mantêm-se."],
     summary:["Разбор урока","Lesson reflection","课程反馈","مراجعة الدرس","Comentario de la lección","Comentário da lição"],
     createSummary:["Получить разбор","Get lesson feedback","获取课程反馈","الحصول على ملاحظات","Recibir comentarios","Receber comentários"],
     reading:["Чтение вслух","Read aloud","朗读","القراءة بصوت عالٍ","Lectura en voz alta","Leitura em voz alta"],
@@ -1110,7 +1110,6 @@
       if(ctx.mode==="reading")fragment.append(readingPanel(ctx));
       else if(ctx.mode==="dialogue")fragment.append(dialoguePanel(ctx));
       else{
-        if(ctx.caps.features?.summary)fragment.append(summaryPanel(ctx));
         const choices=el("div",undefined,"lexi-ai-choices");
         if(ctx.caps.features?.reading)choices.append(button(t("reading"),()=>changeMode(ctx,"reading"),"choose-reading"));
         if(ctx.caps.features?.dialogue){
@@ -1175,6 +1174,7 @@
   document.addEventListener("lexi:page-leave",()=>suspend(current));
   document.addEventListener("lexi:page-enter",event=>{if(["board","weak"].includes(event.detail?.page)&&current?.host.isConnected&&!current.host.parentElement?.closest("[hidden]"))resumeContext(current);});
   document.addEventListener("lexi:logout",()=>destroy(true));
+  document.addEventListener("lexi:ai-erased",()=>destroy(true));
   document.addEventListener("visibilitychange",()=>{
     if(document.hidden)suspend(current);
     else if(current?.host.isConnected&&!current.host.parentElement?.closest("[hidden]"))resumeContext(current);

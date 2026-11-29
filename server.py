@@ -1065,7 +1065,7 @@ def board_write(db,uid,body,namespace="board"):
                    _board._view(state,revision,lang)).get("lesson") if active else None)
         result=(_weak.action(db,uid,lang,body,mark,_board_materials()) if practice else
                 _board.board_action(db,uid,lang,body,mark,_board_materials()))
-        if body.get("action") in ("scope","skill","skills"):
+        if body.get("action") in ("scope","skill","skills","plan","clear_focus"):
             # Park unread feedback with its lesson, alongside the frozen run.
             # An answer in another selected chapter must not overwrite it.
             updated,_,next_active=load_state()
@@ -1391,7 +1391,7 @@ class Handler(BaseHTTPRequestHandler):
         if path.startswith('/pronunciation/'):
             return self.send_pronunciation(path[len('/pronunciation/'):],head=True)
         files = {"/":"index.html","/index.html":"index.html",
-                 "/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/ai_budget_ui.js":"ai_budget_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/chapter_picker.js":"chapter_picker.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
+                 "/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/ai_budget_ui.js":"ai_budget_ui.js","/ai_insights_ui.js":"ai_insights_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/chapter_picker.js":"chapter_picker.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
         filename = files.get(path)
         if filename:
             file = ROOT / filename
@@ -1780,7 +1780,7 @@ class Handler(BaseHTTPRequestHandler):
                  listeningByChapter={str(n):sum(x["chapter"]==n for x in LISTEN_CARDS) for n in range(1,21)},
                  printedUnits=20,reviewUnits=[5,10,15,20],pdfOffset=2,
                  pagePrecision="approximate",source="Verified printed unit start/end and pedagogy from uploaded Patakis PDF; independently authored practice questions, approximate within-unit page anchors"),new,uid)
-        files={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/ai_budget_ui.js":"ai_budget_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/chapter_picker.js":"chapter_picker.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
+        files={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/ai_budget_ui.js":"ai_budget_ui.js","/ai_insights_ui.js":"ai_insights_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/chapter_picker.js":"chapter_picker.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
         file=files.get(path)
         if file:
             b=(ROOT/file).read_bytes()
