@@ -71,13 +71,25 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     for(const width of [320,390,1280])for(const locale of ["ru","en","zh","ar","es","pt"]){
       await page.setViewportSize({width,height:900});await page.locator("#lang").selectOption(locale);
       await page.waitForFunction(l=>document.documentElement.lang===l&&document.querySelector('#weak-map h1')?.textContent===window.LexiUI.t("weakPoints"),locale);
+      await page.waitForFunction(()=>!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${locale} ${width} overflow`);
       assert.ok(await home.locator(".weak-skills").evaluate(el=>el.getBoundingClientRect().bottom<=document.querySelector('#weak-map .chapter-picker').getBoundingClientRect().top));
       if(process.env.LEXI_ARTIFACT_DIR&&width===320&&["ru","ar"].includes(locale)){
         fs.mkdirSync(process.env.LEXI_ARTIFACT_DIR,{recursive:true});await page.screenshot({path:process.env.LEXI_ARTIFACT_DIR+`/weak-${locale}.png`,fullPage:true});
       }
     }
-    await page.locator("#lang").selectOption("en");await skill("reading");await scope("3");
+    let releaseLocale,localeHeld;
+    const localeGate=new Promise(resolve=>{releaseLocale=resolve;});
+    const localeReady=new Promise(resolve=>{localeHeld=resolve;});
+    await page.route('**/api/weak?lang=en',async route=>{
+      const response=await route.fetch();localeHeld();await localeGate;await route.fulfill({response});
+    });
+    await page.locator("#lang").selectOption("en");await localeReady;
+    assert.equal(await home.locator('input[name="weak-skill"]').first().isDisabled(),true,"locale refresh cannot silently discard a skill change");
+    assert.equal(await home.locator('.chapter-picker button[type="submit"]').isDisabled(),true);
+    releaseLocale();await page.waitForFunction(()=>!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
+    await page.unroute('**/api/weak?lang=en');
+    await skill("reading");await scope("3");
     assert.equal((await read()).poolSize,0);assert.equal(await home.locator(".lesson-resume .primary").count(),0);
     await scope("1–10");await start();assert.equal(await play.locator(".weak-reading-texts article").count(),6);
     assert.ok((await play.locator(".weak-reading-texts").innerText()).length>500,"connected passages, not word substitution");

@@ -351,7 +351,7 @@ function createLessonController(namespace="board") {
     renderLesson(lesson,question);renderFeedback(receipt.feedback||data.feedback,receipt.selected,receipt);
   }
   async function acknowledge(receipt,result){
-    if(working)return;working=true;const generation=ownerGeneration;status(t("saving"));
+    if(working)return;beginWork();const generation=ownerGeneration;status(t("saving"));
     try{if(receipt?.requestId)data=await request({action:"ack_feedback",requestId:receipt.requestId,revision:data.revision});
       feedbackVisible=false;pending=null;persistPending();status("");
       // A learner may return to setup or another page while the ACK is in flight.
@@ -391,7 +391,7 @@ function createLessonController(namespace="board") {
     await sendPending();
   }
   async function sendPending(){
-    if(!pending||working)return;working=true;const generation=ownerGeneration;status(t("saving"));
+    if(!pending||working)return;beginWork();const generation=ownerGeneration;status(t("saving"));
     for(const el of $("board-play").querySelectorAll(".lesson-answer-form input,.lesson-answer-form textarea,.lesson-answer-form button"))el.disabled=true;
     const submission=pending;
     try{data=await request(submission.body,false,submission.owner);pending=null;persistPending();
@@ -408,7 +408,7 @@ function createLessonController(namespace="board") {
     }finally{finishWork(generation);}
   }
   async function recoverPending(){
-    if(working)return;working=true;const generation=ownerGeneration;status(t("unknown"));
+    if(working)return;beginWork();const generation=ownerGeneration;status(t("unknown"));
     try{const found=await reconcile();if(found)return;
       if(!pending)return;
       const unchanged=data.lesson?.index===pending.lesson.index&&data.lesson?.at===pending.lesson.at;
@@ -416,25 +416,29 @@ function createLessonController(namespace="board") {
     }catch(error){errorStatus(error,recoverPending);return;}finally{finishWork(generation);}
     if(pending)await sendPending();
   }
+  function syncControls(){
+    $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(working||Boolean(pending)));
+    if(practice)$("board-map").querySelectorAll('.weak-skills input').forEach(el=>el.disabled=working||Boolean(pending));
+  }
+  function beginWork(){working=true;syncControls();}
   function finishWork(generation){
     if(generation!==ownerGeneration)return;
     working=false;
-    $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(Boolean(pending)));
-    if(practice)$("board-map").querySelectorAll('.weak-skills input').forEach(el=>el.disabled=Boolean(pending));
+    syncControls();
     if(pauseAfterPending&&!pending){pauseAfterPending=false;pauseLesson(false);}
   }
   async function pauseLesson(showList=true){
     captureDraft();stopAudio();if(showList){view="list";if(data)renderList();}
     if(working||pending){pauseAfterPending=true;return;}
     if(!data?.lesson||data.lesson.paused)return;
-    working=true;const generation=ownerGeneration;
+    beginWork();const generation=ownerGeneration;
     if(showList&&visible())renderList();
     try{data=await request({action:"pause",revision:data.revision},document.visibilityState==="hidden");if(showList&&visible())renderList();}
     catch(error){if(showList)errorStatus(error,open);}
     finally{finishWork(generation);}
   }
   async function sendAction(body,showQuestion){
-    if(working)return;working=true;const generation=ownerGeneration;status(t("loading"));
+    if(working)return;beginWork();const generation=ownerGeneration;status(t("loading"));
     try{data=await request(body);status("");if(!visible())return;
       if(showQuestion&&data.lastReceipt)renderReceipt(data.lastReceipt);
       else if(showQuestion&&data.lesson)renderLesson();else renderList();
@@ -445,7 +449,7 @@ function createLessonController(namespace="board") {
   }
   async function open(skill=null){
     if(!visible()||working||window.LexiApp?.loggedIn()===false)return;
-    working=true;const generation=ownerGeneration;status(t("loading"));restorePending();
+    beginWork();const generation=ownerGeneration;status(t("loading"));restorePending();
     try{data=await request();
       if(practice&&data.skills.includes(skill)&&skill!==data.skill)data=await request({action:"skill",skill,revision:data.revision,requestId:uuid()});
       status("");if(data.lastReceipt){pending=null;persistPending();renderReceipt(data.lastReceipt);}else renderList();}
@@ -465,7 +469,7 @@ function createLessonController(namespace="board") {
       else renderLesson({...currentLesson,name:familyName(currentLesson.family)},currentQuestion);
     }else if(previous==="summary"&&currentSummary)renderSummary(currentSummary);
     else if(data)renderList();
-    if(working)return;working=true;const generation=ownerGeneration;
+    if(working)return;beginWork();const generation=ownerGeneration;
     try{
       data=await request();if(!visible())return;
       if(previous==="summary"&&currentSummary){
