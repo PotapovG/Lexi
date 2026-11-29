@@ -450,7 +450,8 @@ class Service:
                        "turn": turn, "goalIndex": goal_index, "asrJobId": source["id"], **context}
             if context:
                 payload.update(nextGoal=paper["speaking"]["goals"][min(goal_index + 1, conversation - 1)],
-                               lastConversationTurn=turn == conversation - 1)
+                               lastConversationTurn=turn == conversation - 1,
+                               dialoguePolicy=exam_ai.DIALOGUE_COVERAGE_POLICY)
             state["pending"] = self._enqueue(db, row, "dialogue", payload, exam_ai.reservation("dialogue", payload))
         state["preview"], state["continuationError"] = None, None
         db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
@@ -690,7 +691,9 @@ class Service:
                                                  "originalTranscript": payload["originalTranscript"],
                                                  "asrJobId": payload["asrJobId"], "goalId": payload["goal"]["id"],
                                                  "phase": "conversation",
-                                                 "disclosedFactIds": result.get("disclosedFactIds", [])})
+                                                 "disclosedFactIds": result.get("disclosedFactIds", []),
+                                                 **({"introCovered": result["introCovered"]}
+                                                    if "introCovered" in result else {})})
                         turn = len(state["history"])
                         if payload.get("format") == "reciprocal_v2":
                             conversation = paper["speaking"]["conversationTurns"]
