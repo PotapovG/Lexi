@@ -36,6 +36,7 @@
     speech:["Разговор","Speaking","口语","التحدث","Expresión oral","Expressão oral"],
     matrixHelp:["Послушай и выбери, к кому относится каждый факт. Один ответ в каждой строке.","Listen and choose who each fact refers to. One answer per row.","听音频，选择每条事实所指的人。每行选一个答案。","استمع واختر الشخص الذي تنطبق عليه كل حقيقة. إجابة واحدة لكل صف.","Escucha y elige a quién corresponde cada dato. Una respuesta por fila.","Ouve e escolhe a quem corresponde cada facto. Uma resposta por linha."],
     readingHelp:["Прочитай истории и сопоставь факты. Некоторые факты нужно понять из контекста.","Read the profiles and match the facts. Some facts follow from the context.","阅读人物介绍并匹配事实。有些事实需要根据上下文理解。","اقرأ النصوص وطابق الحقائق. بعض الحقائق تُفهم من السياق.","Lee los textos y relaciona los datos. Algunos se deducen del contexto.","Lê os textos e associa os factos. Alguns deduzem-se do contexto."],
+    syntheticVoices:["Голоса в заданиях созданы искусственным интеллектом.","The listening voices are AI-generated.","听力任务中的声音由人工智能生成。","الأصوات في تمارين الاستماع مولّدة بالذكاء الاصطناعي.","Las voces de los ejercicios de comprensión oral se han generado con inteligencia artificial.","As vozes dos exercícios de compreensão oral são geradas por inteligência artificial."],
     picturesHelp:["Послушай пять описаний. Для каждого выбери картинку A–H. Три картинки останутся лишними.","Listen to five descriptions. Choose picture A–H for each. Three pictures are distractors.","听五段描述，为每段选择 A–H 中的一张图片。有三张多余图片。","استمع إلى خمسة أوصاف واختر صورة من A إلى H لكل وصف. تبقى ثلاث صور زائدة.","Escucha cinco descripciones y elige una imagen de A a H para cada una. Sobran tres imágenes.","Ouve cinco descrições e escolhe uma imagem de A a H para cada uma. Sobram três imagens."],
     clozeHelp:["Выбери подходящие формы из списка. Каждое слово можно использовать один раз; три варианта лишние.","Choose the forms that fit. Use each word only once; three options are extra.","选择合适的词形。每个词只能使用一次，有三个多余选项。","اختر الصيغ المناسبة. استخدم كل كلمة مرة واحدة فقط؛ توجد ثلاثة خيارات زائدة.","Elige las formas adecuadas. Usa cada palabra una sola vez; sobran tres opciones.","Escolhe as formas adequadas. Usa cada palavra uma única vez; sobram três opções."],
     fact:["Факт","Fact","事实","الحقيقة","Dato","Facto"],
@@ -441,7 +442,7 @@
   }
   function listeningTask(ctx,body,index){
     const task=ctx.run.paper.listening[index];
-    body.append(node("p",t(index===2?"picturesHelp":"matrixHelp"),"exam-instruction"));
+    body.append(node("p",t(index===2?"picturesHelp":"matrixHelp"),"exam-instruction"),node("p",t("syntheticVoices"),"exam-muted"));
     if(index<2){body.append(player(ctx,task.audioId),matrix(ctx,task,task.speakers));return;}
     const gallery=node("div",undefined,"exam-picture-grid");
     gallery.setAttribute("aria-busy","true");const atlasURL="/greek/exam-assets/"+encodeURIComponent(task.atlas)+".png";
