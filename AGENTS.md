@@ -23,6 +23,8 @@ These are **instructions to AI coding assistants and human contributors**, not a
 
 - **Owner-approved A1 exam exception (2026-11-29):** the owner explicitly requested twenty independently authored practice papers covering printed chapters 1–10, with three listening tasks, two reading tasks, two 100+ word essays and microphone-answer/text-response dialogue, plus a live trial link. This authorizes a single A1 exam section, its isolated attempt/AI/media infrastructure and the normal reviewed deployment. Reuse existing authentication and server-side credentials; retain the separate owner cohort and bounded accounting. Require at least 60% in each of three practice blocks (understanding, writing, dialogue). It is not an official exam or pronunciation assessment. Existing lesson IDs, grades and SRS stay authoritative; the exception does not authorize other new modes.
 
+- **Owner-approved statistics AI replacement (2026-11-29, #116):** remove AI from ordinary lesson/practice completion. Put optional longitudinal feedback inside the existing Statistics view after ten completed recent lessons, with evidence-qualified priorities, source-backed explanations and a plan in existing Weak Points. Keep immediate authoritative feedback, current speech access, isolated exams/Culture, AI credentials/caps and historical grades/SRS. Refresh explicitly after new work; no paid calls on view load. This authorizes the necessary backend/UI changes and normal reviewed release, not another learner mode.
+
 ## Validate before PR
 ```bash
 python3 tests/test_community_content.py

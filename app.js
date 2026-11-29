@@ -739,6 +739,7 @@
     }
     const result=await res.json();
     if(!authChange&&epoch!==accountEpoch)throw accountChangedError();
+    if(endpoint==="ai/erase"&&result.deleted)document.dispatchEvent(new Event("lexi:ai-erased"));
     if(/^(ai|exam)\//.test(endpoint)&&endpoint!=="ai/budget")document.dispatchEvent(new Event("lexi:ai-usage"));
     return result;
   }

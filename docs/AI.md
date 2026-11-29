@@ -1,73 +1,26 @@
 # Optional AI learning experience
 
-Status: the owner-only `internal`, summary-only cohort is active. Ordinary
-learners remain behind default-off gates. Controlled provider-check evidence is
-recorded in [Internal AI validation](AI_INTERNAL_VALIDATION.md) and the
-[summary quality review](AI_SUMMARY_QUALITY.md). Greek speech quality and the
-human/mobile learner pilot are **not yet validated**.
-Scope: [#54–65](https://github.com/PotapovG/Lexi/issues/54), authorized by the
-owner on 2026-11-26. This extends existing lesson results and practice; it adds
-no separate course, mode, grading system or spaced-repetition ledger.
+Current learner entry points: longitudinal coaching in **Statistics**, existing
+speech practice in **Weak Points**, and the separate A1 exam integration. Access
+continues through the configured owner cohort/approval and budget gates. The
+ordinary lesson result has no AI panel. See [Statistics coaching](AI_STATISTICS.md)
+for its evidence thresholds, caching, retention and validation.
 
 ## Learner contract
 
-A completed guided lesson keeps its ordinary deterministic result. The learner
-may request a short AI summary, read an eligible existing dialogue aloud, or
-answer four or five short questions. Every AI action is optional. Cancelling,
-a provider failure, a budget limit or a missing key does not prevent continuing
-the course.
+The owner approved replacing per-lesson summaries on 2026-11-29 in
+[#116](https://github.com/PotapovG/Lexi/issues/116). After ten recent completed
+ordinary lessons, Statistics can explain recurring difficulties and propose a
+short plan using existing Weak Points. Opening or rereading a report is free of
+provider calls; a fresh explicit analysis unlocks after three more lessons.
+Scored feedback, grades and SRS remain deterministic.
 
-A summary uses the completed run's first submitted answers. It distinguishes
-graded, skipped, unverified and assisted evidence. Where hint use was not
-recorded, that fact remains unknown. Historical aggregate-only lessons do not
-receive invented answer evidence.
-
-Summary version 2 presents one grounded teaching focus: a concrete takeaway,
-an explanation of the relevant meaning or grammatical distinction, up to three
-bilingual examples, and one optional check inside the completed lesson. It does
-not require generic praise or a fixed number of errors. Correct-only work gets
-reinforcement and transfer; unverified/skipped work never becomes negative
-evidence. The context preserves accepted alternatives, authoritative grammar
-feedback and whether the task was recognition or typed production.
-
-The model selects example/check IDs from a bounded server-owned pool. The server
-supplies their text, translations and answer key. Examples are labelled as
-practice material, not the learner's answers. The check is local and advisory:
-neither selecting nor checking an answer calls the provider, writes an attempt
-or changes the lesson score, progress, error debt or SRS. A relevant existing
-review card can still lead to the ordinary mistakes queue as a secondary action.
-
-Successful legacy reports remain readable and are not regenerated automatically.
-An explicit `Get detailed feedback` action can upgrade a legacy report once,
-using the same retry/receipt mechanism as failed, cancelled or unknown jobs.
-The original receipt/result remains available. Unknown earlier charges remain
-reserved and any new provider request must pass the current budget checks.
-These structural gates do not prove the semantic truth of all generated prose;
-the owner pilot and independent Greek/editorial review remain necessary.
-
-Reading recognition is independent of the displayed reference: the full
-reference and keyword hints are not sent to transcription. The UI shows
-recognized text and tentative differences, permits an explicitly marked text
-correction, and invites another attempt. Tonos, punctuation, orthographic
-homophones and ASR spelling are not pronunciation evidence. There is no
-pronunciation percentage, phoneme grade, acoustic diagnosis or invented timing.
-
-A repeat action switches the reference to the selected phrase. The learner
-records only that phrase and receives a separate comparison; the original
-full-reading result stays unchanged. Saved phrase attempts can be reopened
-without another upload or paid request, and the learner can return to the
-whole text. A changed or expired source asks the learner to select a current
-phrase again instead of silently comparing against a different reference.
-
-A dialogue uses voice input and text output, with explicit text entry as a
-meaning-only fallback. A meaningful but grammatically imperfect answer counts;
-an uncertain recognition does not silently consume a turn. The server owns the
-question, accepted turn count and revision. The fifth answer in a five-turn
-conversation ends it. Finishing early creates a partial result. Original and
-edited transcripts retain their provenance. AI results never rewrite ordinary
-attempts, mastered cards, XP or SRS. The next-step button opens the existing
-review surface with a truthful label; it does not promise an exact-card drill
-that the existing interface cannot provide.
+Reading aloud and four/five-turn conversations keep their existing explicit
+speech gate and access path. A transcript is not a pronunciation assessment.
+The original [summary quality review](AI_SUMMARY_QUALITY.md) describes a retired
+completion experience; it is historical evidence, not validation of the new
+Statistics report. Existing historical job receipts retain their accounting and
+retention semantics, but new per-lesson summary/upgrade HTTP requests return410.
 
 ## Materials and versioning
 
@@ -209,7 +162,8 @@ The adapter uses the official fixed OpenAI API origin, without arbitrary base
 URLs, provider tools, redirects, background responses or automatic paid retries.
 Text uses Responses with `store:false`, strict JSON Schema,
 `reasoning.effort=none`, `service_tier=default` and a 900-token output cap for dialogue and legacy summaries. Version 2
-summary generation uses a 1,400-token cap with a matching budget reservation.
+historical summary generation used a 1,400-token cap. Statistics uses 2,200 tokens
+with a matching reservation; see [Statistics coaching](AI_STATISTICS.md).
 The explicit tier requests Standard processing rather than inheriting the
 project's `auto` tier. Refusal, incomplete
 generation, malformed JSON and business-schema failures have separate safe
@@ -325,8 +279,10 @@ profile; they must not replay that action under the new account.
 |---|---|
 | GET `capabilities` | Enabled features, device decoder availability, limits |
 | GET `options?runId=…&lang=…` | Eligible existing materials and saved results |
-| POST `summary` | Request the first summary or recover the latest saved attempt for a completed run and locale |
-| POST `jobs/:id/retry` | Explicitly retry an owned failed/cancelled/unknown summary or upgrade a successful legacy report with a fresh operation ID |
+| GET `insights?lang=…` | Statistics eligibility, saved report and follow-up |
+| POST `insights` | Explicit Statistics report generation or retry; see [contract](AI_STATISTICS.md) |
+| POST `summary` | Retired: HTTP410 `summary_moved_to_statistics` |
+| POST `jobs/:id/retry` | Retired completion summary retry: HTTP410 |
 | POST `conversations` | Start an eligible four/five-turn conversation |
 | POST `audio?…` | Bounded raw audio body; no base64 expansion |
 | GET `jobs/:id` | Owner-scoped job/result status |
@@ -339,21 +295,8 @@ profile; they must not replay that action under the new account.
 | POST `conversations/:id/finish` | Finish early without inventing accepted turns |
 | POST `erase` | Erase AI data with explicit confirmation |
 
-For a summary retry, send `{"operationId":"<fresh-operation-id>"}` to
-`jobs/:previousSummaryId/retry`. An owned terminal `failed`, `cancelled` or `unknown` summary is eligible.
-A successful legacy summary is also eligible when `upgradeAvailable=true`;
-successful version 2 reports cannot be regenerated through this endpoint. The new job
-preserves the earlier job, immutable operation receipts and any unknown-cost
-reservation; it must pass all current permission and budget checks. Concurrent
-requests retrying the same source coalesce to one successor with durable
-operation aliases. Replaying an existing operation returns its original
-successor, not another paid attempt.
-
-`options.existingSummary` selects the latest saved attempt. A stale retry
-against a source superseded by later attempts returns
-`409 summary_retry_conflict`; the UI refreshes options rather than
-automatically creating a new retry. For an unknown result, the UI checks the
-old job's status first and explains that both attempts may be charged.
+Statistics retries use `POST insights` with a fresh operation ID and the latest
+failed/cancelled/unknown `retryOf`. Unknown earlier usage remains reserved.
 Automatic paid retries remain disabled.
 
 Use the normal account cookie, not a new AI identity. There is no public audio
@@ -379,7 +322,7 @@ not Greek recognition quality. Controlled real-provider checks and their
 limits are documented in [Internal AI validation](AI_INTERNAL_VALIDATION.md);
 they do not replace independent human Greek review or physical mobile tests.
 
-1. **Internal summary-only owner cohort (active):** both serving processes use
+1. **Historical initial summary-only owner cohort:** the first controlled release used
    `stage=internal`, `features=summary`, an explicit owner-only cohort and
    `speech_validated=false`. Confirm real usage, refusal handling, latency and
    evidence accuracy on completed runs. The first owner quality report led to

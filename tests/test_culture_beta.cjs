@@ -70,6 +70,9 @@ const bank=fs.readdirSync(path.join(__dirname,"../content/culture/questions")).f
   await page.locator('.tabs > [data-page="exam"]').click();await page.locator('#exam-view').waitFor({state:'visible'});
   assert.equal(await page.locator('[data-exam="culture-exam"]').count(),0);
   await page.goto(base+'/greek/#culture');await page.locator('#culture-view').waitFor({state:'visible'});
+  // The hash can reveal the view before profile bootstrap removes site.inert.
+  // A click during that interval is intentionally ignored by the application.
+  await page.waitForFunction(()=>!document.querySelector('.site').inert&&window.LexiApp.loggedIn());
   assert.equal(await page.locator('[data-direction="culture"]').getAttribute('aria-current'),'page');
   await page.locator('[data-culture-pane="study"]').click();
   await page.waitForFunction(()=>document.querySelectorAll('#culture-theory details').length===14);

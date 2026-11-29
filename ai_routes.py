@@ -37,6 +37,9 @@ def get(handler,app,uid,path,new=False,token=None):
             result["accountKey"]=app.profile_owner_key(uid)
         elif path=="/api/ai/options":
             result=service.options(uid,query.get("runId",[""])[0],query.get("lang",["ru"])[0])
+        elif path=="/api/ai/insights":
+            result=service.insights_options(uid,query.get("lang",["ru"])[0])
+            result["accountKey"]=app.profile_owner_key(uid)
         elif len(parts)==4 and parts[:3]==["api","ai","jobs"]:
             result=service.get_job(uid,parts[3])
         elif len(parts)==4 and parts[:3]==["api","ai","operations"]:
@@ -122,8 +125,10 @@ def post(handler,app,path):
                 with service.db(True) as db:
                     result=ai_access.mutate(db,service.config,uid,body,service.clock())
             elif path=="/api/ai/summary":
-                result=service.summary(uid,body.get("runId",""),body.get("lang","ru"),
-                                       body.get("operationId",""))
+                raise AIError("summary_moved_to_statistics",410)
+            elif path=="/api/ai/insights":
+                result=service.insights(uid,body.get("lang","ru"),body.get("operationId",""),
+                                        body.get("fingerprint"),body.get("retryOf"))
             elif path=="/api/ai/conversations":
                 result=service.start_conversation(uid,body.get("runId",""),body.get("lang","ru"),
                     body.get("scenarioId",""),body.get("turns",5),body.get("operationId",""))
@@ -132,7 +137,7 @@ def post(handler,app,path):
                 if action=="cancel":
                     result=service.cancel_job(uid,jid)
                 elif action=="retry":
-                    result=service.retry_summary(uid,jid,body.get("operationId",""))
+                    raise AIError("summary_moved_to_statistics",410)
                 elif action=="transcript":
                     result=service.edit_transcript(uid,jid,body.get("transcript"),
                         int(body.get("revision",0)),body.get("operationId",""))

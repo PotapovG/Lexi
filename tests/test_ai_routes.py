@@ -68,6 +68,18 @@ class RoutesTests(unittest.TestCase):
         config.cohort=frozenset()
         self.assertFalse(json.loads(self.request("GET","/api/ai/budget")[1])["visible"])
 
+    def test_statistics_route_is_owned_read_only_and_preserves_admission_fields(self):
+        service=server._lexi_ai_engine
+        self.assertEqual(self.request("GET","/api/ai/insights?lang=en",authorized=False)[0],401)
+        value=json.loads(self.request("GET","/api/ai/insights?lang=en")[1])
+        self.assertFalse(value["enabled"]);self.assertEqual(value["accountKey"],self.owner)
+        body={"lang":"en","operationId":"synthetic-insights-op","fingerprint":"f"*64,"retryOf":"synthetic-failed-job"}
+        with patch.object(service,"insights",return_value={"id":"synthetic-report"}) as generate:
+            self.assertEqual(self.request("POST","/api/ai/insights",body,headers={"X-Lexi-Owner":"other"})[0],409)
+            generate.assert_not_called()
+            self.assertEqual(self.request("POST","/api/ai/insights",body)[0],200)
+            generate.assert_called_once_with(self.uid,"en","synthetic-insights-op","f"*64,"synthetic-failed-job")
+
     def test_auth_origin_precede_large_audio_body_read(self):
         status,_,_=self.request("GET","/api/ai/capabilities",authorized=False)
         self.assertEqual(status,401)
@@ -87,7 +99,7 @@ class RoutesTests(unittest.TestCase):
         self.assertEqual(status,200)
         self.assertFalse(json.loads(body)["enabled"])
         self.assertEqual(self.request("POST","/api/ai/summary",
-                         {"runId":"synthetic-run","operationId":"synthetic-operation","lang":"en"})[0],503)
+                         {"runId":"synthetic-run","operationId":"synthetic-operation","lang":"en"})[0],410)
         status,body,_=self.request("GET","/api/board?lang=en")
         self.assertEqual(status,200)
         self.assertEqual(json.loads(body)["progressScope"],"guided_lessons")
@@ -168,7 +180,7 @@ class RoutesTests(unittest.TestCase):
             self.assertFalse(get("/api/ai/capabilities",learner)["enabled"])
             self.assertFalse(get("/api/exam/capabilities",learner)["enabled"])
             self.assertTrue(get("/api/ai/capabilities")["enabled"])
-            self.assertEqual(self.request("POST","/api/ai/summary",{"runId":"synthetic-run","operationId":"synthetic-operation","lang":"en"},headers=learner)[0],503)
+            self.assertEqual(self.request("POST","/api/ai/summary",{"runId":"synthetic-run","operationId":"synthetic-operation","lang":"en"},headers=learner)[0],410)
             self.assertEqual(self.request("POST","/api/exam",{"action":"start","paperId":"a1-01","requestId":"00000000-0000-4000-8000-000000000001","lang":"en"},headers=learner)[0],503)
             post(approve,expected=409)
             post({"action":"request"},learner,429)
@@ -185,7 +197,7 @@ class RoutesTests(unittest.TestCase):
             server._lexi_exam_engine=exam_saved
 
     def test_optional_static_assets_and_blob_playback_csp(self):
-        for path in ("/ai_ui.js","/ai_ui.css"):
+        for path in ("/ai_ui.js","/ai_ui.css","/ai_insights_ui.js"):
             status,body,headers=self.request("GET",path)
             self.assertEqual(status,200,path)
             self.assertGreater(len(body),20)
@@ -341,7 +353,7 @@ class RoutesTests(unittest.TestCase):
 
 
 
-    def test_summary_retry_route_requires_current_owner_and_forwards_fresh_operation(self):
+    def test_retired_summary_retry_cannot_create_paid_work(self):
         service=server._lexi_ai_engine
         path="/api/ai/jobs/synthetic-summary-source/retry"
         body={"operationId":"synthetic-summary-retry"}
@@ -353,9 +365,9 @@ class RoutesTests(unittest.TestCase):
                 headers={"X-Lexi-Owner":"different-account"})[0],409)
             retry.assert_not_called()
             status,data,_=self.request("POST",path,body)
-            self.assertEqual(status,200)
-            self.assertEqual(json.loads(data)["id"],"synthetic-retry-job")
-            retry.assert_called_once_with(self.uid,"synthetic-summary-source","synthetic-summary-retry")
+            self.assertEqual(status,410)
+            self.assertEqual(json.loads(data)["error"],"summary_moved_to_statistics")
+            retry.assert_not_called()
 
 if __name__=="__main__":
     unittest.main(verbosity=2)

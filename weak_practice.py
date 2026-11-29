@@ -14,6 +14,7 @@ import chapter_scope
 import exam_content
 import greek_life
 import study_tracks as tracks
+import ai_insights_rules
 from learning_locales import scene_text
 
 SKILLS = ("reading", "words", "listening", "grammar", "writing", "dialogue")
@@ -49,7 +50,8 @@ def _load(db, uid):
 
 
 def _key(state):
-    return ("+".join(selected_skills(state)) or "None") + ":" + ",".join(map(str, state["selectedChapters"]))
+    key=("+".join(selected_skills(state)) or "None") + ":" + ",".join(map(str, state["selectedChapters"]))
+    return key+(":"+state["focus"] if state.get("focus") else "")
 
 
 def _context(state):
@@ -68,6 +70,12 @@ def _pool(state, materials):
     pool = []
     for skill in selected_skills(state):
         pool.extend(_skill_pool(skill, scoped, selected, maximum, listening_on))
+    if state.get("focus"):
+        if state["focus"]=="meaning_context" and "reading" in selected_skills(state):
+            pool += [dict(id=c["id"],type="quiz",card=c,chapter=c["chapter"],skill="reading")
+                     for c in scoped if c["kind"] in ("phrase","sentence")]
+        pool=[p for p in pool if p.get("card") and
+              (ai_insights_rules.classify(dict(p["card"],kind="life") if p["type"]=="life" else p["card"]) or (None,))[0]==state["focus"]]
     return pool, scoped
 
 
@@ -204,7 +212,9 @@ def _view(state, revision, lang, materials):
     relevant = [r for r in state["results"] if r["context"] == _key(state)]
     ids = {item["id"] for item in pool}
     due = sum(bool(x.get("due")) and x["id"] in ids for x in state["backlog"].values())
+    focus=next((ai_insights_rules.classify(dict(p["card"],kind="life") if p["type"]=="life" else p["card"]) for p in pool if p.get("card")),None) if state.get("focus") else None
     return {"revision": revision, "skill": state["skill"], "skills": list(SKILLS),
+            "focus":state.get("focus"),"focusTitle":ai_insights_rules.guidance(focus[1],lang)["title"] if focus else None,
             "selectedSkills": selected_skills(state),
             "unavailableSkills": [s for s in selected_skills(state) if s in SKILLS
                                   and not any(p["skill"] == s for p in pool)],
@@ -244,11 +254,19 @@ def action(db, uid, lang, body, scorer, materials):
     context = _context(state)
     current = context["active"]
     feedback = None
-    if command in ("scope", "skill", "skills"):
+    if command in ("scope", "skill", "skills", "plan", "clear_focus"):
         if current:
             board._update_time(current)
             current["paused"] = True
-        if command == "scope": state["selectedChapters"] = chapter_scope.validate(body.get("chapters"))
+        if command=="plan":
+            skills=_validate_skills(body.get("skills"))
+            if len(skills)!=1:raise ValueError("invalid_skill")
+            focus=body.get("focus")
+            if not isinstance(focus,str) or not 1<=len(focus)<=80:raise ValueError("invalid_focus")
+            state.update(selectedChapters=chapter_scope.validate(body.get("chapters")),selectedSkills=skills,skill=skills[0],focus=focus)
+            if not _pool(state,materials)[0]:raise ValueError("focus_unavailable")
+        elif command=="clear_focus":state.pop("focus",None)
+        elif command == "scope": state["selectedChapters"] = chapter_scope.validate(body.get("chapters"))
         elif command == "skill":
             if body.get("skill") not in (*SKILLS, "speech"): raise ValueError("invalid_skill")
             state["skill"] = body["skill"]
@@ -257,6 +275,7 @@ def action(db, uid, lang, body, scorer, materials):
             values = _validate_skills(body.get("skills"))
             state["selectedSkills"] = values
             state["skill"] = values[0] if len(values) == 1 else "mixed" if values else None
+        if command in ("scope","skill","skills"):state.pop("focus",None)
     elif command in ("lesson_start", "repeat_errors", "new_cycle"):
         skills = selected_skills(state)
         if not skills or any(s not in SKILLS for s in skills): raise ValueError("invalid_skill")
