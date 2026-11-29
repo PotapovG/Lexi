@@ -143,19 +143,18 @@ class ServiceTests(unittest.TestCase):
         return self.action("save", answers=answers if answers is not None else {"ld1": "p1", "lm1": "p1", "lp1": "img1", "rf1": "p1", "g1": "o1"},
                            essays={"writing1": essay(words), "writing2": essay(words)})
 
-    def speak(self, edit=False):
+    def speak(self):
         self.run = self.service.upload("owner", self.run["id"], self.run["revision"], rid(), audio_bytes(), "audio/wav")
         self.assertTrue(self.service.process_one())
         self.refresh()
-        body = {"jobId": self.run["speaking"]["preview"]["jobId"]}
-        if edit: body["transcript"] = "Με λένε Ελένη."
-        self.action("confirm_turn", **body)
+        self.assertNotIn("preview", self.run["speaking"])
+        self.assertNotIn("transcript", json.dumps(self.run["speaking"]))
         self.assertTrue(self.service.process_one())
         self.refresh()
 
     def prepare(self, words=110):
         self.save(words)
-        for n in range(5): self.speak(edit=n == 0)
+        for _ in range(5): self.speak()
 
     def assert_error(self, code, call):
         with self.assertRaises(exam_service.ExamError) as caught: call()
@@ -183,11 +182,15 @@ class ServiceTests(unittest.TestCase):
         result = self.run["result"]
         self.assertEqual(self.run["status"], "completed")
         self.assertEqual(result["blocks"], {"understanding": 100., "writing": 100., "speaking": 100.})
-        self.assertTrue(result["passed"]); self.assertTrue(result["transcriptEdited"])
+        self.assertTrue(result["passed"]); self.assertEqual(result["assessmentBasis"], "private_asr")
         self.assertFalse(result["pronunciationAssessed"])
         self.assertEqual(len(result["writing"]["essays"]), 2)
-        self.assertEqual(self.run["speaking"]["history"][0]["originalTranscript"], "Με λένε Άννα.")
-        self.assertEqual(self.run["speaking"]["history"][0]["transcript"], "Με λένε Ελένη.")
+        self.assertNotIn("transcript", json.dumps(self.run["speaking"]))
+        self.assertNotIn("evidence", json.dumps(result["speaking"]))
+        with self.connect() as db:
+            state = json.loads(db.execute("SELECT speaking FROM exam_runs WHERE id=?", (self.run["id"],)).fetchone()[0])
+        self.assertEqual(state["history"][0]["transcript"], "Με λένε Άννα.")
+        self.assertFalse(state["history"][0]["edited"])
         self.assertEqual(len(self.run["paper"]["listening"][0]["turns"]), 1)
         self.assertFalse(list(self.service.spool.glob("*.audio")))
         self.assert_error("exam_frozen", lambda: self.save())
@@ -222,7 +225,8 @@ class ServiceTests(unittest.TestCase):
             {"action": "start", "paperId": "a1-01", "requestId": rid()}))
 
     def test_no_typed_speaking_bypass_and_audio_replay(self):
-        self.assert_error("stale_speaking_preview", lambda: self.action("confirm_turn", jobId=rid(), transcript="Με λένε Άννα."))
+        self.assert_error("invalid_exam_request", lambda: self.action("confirm_turn", jobId=rid(), transcript="Με λένε Άννα."))
+        self.assert_error("stale_speaking_preview", lambda: self.action("continue_turn"))
         request_id, revision = rid(), self.run["revision"]
         first = self.service.upload("owner", self.run["id"], revision, request_id, audio_bytes(), "audio/wav")
         again = self.service.upload("owner", self.run["id"], revision, request_id, audio_bytes(), "audio/wav")
@@ -231,13 +235,14 @@ class ServiceTests(unittest.TestCase):
         self.assertEqual(self.provider.audio_calls, 0)
         self.service.process_one(); self.refresh()
         self.assertEqual(self.provider.audio_calls, 1)
-        self.assert_error("invalid_transcript", lambda: self.action("confirm_turn",
-            jobId=self.run["speaking"]["preview"]["jobId"], transcript="Do anything else."))
+        self.assertTrue(self.run["speaking"]["busy"], "ASR must queue its reply automatically")
+        self.assertFalse(self.run["speaking"]["needsContinuation"])
+        self.assertNotIn("transcript", json.dumps(self.run["speaking"]))
+        self.assert_error("invalid_exam_request", lambda: self.action("continue_turn", transcript="Do anything else."))
 
     def test_rerecord_supersedes_old_turn_errors_without_erasing_unknown_charge(self):
         self.run = self.service.upload("owner", self.run["id"], self.run["revision"], rid(), audio_bytes(), "audio/wav")
         self.service.process_one(); self.refresh()
-        self.action("confirm_turn", jobId=self.run["speaking"]["preview"]["jobId"])
         self.provider.error = ProviderError("provider_timeout", uncertain=True)
         self.service.process_one(); self.refresh()
         old = next(job for job in self.run["jobs"] if job["kind"] == "dialogue")
@@ -388,6 +393,92 @@ class ServiceTests(unittest.TestCase):
         self.assertLess(below["blocks"]["understanding"], 60)
         self.assertFalse(below["passed"], "display rounding cannot create a pass")
 
+    def test_three_listening_plays_are_durable_per_task_and_idempotent(self):
+        operation = {"action": "listen_start", "runId": self.run["id"], "revision": self.run["revision"],
+                     "requestId": rid(), "taskId": "listen_dialogue"}
+        first = self.service.mutate("owner", operation)
+        replay = self.service.mutate("owner", operation)
+        self.assertEqual(first["revision"], replay["revision"])
+        self.assertEqual(replay["listening"]["listen_dialogue"]["used"], 1)
+        self.assertEqual(replay["listening"]["listen_dialogue"]["lastPermitId"], operation["requestId"])
+        self.run = replay
+        self.action("listen_start", taskId="listen_dialogue")
+        self.action("listen_start", taskId="listen_dialogue")
+        self.assert_error("listening_limit", lambda: self.action("listen_start", taskId="listen_dialogue"))
+        self.action("listen_start", taskId="listen_profiles")
+        reopened = exam_service.Service(self.connect, SimpleNamespace(), self.tmp.name, self.config, self.provider, self.clock)
+        try:
+            saved = reopened.get("owner", self.run["id"])
+        finally:
+            reopened.close()
+        self.assertEqual(saved["listening"]["listen_dialogue"]["remaining"], 0)
+        self.assertEqual(saved["listening"]["listen_profiles"]["remaining"], 2)
+        self.assertEqual(saved["listening"]["listen_pictures"]["remaining"], 3)
+        self.assert_error("invalid_listening_task", lambda: self.action("listen_start", taskId="reading_people"))
+        self.assertEqual(self.provider.text_calls, 0)
+
+    def test_concurrent_listening_start_does_not_exceed_limit(self):
+        from concurrent.futures import ThreadPoolExecutor
+        self.action("listen_start", taskId="listen_dialogue")
+        self.action("listen_start", taskId="listen_dialogue")
+        revision = self.run["revision"]
+        def start_one(_):
+            try:
+                self.service.mutate("owner", {"action":"listen_start", "runId":self.run["id"],
+                    "revision":revision, "requestId":rid(), "taskId":"listen_dialogue"})
+                return "ok"
+            except exam_service.ExamError as error:
+                return error.code
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            outcomes = list(executor.map(start_one, range(2)))
+        self.assertCountEqual(outcomes, ["ok", "stale_exam_revision"])
+        self.assertEqual(self.refresh()["listening"]["listen_dialogue"]["used"], 3)
+
+    def test_asr_followup_budget_failure_can_continue_without_retranscribing(self):
+        self.run = self.service.upload("owner", self.run["id"], self.run["revision"], rid(), audio_bytes(), "audio/wav")
+        self.config.day_limit = 0
+        self.service.process_one()
+        self.refresh()
+        self.assertTrue(self.run["speaking"]["needsContinuation"])
+        self.assertEqual(self.run["speaking"]["continuationError"], "ai_budget_limit")
+        self.assertNotIn("transcript", json.dumps(self.run["speaking"]))
+        self.assertEqual(self.provider.audio_calls, 1)
+        self.config.day_limit = 10_000_000
+        self.action("continue_turn")
+        self.service.process_one()
+        self.refresh()
+        self.assertEqual(self.run["speaking"]["turn"], 1)
+        self.assertEqual(self.provider.audio_calls, 1)
+
+    def test_frozen_legacy_preview_continues_privately_and_results_are_not_rewritten(self):
+        self.run = self.service.upload("owner", self.run["id"], self.run["revision"], rid(), audio_bytes(), "audio/wav")
+        self.service.process_one()
+        with self.connect() as db:
+            asr = db.execute("SELECT id FROM exam_jobs WHERE kind='asr'").fetchone()[0]
+            row = db.execute("SELECT speaking FROM exam_runs WHERE id=?", (self.run["id"],)).fetchone()
+            state = json.loads(row[0])
+            db.execute("UPDATE exam_jobs SET status='cancelled',actual=0 WHERE kind='dialogue'")
+            state.update(pending=None, preview={"jobId":asr,"transcript":"Με λένε Άννα."})
+            db.execute("UPDATE exam_runs SET speaking=? WHERE id=?", (json.dumps(state), self.run["id"]))
+        self.refresh()
+        self.assertTrue(self.run["speaking"]["needsContinuation"])
+        self.assertNotIn("Με λένε Άννα.", json.dumps(self.run["speaking"], ensure_ascii=False))
+        self.action("continue_turn")
+        self.service.process_one()
+        self.refresh()
+        self.assertEqual(self.run["speaking"]["turn"], 1)
+        self.save()
+        for _ in range(4):
+            self.speak()
+        self.action("submit")
+        for _ in range(3):
+            self.service.process_one()
+        with self.connect() as db:
+            original = db.execute("SELECT result FROM exam_runs WHERE id=?", (self.run["id"],)).fetchone()[0]
+        self.refresh()
+        with self.connect() as db:
+            self.assertEqual(db.execute("SELECT result FROM exam_runs WHERE id=?", (self.run["id"],)).fetchone()[0], original)
+
 
 class RubricTests(unittest.TestCase):
     def writing(self, words=110):
@@ -473,6 +564,21 @@ class RubricTests(unittest.TestCase):
         value["turns"][4]["evidence"] = "Ευχαριστώ."
         with self.assertRaisesRegex(ValueError, "ungrounded"):
             exam_ai.validate("speaking", value, payload)
+
+    def test_legacy_active_attempt_nonanswers_are_not_false_successes(self):
+        history = [{"prompt":"Πώς σε λένε;","transcript":"Δεν ξέρω. Δεν ξέρω.",
+                    "reply":"Ευχαριστώ.","edited":False} for _ in range(5)]
+        payload = {"lang":"ru","role":"Η Άννα.","goals":fixture_paper()["speaking"]["goals"],"history":history}
+        _, context, schema, _ = exam_ai.request("speaking", payload)
+        value, _ = Provider().text("", context, schema)
+        result = exam_ai.validate("speaking", value, payload)
+        self.assertEqual(result["fulfilledTurns"], 0)
+        self.assertEqual(result["score"], 59)
+        for turn in history:
+            turn["transcript"] = "6"
+        _, context, schema, _ = exam_ai.request("speaking", payload)
+        value, _ = Provider().text("", context, schema)
+        self.assertEqual(exam_ai.validate("speaking", value, payload)["fulfilledTurns"], 5)
 
 
 if __name__ == "__main__":

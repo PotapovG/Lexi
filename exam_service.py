@@ -29,7 +29,9 @@ RETENTION = 30 * 86400
 JOB_TTL = 3600
 LEASE_SECONDS = 100
 MAX_ESSAY_CHARS = 6000
-MAX_RECORDINGS = 20
+MAX_RECORDINGS = 24
+MAX_LISTENING_PLAYS = 3
+MAX_RECIPROCAL_TRANSCRIPT_BYTES = 2000
 BATCH = 100
 TERMINAL = {"succeeded", "failed", "unknown", "cancelled", "superseded", "deleted"}
 RETRYABLE = {"failed", "unknown"}
@@ -79,7 +81,7 @@ def schema(db):
       lang TEXT NOT NULL,status TEXT NOT NULL,revision INTEGER NOT NULL DEFAULT 0,
       generation INTEGER NOT NULL DEFAULT 0,answers TEXT NOT NULL DEFAULT '{}',
       essays TEXT NOT NULL DEFAULT '{}',speaking TEXT NOT NULL,objective TEXT,result TEXT,
-      created REAL NOT NULL,updated REAL NOT NULL);
+      created REAL NOT NULL,updated REAL NOT NULL,listening TEXT NOT NULL DEFAULT '{}');
     CREATE INDEX IF NOT EXISTS exam_runs_owner ON exam_runs(owner,updated);
     CREATE INDEX IF NOT EXISTS exam_runs_retention ON exam_runs(created,status);
     CREATE TABLE IF NOT EXISTS exam_jobs(
@@ -96,12 +98,15 @@ def schema(db):
       owner TEXT NOT NULL,request_id TEXT NOT NULL,fingerprint TEXT NOT NULL,
       run_id TEXT NOT NULL,created REAL NOT NULL,PRIMARY KEY(owner,request_id));
     """)
+    # Additive migration: frozen papers/results are never rewritten.
+    if "listening" not in {row[1] for row in db.execute("PRAGMA table_info(exam_runs)")}:
+        db.execute("ALTER TABLE exam_runs ADD COLUMN listening TEXT NOT NULL DEFAULT '{}'")
 
 def _scrub_run(db, row, now):
     """Keep only financial/tombstone metadata; callers delete recorded files."""
     jobs = db.execute("SELECT * FROM exam_jobs WHERE run_id=?", (row["id"],)).fetchall()
     db.execute("""UPDATE exam_runs SET status='deleted',paper='{}',answers='{}',essays='{}',
-        speaking='{}',objective=NULL,result=NULL,generation=generation+1,
+        speaking='{}',listening='{}',objective=NULL,result=NULL,generation=generation+1,
         revision=revision+1,updated=? WHERE id=?""", (now, row["id"]))
     db.execute("""UPDATE exam_jobs SET status='deleted',payload=NULL,result=NULL,error_code=NULL,
         actual=CASE WHEN status='queued' THEN 0 ELSE actual END,updated=? WHERE run_id=?""",
@@ -177,10 +182,11 @@ class Service:
         enabled = self.config.permits(uid)
         reason = None if enabled else "exam_unavailable"
         media = exam_media.status()
-        media_ready = media["audio"] == media["expectedAudio"] == 140 and media["images"] == media["expectedImages"] == 4
+        media_ready = media["audio"] == media["expectedAudio"] and media["expectedAudio"] >= 60 and media["images"] == media["expectedImages"] == 4
         return {"mediaReady": media_ready, "media": media, "enabled": enabled, "audio": enabled and self.config.speech_validated and ai_audio.available(), "reason": reason,
                 "maxAudioSeconds": 90, "recommendedMaxEssayWords": 250, "minEssayWords": 100,
-                "maxEssayChars": MAX_ESSAY_CHARS, "speakingTurns": 5,
+                "maxEssayChars": MAX_ESSAY_CHARS, "speakingTurns": 7, "conversationTurns": 6,
+                "maxListeningPlays": MAX_LISTENING_PLAYS, "minQuestions": 2, "minRecallFacts": 3,
                 "pronunciationAssessed": False, "retentionDays": 30, "passThreshold": 60,
                 "blocks": ["understanding", "writing", "speaking"],
                 "understandingWeights": {"listening": 60, "reading": 40},
@@ -210,21 +216,50 @@ class Service:
         paper = json.loads(row["paper"]) if not deleted else None
         speaking = json.loads(row["speaking"]) if not deleted else {}
         history = speaking.get("history", [])
+        total = paper["speaking"]["turns"] if paper else 0
+        conversation = paper["speaking"].get("conversationTurns", total) if paper else 0
+        phase = "complete" if len(history) >= total else ("recall" if len(history) >= conversation else "conversation")
+        counts = json.loads(row["listening"]) if not deleted else {}
+        listening = {task["id"]: {"used": counts.get(task["id"], {}).get("used", 0),
+                     "limit": MAX_LISTENING_PLAYS,
+                     "remaining": max(0, MAX_LISTENING_PLAYS - counts.get(task["id"], {}).get("used", 0)),
+                     "lastPermitId": counts.get(task["id"], {}).get("lastPermitId")}
+                     for task in (paper["listening"] if paper else [])}
         jobs = db.execute("""SELECT * FROM exam_jobs WHERE run_id=? AND status!='deleted'
             ORDER BY created DESC,rowid DESC LIMIT 40""", (row["id"],)).fetchall() if not deleted else []
         return {"id": row["id"], "paperId": row["paper_id"],
                 "paper": exam_content.public_paper(paper, reveal=row["status"] == "completed") if paper else None,
                 "status": row["status"], "revision": row["revision"],
                 "answers": json.loads(row["answers"]), "essays": json.loads(row["essays"]), "lang": row["lang"],
-                "speaking": {"turn": len(history), "prompt": speaking.get("prompt", ""),
-                             "history": [{k: x[k] for k in ("prompt", "transcript", "reply", "originalTranscript", "edited")} for x in history],
-                             "preview": speaking.get("preview"), "pendingJobId": speaking.get("pending"),
-                             "busy": bool(speaking.get("pending"))},
+                "listening": listening,
+                "speaking": {"turn": len(history), "totalTurns": total, "conversationTurns": conversation,
+                             "phase": phase, "prompt": speaking.get("prompt", ""),
+                             "history": [{"prompt": x["prompt"], "reply": x.get("reply", ""),
+                                          "submitted": True, "phase": x.get("phase", "conversation")} for x in history],
+                             "pendingJobId": speaking.get("pending"),
+                             "busy": bool(speaking.get("pending")),
+                             "needsContinuation": bool(speaking.get("preview")),
+                             "continuationError": speaking.get("continuationError")},
                 "jobs": [{"id": j["id"], "kind": j["kind"], "status": j["status"], "error": j["error_code"],
                           "retryable": j["status"] in RETRYABLE and j["kind"] != "asr",
                           "createdAt": stamp(j["created"])} for j in reversed(jobs)],
-                "result": json.loads(row["result"]) if row["result"] and not deleted else None,
+                "result": self._public_result(json.loads(row["result"])) if row["result"] and not deleted else None,
                 "updatedAt": stamp(row["updated"]), "capabilities": self.capabilities(row["owner"])}
+
+    @staticmethod
+    def _public_result(result):
+        # Assessment evidence stays server-side; do not return recognized speech even
+        # through historical result shapes. Writing/objective feedback is unaffected.
+        def clean(value):
+            if isinstance(value, dict):
+                return {key: clean(item) for key, item in value.items()
+                        if key not in {"transcript", "originalTranscript", "evidence", "quote"}}
+            if isinstance(value, list):
+                return [clean(item) for item in value]
+            return value
+        if isinstance(result.get("speaking"), dict):
+            result = {**result, "speaking": clean(result["speaking"])}
+        return result
 
     def get(self, uid, run_id):
         self.collect()
@@ -273,7 +308,8 @@ class Service:
         allowed = {
             "start": {"action", "paperId", "requestId", "lang"},
             "save": {"action", "runId", "revision", "answers", "essays", "requestId"},
-            "confirm_turn": {"action", "runId", "revision", "jobId", "transcript", "requestId"},
+            "continue_turn": {"action", "runId", "revision", "requestId"},
+            "listen_start": {"action", "runId", "revision", "taskId", "requestId"},
             "retry": {"action", "runId", "revision", "jobId", "requestId"},
             "submit": {"action", "runId", "revision", "requestId"},
             "erase_run": {"action", "runId", "revision", "requestId"},
@@ -302,7 +338,7 @@ class Service:
                 if starts >= 10:
                     raise ExamError("exam_start_limit", 429)
                 run_id, now = str(uuid.uuid4()), self.clock()
-                speaking = {"history": [], "prompt": paper["speaking"]["opening"], "preview": None, "pending": None}
+                speaking = {"history": [], "prompt": paper["speaking"]["opening"], "preview": None, "pending": None, "goalIndex": 0, "continuationError": None}
                 db.execute("""INSERT INTO exam_runs
                     (id,owner,paper_id,paper,lang,status,speaking,created,updated) VALUES(?,?,?,?,?,'active',?,?,?)""",
                     (run_id, uid, paper["id"], dump(paper), lang, dump(speaking), now, now))
@@ -319,8 +355,10 @@ class Service:
                     answers, essays = self._validate_draft(json.loads(row["paper"]), body.get("answers"), body.get("essays"))
                     db.execute("""UPDATE exam_runs SET answers=?,essays=?,revision=revision+1,updated=? WHERE id=?""",
                                (dump(answers), dump(essays), self.clock(), run_id))
-                elif action == "confirm_turn":
-                    self._confirm(db, row, body)
+                elif action == "continue_turn":
+                    self._continue(db, row, body)
+                elif action == "listen_start":
+                    self._listen_start(db, row, body)
                 elif action == "retry":
                     self._retry(db, row, body)
                 elif action == "submit":
@@ -353,30 +391,68 @@ class Service:
                 clean[key] = value
         return clean, essays
 
-    def _confirm(self, db, row, body):
+    def _listen_start(self, db, row, body):
+        self._revision(row, body["revision"])
+        paper = json.loads(row["paper"])
+        task_id = body.get("taskId")
+        if task_id not in {task["id"] for task in paper["listening"]}:
+            raise ExamError("invalid_listening_task")
+        counts = json.loads(row["listening"])
+        current = counts.get(task_id, {})
+        used = current.get("used", 0)
+        if used >= MAX_LISTENING_PLAYS:
+            raise ExamError("listening_limit", 409)
+        counts[task_id] = {"used": used + 1, "lastPermitId": body["requestId"]}
+        db.execute("UPDATE exam_runs SET listening=?,revision=revision+1,updated=? WHERE id=?",
+                   (dump(counts), self.clock(), row["id"]))
+
+    @staticmethod
+    def _speaking_context(paper):
+        speaking = paper["speaking"]
+        if speaking.get("format") != "reciprocal_v2":
+            return {}
+        return {key: speaking[key] for key in ("format", "persona", "opening", "openingFactIds",
+                "conversationTurns", "minQuestions", "minRecallFacts")}
+
+    def _continue(self, db, row, body):
+        """Advance an existing private ASR result; no client-supplied transcript."""
         self._revision(row, body["revision"])
         self._permission(row["owner"])
         state, paper = json.loads(row["speaking"]), json.loads(row["paper"])
         preview = state.get("preview")
-        if state.get("pending") or not preview or preview["jobId"] != body.get("jobId") or len(state["history"]) >= 5:
+        total = paper["speaking"]["turns"]
+        if state.get("pending") or not preview or len(state["history"]) >= total:
             raise ExamError("stale_speaking_preview", 409)
         source = db.execute("SELECT * FROM exam_jobs WHERE id=? AND owner=? AND run_id=?",
                             (preview["jobId"], row["owner"], row["id"])).fetchone()
         if not source or source["kind"] != "asr" or source["status"] != "succeeded":
             raise ExamError("stale_speaking_preview", 409)
         original = json.loads(source["result"])["transcript"]
-        transcript = body.get("transcript", original)
         try:
-            transcript = exam_ai.validate_transcript({"transcript": transcript, "origin": "asr", "edited": False})
+            transcript = exam_ai.validate_transcript({"transcript": original, "origin": "asr", "edited": False})
         except ValueError:
             raise ExamError("invalid_transcript") from None
         turn = len(state["history"])
-        payload = {"lang": row["lang"], "role": paper["speaking"]["role"], "history": state["history"],
-                   "prompt": state["prompt"], "goal": paper["speaking"]["goals"][turn],
-                   "transcript": transcript, "originalTranscript": original, "edited": transcript != original,
-                   "turn": turn, "asrJobId": source["id"]}
-        state["pending"] = self._enqueue(db, row, "dialogue", payload, exam_ai.reservation("dialogue", payload))
-        state["preview"] = None
+        context = self._speaking_context(paper)
+        conversation = context.get("conversationTurns", total)
+        if context and turn == conversation:
+            state["history"].append({"prompt": state["prompt"], "transcript": transcript,
+                "reply": "", "origin": "asr", "edited": False, "originalTranscript": original,
+                "asrJobId": source["id"], "goalId": paper["speaking"]["goals"][turn]["id"],
+                "phase": "recall", "disclosedFactIds": []})
+            state["prompt"], state["pending"] = "", None
+        else:
+            goal_index = min(state.get("goalIndex", turn), conversation - 1)
+            payload = {"lang": row["lang"], "role": paper["speaking"]["role"],
+                       "history": state["history"], "prompt": state["prompt"],
+                       "goal": paper["speaking"]["goals"][goal_index],
+                       "transcript": transcript, "originalTranscript": original, "edited": False,
+                       "turn": turn, "goalIndex": goal_index, "asrJobId": source["id"], **context}
+            if context:
+                payload.update(nextGoal=paper["speaking"]["goals"][min(goal_index + 1, conversation - 1)],
+                               lastConversationTurn=turn == conversation - 1)
+            state["pending"] = self._enqueue(db, row, "dialogue", payload, exam_ai.reservation("dialogue", payload))
+        state["preview"], state["continuationError"] = None, None
         db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
                    (dump(state), self.clock(), row["id"]))
 
@@ -384,7 +460,7 @@ class Service:
         self._revision(row, body["revision"])
         self._permission(row["owner"])
         state, paper = json.loads(row["speaking"]), json.loads(row["paper"])
-        if len(state["history"]) != 5 or state.get("pending"):
+        if len(state["history"]) != paper["speaking"]["turns"] or state.get("pending") or state.get("preview"):
             raise ExamError("speaking_incomplete", 409)
         essays = json.loads(row["essays"])
         if any(not essays.get(task["id"], "").strip() for task in paper["writing"]):
@@ -393,7 +469,7 @@ class Service:
             writing = {"lang": row["lang"], "task": task, "essay": essays[task["id"]]}
             self._enqueue(db, row, "writing", writing, exam_ai.reservation("writing", writing))
         speaking = {"lang": row["lang"], "role": paper["speaking"]["role"],
-                    "goals": paper["speaking"]["goals"], "history": state["history"]}
+                    "goals": paper["speaking"]["goals"], "history": state["history"], **self._speaking_context(paper)}
         self._enqueue(db, row, "speaking", speaking, exam_ai.reservation("speaking", speaking))
         objective = exam_content.objective_score(paper, json.loads(row["answers"]))
         db.execute("""UPDATE exam_runs SET status='grading',objective=?,revision=revision+1,updated=?
@@ -466,7 +542,7 @@ class Service:
                     (row["id"],)).fetchall():
                     if json.loads(old["payload"] or "{}").get("turn") == len(state["history"]):
                         db.execute("UPDATE exam_jobs SET status='superseded' WHERE id=?", (old["id"],))
-                state["preview"] = None
+                state["preview"], state["continuationError"] = None, None
                 db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
                            (dump(state), self.clock(), row["id"]))
                 self._receipt(db, uid, request_id, body, row["id"])
@@ -480,7 +556,7 @@ class Service:
     def _audio_ready(self, db, row, revision):
         self._revision(row, revision)
         state = json.loads(row["speaking"])
-        if len(state["history"]) >= 5 or state.get("pending"):
+        if len(state["history"]) >= json.loads(row["paper"])["speaking"]["turns"] or state.get("pending"):
             raise ExamError("speaking_busy", 409)
         count = db.execute("SELECT COUNT(*) FROM exam_jobs WHERE run_id=? AND kind='asr'", (row["id"],)).fetchone()[0]
         if count >= MAX_RECORDINGS:
@@ -577,6 +653,16 @@ class Service:
         with self.db(True) as db:
             current, run = self._live_row(db, job)
             if current:
+                if status == "succeeded" and job["kind"] == "asr":
+                    paper = json.loads(run["paper"])
+                    transcript = result["transcript"]  # Already normalized and validated by ASR.
+                    # Bound the full later dialogue/assessment without truncating speech.
+                    # JSON escaping also counts: controls/quotes must not bypass the cap.
+                    if (paper["speaking"].get("format") == "reciprocal_v2" and
+                            max(len(transcript.encode("utf-8")),
+                                len(json.dumps(transcript, ensure_ascii=False).encode("utf-8")) - 2)
+                            > MAX_RECIPROCAL_TRANSCRIPT_BYTES):
+                        status, error, result = "failed", "answer_too_long", None
                 db.execute("""UPDATE exam_jobs SET status=?,result=?,error_code=?,actual=?,usage=?,
                     lease_until=NULL,updated=? WHERE id=?""",
                     (status, dump(result) if status == "succeeded" else None, error, actual,
@@ -585,17 +671,38 @@ class Service:
                     state, paper = json.loads(run["speaking"]), json.loads(run["paper"])
                     state["pending"] = None
                     if job["kind"] == "asr":
-                        state["preview"] = {"jobId": job["id"], "transcript": result["transcript"]}
+                        state["preview"] = {"jobId": job["id"]}
+                        state["continuationError"] = None
+                        db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
+                                   (dump(state), self.clock(), run["id"]))
+                        current_run = db.execute("SELECT * FROM exam_runs WHERE id=?", (run["id"],)).fetchone()
+                        try:
+                            self._continue(db, current_run, {"revision": current_run["revision"]})
+                        except ExamError as failure:
+                            # Preserve recognized evidence if the next reservation is blocked.
+                            # A retry resumes here and never pays for ASR again.
+                            state["continuationError"] = failure.code
+                            db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
+                                       (dump(state), self.clock(), run["id"]))
                     else:
                         state["history"].append({"prompt": payload["prompt"], "transcript": payload["transcript"],
-                                                 "reply": result["reply"], "origin": "asr", "edited": payload["edited"],
+                                                 "reply": result["reply"], "origin": "asr", "edited": False,
                                                  "originalTranscript": payload["originalTranscript"],
-                                                 "asrJobId": payload["asrJobId"], "goalId": payload["goal"]["id"]})
+                                                 "asrJobId": payload["asrJobId"], "goalId": payload["goal"]["id"],
+                                                 "phase": "conversation",
+                                                 "disclosedFactIds": result.get("disclosedFactIds", [])})
                         turn = len(state["history"])
-                        state["prompt"] = paper["speaking"]["goals"][turn]["prompt"] if turn < 5 else ""
-                        state["preview"] = None
-                    db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
-                               (dump(state), self.clock(), run["id"]))
+                        if payload.get("format") == "reciprocal_v2":
+                            conversation = paper["speaking"]["conversationTurns"]
+                            state["goalIndex"] = min(payload["goalIndex"] + int(result["advanceGoal"]), conversation - 1)
+                            state["prompt"] = (paper["speaking"]["goals"][conversation]["prompt"]
+                                               if turn == conversation else result["nextPrompt"])
+                        else:
+                            state["goalIndex"] = turn
+                            state["prompt"] = paper["speaking"]["goals"][turn]["prompt"] if turn < paper["speaking"]["turns"] else ""
+                        state["preview"], state["continuationError"] = None, None
+                        db.execute("UPDATE exam_runs SET speaking=?,revision=revision+1,updated=? WHERE id=?",
+                                   (dump(state), self.clock(), run["id"]))
                 else:
                     self._clear_pending(db, job)
                     if run["status"] == "grading":
@@ -652,8 +759,8 @@ class Service:
                   "blockPassed": {key: value >= 60 for key, value in block_scores.items()},
                   "passThreshold": 60, "understandingWeights": {"listening": 60, "reading": 40},
                   "details": objective["details"], "tasks": objective["tasks"],
-                  **results, "pronunciationAssessed": False, "assessmentBasis": "confirmed_transcript",
-                  "transcriptEdited": any(turn["edited"] for turn in history), "rubricVersion": exam_ai.VERSION}
+                  **results, "pronunciationAssessed": False, "assessmentBasis": "private_asr",
+                  "rubricVersion": spoken.get("rubricVersion", exam_ai.VERSION)}
         db.execute("""UPDATE exam_runs SET status='completed',result=?,revision=revision+1,updated=?
             WHERE id=? AND status='grading'""", (dump(result), self.clock(), run["id"]))
 

@@ -8,7 +8,7 @@
     badge:["ΛΕΞΗ · ГЛАВЫ 1–10","LEXI · CHAPTERS 1–10","LEXI · 第 1–10 章","LEXI · الفصول ١–١٠","LEXI · CAPÍTULOS 1–10","LEXI · CAPÍTULOS 1–10"],
     structure:["8 заданий · 3 итоговых блока","8 tasks · 3 scored blocks","8 项任务 · 3 个评分部分","٨ مهام · ٣ أقسام للتقييم","8 tareas · 3 bloques evaluados","8 tarefas · 3 blocos avaliados"],
     passRule:["Для зачёта нужно не меньше 60% в каждом из трёх блоков: понимание, письмо, диалог.","Pass with at least 60% in each of three blocks: comprehension, writing and dialogue.","理解、写作和对话三个部分均达到 60% 才算通过。","للنجاح، يلزم الحصول على ٦٠٪ على الأقل في كل قسم: الفهم والكتابة والحوار.","Para aprobar necesitas al menos un 60% en cada bloque: comprensión, escritura y diálogo.","Para passar, precisas de pelo menos 60% em cada bloco: compreensão, escrita e diálogo."],
-    practiceNote:["Учебный формат Lexi. Аудио можно переслушивать, а попытку — продолжить позже.","A Lexi practice format. Replay the audio and resume your attempt later.","这是 Lexi 的练习形式。你可以重听音频，也可以稍后继续。","صيغة تدريبية من Lexi. يمكنك إعادة الاستماع ومتابعة المحاولة لاحقًا.","Formato de práctica de Lexi. Puedes repetir el audio y continuar más tarde.","Formato de prática da Lexi. Podes repetir o áudio e continuar mais tarde."],
+    practiceNote:["В каждом задании аудирования — три прослушивания. Попытку можно продолжить позже.","Each listening task allows three plays. You can resume your attempt later.","每项听力任务可播放三次。你可以稍后继续作答。","لكل مهمة استماع ثلاث مرات تشغيل. يمكنك متابعة المحاولة لاحقًا.","Cada tarea de comprensión oral permite tres escuchas. Puedes continuar más tarde.","Cada tarefa de compreensão oral permite três audições. Podes continuar mais tarde."],
     choose:["Выбери вариант","Choose a paper","选择试卷","اختر نموذجًا","Elige una prueba","Escolhe uma prova"],
     paper:["Вариант {n}","Paper {n}","试卷 {n}","النموذج {n}","Prueba {n}","Prova {n}"],
     start:["Начать","Start","开始","ابدأ","Empezar","Começar"],
@@ -34,10 +34,10 @@
     listening:["Аудирование","Listening","听力","الاستماع","Comprensión oral","Compreensão oral"],
     reading:["Чтение","Reading","阅读","القراءة","Comprensión escrita","Compreensão escrita"],
     speech:["Разговор","Speaking","口语","التحدث","Expresión oral","Expressão oral"],
-    matrixHelp:["Послушай и выбери, к кому относится каждый факт. Один ответ в каждой строке.","Listen and choose who each fact refers to. One answer per row.","听音频，选择每条事实所指的人。每行选一个答案。","استمع واختر الشخص الذي تنطبق عليه كل حقيقة. إجابة واحدة لكل صف.","Escucha y elige a quién corresponde cada dato. Una respuesta por fila.","Ouve e escolhe a quem corresponde cada facto. Uma resposta por linha."],
+    matrixHelp:["Для каждого факта выбери человека, к которому он относится.","Choose the person each fact refers to.","为每条事实选择对应的人。","اختر الشخص الذي تنطبق عليه كل حقيقة.","Elige a la persona a la que corresponde cada dato.","Escolhe a pessoa a quem corresponde cada facto."],
     readingHelp:["Прочитай истории и сопоставь факты. Некоторые факты нужно понять из контекста.","Read the profiles and match the facts. Some facts follow from the context.","阅读人物介绍并匹配事实。有些事实需要根据上下文理解。","اقرأ النصوص وطابق الحقائق. بعض الحقائق تُفهم من السياق.","Lee los textos y relaciona los datos. Algunos se deducen del contexto.","Lê os textos e associa os factos. Alguns deduzem-se do contexto."],
     syntheticVoices:["Голоса в заданиях созданы искусственным интеллектом.","The listening voices are AI-generated.","听力任务中的声音由人工智能生成。","الأصوات في تمارين الاستماع مولّدة بالذكاء الاصطناعي.","Las voces de los ejercicios de comprensión oral se han generado con inteligencia artificial.","As vozes dos exercícios de compreensão oral são geradas por inteligência artificial."],
-    picturesHelp:["Послушай пять описаний. Для каждого выбери картинку A–H. Три картинки останутся лишними.","Listen to five descriptions. Choose picture A–H for each. Three pictures are distractors.","听五段描述，为每段选择 A–H 中的一张图片。有三张多余图片。","استمع إلى خمسة أوصاف واختر صورة من A إلى H لكل وصف. تبقى ثلاث صور زائدة.","Escucha cinco descripciones y elige una imagen de A a H para cada una. Sobran tres imágenes.","Ouve cinco descrições e escolhe uma imagem de A a H para cada uma. Sobram três imagens."],
+    picturesHelp:["В одной записи звучат пять описаний по порядку. Выбери номер описания и нажми подходящую картинку A–H. Три картинки лишние.","One recording contains five descriptions in order. Select a description number, then tap its picture A–H. Three pictures are extra.","一段录音按顺序包含五个描述。选择描述编号，再点选 A–H 中的对应图片。有三张多余图片。","يتضمن تسجيل واحد خمسة أوصاف بالترتيب. اختر رقم الوصف ثم اضغط على الصورة المناسبة من A إلى H. توجد ثلاث صور زائدة.","Una grabación contiene cinco descripciones en orden. Elige el número y toca su imagen de A a H. Sobran tres imágenes.","Uma gravação contém cinco descrições por ordem. Escolhe o número e toca na imagem de A a H. Sobram três imagens."],
     clozeHelp:["Выбери подходящие формы из списка. Каждое слово можно использовать один раз; три варианта лишние.","Choose the forms that fit. Use each word only once; three options are extra.","选择合适的词形。每个词只能使用一次，有三个多余选项。","اختر الصيغ المناسبة. استخدم كل كلمة مرة واحدة فقط؛ توجد ثلاثة خيارات زائدة.","Elige las formas adecuadas. Usa cada palabra una sola vez; sobran tres opciones.","Escolhe as formas adequadas. Usa cada palavra uma única vez; sobram três opções."],
     fact:["Факт","Fact","事实","الحقيقة","Dato","Facto"],
     audio:["Аудиозапись","Audio recording","音频","تسجيل صوتي","Grabación","Gravação"],
@@ -56,26 +56,24 @@
     saving:["Сохраняем…","Saving…","正在保存…","جارٍ الحفظ…","Guardando…","A guardar…"],
     unsaved:["Есть несохранённые изменения","Unsaved changes","有未保存的更改","توجد تغييرات غير محفوظة","Cambios sin guardar","Alterações por guardar"],
     saveRetry:["Сохранить ещё раз","Retry saving","重新保存","إعادة الحفظ","Reintentar guardado","Tentar guardar novamente"],
-    dialogueHelp:["Ответь голосом на пять реплик. ИИ продолжит разговор текстом. Проверяем понимание и общение по распознанному тексту; отдельной оценки произношения нет.","Answer five prompts by voice. AI continues in text. We assess understanding and communication from the transcript; pronunciation is not scored.","用语音回答五次。AI 将用文字继续对话。根据转写内容评估理解与交流能力，不单独评价发音。","أجب بصوتك عن خمس رسائل. يواصل الذكاء الاصطناعي بالنص. نقيّم الفهم والتواصل من النص المُفرّغ، ولا نمنح درجة للنطق.","Responde por voz a cinco mensajes. La IA continúa por escrito. Se evalúan comprensión y comunicación a partir de la transcripción; no se puntúa la pronunciación.","Responde por voz a cinco mensagens. A IA continua por escrito. Avaliam-se a compreensão e a comunicação a partir da transcrição; a pronúncia não é pontuada."],
-    turn:["Реплика {n} из 5","Turn {n} of 5","第 {n} 次，共 5 次","الرد {n} من ٥","Turno {n} de 5","Resposta {n} de 5"],
-    examiner:["Экзаменатор","Examiner","考官","الممتحن","Examinador","Examinador"],
-    learner:["Твой ответ","Your answer","你的回答","إجابتك","Tu respuesta","A tua resposta"],
+    dialogueHelp:["Поддержи беседу: отвечай по смыслу и задай собеседнику не меньше {q} вопросов. В конце расскажи минимум {f} факта, которые узнал о нём.","Keep the conversation going: answer meaningfully and ask your partner at least {q} questions. At the end, recall at least {f} facts you learned about them.","保持对话：作出切题的回答，并向对方至少提问 {q} 次。最后说出你了解到的至少 {f} 条信息。","واصل الحوار: أجب بما يناسب المعنى واطرح أسئلة على محاورك (الحد الأدنى: {q}). في النهاية اذكر {f} معلومات على الأقل عرفتها عنه.","Mantén la conversación: responde de forma pertinente y haz al menos {q} preguntas. Al final, cuenta al menos {f} datos que hayas aprendido de tu interlocutor.","Mantém a conversa: responde de forma pertinente e faz pelo menos {q} perguntas. No fim, conta pelo menos {f} factos que aprendeste sobre a outra pessoa."],
+    turn:["Ответ {n} из {total}","Response {n} of {total}","第 {n} 次回答，共 {total} 次","الإجابة {n} من {total}","Respuesta {n} de {total}","Resposta {n} de {total}"],
+    examiner:["Собеседник","Conversation partner","对话伙伴","المحاور","Interlocutor","Interlocutor"],
+    learner:["Твой голосовой ответ","Your voice answer","你的语音回答","إجابتك الصوتية","Tu respuesta de voz","A tua resposta de voz"],
     record:["Записать ответ","Record answer","录制回答","تسجيل الإجابة","Grabar respuesta","Gravar resposta"],
     stop:["Остановить запись","Stop recording","停止录音","إيقاف التسجيل","Detener grabación","Parar gravação"],
     recording:["Записываем · {n} / 90 с","Recording · {n} / 90 s","录音中 · {n} / 90 秒","جارٍ التسجيل · {n} / ٩٠ ث","Grabando · {n} / 90 s","A gravar · {n} / 90 s"],
     requestingMic:["Разреши доступ к микрофону в браузере.","Allow microphone access in your browser.","请允许浏览器访问麦克风。","اسمح للمتصفح باستخدام الميكروفون.","Permite el acceso al micrófono en tu navegador.","Permite o acesso ao microfone no navegador."],
     preview:["Послушай свою запись перед отправкой.","Listen to your recording before sending.","发送前可以先听一下自己的录音。","استمع إلى تسجيلك قبل إرساله.","Escucha tu grabación antes de enviarla.","Ouve a tua gravação antes de a enviares."],
     rerecord:["Перезаписать","Record again","重新录音","إعادة التسجيل","Volver a grabar","Gravar novamente"],
-    sendAudio:["Отправить на распознавание","Send for transcription","发送并转写","إرسال للتفريغ النصي","Enviar para transcribir","Enviar para transcrição"],
-    consent:["При отправке запись передаётся OpenAI для распознавания. Сочинение и реплики передаются для оценки только по твоему действию.","Sending shares your recording with OpenAI for transcription. Writing and replies are sent for assessment only when you choose to do so.","发送录音时会将其交给 OpenAI 转写。只有在你主动操作时，作文和回答才会提交评估。","عند الإرسال، يُرسل التسجيل إلى OpenAI لتفريغه. لا تُرسل الكتابة والردود للتقييم إلا باختيارك.","Al enviar, la grabación se comparte con OpenAI para transcribirla. El texto y las respuestas se envían para evaluar solo cuando lo decides.","Ao enviar, a gravação é partilhada com a OpenAI para transcrição. O texto e as respostas só são enviados para avaliação quando o decides."],
-    transcript:["Проверь, правильно ли распознаны слова","Check that your words were recognized correctly","请确认文字转写是否正确","تحقق من صحة الكلمات التي تم التعرف عليها","Comprueba que se reconocieron bien tus palabras","Confirma se as tuas palavras foram reconhecidas corretamente"],
-    confirm:["Подтвердить и продолжить","Confirm and continue","确认并继续","تأكيد ومتابعة","Confirmar y continuar","Confirmar e continuar"],
-    transcriptHelp:["Исправь только ошибки распознавания, чтобы текст совпадал с записью, или запиши ответ заново. Оценка строится по подтверждённому тексту.","Correct only recognition errors so the text matches your recording, or record again. Assessment uses the confirmed text.","请仅纠正识别错误，使文字与录音一致，或重新录制。评分以确认后的文字为依据。","صحّح أخطاء التعرف فقط ليطابق النص تسجيلك، أو سجّل مجددًا. يعتمد التقييم على النص المؤكد.","Corrige solo los errores de reconocimiento para que el texto coincida con la grabación, o graba de nuevo. Se evalúa el texto confirmado.","Corrige apenas os erros de reconhecimento para que o texto corresponda à gravação, ou grava novamente. A avaliação usa o texto confirmado."],
-    dialogueDone:["Пять ответов сохранены. Можно завершать экзамен.","Five responses saved. You can submit the exam.","五次回答已保存。你可以提交考试了。","حُفظت خمسة ردود. يمكنك تسليم الاختبار.","Cinco respuestas guardadas. Puedes entregar el examen.","Cinco respostas guardadas. Podes entregar o exame."],
+    sendAudio:["Отправить ответ","Send answer","发送回答","إرسال الإجابة","Enviar respuesta","Enviar resposta"],
+    consent:["При отправке запись передаётся OpenAI для обработки и продолжения беседы. При завершении экзамена ответы передаются для оценки.","Sending shares your recording with OpenAI to process and continue the conversation. Submitting the exam sends your responses for assessment.","发送时，录音将交给 OpenAI 处理并继续对话。提交考试时，答案会用于评估。","عند الإرسال، يُرسل التسجيل إلى OpenAI لمعالجته ومتابعة الحوار. عند تسليم الاختبار، تُرسل الإجابات للتقييم.","Al enviar, la grabación se comparte con OpenAI para procesarla y continuar la conversación. Al entregar el examen, las respuestas se envían para evaluar.","Ao enviar, a gravação é partilhada com a OpenAI para processamento e continuação da conversa. Ao entregar o exame, as respostas são enviadas para avaliação."],
+    dialogueDone:["Все ответы сохранены. Можно завершать экзамен.","All responses are saved. You can submit the exam.","所有回答已保存。你可以提交考试。","حُفظت جميع الإجابات. يمكنك تسليم الاختبار.","Todas las respuestas están guardadas. Puedes entregar el examen.","Todas as respostas estão guardadas. Podes entregar o exame."],
     voiceUnavailable:["Голосовой ответ сейчас недоступен. Остальные задания можно сохранить и продолжить позже.","Voice responses are unavailable right now. Save the other tasks and return later.","语音回答暂时不可用。其他任务可以保存并稍后继续。","الإجابات الصوتية غير متاحة الآن. احفظ بقية المهام وعُد لاحقًا.","Las respuestas de voz no están disponibles ahora. Guarda las demás tareas y vuelve más tarde.","As respostas por voz não estão disponíveis agora. Guarda as outras tarefas e volta mais tarde."],
     micDenied:["Доступ к микрофону закрыт. Разреши его в настройках этого сайта в браузере и попробуй снова.","Microphone access is blocked. Allow it in this site's browser settings and try again.","麦克风访问被阻止。请在浏览器的网站设置中允许访问，然后重试。","الوصول إلى الميكروفون محظور. اسمح به في إعدادات هذا الموقع في المتصفح ثم حاول مجددًا.","El acceso al micrófono está bloqueado. Permítelo en la configuración de este sitio y vuelve a intentarlo.","O acesso ao microfone está bloqueado. Permite-o nas definições deste site e tenta novamente."],
     micUnsupported:["Для записи нужен браузер с поддержкой микрофона и защищённое соединение.","Recording needs microphone support and a secure connection.","录音需要支持麦克风的浏览器和安全连接。","يتطلب التسجيل متصفحًا يدعم الميكروفون واتصالًا آمنًا.","Para grabar necesitas un navegador compatible con micrófono y una conexión segura.","Para gravar precisas de um navegador com suporte de microfone e de uma ligação segura."],
     recordingStopped:["Запись остановлена. Вернись к вопросу и запиши ответ заново.","Recording stopped. Return to the prompt and record again.","录音已停止。请返回问题并重新录制。","توقف التسجيل. عُد إلى السؤال وسجّل من جديد.","La grabación se ha detenido. Vuelve a la pregunta y graba de nuevo.","A gravação parou. Volta à pergunta e grava novamente."],
+    answerTooLong:["Ответ слишком длинный. Запиши более короткий ответ.","This answer is too long. Record a shorter answer.","回答太长。请重新录制简短一些的回答。","الإجابة طويلة جدًا. سجّل إجابة أقصر.","La respuesta es demasiado larga. Graba una respuesta más corta.","A resposta é demasiado longa. Grava uma resposta mais curta."],
     emptyAudio:["Речь не удалось распознать. Запиши ответ ещё раз, ближе к микрофону.","Speech could not be recognized. Record again closer to the microphone.","未能识别语音。请靠近麦克风重新录制。","تعذّر التعرف على الكلام. أعد التسجيل بالقرب من الميكروفون.","No se pudo reconocer la voz. Graba de nuevo más cerca del micrófono.","Não foi possível reconhecer a fala. Grava novamente mais perto do microfone."],
     working:["ИИ готовит ответ…","AI is preparing a reply…","AI 正在准备回复…","الذكاء الاصطناعي يُعدّ الرد…","La IA está preparando una respuesta…","A IA está a preparar uma resposta…"],
     submit:["Завершить и получить результат","Submit and get results","提交并查看结果","تسليم الاختبار والحصول على النتيجة","Entregar y ver el resultado","Entregar e ver o resultado"],
@@ -128,10 +126,31 @@
     mediaPreparing:["Аудио и картинки этого варианта пока готовятся.","Audio and pictures for this paper are being prepared.","此试卷的音频和图片正在准备中。","جارٍ إعداد الصوت والصور لهذا النموذج.","Se están preparando el audio y las imágenes de esta prueba.","O áudio e as imagens desta prova estão a ser preparados."],
     imageError:["Картинки не загрузились. Обнови изображения перед выполнением задания.","The pictures could not load. Reload them before answering this task.","图片加载失败。请重新加载后再答题。","تعذّر تحميل الصور. أعد تحميلها قبل الإجابة عن هذه المهمة.","No se pudieron cargar las imágenes. Recárgalas antes de responder.","Não foi possível carregar as imagens. Recarrega-as antes de responder."],
     reloadImages:["Загрузить картинки снова","Reload pictures","重新加载图片","إعادة تحميل الصور","Recargar imágenes","Recarregar imagens"],
-    transcriptEdited:["Оценка диалога основана на подтверждённом тексте: ты исправлял распознавание.","The dialogue assessment uses confirmed text: you corrected the transcription.","对话评分依据确认后的文字：你曾纠正转写内容。","يعتمد تقييم الحوار على النص المؤكد: لقد صححت التفريغ.","La evaluación del diálogo usa el texto confirmado: corregiste la transcripción.","A avaliação do diálogo usa o texto confirmado: corrigiste a transcrição."],
     submitIncompleteConfirm:["Есть незаполненные задания или короткое сочинение. Пропуски дадут 0 баллов, текст короче 100 слов ограничит оценку письма. Отправить такую попытку?","Some answers are blank or a composition is short. Unanswered items score zero, and fewer than 100 words caps writing below a pass. Submit this attempt?","存在未答题目或字数不足的作文。未答题目得零分，不足 100 词会使写作分数低于及格线。仍要提交吗？","توجد إجابات فارغة أو نص قصير. الأسئلة غير المجابة تحصل على صفر، والنص الأقل من ١٠٠ كلمة يحد درجة الكتابة دون النجاح. هل تريد التسليم؟","Hay respuestas en blanco o un texto corto. Las preguntas sin responder valen cero y un texto de menos de 100 palabras limita escritura por debajo del aprobado. ¿Entregar?","Há respostas em branco ou um texto curto. As perguntas sem resposta valem zero e um texto com menos de 100 palavras limita a escrita abaixo da nota de aprovação. Entregar?"],
     essayReview:["Задание и твой текст","Prompt and your composition","题目与你的作文","المهمة ونصّك","Enunciado y tu texto","Enunciado e o teu texto"]
   });
+  Object.assign(copy,{"legacyDialogueHelp":["Отвечай голосом на реплики собеседника. После отправки он продолжит разговор текстом.","Answer your partner by voice. After you send, they continue in text.","用语音回答对方。发送后，对方会用文字继续对话。","أجب محاورك بصوتك. بعد الإرسال، سيواصل الحوار بالنص.","Responde por voz a tu interlocutor. Después de enviar, continuará por escrito.","Responde por voz à outra pessoa. Depois de enviares, continuará por escrito."]});
+  Object.assign(copy,{"playAudio":["Слушать","Listen","播放","استمع","Escuchar","Ouvir"]});
+  Object.assign(copy,{"pauseAudio":["Пауза","Pause","暂停","إيقاف مؤقت","Pausa","Pausa"]});
+  Object.assign(copy,{"resumeAudio":["Продолжить запись","Resume audio","继续播放","متابعة التسجيل","Continuar audio","Continuar áudio"]});
+  Object.assign(copy,{"replayAudio":["Слушать ещё раз","Listen again","再听一次","استمع مرة أخرى","Escuchar otra vez","Ouvir novamente"]});
+  Object.assign(copy,{"playsUsed":["Прослушано {used} из {limit}","Plays used: {used} of {limit}","已用 {used} 次，共 {limit} 次","مرات التشغيل: {used} من {limit}","Escuchas usadas: {used} de {limit}","Audições usadas: {used} de {limit}"]});
+  Object.assign(copy,{"listenRule":["Пауза и продолжение не расходуют новое прослушивание.","Pausing and resuming do not use another play.","暂停后继续播放不会增加次数。","الإيقاف المؤقت والمتابعة لا يستهلكان مرة جديدة.","Pausar y continuar no consume otra escucha.","Fazer uma pausa e continuar não gasta outra audição."]});
+  Object.assign(copy,{"listenExhausted":["Три прослушивания использованы","All three plays used","三次播放已用完","استُخدمت مرات التشغيل الثلاث","Has usado las tres escuchas","Usaste as três audições"]});
+  Object.assign(copy,{"tapPlay":["Нажми «Слушать», чтобы запустить запись. Новое прослушивание не спишется.","Tap Listen to start the audio. This will not use another play.","点“播放”启动音频，不会额外扣除次数。","اضغط «استمع» لبدء التسجيل. لن تُستهلك مرة أخرى.","Toca Escuchar para iniciar el audio. No se consumirá otra escucha.","Toca em Ouvir para iniciar o áudio. Não será gasta outra audição."]});
+  Object.assign(copy,{"audioProgress":["Ход воспроизведения","Audio progress","播放进度","تقدم التشغيل","Progreso del audio","Progresso do áudio"]});
+  Object.assign(copy,{"pictureCurrent":["Описание {n}: выбери картинку","Description {n}: choose a picture","描述 {n}：选择图片","الوصف {n}: اختر صورة","Descripción {n}: elige una imagen","Descrição {n}: escolhe uma imagem"]});
+  Object.assign(copy,{"pictureSelected":["Описание {n} — картинка {letter}","Description {n} — picture {letter}","描述 {n} — 图片 {letter}","الوصف {n} — الصورة {letter}","Descripción {n} — imagen {letter}","Descrição {n} — imagem {letter}"]});
+  Object.assign(copy,{"pictureEmpty":["Описание {n}: пока без ответа","Description {n}: no answer yet","描述 {n}：尚未作答","الوصف {n}: لم تتم الإجابة بعد","Descripción {n}: sin responder","Descrição {n}: por responder"]});
+  Object.assign(copy,{"pictureQuestions":["Номер описания","Description number","描述编号","رقم الوصف","Número de descripción","Número da descrição"]});
+  Object.assign(copy,{"clearAnswer":["Снять ответ","Clear answer","清除答案","مسح الإجابة","Borrar respuesta","Limpar resposta"]});
+  Object.assign(copy,{"nextDescription":["К описанию {n}","Description {n}","转到描述 {n}","إلى الوصف {n}","Ir a descripción {n}","Ir para a descrição {n}"]});
+  Object.assign(copy,{"answerSent":["Голосовой ответ отправлен","Voice answer sent","语音回答已发送","أُرسلت الإجابة الصوتية","Respuesta de voz enviada","Resposta de voz enviada"]});
+  Object.assign(copy,{"recallPhase":["Финал: что ты узнал о собеседнике?","Final response: what did you learn about your partner?","最后回答：你了解到了对方的哪些信息？","الإجابة الأخيرة: ماذا عرفت عن محاورك؟","Respuesta final: ¿qué has aprendido de tu interlocutor?","Resposta final: o que aprendeste sobre a outra pessoa?"]});
+  Object.assign(copy,{"recallHelp":["Расскажи голосом не меньше {n} фактов из беседы. Отвечай своими словами по-гречески.","Recall at least {n} facts from the conversation by voice. Use your own words in Greek.","用希腊语语音，以自己的话说出对话中的至少 {n} 条信息。","اذكر بصوتك {n} معلومات على الأقل من الحوار. أجب بكلماتك باليونانية.","Cuenta por voz al menos {n} datos de la conversación con tus propias palabras en griego.","Conta por voz pelo menos {n} factos da conversa, pelas tuas próprias palavras em grego."]});
+  Object.assign(copy,{"continueProcessing":["Продолжить обработку ответа","Continue processing answer","继续处理回答","متابعة معالجة الإجابة","Continuar procesando la respuesta","Continuar a processar a resposta"]});
+  Object.assign(copy,{"recall":["Факты о собеседнике","Facts about your partner","对方的信息","معلومات عن المحاور","Datos del interlocutor","Factos sobre a outra pessoa"]});
+  Object.assign(copy,{"speakingCap":["Для зачёта нужны ответы по смыслу, собственные вопросы и верный рассказ о собеседнике. Посмотри, что осталось невыполненным.","A pass needs meaningful answers, your own questions and accurate recall of your partner. Check what is still missing.","通过需要切题回答、主动提问及准确复述对方信息。请查看尚未完成的部分。","للنجاح، يلزم تقديم إجابات مناسبة وطرح أسئلتك وتذكّر معلومات صحيحة عن المحاور. راجع ما ينقص.","Para aprobar hacen falta respuestas pertinentes, preguntas propias y datos correctos del interlocutor. Revisa qué falta.","Para passar são necessárias respostas pertinentes, perguntas próprias e factos corretos sobre a outra pessoa. Revê o que falta."]});
   for(const [key,row] of Object.entries(copy))if(row.length!==6)throw new Error("Exam locale incomplete: "+key);
   const app=()=>window.LexiApp;
   const lang=()=>locales.includes(app()?.currentLang?.())?app().currentLang():"ru";
@@ -150,7 +169,7 @@
   let current=null,epoch=0;
   const alive=ctx=>Boolean(ctx&&current===ctx&&ctx.epoch===epoch&&ctx.owner===app()?.accountKey?.()&&app()?.loggedIn?.());
   const visible=ctx=>alive(ctx)&&ctx.active&&!document.hidden;
-  const busy=ctx=>ctx.posting||ctx.saving||ctx.run?.jobs?.some(activeJob);
+  const busy=ctx=>ctx.posting||ctx.saving||ctx.run?.jobs?.some(activeJob)||ctx.run?.speaking?.busy;
   const wordCount=text=>(String(text||"").normalize("NFC").match(/[\p{L}\p{M}]+(?:['’][\p{L}\p{M}]+)?/gu)||[]).length;
   function button(label,action,key,primary=false){
     const el=node("button",label,"exam-button"+(primary?" exam-primary":""));el.type="button";
@@ -158,7 +177,7 @@
   }
   function keepDraft(ctx){
     if(!alive(ctx)||!ctx.run)return;
-    try{sessionStorage.setItem(storageKey,JSON.stringify({owner:ctx.owner,runId:ctx.run.id,step:ctx.step,answers:ctx.draft.answers,essays:ctx.draft.essays,dirty:ctx.dirty}));}catch{}
+    try{sessionStorage.setItem(storageKey,JSON.stringify({owner:ctx.owner,runId:ctx.run.id,step:ctx.step,pictureQuestion:ctx.pictureQuestion||0,answers:ctx.draft.answers,essays:ctx.draft.essays,dirty:ctx.dirty}));}catch{}
   }
   function readDraft(ctx,run){
     try{const value=JSON.parse(sessionStorage.getItem(storageKey)||"null");return value?.owner===ctx.owner&&value.runId===run.id?value:null;}catch{return null;}
@@ -166,6 +185,8 @@
   function errorKey(error){
     const code=error?.body?.error||error?.message||"";
     if(error?.status===401||code==="login_required")return "login";
+    if(/listen.*limit|listening_exhausted/.test(code))return "listenExhausted";
+    if(code==="answer_too_long")return "answerTooLong";
     if(/budget|daily_limit/.test(code))return "limited";
     if(/queue|preparation_busy/.test(code))return "busy";
     if(/asr_empty|asr_uncertain|recognition_uncertain|audio_empty|audio_silent|audio_duration/.test(code))return "emptyAudio";
@@ -196,13 +217,15 @@
   }
   function adopt(ctx,run,initial=false){
     if(!run||!alive(ctx))return;
-    if(run.status==="deleted"){ctx.run=null;ctx.draft={answers:{},essays:{writing1:"",writing2:""}};ctx.dirty=false;sessionStorage.removeItem(storageKey);return;}
+    if(run.status==="deleted"){pauseListening(ctx);ctx.run=null;ctx.draft={answers:{},essays:{writing1:"",writing2:""}};ctx.dirty=false;sessionStorage.removeItem(storageKey);return;}
     if(!initial&&ctx.run?.id===run.id&&Number(run.revision)<Number(ctx.run.revision))return;
+    if(initial&&ctx.run?.id!==run.id){pauseListening(ctx);ctx.playbacks?.clear();}
     ctx.run=run;
     if(initial||!ctx.dirty)ctx.draft={answers:{...run.answers},essays:{writing1:"",writing2:"",...run.essays}};
     if(initial){
       const saved=readDraft(ctx,run);
       ctx.step=saved&&Number.isInteger(saved.step)?Math.max(0,Math.min(steps.length-1,saved.step)):0;
+      ctx.pictureQuestion=Math.max(0,Math.min(4,saved?.pictureQuestion||0));
       if(saved?.dirty&&run.status==="active"){
         ctx.draft={answers:{...run.answers,...saved.answers},essays:{writing1:"",writing2:"",...run.essays,...saved.essays}};
         ctx.dirty=true;ctx.editVersion++;
@@ -255,7 +278,7 @@
       if(initial){ctx.dirty=false;ctx.step=0;}
       adopt(ctx,run,initial);
       ctx.pendingOp=null;
-      if(audio||name==="confirm_turn"){stopMedia(ctx);ctx.hideTranscript=false;}
+      if(audio||name==="continue_turn")stopMedia(ctx);
       if(name==="erase_run")await loadCatalog(ctx);
     }catch(error){
       if(alive(ctx)){
@@ -267,7 +290,7 @@
   }
   function schedulePoll(ctx){
     clearTimeout(ctx.pollTimer);
-    if(!visible(ctx)||!ctx.run||!(ctx.run.status==="grading"||ctx.run.jobs?.some(activeJob)))return;
+    if(!visible(ctx)||!ctx.run||!(ctx.run.status==="grading"||ctx.run.jobs?.some(activeJob)||ctx.run.speaking?.busy))return;
     ctx.pollTimer=setTimeout(async()=>{
       if(!visible(ctx)||ctx.posting||ctx.saving){schedulePoll(ctx);return;}
       try{
@@ -275,11 +298,13 @@
         adopt(ctx,await request(ctx,"exam?runId="+encodeURIComponent(ctx.run.id)));
         if(previous!==ctx.run?.revision&&(ctx.step===7||ctx.run?.status!==status)&&!ctx.media)render(ctx);
         else updateSaveStatus(ctx);
+        continuePrivateTurn(ctx);
       }catch(error){if(visible(ctx)){ctx.error=errorKey(error);updateError(ctx);}}
       schedulePoll(ctx);
     },2000);
   }
   function stopMedia(ctx){
+    pauseListening(ctx);
     ctx.mediaVersion++;const media=ctx.media;ctx.media=null;
     if(media){
       clearInterval(media.timer);
@@ -299,7 +324,7 @@
     if(!await flushSave(ctx))return;
     const mime=supportedMime();
     if(!mime){ctx.error="micUnsupported";render(ctx);return;}
-    stopMedia(ctx);ctx.error=null;ctx.hideTranscript=true;
+    stopMedia(ctx);ctx.error=null;
     const generation=ctx.mediaVersion;
     const media={phase:"permission",stream:null,recorder:null,blob:null,url:null,chunks:[],bytes:0};ctx.media=media;render(ctx);
     try{
@@ -329,14 +354,14 @@
       },250);
     }catch(error){
       if(!alive(ctx)||ctx.mediaVersion!==generation)return;
-      stopMedia(ctx);ctx.hideTranscript=false;ctx.error=["NotAllowedError","SecurityError"].includes(error.name)?"micDenied":"micUnsupported";render(ctx);
+      stopMedia(ctx);ctx.error=["NotAllowedError","SecurityError"].includes(error.name)?"micDenied":"micUnsupported";render(ctx);
     }
   }
   function stopRecording(ctx){if(ctx.media?.recorder?.state==="recording"){ctx.media.phase="stopping";ctx.media.recorder.stop();render(ctx);}}
   async function navigate(ctx,step){
     if(!visible(ctx)||ctx.posting)return;
     if(!await flushSave(ctx))return;
-    stopMedia(ctx);ctx.error=null;ctx.step=step;ctx.hideTranscript=false;keepDraft(ctx);render(ctx,true);
+    stopMedia(ctx);ctx.error=null;ctx.step=step;keepDraft(ctx);render(ctx,true);
   }
   async function loadRun(ctx,id){
     if(!visible(ctx))return;ctx.loading=true;ctx.error=null;render(ctx);
@@ -375,15 +400,137 @@
     const label=ctx.host.querySelector("[data-exam-saved]");
     if(label){label.textContent=t(ctx.saving?"saving":ctx.dirty?"unsaved":"saved");label.dataset.state=ctx.dirty?"pending":"saved";}
   }
-  function player(ctx,id,label){
-    const wrap=node("div",undefined,"exam-audio");
-    const title=node("span",label||t("audio"),"exam-audio-label");wrap.append(title);
-    const audio=node("audio");audio.controls=true;audio.preload="none";audio.src="/greek/exam-media/"+encodeURIComponent(id)+".mp3";audio.setAttribute("aria-label",label||t("audio"));
-    const error=node("div",undefined,"exam-audio-error");error.hidden=true;
-    error.append(node("p",t("audioError")),button(t("reloadAudio"),()=>{error.hidden=true;audio.load();},"reload-audio"));
-    audio.addEventListener("error",()=>{error.hidden=false;});
-    audio.addEventListener("play",()=>ctx.host.querySelectorAll("audio").forEach(other=>{if(other!==audio)other.pause();}));
-    wrap.append(audio,error);return wrap;
+  const playbackStorageKey="lexi-exam-playback-v2";
+  function listeningBudget(ctx,taskId){
+    const value=ctx.run?.listening?.[taskId]||{};
+    const limit=Number.isInteger(value.limit)?value.limit:3;
+    const used=Number.isInteger(value.used)?value.used:0;
+    return {...value,limit,used,remaining:Math.max(0,limit-used)};
+  }
+  function savedPlayback(ctx,runId,taskId){
+    try{const all=JSON.parse(sessionStorage.getItem(playbackStorageKey)||"null");return all?.owner===ctx.owner?all.runs?.[runId]?.[taskId]||null:null;}catch{return null;}
+  }
+  function keepPlayback(ctx,state){
+    if(!alive(ctx))return;
+    try{
+      let all=JSON.parse(sessionStorage.getItem(playbackStorageKey)||"null");
+      if(all?.owner!==ctx.owner)all={owner:ctx.owner,runs:{}};
+      all.runs||={};all.runs[state.runId]||={};
+      all.runs[state.runId][state.taskId]={audioId:state.audioId,permitId:state.permitId||null,pendingBody:state.pendingBody||null,
+        position:Math.max(Number(state.restorePosition)||0,Number.isFinite(state.audio.currentTime)?state.audio.currentTime:0),ended:Boolean(state.ended)};
+      sessionStorage.setItem(playbackStorageKey,JSON.stringify(all));
+    }catch{}
+  }
+  function pauseListening(ctx){
+    for(const state of ctx.playbacks?.values()||[]){state.audio.pause();keepPlayback(ctx,state);}
+  }
+  function playbackState(ctx,task){
+    ctx.playbacks||=new Map();
+    const key=ctx.run.id+":"+task.id;
+    if(ctx.playbacks.has(key))return ctx.playbacks.get(key);
+    const audioId=task.audioId||(task.kind==="pictures"?ctx.run.paper.id+"-pictures":null);
+    const audio=node("audio");audio.preload="none";audio.controls=false;audio.hidden=true;audio.setAttribute("aria-hidden","true");
+    if(audioId)audio.src="/greek/exam-media/"+encodeURIComponent(audioId)+".mp3";
+    const saved=savedPlayback(ctx,ctx.run.id,task.id),budget=listeningBudget(ctx,task.id);
+    const allowed=Boolean(saved?.permitId&&saved.permitId===budget.lastPermitId&&!saved.ended&&saved.audioId===audioId);
+    const state={audio,audioId,runId:ctx.run.id,taskId:task.id,permitId:allowed?saved.permitId:null,
+      pendingBody:saved?.audioId===audioId?saved.pendingBody:null,authorized:allowed,ended:Boolean(saved?.ended),
+      started:allowed&&Number(saved.position)>0,restorePosition:allowed?Number(saved.position)||0:0,pending:false,
+      failed:false,gesture:false,update:()=>{},lastStored:0};
+    audio.addEventListener("loadedmetadata",()=>{
+      if(state.restorePosition>0&&Number.isFinite(audio.duration)){audio.currentTime=Math.min(state.restorePosition,Math.max(0,audio.duration-.05));state.restorePosition=0;}
+      state.update();
+    });
+    audio.addEventListener("timeupdate",()=>{
+      state.update();
+      if(Date.now()-state.lastStored>800){state.lastStored=Date.now();keepPlayback(ctx,state);}
+    });
+    audio.addEventListener("pause",()=>{keepPlayback(ctx,state);state.update();});
+    audio.addEventListener("play",()=>{
+      state.started=true;state.failed=false;state.gesture=false;
+      for(const other of ctx.playbacks.values())if(other!==state)other.audio.pause();
+      ctx.host.querySelectorAll("audio").forEach(other=>{if(other!==audio)other.pause();});
+      keepPlayback(ctx,state);state.update();
+    });
+    audio.addEventListener("ended",()=>{
+      state.ended=true;state.authorized=false;state.pendingBody=null;keepPlayback(ctx,state);state.update();
+    });
+    audio.addEventListener("error",()=>{state.failed=true;state.update();});
+    ctx.playbacks.set(key,state);return state;
+  }
+  async function startListening(ctx,state){
+    if(!visible(ctx)||ctx.run?.id!==state.runId||state.pending||ctx.posting)return;
+    if(!state.audio.paused){state.audio.pause();return;}
+    if(!state.authorized){
+      if(!state.pendingBody&&listeningBudget(ctx,state.taskId).remaining<=0){state.update();return;}
+      state.pending=true;state.update();
+      try{
+        if(!await flushSave(ctx))return;
+        if(!visible(ctx)||ctx.run?.id!==state.runId)return;
+        state.pendingBody||={action:"listen_start",runId:state.runId,revision:ctx.run.revision,requestId:uuid(),taskId:state.taskId};
+        keepPlayback(ctx,state);
+        const run=await request(ctx,"exam",state.pendingBody);
+        if(!alive(ctx)||ctx.run?.id!==state.runId)return;
+        adopt(ctx,run);
+        state.permitId=listeningBudget(ctx,state.taskId).lastPermitId;
+        state.pendingBody=null;state.authorized=true;state.ended=false;state.started=false;
+        state.restorePosition=0;state.audio.currentTime=0;ctx.error=null;updateError(ctx);keepPlayback(ctx,state);
+      }catch(error){
+        if(alive(ctx)){
+          ctx.error=errorKey(error);
+          if(error?.status&&error.status<500)state.pendingBody=null;
+          if(error?.status===409)try{adopt(ctx,await request(ctx,"exam?runId="+encodeURIComponent(state.runId)));}catch{}
+          keepPlayback(ctx,state);updateError(ctx);
+        }
+        return;
+      }finally{state.pending=false;state.update();}
+    }
+    if(!visible(ctx)||ctx.run?.id!==state.runId||ctx.run.paper.listening[ctx.step]?.id!==state.taskId)return;
+    if(state.failed){
+      state.restorePosition=Math.max(state.restorePosition||0,Number.isFinite(state.audio.currentTime)?state.audio.currentTime:0);
+      keepPlayback(ctx,state);state.audio.load();state.failed=false;
+    }
+    try{await state.audio.play();state.gesture=false;}
+    catch(error){state.gesture=error?.name==="NotAllowedError";state.failed=!state.gesture;}
+    state.update();
+  }
+  function speakingTotal(ctx){return Number(ctx.run?.speaking?.totalTurns||ctx.run?.paper?.speaking?.turns)||5;}
+  function continuePrivateTurn(ctx){
+    const speaking=ctx.run?.speaking;
+    if(!speaking?.needsContinuation||speaking.continuationError||busy(ctx)||ctx.media||ctx.run.status!=="active")return;
+    const key=ctx.run.id+":"+ctx.run.revision;
+    if(ctx.autoContinuation===key)return;
+    ctx.autoContinuation=key;
+    setTimeout(()=>{if(visible(ctx)&&ctx.run?.id+":"+ctx.run?.revision===key&&!busy(ctx))action(ctx,"continue_turn");},0);
+  }
+  function player(ctx,task,label){
+    const state=playbackState(ctx,task),audio=state.audio;
+    const wrap=node("div",undefined,"exam-audio exam-listening-player");wrap.dataset.listeningTask=task.id;
+    wrap.append(node("span",label||t("audio"),"exam-audio-label"));
+    const controls=node("div",undefined,"exam-play-controls");
+    const play=button(t("playAudio"),()=>startListening(ctx,state),"listen-"+task.id,true);
+    const count=node("span",undefined,"exam-listen-count");count.setAttribute("aria-live","polite");
+    controls.append(play,count);
+    const progress=node("progress");progress.max=1;progress.value=0;progress.setAttribute("aria-label",t("audioProgress"));
+    const clock=node("span","0:00","exam-audio-time");clock.dir="ltr";
+    const timing=node("div",undefined,"exam-audio-timing");timing.append(progress,clock);
+    const notice=node("p",undefined,"exam-audio-error");notice.hidden=true;notice.setAttribute("role","status");
+    const format=seconds=>{const n=Math.max(0,Math.floor(Number(seconds)||0));return Math.floor(n/60)+":"+String(n%60).padStart(2,"0");};
+    state.update=()=>{
+      if(!wrap.isConnected)return;
+      const budget=listeningBudget(ctx,task.id);
+      count.textContent=t("playsUsed",budget);
+      play.textContent=t(state.pending?"loading":!audio.paused?"pauseAudio":
+        state.authorized?(state.started?"resumeAudio":"playAudio"):budget.remaining<=0?"listenExhausted":budget.used?"replayAudio":"playAudio");
+      play.disabled=state.pending||ctx.posting||(!state.authorized&&!state.pendingBody&&budget.remaining<=0);
+      progress.max=Number.isFinite(audio.duration)&&audio.duration>0?audio.duration:1;
+      progress.value=Math.min(progress.max,Number(audio.currentTime)||0);
+      clock.textContent=format(audio.currentTime)+(Number.isFinite(audio.duration)?" / "+format(audio.duration):"");
+      notice.hidden=!state.failed&&!state.gesture;
+      notice.textContent=state.gesture?t("tapPlay"):state.failed?t("audioError"):"";
+    };
+    wrap.append(controls,timing,node("p",t("listenRule"),"exam-fineprint"),audio,notice);
+    queueMicrotask(()=>state.update());return wrap;
   }
   function catalog(ctx){
     titleBlock(ctx.host,t("badge"),t("title"),t("intro"));
@@ -419,61 +566,95 @@
     ctx.host.append(grid);
   }
   function matrix(ctx,task,people,reading=false){
-    const box=node("div",undefined,"exam-matrix-scroll");box.tabIndex=0;box.setAttribute("role","region");box.setAttribute("aria-label",t("fact"));
-    const table=node("table",undefined,"exam-matrix");table.dir="ltr";
-    const caption=node("caption",t(reading?"readingHelp":"matrixHelp"));caption.className="exam-sr-only";table.append(caption);
-    const head=node("thead"),header=node("tr");header.append(node("th",t("fact")));
-    for(const person of people){const th=greek("th",person.name);th.scope="col";header.append(th);}
-    head.append(header);table.append(head);
-    const body=node("tbody");
+    const box=node("div",undefined,"exam-facts");box.setAttribute("aria-label",t("fact"));
     for(const [index,fact] of task.facts.entries()){
-      const row=node("tr"),th=greek("th",fact.text);th.scope="row";th.id="exam-fact-"+fact.id;row.append(th);
+      const field=node("fieldset",undefined,"exam-fact-card");field.dataset.fact=fact.id;
+      const legend=greek("legend",undefined,"exam-fact-title");
+      legend.append(node("span",String(index+1),"exam-fact-number"),node("span",fact.text));field.append(legend);
+      const choices=node("div",undefined,"exam-fact-choices");choices.dir="ltr";
       for(const person of people){
-        const td=node("td"),label=node("label",undefined,"exam-matrix-choice"),input=node("input");
+        const label=node("label",undefined,"exam-fact-choice"),input=node("input");
         input.type="radio";input.name="exam-"+fact.id;input.value=person.id;input.checked=ctx.draft.answers[fact.id]===person.id;
         input.setAttribute("aria-label",fact.text+" — "+person.name);input.dataset.answer=fact.id;
-        const mark=node("span",undefined,"exam-radio-mark");mark.setAttribute("aria-hidden","true");
         input.addEventListener("change",()=>{ctx.draft.answers[fact.id]=person.id;markDirty(ctx);});
-        label.append(input,mark);td.append(label);row.append(td);
+        label.append(input,greek("span",person.name));choices.append(label);
       }
-      body.append(row);
+      field.append(choices);box.append(field);
     }
-    table.append(body);box.append(table);return box;
+    return box;
   }
   function listeningTask(ctx,body,index){
     const task=ctx.run.paper.listening[index];
-    body.append(node("p",t(index===2?"picturesHelp":"matrixHelp"),"exam-instruction"),node("p",t("syntheticVoices"),"exam-muted"));
-    if(index<2){body.append(player(ctx,task.audioId),matrix(ctx,task,task.speakers));return;}
-    const gallery=node("div",undefined,"exam-picture-grid");
-    gallery.setAttribute("aria-busy","true");const atlasURL="/greek/exam-assets/"+encodeURIComponent(task.atlas)+".png";
-    for(const [index,item] of task.items.entries()){
-      const figure=node("figure",undefined,"exam-picture");const image=node("div",undefined,"exam-picture-scene");
-      const tile=Number(item.tile);image.style.backgroundImage='url("'+atlasURL+'")';
-      image.style.backgroundPosition=(tile%4)*100/3+"% "+Math.floor(tile/4)*100+"%";
-      image.setAttribute("role","img");image.setAttribute("aria-label",t("picture",{n:String.fromCharCode(65+index)}));
-      figure.append(image,node("figcaption",String.fromCharCode(65+index)));gallery.append(figure);
+    body.append(node("p",t(index===2?"picturesHelp":"matrixHelp"),"exam-instruction"),node("p",t("syntheticVoices"),"exam-muted"),player(ctx,task));
+    if(index<2){body.append(matrix(ctx,task,task.speakers));return;}
+    const atlasURL="/greek/exam-assets/"+encodeURIComponent(task.atlas)+".png";
+    const workspace=node("section",undefined,"exam-picture-workspace");
+    const dock=node("div",undefined,"exam-picture-dock");
+    const tabs=node("div",undefined,"exam-picture-questions");tabs.setAttribute("role","group");tabs.setAttribute("aria-label",t("pictureQuestions"));tabs.dir="ltr";
+    const currentLabel=node("strong",undefined,"exam-picture-current");
+    const live=node("p",undefined,"exam-sr-only");live.setAttribute("role","status");live.setAttribute("aria-live","polite");
+    const gallery=node("div",undefined,"exam-picture-grid");gallery.setAttribute("role","radiogroup");gallery.dir="ltr";gallery.setAttribute("aria-busy","true");
+    ctx.pictureQuestion=Math.max(0,Math.min(task.questions.length-1,ctx.pictureQuestion||0));
+    const tile=(item,css="")=>{
+      const image=node("span",undefined,"exam-picture-scene"+(css?" "+css:""));
+      image.style.backgroundImage='url("'+atlasURL+'")';
+      const n=Number(item.tile);image.style.backgroundPosition=(n%4)*100/3+"% "+Math.floor(n/4)*100+"%";image.setAttribute("aria-hidden","true");return image;
+    };
+    const questionButtons=task.questions.map((question,n)=>{
+      const tab=button("",()=>{ctx.pictureQuestion=n;keepDraft(ctx);updatePictures();},"picture-question-"+n);
+      tab.classList.add("exam-picture-question");
+      tab.append(node("span",String(n+1),"exam-picture-question-number"),node("span","—","exam-picture-answer-mini"));
+      tabs.append(tab);return tab;
+    });
+    const cards=task.items.map((item,n)=>{
+      const label=node("label",undefined,"exam-picture"),input=node("input");
+      input.type="radio";input.value=item.id;input.className="exam-picture-radio";
+      const image=tile(item);image.setAttribute("role","img");image.setAttribute("aria-label",t("picture",{n:String.fromCharCode(65+n)}));image.removeAttribute("aria-hidden");
+      const caption=node("span",undefined,"exam-picture-caption");caption.append(node("strong",String.fromCharCode(65+n)),node("span","","exam-picture-assigned"));
+      input.addEventListener("change",()=>{
+        const question=task.questions[ctx.pictureQuestion];ctx.draft.answers[question.id]=item.id;markDirty(ctx);updatePictures();
+        live.textContent=t("pictureSelected",{n:ctx.pictureQuestion+1,letter:String.fromCharCode(65+n)});
+      });
+      label.append(input,image,caption);gallery.append(label);return {item,input,label};
+    });
+    const clear=button(t("clearAnswer"),()=>{
+      const question=task.questions[ctx.pictureQuestion];delete ctx.draft.answers[question.id];markDirty(ctx);updatePictures();live.textContent=t("pictureEmpty",{n:ctx.pictureQuestion+1});
+    },"clear-picture");
+    const next=button("",()=>{
+      ctx.pictureQuestion=Math.min(task.questions.length-1,ctx.pictureQuestion+1);keepDraft(ctx);updatePictures();
+    },"next-description");
+    const actions=node("div",undefined,"exam-picture-actions");actions.append(clear,next);
+    function updatePictures(){
+      const q=task.questions[ctx.pictureQuestion],chosen=ctx.draft.answers[q.id];
+      currentLabel.textContent=t("pictureCurrent",{n:ctx.pictureQuestion+1});gallery.setAttribute("aria-label",currentLabel.textContent);
+      questionButtons.forEach((tab,n)=>{
+        const question=task.questions[n],answer=task.items.find(item=>item.id===ctx.draft.answers[question.id]),letter=answer?String.fromCharCode(65+task.items.indexOf(answer)):"—";
+        tab.setAttribute("aria-pressed",String(n===ctx.pictureQuestion));
+        tab.setAttribute("aria-label",t(answer?"pictureSelected":"pictureEmpty",{n:n+1,letter}));
+        const preview=tab.querySelector(".exam-picture-answer-mini");preview.replaceChildren();
+        if(answer)preview.append(tile(answer,"exam-picture-thumbnail"),node("span",letter));else preview.textContent="—";
+      });
+      // Reset checked radios before moving them to another native group.
+      cards.forEach(({input})=>{input.checked=false;input.name="exam-"+q.id;});
+      cards.forEach(({item,input,label},n)=>{
+        input.name="exam-"+q.id;input.dataset.answer=q.id;input.checked=chosen===item.id;
+        input.setAttribute("aria-label",t("description",{n:ctx.pictureQuestion+1})+" — "+t("picture",{n:String.fromCharCode(65+n)}));
+        const assigned=task.questions.flatMap((question,i)=>ctx.draft.answers[question.id]===item.id?[i+1]:[]);
+        label.querySelector(".exam-picture-assigned").textContent=assigned.join(", ");
+      });
+      clear.disabled=!chosen;next.textContent=t("nextDescription",{n:Math.min(task.questions.length,ctx.pictureQuestion+2)});
+      next.hidden=ctx.pictureQuestion>=task.questions.length-1;
     }
     const imageError=node("div",undefined,"exam-notice exam-image-error");imageError.hidden=true;imageError.setAttribute("role","alert");
-    const atlas=new Image();
-    const loadAtlas=()=>{
-      imageError.hidden=true;gallery.setAttribute("aria-busy","true");
-      atlas.src=atlasURL+(atlas.src?"?retry="+Date.now():"");
+    const atlas=new Image();let attempted=false;
+    const loadAtlas=()=>{imageError.hidden=true;gallery.setAttribute("aria-busy","true");atlas.src=atlasURL+(attempted?"?retry="+Date.now():"");attempted=true;};
+    atlas.onload=()=>{
+      gallery.setAttribute("aria-busy","false");
+      workspace.querySelectorAll(".exam-picture-scene").forEach(el=>{el.style.backgroundImage='url("'+atlas.src+'")';el.style.aspectRatio=String(atlas.naturalWidth/4)+" / "+String(atlas.naturalHeight/2);});
     };
-    atlas.onload=()=>{gallery.setAttribute("aria-busy","false");gallery.querySelectorAll(".exam-picture-scene").forEach(el=>{el.style.backgroundImage='url("'+atlas.src+'")';el.style.aspectRatio=String(atlas.naturalWidth/4)+" / "+String(atlas.naturalHeight/2);});};
     atlas.onerror=()=>{gallery.setAttribute("aria-busy","false");imageError.hidden=false;};
     imageError.append(node("p",t("imageError")),button(t("reloadImages"),loadAtlas,"reload-images"));
-    body.append(gallery,imageError);loadAtlas();
-    for(const [index,question] of task.questions.entries()){
-      const field=node("fieldset",undefined,"exam-picture-question");field.append(node("legend",t("description",{n:index+1})),player(ctx,question.audioId,t("description",{n:index+1})));
-      const choices=node("div",undefined,"exam-picture-options");
-      task.items.forEach((item,i)=>{
-        const label=node("label",undefined,"exam-letter-choice"),input=node("input");input.type="radio";input.name="exam-"+question.id;input.value=item.id;input.checked=ctx.draft.answers[question.id]===item.id;input.dataset.answer=question.id;
-        input.setAttribute("aria-label",t("description",{n:index+1})+" — "+t("picture",{n:String.fromCharCode(65+i)}));
-        input.addEventListener("change",()=>{ctx.draft.answers[question.id]=item.id;markDirty(ctx);});
-        label.append(input,node("span",String.fromCharCode(65+i)));choices.append(label);
-      });
-      field.append(choices);body.append(field);
-    }
+    dock.append(tabs,currentLabel,actions);workspace.append(dock,live,gallery,imageError);body.append(workspace);updatePictures();loadAtlas();
   }
   function readingTask(ctx,body,index){
     const task=ctx.run.paper.reading[index];body.append(node("p",t(index===0?"readingHelp":"clozeHelp"),"exam-instruction"));
@@ -526,17 +707,19 @@
     for(const job of errors){
       const notice=node("div",undefined,"exam-notice");
       notice.append(node("p",t(errorKey({message:job.error}))));
-      if(job.retryable)notice.append(button(t("retryAI"),()=>action(ctx,"retry",{jobId:job.id}),"retry-"+job.id));
+      if(job.retryable&&job.error!=="answer_too_long")notice.append(button(t("retryAI"),()=>action(ctx,"retry",{jobId:job.id}),"retry-"+job.id));
       parent.append(notice);
     }
   }
   function speakingTask(ctx,body){
-    const speaking=ctx.run.speaking||{turn:0,history:[]};
-    body.append(node("p",t("dialogueHelp"),"exam-instruction"),greek("p",ctx.run.paper.speaking.role,"exam-role"));
+    const speaking=ctx.run.speaking||{turn:0,history:[]},spec=ctx.run.paper.speaking,total=speakingTotal(ctx);
+    const reciprocal=spec.format==="reciprocal_v2";
+    body.append(node("p",t(reciprocal?"dialogueHelp":"legacyDialogueHelp",{q:spec.minQuestions||2,f:spec.minRecallFacts||3}),"exam-instruction"),greek("p",spec.role,"exam-role"));
     if(speaking.history?.length){
       const history=node("details",undefined,"exam-history");history.append(node("summary",t("review")));
       for(const [index,entry] of speaking.history.entries()){
-        const item=node("article",undefined,"exam-history-entry");item.append(node("strong",t("turn",{n:index+1})),greek("p",entry.prompt||"", "exam-history-prompt"),node("small",t("learner")),greek("p",entry.transcript||""));
+        const item=node("article",undefined,"exam-history-entry");
+        item.append(node("strong",t("turn",{n:index+1,total})),greek("p",entry.prompt||"","exam-history-prompt"),node("p",t("answerSent"),"exam-answer-sent"));
         if(entry.reply)item.append(greek("p",entry.reply,"exam-history-reply"));history.append(item);
       }
       body.append(history);
@@ -544,14 +727,22 @@
     const latest=speaking.history?.at(-1);
     if(latest){
       const exchange=node("section",undefined,"exam-latest-exchange");exchange.setAttribute("aria-label",t("review"));
-      exchange.append(node("span",t("learner"),"exam-muted"),greek("p",latest.transcript,"exam-latest-answer"));
-      if(latest.reply)exchange.append(node("span",t("examiner"),"exam-muted"),greek("p",latest.reply,"exam-history-reply"));
+      exchange.append(node("p",t("answerSent"),"exam-answer-sent"));
+      if(latest.reply&&latest.reply!==speaking.prompt)exchange.append(node("span",t("examiner"),"exam-muted"),greek("p",latest.reply,"exam-history-reply"));
       body.append(exchange);
     }
-    if(speaking.turn>=5){body.append(node("p",t("dialogueDone"),"exam-success"));return;}
-    const question=node("section",undefined,"exam-question-bubble");
-    question.append(node("p",t("turn",{n:speaking.turn+1}),"exam-eyebrow"),node("span",t("examiner"),"exam-muted"),greek("p",speaking.prompt||ctx.run.paper.speaking.opening,"exam-dialogue-prompt"));body.append(question);
-    if(ctx.run.jobs?.some(activeJob)){const status=node("p",t("working"),"exam-working");status.setAttribute("role","status");body.append(status);return;}
+    if(speaking.turn>=total||speaking.phase==="complete"){body.append(node("p",t("dialogueDone"),"exam-success"));return;}
+    const recall=speaking.phase==="recall"||(reciprocal&&speaking.turn===total-1);
+    const question=node("section",undefined,"exam-question-bubble"+(recall?" exam-recall-question":""));
+    question.append(node("p",t("turn",{n:speaking.turn+1,total}),"exam-eyebrow"),node("span",t(recall?"recallPhase":"examiner"),"exam-muted"),greek("p",speaking.prompt||spec.opening,"exam-dialogue-prompt"));
+    if(recall)question.append(node("p",t("recallHelp",{n:spec.minRecallFacts||3}),"exam-fineprint"));body.append(question);
+    if(ctx.run.jobs?.some(activeJob)||speaking.busy){const status=node("p",t("working"),"exam-working");status.setAttribute("role","status");body.append(status);return;}
+    if(speaking.needsContinuation){
+      const notice=node("div",undefined,"exam-notice");notice.setAttribute("role","status");
+      notice.append(node("p",t(speaking.continuationError?errorKey({message:speaking.continuationError}):"working")));
+      if(speaking.continuationError)notice.append(button(t("continueProcessing"),()=>action(ctx,"continue_turn"),"continue-turn",true));
+      body.append(notice);continuePrivateTurn(ctx);return;
+    }
     jobProblems(ctx,body);
     if((ctx.run.capabilities||ctx.catalog?.capabilities)?.audio===false){body.append(node("p",t("voiceUnavailable"),"exam-notice"));return;}
     const media=ctx.media;
@@ -563,18 +754,6 @@
     if(media?.phase==="preview"){
       body.append(node("p",t("preview")));const audio=node("audio");audio.src=media.url;audio.controls=true;audio.setAttribute("aria-label",t("learner"));body.append(audio);
       const actions=node("div",undefined,"exam-actions");actions.append(button(t("rerecord"),()=>record(ctx),"rerecord"),button(t("sendAudio"),()=>action(ctx,"audio",{},media.blob),"send-audio",true));body.append(actions,node("p",t("consent"),"exam-fineprint"));return;
-    }
-    if(speaking.preview&&!ctx.hideTranscript){
-      if(ctx.transcriptDraft?.jobId!==speaking.preview.jobId)ctx.transcriptDraft={jobId:speaking.preview.jobId,text:speaking.preview.transcript};
-      const preview=node("section",undefined,"exam-transcript");
-      const caption=node("label",t("transcript"));caption.htmlFor="exam-transcript";
-      const area=node("textarea");area.id="exam-transcript";area.lang="el";area.dir="ltr";area.rows=4;area.maxLength=2000;area.value=ctx.transcriptDraft.text;area.setAttribute("aria-describedby","exam-transcript-note");
-      const help=node("p",t("transcriptHelp"),"exam-muted");help.id="exam-transcript-note";
-      const confirm=button(t("confirm"),()=>action(ctx,"confirm_turn",{jobId:speaking.preview.jobId,transcript:ctx.transcriptDraft.text}),"confirm-turn",true);confirm.disabled=!area.value.trim();
-      area.addEventListener("input",()=>{ctx.transcriptDraft.text=area.value;confirm.disabled=!area.value.trim();});
-      preview.append(caption,area);
-      const helper=window.LexiGreekInput?.attach(area);if(helper)preview.append(helper);
-      preview.append(help);const actions=node("div",undefined,"exam-actions");actions.append(button(t("rerecord"),()=>record(ctx),"rerecord"),confirm);preview.append(actions);body.append(preview);return;
     }
     body.append(button(t("record"),()=>record(ctx),"record",true),node("p",t("consent"),"exam-fineprint"));
   }
@@ -610,7 +789,7 @@
     else{
       const missing=itemIds(paper).filter(id=>!ctx.draft.answers[id]).length;
       const unfinishedEssays=paper.writing.filter(spec=>{const words=wordCount(ctx.draft.essays[spec.id]);return words<spec.minWords;}).length;
-      const remainingTurns=Math.max(0,5-(run.speaking?.turn||0));
+      const remainingTurns=Math.max(0,speakingTotal(ctx)-(run.speaking?.turn||0));
       const submit=button(t("submit"),()=>{if((missing||unfinishedEssays)&&!window.confirm(t("submitIncompleteConfirm")))return;return action(ctx,"submit");},"submit",true);
       submit.disabled=busy(ctx)||remainingTurns>0||paper.writing.some(spec=>!ctx.draft.essays[spec.id]?.trim());
       bottom.append(submit);
@@ -632,9 +811,9 @@
     if(!feedback)return;
     const section=node("section",undefined,"exam-feedback");
     section.append(node("h2",t(titleKey)),node("p",feedback.summary||""));
-    if(feedback.caps?.length)section.append(node("p",t("scoreCap"),"exam-notice"));
+    if(feedback.caps?.length)section.append(node("p",t(kind==="writing"?"scoreCap":"speakingCap"),"exam-notice"));
     const details=node("details",undefined,"exam-criteria");details.append(node("summary",t("criteria")));
-    const maxima=kind==="writing"?{task:40,intelligibility:25,organization:15,vocabulary:10,grammar:10}:{understanding:40,meaning:30,interaction:20,language:10};
+    const maxima=kind==="writing"?{task:40,intelligibility:25,organization:15,vocabulary:10,grammar:10}:feedback.criteria?.recall!==undefined?{understanding:25,meaning:25,interaction:20,recall:20,language:10}:{understanding:40,meaning:30,interaction:20,language:10};
     const list=node("dl");
     for(const [key,max] of Object.entries(maxima)){list.append(node("dt",t(key)),node("dd",scoreFormat(feedback.criteria?.[key])+" / "+max));}
     details.append(list);section.append(details);
@@ -647,13 +826,15 @@
     }
     if(feedback.turns?.length){
       const turns=node("details");turns.append(node("summary",t("review")));
-      for(const turn of feedback.turns){const line=node("div",undefined,"exam-turn-result");line.append(node("h3",t("turn",{n:turn.ordinal})),node("p",turn.comment||""));if(turn.evidence)line.append(greek("blockquote",turn.evidence));turns.append(line);}section.append(turns);
+      for(const turn of feedback.turns){const line=node("div",undefined,"exam-turn-result");line.append(node("h3",t("turn",{n:turn.ordinal,total:feedback.totalTurns||feedback.turns.length})),node("p",turn.comment||""));if(kind==="writing"&&turn.evidence)line.append(greek("blockquote",turn.evidence));turns.append(line);}section.append(turns);
     }
     if(feedback.corrections?.length){
       section.append(node("h3",t("corrections")));
       for(const correction of feedback.corrections){
         const line=node("article",undefined,"exam-correction");
-        line.append(greek("p",correction.quote,"exam-original"),greek("p","→ "+correction.replacement,"exam-replacement"),node("p",correction.explanation||""));section.append(line);
+        if(kind==="writing"&&correction.quote)line.append(greek("p",correction.quote,"exam-original"));
+        if(correction.replacement)line.append(greek("p",correction.replacement,"exam-replacement"));
+        line.append(node("p",correction.explanation||""));section.append(line);
       }
     }
     if(feedback.nextSteps){
@@ -680,7 +861,6 @@
       rubric(ctx.host,feedback,"writing",feedback.id);
       if(spec){const review=node("details",undefined,"exam-essay-review");review.append(node("summary",t("essayReview")),greek("h3",spec.prompt),greek("p",ctx.run.essays[spec.id]||""));ctx.host.append(review);}
     }
-    if(result.transcriptEdited)ctx.host.append(node("p",t("transcriptEdited"),"exam-notice"));
     rubric(ctx.host,result.speaking,"speech");
     const review=node("section",undefined,"exam-feedback");review.append(node("h2",t("review")));
     for(const task of [...paper.listening,...paper.reading]){
@@ -725,8 +905,8 @@
   function destroy(){
     const ctx=current;if(!ctx)return;
     stopMedia(ctx);clearTimeout(ctx.saveTimer);clearTimeout(ctx.pollTimer);
-    ctx.controllers.forEach(controller=>controller.abort());ctx.controllers.clear();ctx.host.replaceChildren();
-    ctx.active=false;current=null;epoch++;try{sessionStorage.removeItem(storageKey);}catch{}
+    ctx.controllers.forEach(controller=>controller.abort());ctx.controllers.clear();ctx.playbacks?.clear();ctx.host.replaceChildren();
+    ctx.active=false;current=null;epoch++;try{sessionStorage.removeItem(storageKey);sessionStorage.removeItem(playbackStorageKey);}catch{}
   }
   async function onOpen(){
     const host=document.getElementById("exam-view");if(!host)return;

@@ -41,7 +41,7 @@ def _require(condition, message):
 def validate_paper(p):
     pid = p.get("id", "")
     _require(bool(PAPER_ID.fullmatch(pid)), "invalid paper id")
-    _require(p.get("version") == 1, pid + ": version")
+    _require(type(p.get("version")) is int and p["version"] in (1, 2), pid + ": version")
     _require(bool(p.get("title")), pid + ": title")
     _require(p.get("chapters") == list(range(1, 11)), pid + ": printed chapter scope")
     listening, reading = p.get("listening", []), p.get("reading", [])
@@ -73,6 +73,8 @@ def validate_paper(p):
     _require([i["id"] for i in items] == ["img" + str(n) for n in range(1, 9)], pid + ": picture ids")
     _require([i["tile"] for i in items] == list(range(8)), pid + ": picture tiles")
     _require([i["scene"] for i in items] == SCENE_IDS[pictures["atlas"]], pid + ": scene mismatch")
+    if p["version"] == 2:
+        _require(pictures.get("audioId") == pid + "-pictures", pid + ": combined picture audio")
     questions = pictures.get("questions", [])
     _require([q["id"] for q in questions] == ["lp" + str(n) for n in range(1, 6)], pid + ": picture question ids")
     _require(len({q["answer"] for q in questions}) == 5, pid + ": image answers must differ")
@@ -108,10 +110,28 @@ def validate_paper(p):
         _require([r["id"] for r in writing.get("requirements", [])] == ["w1", "w2", "w3", "w4"], pid + ": writing requirements")
         _require(all(r.get("text") and isinstance(r.get("critical"), bool) for r in writing["requirements"]), pid + ": writing criteria")
     speaking = p.get("speaking", {})
-    _require(speaking.get("id") == "speaking" and speaking.get("turns") == 5 and speaking.get("opening") and speaking.get("role"), pid + ": speaking")
-    _require([g["id"] for g in speaking.get("goals", [])] == ["s" + str(n) for n in range(1, 6)], pid + ": speaking goals")
+    total_turns = 7 if p["version"] == 2 else 5
+    _require(speaking.get("id") == "speaking" and speaking.get("turns") == total_turns and speaking.get("opening") and speaking.get("role"), pid + ": speaking")
+    _require([g["id"] for g in speaking.get("goals", [])] == ["s" + str(n) for n in range(1, total_turns + 1)], pid + ": speaking goals")
     _require(all(g.get("prompt") and g.get("expected") for g in speaking["goals"]), pid + ": semantic goals")
     _require(speaking["opening"] == speaking["goals"][0]["prompt"], pid + ": opening must match first goal")
+    if p["version"] == 2:
+        _require(speaking.get("format") == "reciprocal_v2" and speaking.get("conversationTurns") == 6, pid + ": reciprocal format")
+        _require(speaking.get("minQuestions") == 2 and speaking.get("minRecallFacts") == 3, pid + ": reciprocal requirements")
+        persona = speaking.get("persona", {})
+        _require(isinstance(persona, dict) and isinstance(persona.get("name"), str) and 1 <= len(persona["name"]) <= 80, pid + ": persona name")
+        facts = persona.get("facts", [])
+        expected = {"name", "origin", "residence", "job", "languages", "routine"}
+        _require(isinstance(facts, list) and len(facts) == 6 and all(isinstance(f, dict) for f in facts), pid + ": persona facts")
+        _require({f.get("id") for f in facts} == expected, pid + ": persona fact ids")
+        for fact in facts:
+            _require(isinstance(fact.get("topic"), str) and 1 <= len(fact["topic"]) <= 80, pid + ": persona topic")
+            statement = fact.get("statement")
+            _require(isinstance(statement, str) and 1 <= len(statement) <= 240 and bool(re.search(r"[\u0370-\u03ff\u1f00-\u1fff]", statement)), pid + ": persona statement")
+        _require(len({f["statement"] for f in facts}) == 6, pid + ": distinct persona statements")
+        _require(speaking.get("openingFactIds") == ["name"], pid + ": opening disclosure ids")
+        name_fact = next(f["statement"] for f in facts if f["id"] == "name")
+        _require(name_fact in speaking["opening"], pid + ": grounded opening disclosure")
     return p
 
 
@@ -156,9 +176,13 @@ def public_paper(paper_or_id, reveal=False):
     paper = strip(paper)
     for task in paper["listening"]:
         task.pop("turns", None)
+        if task.get("kind") == "pictures":
+            task["audioId"] = paper["id"] + "-pictures"
         for question in task.get("questions", []):
             question.pop("text", None)
-    paper["speaking"].pop("goals", None)
+            question.pop("audioId", None)
+    for key in ("goals", "persona", "openingFactIds"):
+        paper["speaking"].pop(key, None)
     return paper
 
 
