@@ -38,3 +38,8 @@ media.sha256.tmp
 .venv/
 
 !.env.example
+
+# Generated exam media remains external to the code snapshot
+/exam-media/
+*.bak.*
+*.mcp-bak

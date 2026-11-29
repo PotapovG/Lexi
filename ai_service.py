@@ -195,6 +195,47 @@ def schema(db):
     CREATE INDEX IF NOT EXISTS ai_conversations_retention ON ai_conversations(created,status);
     """)
 
+
+def shared_ledger_totals(db, uid, now):
+    """One financial/concurrency view for lesson AI and optional exam jobs.
+
+    Call under BEGIN IMMEDIATE before reserving or claiming. Table names are
+    fixed code, never client input. Old installs need not have exam tables yet.
+    """
+    current = dt.datetime.fromtimestamp(now, dt.timezone.utc)
+    month = current.replace(day=1, hour=0, minute=0, second=0, microsecond=0).timestamp()
+    day = current.replace(hour=0, minute=0, second=0, microsecond=0).timestamp()
+    totals = dict(month=0, day=0, count=0, queue=0, ownerQueue=0, running=0)
+    for table in ("ai_jobs", "exam_jobs"):
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name=?", (table,)).fetchone():
+            continue
+        totals["month"] += db.execute(
+            f"SELECT COALESCE(SUM(COALESCE(actual,reserved)),0) FROM {table} WHERE created>=?", (month,)).fetchone()[0]
+        daily = db.execute(
+            f"SELECT COALESCE(SUM(COALESCE(actual,reserved)),0),COUNT(*) FROM {table} WHERE owner=? AND created>=?",
+            (uid, day)).fetchone()
+        totals["day"] += daily[0]
+        totals["count"] += daily[1]
+        totals["queue"] += db.execute(
+            f"SELECT COUNT(*) FROM {table} WHERE status IN ('queued','running')").fetchone()[0]
+        totals["ownerQueue"] += db.execute(
+            f"SELECT COUNT(*) FROM {table} WHERE owner=? AND status IN ('queued','running')", (uid,)).fetchone()[0]
+        totals["running"] += db.execute(
+            f"SELECT COUNT(*) FROM {table} WHERE status='running'").fetchone()[0]
+    return totals
+
+
+def check_shared_budget(db, uid, amount, config, now, owner_queue_limit=2):
+    totals = shared_ledger_totals(db, uid, now)
+    if (amount > config.per_job_limit or totals["month"] + amount > config.month_limit
+            or totals["day"] + amount > config.day_limit):
+        raise AIError("ai_budget_limit", 429)
+    if totals["count"] >= config.daily_jobs:
+        raise AIError("ai_daily_limit", 429)
+    if totals["queue"] >= config.queue_limit or totals["ownerQueue"] >= owner_queue_limit:
+        raise AIError("ai_queue_full", 429)
+
+
 class Service:
     def __init__(self, connect, app, data_directory, config=None, provider=None,
                  clock=time.time, start_workers=False):
@@ -475,23 +516,7 @@ class Service:
         return self._public_job(row)
 
     def _budget(self, db, uid, amount):
-        now=self.clock()
-        current=dt.datetime.fromtimestamp(now,dt.timezone.utc)
-        month=current.replace(day=1,hour=0,minute=0,second=0,microsecond=0).timestamp()
-        day=current.replace(hour=0,minute=0,second=0,microsecond=0).timestamp()
-        total=db.execute("SELECT COALESCE(SUM(COALESCE(actual,reserved)),0) FROM ai_jobs WHERE created>=?",
-                         (month,)).fetchone()[0]
-        daily=db.execute("""SELECT COALESCE(SUM(COALESCE(actual,reserved)),0),COUNT(*)
-            FROM ai_jobs WHERE owner=? AND created>=?""",(uid,day)).fetchone()
-        queue=db.execute("SELECT COUNT(*) FROM ai_jobs WHERE status IN ('queued','running')").fetchone()[0]
-        account_queue=db.execute("""SELECT COUNT(*) FROM ai_jobs
-            WHERE owner=? AND status IN ('queued','running')""",(uid,)).fetchone()[0]
-        if amount>self.config.per_job_limit or total+amount>self.config.month_limit or daily[0]+amount>self.config.day_limit:
-            raise AIError("ai_budget_limit",429)
-        if daily[1]>=self.config.daily_jobs:
-            raise AIError("ai_daily_limit",429)
-        if queue>=self.config.queue_limit or account_queue>=2:
-            raise AIError("ai_queue_full",429)
+        check_shared_budget(db, uid, amount, self.config, self.clock())
 
     def _enqueue(self, uid, operation_id, kind, run_id, payload, reserve,
                  cache_key=None, conversation_id=None, expected_revision=None,
@@ -882,6 +907,7 @@ class Service:
 
     def erase(self,uid):
         import lesson_evidence
+        import exam_service
         with self.db(True) as db:
             rows=db.execute("SELECT * FROM ai_jobs WHERE owner=?",(uid,)).fetchall()
             db.execute("INSERT OR IGNORE INTO ai_owner_generation(owner) VALUES(?)",(uid,))
@@ -892,11 +918,14 @@ class Service:
             db.execute("""UPDATE ai_conversations SET status='deleted',state='{}',
                 pending_job=NULL,revision=revision+1 WHERE owner=?""",(uid,))
             db.execute("DELETE FROM ai_feedback_reports WHERE owner=?",(uid,))
+            exam_rows = exam_service.erase_owner(db, uid, self.clock())
             runs=db.execute("SELECT run_id FROM lesson_evidence_runs WHERE user_id=?",(uid,)).fetchall()
             for run in runs:
                 lesson_evidence.forget(db,uid,run["run_id"])
         for row in rows:
             self._delete_audio(row)
+        for row in exam_rows:
+            exam_service.delete_audio(row, self.spool.parent / "exam-spool")
         return {"deleted":True,"ordinaryProgressPreserved":True}
 
     def _dialogue_text_reserve(self, state, text):
@@ -1010,7 +1039,7 @@ class Service:
     def _claim(self):
         self.collect()
         with self.db(True) as db:
-            running=db.execute("SELECT COUNT(*) FROM ai_jobs WHERE status='running'").fetchone()[0]
+            running=shared_ledger_totals(db, "", self.clock())["running"]
             if running>=self.config.concurrency:
                 return None
             row=db.execute("SELECT * FROM ai_jobs WHERE status='queued' ORDER BY created LIMIT 1").fetchone()

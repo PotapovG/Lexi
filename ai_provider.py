@@ -17,6 +17,7 @@ AUDIO_MODEL = "gpt-transcribe"
 MAX_RESPONSE_BYTES = 1024 * 1024
 MAX_OUTPUT_TOKENS = 900
 MAX_SUMMARY_OUTPUT_TOKENS = 1400
+MAX_EXAM_OUTPUT_TOKENS = 4000
 
 
 class ProviderError(Exception):
@@ -79,7 +80,7 @@ class OpenAIProvider:
             raise ProviderError("provider_invalid_response", uncertain=True) from None
 
     def text(self, instructions, context, schema, *, max_output_tokens=MAX_OUTPUT_TOKENS):
-        if type(max_output_tokens) is not int or not 1 <= max_output_tokens <= MAX_SUMMARY_OUTPUT_TOKENS:
+        if type(max_output_tokens) is not int or not 1 <= max_output_tokens <= MAX_EXAM_OUTPUT_TOKENS:
             raise ValueError("invalid_output_limit")
         payload = {
             "model": self.text_model, "store": False, "service_tier": "default",
