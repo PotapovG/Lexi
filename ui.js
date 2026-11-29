@@ -1015,7 +1015,9 @@
   const popovers=[...document.querySelectorAll(".tab-more,.account-menu")];
   function fitNavigation(){
     const menu=document.querySelector(".tab-more[open] .tab-more-menu");
-    if(menu)menu.style.maxHeight=Math.max(64,innerHeight-menu.getBoundingClientRect().top-8)+"px";
+    // Retain a conservative short-screen ceiling while fonts/localized tabs
+    // finish layout; the measured remaining space can only reduce it further.
+    if(menu)menu.style.maxHeight=Math.max(0,Math.min(448,innerHeight-192,innerHeight-menu.getBoundingClientRect().top-8))+"px";
   }
   window.addEventListener("resize",fitNavigation);
   window.addEventListener("scroll",fitNavigation,{passive:true,capture:true});
