@@ -1558,7 +1558,8 @@
         if(answer)choose(-1,answer);
       };
       field.addEventListener("keydown",event=>{
-        if(event.key==="Enter"&&!event.isComposing){event.preventDefault();send();}
+        if(event.isComposing)return;
+        if(event.key==="Enter"){event.preventDefault();send();}
       });
       submit.addEventListener("click",send);
       answers.append(field);
