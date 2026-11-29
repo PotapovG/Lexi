@@ -1,0 +1,264 @@
+"""Finite, account-owned skill practice over existing Lexi materials.
+
+Uses the lesson first-response engine, receipts and learning_tracks storage.
+Practice never completes a guided lesson or an exam. Catalog IDs stay intact.
+"""
+import copy
+import datetime as dt
+import json
+import uuid
+
+import board_course as board
+import chapter_scope
+import exam_content
+import greek_life
+import study_tracks as tracks
+from learning_locales import scene_text
+
+SKILLS = ("reading", "words", "listening", "grammar", "writing", "dialogue")
+BATCH = 12
+
+
+def _initial():
+    return {"skill": None, "selectedChapters": None, "contexts": {}, "results": [], "backlog": {}}
+
+
+def _load(db, uid):
+    state, revision = tracks._load(db, uid, "weak", "shared", _initial)
+    if state["selectedChapters"] is None:
+        course, _, _ = board._load(db, uid)
+        state["selectedChapters"] = chapter_scope.selected(course)
+    return state, revision
+
+
+def _key(state):
+    return str(state["skill"]) + ":" + ",".join(map(str, state["selectedChapters"]))
+
+
+def _context(state):
+    return state["contexts"].setdefault(_key(state), {"seen": [], "cycle": 1, "active": None})
+
+
+def active(state):
+    return _context(state).get("active")
+
+
+def _pool(state, materials):
+    cards, _, _, ready, listening_on, _ = materials
+    selected = state["selectedChapters"]
+    maximum = max(selected, default=0)
+    scoped = [c for c in cards if c.get("chapter") in selected and ready(c) <= maximum]
+    skill = state["skill"]
+    kinds = {"words": {"word", "number"},
+             "grammar": {"verb", "grammar", "article", "plural", "accent", "syllable", "enclitic", "clock"},
+             "writing": {"order"}, "dialogue": {"dialogue"},
+             "listening": {"listening"} if listening_on else set()}.get(skill, set())
+    pool = [{"id": c["id"], "type": "quiz", "card": c, "chapter": c["chapter"]}
+            for c in scoped if c["kind"] in kinds and
+            (c["kind"] != "verb" or c.get("introducedUnit", 99) <= maximum)]
+    if skill == "writing":
+        pool += [{"id": s["id"], "type": "life", "card": s, "chapter": s["chapter"]}
+                 for s in greek_life.SCENES if s["chapter"] in selected]
+    if skill == "reading":
+        # These independently authored connected texts declare ALL 1–10 as
+        # their scope. Do not invent a narrower chapter assignment.
+        for n in range(1, 21):
+            paper = exam_content.get_paper(f"a1-{n:02}")
+            if not set(paper["chapters"]) <= set(selected):
+                continue
+            for fact in paper["reading"][0]["facts"]:
+                pool.append({"id": paper["id"] + ":" + fact["id"], "type": "reading",
+                             "chapter": 10, "paper": paper["id"], "fact": fact["id"]})
+    return pool, scoped
+
+
+def _priority(db, uid, state, materials):
+    seen, debts = set(), {}
+    for row in db.execute("SELECT card_key,attempts,miss_debt FROM progress WHERE user_id=?", (uid,)):
+        cid = row["card_key"].split(":", 1)[0]
+        if row["attempts"]: seen.add(cid)
+        debts[cid] = max(debts.get(cid, 0), row["miss_debt"])
+    course, _, _ = board._load(db, uid)
+    for source in (course.get("backlog", {}), state["backlog"]):
+        for entry in source.values():
+            if entry.get("due"):
+                debts[entry["id"]] = max(debts.get(entry["id"], 0), entry["errors"])
+    for context in state["contexts"].values():
+        seen.update(context["seen"])
+    for row in db.execute("SELECT data FROM learning_tracks WHERE user_id=? AND name='life'", (uid,)):
+        for cid, value in json.loads(row["data"]).get("results", {}).items():
+            if value.get("attempts"): seen.add(cid)
+            debts[cid] = max(debts.get(cid, 0), value.get("errors", 0))
+    # Recognize vocabulary already practised through the existing atlas or
+    # Flashcards even when those activities use different stable IDs.
+    word_ids = {r["word_id"] for r in db.execute(
+        "SELECT word_id FROM vocab_progress WHERE user_id=? AND attempts>0", (uid,))}
+    for row in db.execute("SELECT data FROM learning_tracks WHERE user_id=? AND name='anki'", (uid,)):
+        data=json.loads(row["data"])
+        word_ids.update(data.get("mastered", []))
+        word_ids.update(data.get("known", []))
+    known_greek={tracks._normalized(w["gr"]) for w in materials[1] if w["id"] in word_ids}
+    known_greek.update(tracks._normalized(c["gr"]) for c in materials[0]
+                       if c["id"] in seen and c.get("kind") in ("word","number"))
+    seen.update(c["id"] for c in materials[0] if c.get("kind") in ("word","number")
+                and tracks._normalized(c["gr"]) in known_greek)
+    return seen, debts
+
+
+def _questions(item, scoped, uid, index, slot, lang, materials):
+    _, _, fmt, _, _, audio = materials
+    if item["type"] == "life":
+        scene = item["card"]
+        return [dict(type="life", kind="life", id=scene["id"], chapter=scene["chapter"],
+                     family="life", prompt=scene_text(scene, "prompt", lang),
+                     promptLang=lang, lang=lang, typedAnswer=True)]
+    if item["type"] == "reading":
+        paper = exam_content.get_paper(item["paper"])
+        task = paper["reading"][0]
+        fact = next(f for f in task["facts"] if f["id"] == item["fact"])
+        return [dict(type="reading", kind="reading", id=item["id"], paperId=paper["id"],
+                     itemId=fact["id"], chapter=10, requiredChapters=paper["chapters"],
+                     family="reading", prompt=fact["text"], promptLang="el", lang=lang,
+                     passages=task["people"], choices=[p["name"] for p in task["people"]])]
+    card = item["card"]
+    directions = ([f"gap{i}" for i in range(len(card["gaps"]))] if card["kind"] == "dialogue"
+                  else ["gr-ru"] if card["kind"] in ("word", "number")
+                  else ["conjugate"] if card["kind"] == "verb" else [None])
+    questions = []
+    for direction in directions:
+        q = board._as_question(card, uid, index, slot, lang, fmt, audio,
+                               max(c["chapter"] for c in scoped), scoped, direction)
+        if card["kind"] == "dialogue":
+            q["dialogueGroup"] = card["id"]
+        q.update(chapter=card["chapter"], family=card["kind"])
+        questions.append(q)
+    return questions
+
+
+def reading_score(q, selected):
+    paper = exam_content.get_paper(q["paperId"])
+    people = paper["reading"][0]["people"]
+    choice = next((p["id"] for p in people if p["name"] == selected), None)
+    if not choice: raise ValueError("invalid_choice")
+    result = exam_content.objective_score(paper, {q["itemId"]: choice})
+    detail = next(d for d in result["details"] if d["itemId"] == q["itemId"])
+    return {"correct": detail["correct"],
+            "answer": next(p["name"] for p in people if p["id"] == detail["expected"]),
+            "explanation": detail["evidence"]}
+
+
+def _view(state, revision, lang, materials):
+    context = _context(state)
+    current = context["active"]
+    pool, _ = _pool(state, materials)
+    seen = set(context["seen"])
+    remaining = sum(item["id"] not in seen for item in pool)
+    task = board._public_question(current) if current else None
+    lesson = None
+    if current:
+        lesson = {k: current[k] for k in ("index", "runId", "name", "family", "lang", "chapter",
+                  "at", "activeSeconds", "attempts", "errors", "correct", "paused", "selectedChapters")}
+        lesson.update(count=len(current["items"]), question=task,
+                      cardAt=task.get("cardIndex", current["at"]) if task else 0,
+                      cardCount=len({q["cardIndex"] for q in current["items"]}))
+    relevant = [r for r in state["results"] if r["context"] == _key(state)]
+    ids = {item["id"] for item in pool}
+    due = sum(bool(x.get("due")) and x["id"] in ids for x in state["backlog"].values())
+    return {"revision": revision, "skill": state["skill"], "skills": list(SKILLS),
+            "selectedChapters": state["selectedChapters"], "chapters": chapter_scope.catalog(),
+            "emptyScope": not state["selectedChapters"], "poolSize": len(pool),
+            "remaining": remaining, "exhausted": bool(pool) and remaining == 0 and not current,
+            "cycle": context["cycle"], "lesson": lesson, "backlog": {"due": due},
+            "lastCompletedLesson": relevant[-1] if relevant else None,
+            "roundStats": {"lessons": relevant[-20:]}, "nodes": [], "roundReady": False,
+            "progressScope": "weak_points", "finished": not current and remaining == 0}
+
+
+def speech_runs(db, uid, chapters):
+    result=[]
+    cutoff=(dt.datetime.now(dt.timezone.utc)-dt.timedelta(days=30)).isoformat(timespec="seconds")
+    for row in db.execute("SELECT completed_snapshot FROM lesson_evidence_runs WHERE user_id=? AND completed_at>? ORDER BY completed_at DESC LIMIT 100", (uid,cutoff)):
+        snapshot=json.loads(row[0]); summary=snapshot["summary"]
+        scope=summary.get("selectedChapters", list(range(1, snapshot["chapter"]+1)))
+        if set(scope)<=set(chapters):
+            result.append(summary)
+        if len(result)==12:break
+    return result
+
+
+def get(db, uid, lang, materials):
+    if lang not in tracks.LANGUAGES: raise ValueError("invalid_language")
+    state, revision = _load(db, uid)
+    return _view(state, revision, lang, materials)
+
+
+def action(db, uid, lang, body, scorer, materials):
+    if lang not in tracks.LANGUAGES: raise ValueError("invalid_language")
+    if not db.in_transaction: db.execute("BEGIN IMMEDIATE")
+    state, revision = _load(db, uid)
+    if body.get("revision") != revision: raise ValueError("stale_track")
+    command = body.get("action")
+    context = _context(state)
+    current = context["active"]
+    feedback = None
+    if command in ("scope", "skill"):
+        if current:
+            board._update_time(current)
+            current["paused"] = True
+        if command == "scope": state["selectedChapters"] = chapter_scope.validate(body.get("chapters"))
+        else:
+            if body.get("skill") not in (*SKILLS, "speech"): raise ValueError("invalid_skill")
+            state["skill"] = body["skill"]
+    elif command in ("lesson_start", "repeat_errors", "new_cycle"):
+        if state["skill"] not in SKILLS: raise ValueError("invalid_skill")
+        if not state["selectedChapters"]: raise ValueError("empty_chapter_scope")
+        pool, scoped = _pool(state, materials)
+        if command == "new_cycle":
+            if current or any(p["id"] not in context["seen"] for p in pool):
+                raise ValueError("cycle_not_finished")
+            context["seen"] = []
+            context["cycle"] += 1
+        if current:
+            current.update(paused=False, lastAt=board._stamp())
+        else:
+            seen, debts = _priority(db, uid, state, materials)
+            if command == "repeat_errors":
+                due = {e["id"] for e in state["backlog"].values() if e.get("due")}
+                eligible = [p for p in pool if p["id"] in due]
+            else: eligible = [p for p in pool if p["id"] not in context["seen"]]
+            eligible.sort(key=lambda p: ((p["id"] in seen, -debts.get(p["id"], 0)) if state["skill"] == "words"
+                          else (-debts.get(p["id"], 0), p["id"] in seen)) + (p["chapter"], p["id"]))
+            if eligible:
+                items = []
+                for slot, item in enumerate(eligible[:BATCH]):
+                    questions = _questions(item, scoped, uid, len(state["results"]), slot, lang, materials)
+                    for q in questions:
+                        q.update(cardIndex=slot, review=bool(debts.get(item["id"])))
+                    items.extend(questions)
+                    if item["id"] not in context["seen"]: context["seen"].append(item["id"])
+                stamp = board._stamp()
+                context["active"] = dict(index=len(state["results"]), runId=uuid.uuid4().hex,
+                    name=state["skill"], family=state["skill"], chapter=max(state["selectedChapters"]),
+                    selectedChapters=state["selectedChapters"][:], lang=lang, items=items, at=0,
+                    attempts=0, errors=0, correct=0, skips=0, activeSeconds=0, startedAt=stamp,
+                    lastAt=stamp, paused=False, generatorVersion=1, repeat=command == "repeat_errors")
+    elif command == "pause":
+        if not current: raise ValueError("no_active_lesson")
+        board._update_time(current)
+        current["paused"] = True
+    elif command in ("answer", "skip"):
+        shared = {"active": current, "backlog": state["backlog"]}
+        feedback = board.answer_active(db, uid, shared, body, scorer, reading_score)
+        if current["at"] == len(current["items"]):
+            result = {k: copy.deepcopy(current[k]) for k in ("index", "runId", "name", "family", "chapter",
+                "selectedChapters", "lang", "attempts", "errors", "correct", "skips", "activeSeconds", "startedAt")}
+            result.update(context=_key(state), finishedAt=board._stamp(), total=len(current["items"]),
+                          progressScope="weak_points", cycle=context["cycle"], repeat=current["repeat"])
+            state["results"].append(result)
+            context["active"] = None
+            feedback["lessonComplete"] = result
+    else: raise ValueError("invalid_practice_action")
+    tracks._save(db, uid, "weak", "shared", state, revision)
+    result = _view(state, revision + 1, lang, materials)
+    result["feedback"] = feedback
+    return result

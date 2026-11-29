@@ -2,6 +2,33 @@
 (() => {
   const locales=["ru","en","zh","ar","es","pt"];
   const rows={
+  "flashcards": ["Карточки", "Flashcards", "抽认卡", "البطاقات التعليمية", "Tarjetas", "Cartões"],
+  "weakPoints": ["Слабые места", "Weak Points", "专项练习", "نقاط الضعف", "Puntos débiles", "Pontos fracos"],
+  "exams": ["Экзамены", "Exams", "考试", "الاختبارات", "Exámenes", "Exames"],
+  "cultureExam": ["Культура Кипра", "Cyprus Culture", "塞浦路斯文化", "ثقافة قبرص", "Cultura de Chipre", "Cultura de Chipre"],
+  "weakIntro": ["Выбери навык и главы. Ошибки помогут расставить приоритеты; можно начать и без истории.", "Choose a skill and chapters. Past errors help set priorities; no history is required.", "选择技能和章节。系统会优先安排曾出错的内容；没有学习记录也可以开始。", "اختر مهارة وفصولاً. تساعد الأخطاء السابقة في ترتيب الأولويات؛ ويمكن البدء دون سجل سابق.", "Elige una habilidad y capítulos. Los errores anteriores ayudan a priorizar; puedes empezar sin historial.", "Escolhe uma competência e os capítulos. Os erros anteriores ajudam a definir prioridades; podes começar sem histórico."],
+  "weakSkill": ["1 · Навык", "1 · Skill", "1 · 技能", "١ · المهارة", "1 · Habilidad", "1 · Competência"],
+  "weak_reading": ["Чтение и понимание", "Reading comprehension", "阅读理解", "فهم المقروء", "Comprensión lectora", "Compreensão de leitura"],
+  "weak_words": ["Новые слова", "New words", "新词", "كلمات جديدة", "Palabras nuevas", "Palavras novas"],
+  "weak_listening": ["Аудирование", "Listening", "听力", "الاستماع", "Comprensión auditiva", "Compreensão oral"],
+  "weak_grammar": ["Грамматика и спряжение", "Grammar and conjugation", "语法与动词变位", "القواعد وتصريف الأفعال", "Gramática y conjugación", "Gramática e conjugação"],
+  "weak_writing": ["Письмо и построение фраз", "Writing and sentence building", "写作与组句", "الكتابة وبناء الجمل", "Escritura y construcción de frases", "Escrita e construção de frases"],
+  "weak_dialogue": ["Диалоги", "Dialogues", "对话", "الحوارات", "Diálogos", "Diálogos"],
+  "weak_speech": ["Речь с ИИ", "Speaking with AI", "AI 口语练习", "التحدث مع الذكاء الاصطناعي", "Conversación con IA", "Conversação com IA"],
+  "weakStart": ["Начать тренировку", "Start practice", "开始练习", "ابدأ التدريب", "Iniciar práctica", "Iniciar prática"],
+  "weakResult": ["Результат тренировки", "Practice result", "练习结果", "نتيجة التدريب", "Resultado de la práctica", "Resultado da prática"],
+  "weakBack": ["К настройке тренировки", "Practice setup", "练习设置", "إعداد التدريب", "Configurar práctica", "Configurar prática"],
+  "weakNext": ["Следующая подборка", "Next set", "下一组", "المجموعة التالية", "Siguiente grupo", "Próximo conjunto"],
+  "weakRepeat": ["Повторить ошибки", "Repeat mistakes", "重练错题", "راجع الأخطاء", "Repetir errores", "Repetir erros"],
+  "weakCycle": ["Начать новый цикл", "Start a new cycle", "开始新一轮", "ابدأ دورة جديدة", "Iniciar un nuevo ciclo", "Iniciar um novo ciclo"],
+  "weakExhausted": ["Все материалы этого набора использованы. Можно повторить ошибки или осознанно начать новый цикл.", "You have used every item in this pool. Review mistakes or choose to start a new cycle.", "本组材料已全部练习完毕。可以重练错题，或选择开始新一轮。", "استخدمت جميع مواد هذه المجموعة. راجع الأخطاء أو اختر بدء دورة جديدة.", "Has utilizado todo el material de este grupo. Repasa los errores o elige iniciar un nuevo ciclo.", "Já utilizaste todos os materiais deste conjunto. Revê os erros ou escolhe iniciar um novo ciclo."],
+  "weakEmpty": ["Для этого навыка в выбранных главах пока нет доступных материалов. Выбери другие главы или навык.", "No materials are available for this skill in the selected chapters. Choose other chapters or a skill.", "所选章节中暂无此技能的材料。请选择其他章节或技能。", "لا تتوفر مواد لهذه المهارة في الفصول المحددة. اختر فصولاً أخرى أو مهارة أخرى.", "No hay material disponible para esta habilidad en los capítulos seleccionados. Elige otros capítulos o habilidad.", "Não há materiais disponíveis para esta competência nos capítulos selecionados. Escolhe outros capítulos ou outra competência."],
+  "weakReadingScope": ["Связные тексты A1 рассчитаны на главы 1–10. Для них нужно выбрать все эти главы.", "The connected A1 texts cover chapters 1–10. Select all of these chapters to use them.", "A1 连贯文本涵盖第 1–10 章，需选择这些章节后才能使用。", "تغطي نصوص A1 المترابطة الفصول ١–١٠. اختر هذه الفصول كلها لاستخدامها.", "Los textos A1 abarcan los capítulos 1–10. Selecciona todos estos capítulos para utilizarlos.", "Os textos A1 abrangem os capítulos 1–10. Seleciona todos estes capítulos para os utilizar."],
+  "weakPool": ["Осталось материалов: {remaining} из {total} · цикл {cycle}", "Items remaining: {remaining} of {total} · cycle {cycle}", "剩余材料：{remaining}/{total} · 第 {cycle} 轮", "المواد المتبقية: {remaining} من {total} · الدورة {cycle}", "Material restante: {remaining} de {total} · ciclo {cycle}", "Materiais restantes: {remaining} de {total} · ciclo {cycle}"],
+  "weakIndependent": ["Результаты тренировки сохраняются отдельно от уроков и экзаменов.", "Practice results are saved separately from lessons and exams.", "练习结果与课程及考试成绩分开保存。", "تُحفظ نتائج التدريب بشكل منفصل عن الدروس والاختبارات.", "Los resultados de práctica se guardan por separado de las lecciones y los exámenes.", "Os resultados da prática são guardados separadamente das lições e dos exames."],
+  "weakSpeechEmpty": ["Сначала заверши урок или тренировку в выбранных главах. Затем здесь будет доступно устное повторение с ИИ.", "First complete a lesson or practice in the selected chapters. AI speaking practice will then be available here.", "请先完成所选章节中的课程或练习，随后即可在此进行 AI 口语复习。", "أكمل أولاً درساً أو تدريباً في الفصول المحددة. ثم ستتوفر هنا مراجعة شفهية مع الذكاء الاصطناعي.", "Primero completa una lección o práctica en los capítulos seleccionados. Después podrás practicar conversación con IA aquí.", "Conclui primeiro uma lição ou prática nos capítulos selecionados. Depois poderás praticar conversação com IA aqui."],
+  "weakSpeechInfo": ["Чтение вслух и диалог используют существующие лимиты ИИ. Оценка произношения не выполняется.", "Reading aloud and dialogue use the existing AI limits. Pronunciation is not assessed.", "朗读和对话使用现有 AI 限额，不评估发音。", "تخضع القراءة بصوت عالٍ والحوار لحدود الذكاء الاصطناعي الحالية. لا يتم تقييم النطق.", "La lectura en voz alta y el diálogo usan los límites de IA existentes. No se evalúa la pronunciación.", "A leitura em voz alta e o diálogo usam os limites de IA existentes. A pronúncia não é avaliada."],
+
   "practiceExam": ["Экзамен A1", "A1 exam", "A1 考试", "اختبار A1", "Examen A1", "Exame A1"],
   "lessons": [
     "Уроки",
@@ -986,9 +1013,18 @@
   });
   // Native disclosure navigation keeps normal Tab order, with predictable dismissal.
   const popovers=[...document.querySelectorAll(".tab-more,.account-menu")];
+  function fitNavigation(){
+    const menu=document.querySelector(".tab-more[open] .tab-more-menu");
+    // Retain a conservative short-screen ceiling while fonts/localized tabs
+    // finish layout; the measured remaining space can only reduce it further.
+    if(menu)menu.style.maxHeight=Math.max(0,Math.min(448,innerHeight-192,innerHeight-menu.getBoundingClientRect().top-8))+"px";
+  }
+  window.addEventListener("resize",fitNavigation);
+  window.addEventListener("scroll",fitNavigation,{passive:true,capture:true});
   for(const details of popovers){
     details.addEventListener("toggle",()=>{
       if(details.open)for(const other of popovers)if(other!==details)other.open=false;
+      fitNavigation();requestAnimationFrame(()=>requestAnimationFrame(fitNavigation));
     });
     details.addEventListener("keydown",event=>{
       if(!details.open)return;

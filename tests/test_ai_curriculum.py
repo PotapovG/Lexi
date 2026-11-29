@@ -47,6 +47,16 @@ class CurriculumTests(unittest.TestCase):
         self.assertFalse(self.context["evidence"][0]["hintUsageKnown"])
         second["evidenceComplete"]=False
         self.assertFalse(curriculum.build(server,second,"en")["evidenceComplete"])
+    def test_arbitrary_chapter_scope_applies_to_speech_and_teaching_sources(self):
+        snapshot=copy.deepcopy(self.snapshot)
+        snapshot.update(chapter=7,summary={"selectedChapters":[1,3,6]})
+        context=curriculum.build(server,snapshot,"en")
+        self.assertTrue(all(m["chapter"] in (1,3,6) for m in context["readings"]))
+        self.assertTrue(all(t["chapter"] in (1,3,6) for t in context["eligibleTargets"]))
+        sources={m["sourceId"] for m in context["readings"]}
+        self.assertTrue(all(q["sourceId"] in sources for q in context["questions"]))
+        for ref in context["teachingSupport"]["references"]:
+            if ref.get("chapter") is not None:self.assertIn(ref["chapter"],(1,3,6))
     def test_real_pilot_materials_never_exceed_chapter_or_grammar_gate(self):
         for chapter in (1,2,3,4,5,7,20):
             snapshot=dict(self.snapshot,chapter=chapter)

@@ -533,6 +533,7 @@
     queueMicrotask(()=>state.update());return wrap;
   }
   function catalog(ctx){
+    ctx.host.append(button(window.LexiUI.t("cultureExam"),()=>app()?.setPage("culture"),"culture-exam"));
     titleBlock(ctx.host,t("badge"),t("title"),t("intro"));
     const summary=node("div",undefined,"exam-overview");
     summary.append(node("strong",t("structure")),node("p",t("passRule")),node("p",t("comprehensionRule"),"exam-muted"),node("p",t("practiceNote"),"exam-muted"));

@@ -54,8 +54,10 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     for(const width of [320,390,1280]){
       await page.setViewportSize({width,height:900});
       for(const lang of ["ru","en","zh","ar","es","pt"]){
+        await page.waitForFunction(()=>document.querySelector('#board-map .chapter-picker button[type="submit"]')?.disabled===false);
         await page.locator("#lang").selectOption(lang);await picker.waitFor();
         await page.waitForFunction(l=>document.documentElement.lang===l,lang);
+        await page.waitForFunction(()=>document.querySelector('#board-map .chapter-picker button[type="submit"]')?.disabled===false);
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${lang} ${width} overflow`);
         const ordered=await page.evaluate(()=>{const a=document.querySelector(".chapter-picker")?.getBoundingClientRect(); const b=document.querySelector(".lesson-resume")?.getBoundingClientRect();return Boolean(a&&b&&a.bottom<=b.top+1);});
         assert.ok(ordered,"picker precedes start card");
@@ -67,13 +69,19 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     }
     for(const theme of ["light","dark"]){
       await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
-      const colors=await page.locator(".chapter-option:has(input:checked)").first().evaluate(el=>{
-        const style=getComputedStyle(el),root=getComputedStyle(document.documentElement);
+      const colors=await page.evaluate(()=>{
+        // Resolve in this same browser task: locale refresh can replace chips
+        // between a locator's element resolution and its evaluate callback.
+        const el=document.querySelector("#board-map .chapter-option:has(input:checked)");
+        const style=getComputedStyle(el),color=style.color,bg=style.backgroundColor;
         const sample=document.createElement("span");sample.style.color="var(--accent-text)";el.append(sample);
-        const text=getComputedStyle(sample).color;sample.remove();return {text,color:style.color,bg:style.backgroundColor};
+        const text=getComputedStyle(sample).color;sample.remove();return {text,color,bg};
       });
       assert.equal(colors.color,colors.text,"selected chip uses the theme's readable text color");
       assert.notEqual(colors.bg,"rgba(0, 0, 0, 0)");
+      const luminance=rgb=>rgb.match(/[\d.]+/g).slice(0,3).map(Number).map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+      const a=luminance(colors.color),b=luminance(colors.bg);
+      assert.ok((Math.max(a,b)+.05)/(Math.min(a,b)+.05)>=4.5,"selected chapter text has readable painted contrast");
     }
     const first=picker.locator('input[type="checkbox"]').first();
     await first.focus();const checked=await first.isChecked();await page.keyboard.press("Space");

@@ -401,7 +401,8 @@ def build(app, snapshot, evidence, lang, chapter):
                 not e.get("skipped") and not e.get("unverified") and
                 _text(e.get("evidenceId"), 80)]
     verified.sort(key=lambda e: e["correct"])
-    cards = _catalog(app, verified, chapter)
+    selected=set(snapshot.get("summary",{}).get("selectedChapters",range(1,chapter+1)))
+    cards = [c for c in _catalog(app, verified, chapter) if c.get("chapter") in selected]
     by_id = {c["id"]: c for c in cards}
     anchors = []
     seen = set()

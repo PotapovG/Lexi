@@ -654,7 +654,7 @@
     state.started=saved.started;state.deadline=saved.deadline;
     state.finishing=false;state.busy=false;
     $("lang").value=state.settings.lang||"ru";updateLanguage();$("lang").disabled=true;
-    show("setup",false);show("quiz",true);show("finished",false);setPage("practice");
+    show("setup",false);show("quiz",true);show("finished",false);setPage("practice",{legacyRun:true});
     renderQuestion();
     if(saved.verbStage===2&&state.current.kind==="verb")renderVerbTranslation();
     if(state.current.kind==="dialogue"&&saved.dialogueStep>0){
@@ -802,6 +802,7 @@
     if($("auth-lang"))$("auth-lang").value=$("lang").value;
     if(window.lexiVocab)window.lexiVocab.onLanguageChange();
     if(state.loggedIn&&!$("board-view").hidden)window.lexiBoard?.onLanguageChange?.();
+    if(state.loggedIn&&!$("weak-view").hidden)window.lexiWeak?.onLanguageChange?.();
     if(state.loggedIn&&!$("life-view").hidden)window.lexiLife?.onLanguageChange?.();
     if(state.loggedIn&&!$("tracks-view").hidden)window.lexiTracks?.onOpen?.();
     window.lexiCulture?.onLanguageChange();
@@ -933,11 +934,12 @@
   async function enterLearning(){
     show("auth-gate",false);window.LexiUI.shell("loading");
     try{
-      if(!await loadProfile())return;
+      if(!await loadProfile(null,accountEpoch,true))return;
       const examRestored=await restoreCultureExam();
       if(!examRestored)await restoreActiveSession();
       if(new URLSearchParams(location.search).has("exam"))setPage("exam");
-      else if(!state.deadline)setPage(localStorage.getItem("lexi-home-interface")==="practice"?"practice":"board");
+      else if(!state.deadline)setPage(initialPage());
+      window.LexiUI.shell("ready");
     }catch(error){window.LexiUI.shell("error",enterLearning);}
   }
   async function copyAccessCode(){
@@ -954,7 +956,7 @@
       clearActiveSession();
       state.exam=null;state.examBusy=false;
       localStorage.removeItem(ACCESS_CODE_KEY);sessionStorage.removeItem("lexi-board-pending-v1");sessionStorage.removeItem("lexi-life-pending-v1");sessionStorage.removeItem("lexi-life-scene-v1");sessionStorage.removeItem("lexi-life-defer-v1");sessionStorage.removeItem("lexi-vocab-session-v1");state.profile=null;state.loggedIn=false;state.cultureAssisted={};
-      showAccountCode("");setPage("practice");show("setup",true);show("quiz",false);show("finished",false);
+      showAccountCode("");setPage("practice",{legacyRun:true});show("setup",true);show("quiz",false);show("finished",false);
       clearInterval(state.timer);state.deadline=0;state.finishing=true;
       await loadProfile();
     }catch(err){if(err.message!=="account_changed")alert(t("failed")+err.message);}
@@ -1086,13 +1088,24 @@
     }catch(err){txt("capacity-result",t("failed")+err.message);}
     finally{button.disabled=false;}
   }
-  function setPage(page){
+  function initialPage(){
+    const params=new URLSearchParams(location.search);
+    if(params.has("exam"))return "exam";
+    const requested=params.get("page")||location.hash.replace(/^#(?:\/)?/,"").split("/")[0];
+    if(["board","lessons","tracks","flashcards","weak","practice","classic","life","route","periptero","likes","culture","exam","exams","vocab","stats","leaderboard"].includes(requested))return requested;
+    return localStorage.getItem("lexi-home-interface")==="practice"?"weak":"board";
+  }
+  function setPage(page,options={}){
+    let routeSkill=null;
+    if(["life","route","periptero","likes"].includes(page)){routeSkill=page==="likes"?"grammar":"writing";page="weak";}
+    if(["classic","practice"].includes(page)&&!options.legacyRun){page="weak";}
+    page=({lessons:"board",flashcards:"tracks",exams:"exam"})[page]||page;
     if(!state.loggedIn){for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture","exam"])show(id+"-view",false);return;}
     if(page==="culture"&&state.exam?.status==="active")page="practice";
     const previous=state.page;
     if(previous&&previous!==page){
       document.dispatchEvent(new CustomEvent("lexi:page-leave",{detail:{page:previous,nextPage:page}}));
-      ({board:window.lexiBoard,life:window.lexiLife,tracks:window.lexiTracks,vocab:window.lexiVocab,culture:window.lexiCulture}[previous])?.onLeave?.();
+      ({board:window.lexiBoard,weak:window.lexiWeak,life:window.lexiLife,tracks:window.lexiTracks,vocab:window.lexiVocab,culture:window.lexiCulture}[previous])?.onLeave?.();
       window.LexiWordAudio?.stop();
       if(previous==="practice"){$("listening-audio")?.pause();persistActiveSession();}
     }
@@ -1105,7 +1118,7 @@
       extra.open=false;
       const more=$("additional-modes-label");
       if(more){
-        const section=["board","vocab"].includes(page)?"":
+        const section=["board","tracks","weak","exam","culture"].includes(page)?"":
           (document.querySelector('.tab[data-page="'+page+'"]')?.innerText||"");
         const locale=$("lang").value;
         more.textContent=window.LexiUI.t("more")+" ⌄";
@@ -1113,7 +1126,7 @@
       }
     }
     document.querySelectorAll(".tab").forEach(button=>{
-      const active=button.dataset.page===page;
+      const active=button.dataset.page===page||(page==="culture"&&button.dataset.page==="exam");
       button.classList.toggle("active",active);
       if(active)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");
     });
@@ -1121,6 +1134,7 @@
     else if(page==="vocab")window.lexiVocab?.onOpen();
     else if(page==="life")window.lexiLife?.onOpen();
     else if(page==="board")window.lexiBoard?.onOpen();
+    else if(page==="weak")window.lexiWeak?.onOpen(routeSkill);
     else if(page==="culture")window.lexiCulture?.onOpen();
     else if(page==="exam")window.LexiExam?.onOpen();
     else if(page==="tracks")window.lexiTracks?.onOpen();
@@ -1244,7 +1258,7 @@
     state.questions=result.questions;state.index=state.examIndex;
     $("lang").disabled=true;
     show("setup",false);show("finished",false);show("quiz",true);
-    setPage("practice");
+    setPage("practice",{legacyRun:true});
     renderCultureExam();
     clearInterval(state.timer);
     state.timer=setInterval(updateTimer,1000);
@@ -1395,7 +1409,7 @@
       persistActiveSession();
       $("lang").disabled=true;
       show("setup",false);show("quiz",true);show("finished",false);
-      setPage("practice");renderQuestion();
+      setPage("practice",{legacyRun:true});renderQuestion();
       updateTimer();clearInterval(state.timer);state.timer=setInterval(updateTimer,1000);
       $("practice-view").scrollIntoView({behavior:"smooth",block:"start"});
       return true;
@@ -2151,7 +2165,8 @@
     for(const [id,title,primary,secondary] of [
       ["board","lessons",["lessonsCompleted","lessonsCompleted"],["reviewDue","reviewDue"]],
       ["vocabulary","vocabulary",["practicedWords","practicedWords"],["reviewDue","reviewDue"]],
-      ["life","family_life",["attempts","attempts"],["correct","correct"]]
+      ["life","family_life",["attempts","attempts"],["correct","correct"]],
+      ["weak","weakPoints",["attempts","attempts"],["errors","errors"]]
     ]){
       const value=scopes[id];if(!value)continue;
       const article=document.createElement("article");article.className="progress-scope";
@@ -2274,7 +2289,7 @@
       txt("leader-enrollment-hint",t("failed")+err.message);
     }finally{button.disabled=false;}
   }
-  async function loadProfile(suppliedProfile=null,epoch=accountEpoch){
+  async function loadProfile(suppliedProfile=null,epoch=accountEpoch,deferReady=false){
     let profile=suppliedProfile;
     if(!profile){
       try{profile=await api("profile");}
@@ -2285,7 +2300,7 @@
     }
     if(epoch!==accountEpoch)return false;
     state.profile=profile;state.loggedIn=Boolean(profile.registered);
-    window.LexiUI.shell("ready");
+    if(!deferReady||!state.loggedIn)window.LexiUI.shell("ready");
     if(state.loggedIn){
       txt("student-avatar",profile.avatar||"λ");txt("student-nickname",profile.nickname);
       showAccountCode("");show("auth-gate",false);refreshStats();
@@ -2347,6 +2362,7 @@
   });
   window.addEventListener("focus",verifyAccountOnReturn);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)verifyAccountOnReturn();});
+  window.addEventListener("hashchange",()=>{if(state.loggedIn)setPage(initialPage());});
   window.LexiApp={
     api,reconcileAccount,loggedIn:()=>state.loggedIn,currentLang:()=>$("lang").value,
     accountKey:()=>state.profile?.accountKey||null,setPage,
@@ -2382,7 +2398,7 @@
     $("duration-options").addEventListener("change",saveSettings);
     $("adaptive-mode").addEventListener("change",saveSettings);
     $("srs-optin").addEventListener("change",saveSettings);
-    $("srs-due-start").addEventListener("click",()=>startQuiz(false,true));
+    $("srs-due-start").addEventListener("click",()=>setPage("weak"));
     $("mode-register").addEventListener("click",()=>setAuthMode("register"));
     $("mode-login").addEventListener("click",()=>setAuthMode("login"));
     $("auth-form").addEventListener("submit",submitAuth);
@@ -2429,11 +2445,11 @@
     });
     $("leader-toggle").addEventListener("click",toggleLeaderboard);
     $("start").addEventListener("click",()=>startQuiz(false));
-    $("weak-start").addEventListener("click",()=>startQuiz(true));
+    $("weak-start").addEventListener("click",()=>setPage("weak"));
     $("review").addEventListener("click",()=>{
       state.finishing=false;
       if(state.settings?.scope==="culture")startQuiz(true,false,{...state.settings,mode:"weak"});
-      else startQuiz(true);
+      else setPage("weak");
     });
     $("finish-now").addEventListener("click",()=>state.exam?.status==="active"?finishCultureExam(false):finishQuiz(false));
     $("next").addEventListener("click",nextQuestion);
@@ -2481,11 +2497,12 @@
       try{
         if(!state.catalog){state.catalog=await api("catalog");renderChapters();}
         if(!state.topicCatalog){state.topicCatalog=await api("topics");renderTopics();renderVerbReference();renderVerbStageSummary();}
-        if(!await loadProfile())return;
+        if(!await loadProfile(null,accountEpoch,true))return;
         const examRestored=await restoreCultureExam();
         if(!examRestored)await restoreActiveSession();
         if(new URLSearchParams(location.search).has("exam"))setPage("exam");
-      else if(!state.deadline)setPage(localStorage.getItem("lexi-home-interface")==="practice"?"practice":"board");
+        else if(!state.deadline)setPage(initialPage());
+        window.LexiUI.shell("ready");
       }catch(error){window.LexiUI.shell("error",finishStartup);}
     }
     await finishStartup();

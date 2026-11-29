@@ -159,7 +159,8 @@ const catalogResponse = response => response.request().method() === "GET" &&
     owner = await page.evaluate(() => window.LexiApp.accountKey());
     assert.ok(typeof owner === "string" && /^[a-f0-9]{32}$/.test(owner));
 
-    await page.locator('.tabs > .tab[data-page="vocab"]').click();
+    await page.locator("#additional-modes > summary").click();
+    await page.locator('.tabs .tab[data-page="vocab"]').click();
     await page.locator("#vocab-view").waitFor({state: "visible"});
     await page.locator("#additional-modes > summary").focus();
     await page.keyboard.press("Enter");

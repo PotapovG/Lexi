@@ -13,7 +13,10 @@ ui=(root/"culture_ui.js").read_text(encoding="utf-8")
 css=(root/"styles.css").read_text(encoding="utf-8")
 adapter=(root/"culture_adapter.py").read_text(encoding="utf-8")
 
-assert html.count('data-page="culture"')==1, "one navigation entry, not parallel learner modes"
+assert 'data-page="culture"' not in html, "Culture is nested under Exams, not primary navigation"
+exam_ui=(root/"exam_ui.js").read_text(encoding="utf-8")
+assert exam_ui.count('app()?.setPage("culture")')==1, "one Culture destination in Exams"
+assert 'data-page="exam" data-ui="exams"' in html, "Culture has a return route to Exams"
 assert html.count('id="culture-view"')==1
 culture_asset_version=re.search(r"culture_ui\.js\?v=(\d+)",html)
 assert culture_asset_version and int(culture_asset_version.group(1))>=2, "Culture UI must keep a current cache revision"

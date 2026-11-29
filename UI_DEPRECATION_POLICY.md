@@ -1,4 +1,4 @@
-# Lexi UI policy — guided learning experience (updated 2026-11-26)
+# Lexi UI policy — guided learning experience (updated 2026-11-29)
 
 ## Default experience: guided lessons
 
@@ -13,16 +13,37 @@
 - Optional start-at-selected-chapter skips earlier lessons without falsely granting mastery.
 - V1 single-question board progress is archived verbatim on migration; it does not become credit for multi-question lessons. Legacy answer history stays intact.
 
-## Classic interface: deprecated but fully functional
+## Weak Points and legacy compatibility (#106)
 
-- The prior Classic interface, including filters, duration, timer, weak mode and SRS, remains available with a visible Deprecated label and an easy return to the new course.
-- Existing Classic quiz endpoints, session state, user progress, card IDs and scoring remain functional. Shared security or correctness fixes still apply.
-- New course-specific features, future lesson types, stats and game mechanics are not backported into Classic. Explain their unavailability there instead of adding inert controls.
-- Keep independent API, regression, mobile and classic timed quiz tests in the release gate.
+- Primary navigation is Lessons, Flashcards, Weak Points, Exams. Vocabulary,
+  Statistics and Leaderboard remain auxiliary; Account contains settings.
+- Weak Points replaces separate Classic and Greek Life entry points. Choose a
+  skill first, then the shared explicit chapter selector. History is optional.
+  New words prioritize unseen vocabulary (including prior Flashcards/atlas
+  evidence); other skills prioritize saved errors within the selected scope.
+- Existing catalogue/scoring/feedback/keyboard/Pocket audio infrastructure is
+  shared. Connected A1 reading texts retain their declared chapters 1–10 scope;
+  a partial scope shows an explicit empty state. Listening never falls back to
+  a reading exercise. No new Greek content is introduced by this migration.
+- Each skill/chapter context has a finite cycle, saved active run and results.
+  Changing context parks its run and unread feedback. Exhaustion requires an
+  explicit new cycle; mistakes can be repeated deliberately. Practice results
+  never complete a guided lesson or an exam.
+- Speech appears only with existing reading/dialogue AI permissions, reuses a
+  completed owned run and its chapter scope, and retains all paid-operation
+  gates. There is no pronunciation assessment.
+- Legacy `practice`/`classic` links route to Weak Points; `life`, `route` and
+  `periptero` route to writing, `likes` to grammar. Existing pre-migration timed
+  sessions retain their internal renderer, recovery and endpoints. Historic
+  Classic, Life, SRS and Flashcards records are preserved. No deprecated
+  trainer remains in the menu.
+- Cyprus Culture remains available from the Exams catalogue, with a return
+  link. Its questions, progress and independent exam namespace are preserved.
+- Keep API, saved-session, mobile and keyboard regressions in the release gate.
 
 ## Other modes / data
 
-- Lessons and the existing vocabulary catalog are primary navigation destinations. More exposes the existing practice/review/progress surfaces, including Classic, Anki, Greek Life and the owner-approved Cyprus Culture section. This navigation does not create a new learner mode.
+- The owner-authorized Weak Points replacement and four primary destinations follow #106; do not add another independent trainer.
 - Preserve light/dark themes, visible focus, reduced motion, 320px layouts and the six real interface locales. Greek content is explicitly Greek/LTR inside Arabic RTL; a saved lesson's source/translation language is identified when it differs from the interface.
 - Loading, signed-out and temporary network/server failure are different states. Authentication owns focus while required; a failed profile fetch is not proof of logout.
 - Display Board backlog, Classic mistakes, SRS, vocabulary and Life with explicit scopes. Do not add unlike counts into a fictional global mastery score.

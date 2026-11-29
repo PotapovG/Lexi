@@ -1,35 +1,38 @@
 "use strict";
-(() => {
-  const $=id=>document.getElementById(id);
+function createLessonController(namespace="board") {
+  const practice=namespace==="weak";
+  const domId=id=>practice?(id.startsWith("board-")?id.replace("board-","weak-"):"weak-"+id):id;
+  const $=id=>document.getElementById(domId(id));
+  const pendingKey="lexi-"+namespace+"-pending-v1";
   const ui=()=>window.LexiUI;
   const lang=()=>ui().lang();
-  const t=(key,values)=>ui().t(key,values);
+  const t=(key,values)=>ui().t(practice&&key==="toLessons"?"weakBack":key,values);
   const node=(tag,text,css)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=String(text);if(css)el.className=css;return el;};
   const button=(text,fn,css="primary lesson-primary")=>{const b=node("button",text,css);b.type="button";b.addEventListener("click",fn);return b;};
   const uuid=()=>window.crypto?.randomUUID?.()||"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,c=>{const r=Math.random()*16|0;return(c==="x"?r:(r&3|8)).toString(16);});
   const fmt=s=>{const n=Math.max(0,Math.floor(s||0));return Math.floor(n/60)+" "+t("minutes")+(n%60?" "+n%60+" "+t("seconds"):"");};
-  const familyName=family=>t("family_"+family);
+  const familyName=family=>t((practice?"weak_":"family_")+family);
   let data=null,working=false,clip=null,feedbackVisible=false,view="list",pending=null,pauseAfterPending=false,currentQuestion=null,currentLesson=null,draft=null,currentSummary=null,ownerGeneration=0;
   const visible=()=>!$("board-view").hidden;
   function persistPending(){
-    try{if(pending)sessionStorage.setItem("lexi-board-pending-v1",JSON.stringify({owner:window.LexiApp?.accountKey(),...pending}));else sessionStorage.removeItem("lexi-board-pending-v1");}catch{}
+    try{if(pending)sessionStorage.setItem(pendingKey,JSON.stringify({owner:window.LexiApp?.accountKey(),...pending}));else sessionStorage.removeItem(pendingKey);}catch{}
   }
   function restorePending(){
-    try{const value=JSON.parse(sessionStorage.getItem("lexi-board-pending-v1")||"null");
+    try{const value=JSON.parse(sessionStorage.getItem(pendingKey)||"null");
       if(value?.owner===window.LexiApp?.accountKey()&&value?.body?.requestId)pending=value;
-      else sessionStorage.removeItem("lexi-board-pending-v1");}catch{}
+      else sessionStorage.removeItem(pendingKey);}catch{}
   }
   const draftKey=(lesson,q)=>[window.LexiApp?.accountKey(),lesson?.runId,lesson?.index,lesson?.at,q?.id,q?.direction].join(":");
   function captureDraft(){
     if(!currentQuestion||feedbackVisible||view!=="lesson")return;
     const form=$("board-play").querySelector(".lesson-answer-form");if(!form)return;
-    const field=form.querySelector("#lesson-typed-answer"),radio=form.querySelector('input[type="radio"]:checked');
+    const field=form.querySelector("#"+domId("lesson-typed-answer")),radio=form.querySelector('input[type="radio"]:checked');
     draft={key:draftKey(currentLesson,currentQuestion),selected:field?field.value:radio?.value??null,order:Array.from(form.querySelectorAll(".lesson-order-built button")).map(b=>Number(b.dataset.token))};
   }
   async function request(body,keepalive=false,expectedOwner){
     const owner=expectedOwner||window.LexiApp?.accountKey();
     if(body&&(!window.LexiApp?.loggedIn()||!owner))throw Error("account_changed");
-    const res=await fetch("/greek/api/board"+(body?"":"?lang="+encodeURIComponent(lang())),{
+    const res=await fetch("/greek/api/"+namespace+(body?"":"?lang="+encodeURIComponent(lang())),{
       credentials:"same-origin",cache:"no-store",keepalive,
       ...(body?{method:"POST",headers:{"Content-Type":"application/json","X-Lexi-Owner":owner},body:JSON.stringify({...body,lang:body.lang||lang()})}:{})});
     const obj=await res.json().catch(()=>({}));
@@ -88,7 +91,7 @@
     const panel=node("div",undefined,"lesson-dialogue");panel.lang="el";panel.dir="ltr";
     const gap=Number.isInteger(q.activeGap)?q.activeGap:Number((q.direction||"gap0").slice(3))||0;
     const count=q.gapCount||q.gapIndices?.length||q.dialogueLines.join(" ").match(/\[\[\d+\]\]/g)?.length||1;
-    const label=node("p",t("gap",{at:gap+1,count}),"lesson-gap-label");label.id="lesson-gap-label";root.append(label);
+    const label=node("p",t("gap",{at:gap+1,count}),"lesson-gap-label");label.id=domId("lesson-gap-label");root.append(label);
     for(const value of q.dialogueLines){
       const line=node("p",undefined,"lesson-dialogue-line");const parts=String(value).split(/(\[\[\d+\]\])/);
       for(const part of parts){const match=part.match(/^\[\[(\d+)\]\]$/);if(!match){line.append(document.createTextNode(part));continue;}
@@ -104,6 +107,54 @@
     parent.append(window.LexiChapterPicker.create({chapters:data.chapters,
       selected:data.selectedChapters,lang:lang(),disabled:working||Boolean(pending),
       onApply:chapters=>sendAction({action:"scope",revision:data.revision,requestId:uuid(),chapters},false)}));
+  }
+  function practiceActions(parent){
+    if(data.lesson)parent.append(button(t("resume"),startLesson));
+    else if(data.remaining)parent.append(button(t(data.lastCompletedLesson?"weakNext":"weakStart"),startLesson));
+    if(!data.lesson&&data.backlog?.due)parent.append(button(t("weakRepeat"),()=>sendAction({action:"repeat_errors",revision:data.revision,requestId:uuid()},true),"secondary"));
+    if(data.exhausted)parent.append(button(t("weakCycle"),()=>sendAction({action:"new_cycle",revision:data.revision,requestId:uuid()},true),"secondary"));
+  }
+  function practiceAI(parent,lesson){
+    const host=node("section");host.id=domId("lesson-summary-ai");parent.append(host);
+    queueMicrotask(()=>document.dispatchEvent(new CustomEvent("lexi:lesson-complete",{detail:{hostId:host.id,lesson,runId:lesson.runId,chapter:lesson.chapter,lang:lang()}})));
+  }
+  function renderPracticeList(){
+    const main=$("board-map");main.replaceChildren();
+    main.append(node("h1",t("weakPoints"),"lesson-title"),node("p",t("weakIntro"),"lesson-muted"));
+    const choices=node("fieldset",undefined,"weak-skills");choices.append(node("legend",t("weakSkill")));
+    for(const skill of data.skills){
+      const label=node("label",undefined,"weak-skill"),input=node("input");input.type="radio";input.name="weak-skill";input.value=skill;input.checked=data.skill===skill;input.disabled=working||Boolean(pending);
+      input.addEventListener("change",()=>sendAction({action:"skill",skill,revision:data.revision,requestId:uuid()},false));
+      label.append(input,node("span",t("weak_"+skill)));choices.append(label);
+    }main.append(choices);
+    if(!data.skill)return;
+    scopeControl(main);
+    if(data.emptyScope){main.append(node("p",window.LexiChapterPicker.empty(lang()),"lesson-muted"));return;}
+    if(data.skill==="speech"){
+      main.append(node("p",t("weakSpeechInfo"),"lesson-muted"));
+      const runs=data.speechRuns||[];
+      if(!runs.length){main.append(node("p",t("weakSpeechEmpty")));return;}
+      const label=node("label",t("lastResult")),select=node("select");select.id="weak-speech-run";label.htmlFor=select.id;
+      for(const run of runs){const option=node("option",run.finishedAt.slice(0,10)+" · "+t("chapter")+" "+run.chapter);option.value=run.runId;select.append(option);}
+      main.append(label,select,button(t("weakStart"),()=>renderPracticeSummary(runs.find(r=>r.runId===select.value),true)));return;
+    }
+    if(data.skill==="reading")main.append(node("p",t("weakReadingScope"),"lesson-muted"));
+    const start=node("section",undefined,"lesson-resume");
+    start.append(node("p",t(data.exhausted?"weakExhausted":data.poolSize?"weakPool":"weakEmpty",{remaining:data.remaining,total:data.poolSize,cycle:data.cycle}),"lesson-muted"));
+    const actions=node("div",undefined,"lesson-summary-actions");practiceActions(actions);start.append(actions);main.append(start);
+    if(data.lastCompletedLesson)main.append(button(t("weakResult"),()=>renderPracticeSummary(data.lastCompletedLesson),"text-button"));
+    main.append(node("p",t("weakIndependent"),"lesson-muted"));
+    if(pending)status(t("unknown"),true,recoverPending);
+  }
+  function renderPracticeSummary(lesson,speech=false){
+    currentSummary=lesson;stopAudio();setView("summary");feedbackVisible=false;
+    const main=$("board-play");main.replaceChildren();const panel=node("article",undefined,"lesson-summary"),heading=node("h1",t(speech?"weak_speech":"weakResult"));
+    panel.append(heading,node("p",t("weakIndependent"),"lesson-muted"));
+    if(!speech){statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*lesson.correct/lesson.attempts):null});
+      if(data.exhausted)panel.append(node("p",t("weakExhausted")));}
+    practiceAI(panel,lesson);
+    const actions=node("div",undefined,"lesson-summary-actions");if(!speech)practiceActions(actions);
+    actions.append(button(t("weakBack"),renderList,"secondary"));panel.append(actions);main.append(panel);focusHeading(heading);
   }
   function review(parent){
     const stats=data.backlog||{due:0,items:[],byFamily:{}};
@@ -122,6 +173,7 @@
   }
   function renderList(){
     if(!data)return;stopAudio();feedbackVisible=false;setView("list");
+    if(practice){renderPracticeList();return;}
     const main=$("board-map");main.replaceChildren();
     const head=node("header",undefined,"lesson-header");const intro=node("div");
     intro.append(node("span",t("nextStep"),"board-kicker"),node("h1",t("continueTitle"),"lesson-title"));
@@ -183,34 +235,35 @@
     if(!lesson||!q){renderList();return;}
     stopAudio();feedbackVisible=false;currentQuestion=q;currentLesson=lesson;setView("lesson");const holder=$("board-play");holder.replaceChildren();
     const bar=node("div",undefined,"lesson-play-top");bar.append(button("← "+t("toLessons"),pauseLesson,"text-button"));
-    bar.append(node("span",t("chapter")+" "+lesson.chapter+" · "+t("lesson")+" "+(lesson.index%8+1)+"/8"));holder.append(bar);
-    const wrap=node("article",undefined,"lesson-question");wrap.append(node("span",lesson.name||familyName(lesson.family),"lesson-kicker"));
+    bar.append(node("span",practice?t("weakPoints")+" · "+(lesson.selectedChapters||data.selectedChapters).join(", "):t("chapter")+" "+lesson.chapter+" · "+t("lesson")+" "+(lesson.index%8+1)+"/8"));holder.append(bar);
+    const wrap=node("article",undefined,"lesson-question");wrap.append(node("span",practice?familyName(lesson.family):lesson.name||familyName(lesson.family),"lesson-kicker"));
     const at=lesson.cardAt??lesson.at,count=lesson.cardCount??lesson.count;
     const counter=node("p",t("question")+" "+(at+1)+" "+t("of")+" "+count,"lesson-progress-label");wrap.append(counter);
     const track=node("div",undefined,"lesson-progress-track");track.setAttribute("role","progressbar");track.setAttribute("aria-label",t("complete"));
     track.setAttribute("aria-valuemin","0");track.setAttribute("aria-valuemax",String(lesson.count));track.setAttribute("aria-valuenow",String(lesson.at));
     const fill=node("div",undefined,"lesson-progress-fill");fill.style.width=(lesson.count?100*lesson.at/lesson.count:0)+"%";track.append(fill);wrap.append(track);
-    const title=node("h2",q.prompt,"lesson-question-prompt");title.id="lesson-question-heading";
+    const title=node("h2",q.prompt,"lesson-question-prompt");title.id=domId("lesson-question-heading");
     title.lang=q.promptLang||(q.direction==="ru-gr"?q.lang||lang():q.kind==="listening"?lang():"el");title.dir=title.lang==="ar"?"rtl":"ltr";
     if(q.kind==="dialogue"){title.classList.add("lesson-dialogue-instruction");title.lang=q.lang||lang();title.dir="auto";}
     if(String(q.prompt).includes("\n"))title.classList.add("lesson-long-prompt");wrap.append(title);
     if(q.lang&&q.lang!==lang())wrap.append(node("p",t("contentLanguage"),"lesson-muted"));
     if(q.note&&q.kind!=="life"&&q.type!=="life"){const note=node("p",q.note,"lesson-muted lesson-question-note");note.lang=q.lang||lang();note.dir=note.lang==="ar"?"rtl":"ltr";wrap.append(note);}
     if(q.scenarioTitle)wrap.append(node("p",q.scenarioTitle+" · "+q.scenarioStep+"/"+q.scenarioTotal,"lesson-scenario"));
+    if(q.passages){const texts=node("section",undefined,"weak-reading-texts");texts.lang="el";texts.dir="ltr";for(const passage of q.passages){const block=node("article");block.append(node("h3",passage.name),node("p",passage.text));texts.append(block);}wrap.append(texts);}
     dialogue(wrap,q);clock(wrap,q);sound(wrap,q);
-    const form=node("form",undefined,"lesson-answer-form");form.setAttribute("aria-labelledby","lesson-question-heading");
+    const form=node("form",undefined,"lesson-answer-form");form.setAttribute("aria-labelledby",domId("lesson-question-heading"));
     const answers=node("div",undefined,"lesson-choices"),feedback=node("section",undefined,"lesson-feedback");
-    feedback.id="lesson-feedback";feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");feedback.setAttribute("aria-atomic","false");feedback.hidden=true;
+    feedback.id=domId("lesson-feedback");feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");feedback.setAttribute("aria-atomic","false");feedback.hidden=true;
     const error=node("p",undefined,"lesson-input-error");error.setAttribute("role","alert");error.hidden=true;
     const restored=draft?.key===draftKey(lesson,q)?draft:null;
     let selected=restored?.selected??null;
     const check=node("button",t("check"),"primary lesson-primary");check.type="submit";check.disabled=true;
     if(q.type==="life"||q.typedAnswer){
-      const label=node("label",t("typeGreek"));label.htmlFor="lesson-typed-answer";form.append(label);
+      const label=node("label",t("typeGreek"));label.htmlFor=domId("lesson-typed-answer");form.append(label);
       const input=node(q.type==="life"?"textarea":"input",undefined,"lesson-textarea");
       if(input.tagName==="INPUT")input.type="text";else input.rows=3;
-      input.id="lesson-typed-answer";input.lang="el";input.dir="ltr";input.autocomplete="off";input.autocapitalize="off";input.spellcheck=false;
-      input.maxLength=q.type==="life"?320:80;input.setAttribute("aria-describedby","lesson-answer-hint");
+      input.id=domId("lesson-typed-answer");input.lang="el";input.dir="ltr";input.autocomplete="off";input.autocapitalize="off";input.spellcheck=false;
+      input.maxLength=q.type==="life"?320:80;input.setAttribute("aria-describedby",domId("lesson-answer-hint"));
       input.value=String(restored?.selected||"");
       if(pending?.body?.questionId===q.id)input.value=String(pending.body.selected||"");
       input.addEventListener("input",()=>{selected=input.value;check.disabled=!input.value.trim()||working;error.hidden=true;});
@@ -241,7 +294,7 @@
       });
       field.append(options);answers.append(field);
     }
-    const actions=node("div",undefined,"lesson-answer-actions"),hint=node("p",t("draft"),"lesson-muted");hint.id="lesson-answer-hint";
+    const actions=node("div",undefined,"lesson-answer-actions"),hint=node("p",t("draft"),"lesson-muted");hint.id=domId("lesson-answer-hint");
     actions.append(hint,check);form.append(answers,error,actions);wrap.append(form,feedback);holder.append(wrap);
     form.addEventListener("submit",event=>{
       event.preventDefault();if(working||feedbackVisible)return;
@@ -262,7 +315,7 @@
     if(!visible()){return;}feedbackVisible=true;const form=$("board-play").querySelector(".lesson-answer-form"),panel=$("lesson-feedback");
     if(!panel)return;form.hidden=true;panel.hidden=false;panel.replaceChildren();
     const title=node("h3",t(result.correct?"correct":result.unverified?"unverified":"wrong"),result.correct?"lesson-correct":result.unverified?"lesson-uncertain":"lesson-incorrect");
-    title.id="lesson-feedback-title";panel.append(title);
+    title.id=domId("lesson-feedback-title");panel.append(title);
     if(!result.correct&&selected!=null)detailText(panel,t("yourAnswer"),Array.isArray(selected)?selected.map(i=>currentQuestion?.tokens?.[i]||i).join(" "):selected,true);
     detailText(panel,t("correction"),result.closestAnswer||result.answer,true);
     detailText(panel,t("explanation"),result.explanation);
@@ -288,7 +341,7 @@
       const blank=$("board-play").querySelector('[data-gap="'+gap+'"]');if(blank){blank.textContent=result.answer;blank.className="lesson-dialogue-gap filled";blank.lang="el";blank.dir="ltr";blank.removeAttribute("aria-current");}
     }
     panel.append(node("p",t("finalAnswer"),"lesson-muted"));
-    const next=button(t(result.lessonComplete?"finish":"next"),()=>acknowledge(receipt,result),"primary lesson-next");next.setAttribute("aria-describedby","lesson-feedback-title");
+    const next=button(t(result.lessonComplete?"finish":"next"),()=>acknowledge(receipt,result),"primary lesson-next");next.setAttribute("aria-describedby",domId("lesson-feedback-title"));
     panel.append(next);status(t("saved"));queueMicrotask(()=>next.focus({preventScroll:true}));
   }
   function renderReceipt(receipt){
@@ -298,20 +351,25 @@
     renderLesson(lesson,question);renderFeedback(receipt.feedback||data.feedback,receipt.selected,receipt);
   }
   async function acknowledge(receipt,result){
-    if(working)return;working=true;const generation=ownerGeneration;status(t("saving"));
+    if(working)return;beginWork();const generation=ownerGeneration;status(t("saving"));
     try{if(receipt?.requestId)data=await request({action:"ack_feedback",requestId:receipt.requestId,revision:data.revision});
       feedbackVisible=false;pending=null;persistPending();status("");
+      // A learner may return to setup or another page while the ACK is in flight.
+      // Preserve that navigation; finishWork will pause the same saved run.
+      if(!visible())return;
+      if(view==="list"){renderList();return;}
       if(result.lessonComplete)renderSummary(result.lessonComplete);
       else {if(data.lesson?.paused)data=await request({action:"lesson_start",revision:data.revision});renderLesson();}
     }catch(error){errorStatus(error,()=>acknowledge(receipt,result));}finally{finishWork(generation);}
   }
   function renderSummary(lesson){
+    if(practice){renderPracticeSummary(lesson,data.skill==="speech");return;}
     currentSummary=lesson;stopAudio();setView("summary");feedbackVisible=false;const main=$("board-play");main.replaceChildren();
     const panel=node("article",undefined,"lesson-summary"),title=node("h1",t("done"));
-    panel.append(node("span",t("chapter")+" "+(lesson.chapter||Math.floor(lesson.index/8)+1),"lesson-kicker"),title,node("p",t("practised")+": "+(lesson.name||familyName(lesson.family)),"lesson-muted"));
+    panel.append(node("span",t("chapter")+" "+(lesson.chapter||Math.floor(lesson.index/8)+1),"lesson-kicker"),title,node("p",t("practised")+": "+(practice?familyName(lesson.family):lesson.name||familyName(lesson.family)),"lesson-muted"));
     statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*(lesson.correct??lesson.attempts-lesson.errors)/lesson.attempts):null},t("lessonResult"));
     if(data.backlog?.due)panel.append(node("p",t("backlogNote"),"lesson-muted"));
-    const ai=node("section");ai.id="lesson-summary-ai";panel.append(ai);
+    const ai=node("section");ai.id=domId("lesson-summary-ai");panel.append(ai);
     const actions=node("div",undefined,"lesson-summary-actions");
     if(data.roundReady)actions.append(button(t("continueChapter"),()=>sendAction({action:"continue_round",revision:data.revision},false)));
     else if(data.nodes.some(n=>n.state==="current"))actions.append(button(t("resume"),()=>{renderList();startLesson();}));
@@ -333,13 +391,13 @@
     await sendPending();
   }
   async function sendPending(){
-    if(!pending||working)return;working=true;const generation=ownerGeneration;status(t("saving"));
+    if(!pending||working)return;beginWork();const generation=ownerGeneration;status(t("saving"));
     for(const el of $("board-play").querySelectorAll(".lesson-answer-form input,.lesson-answer-form textarea,.lesson-answer-form button"))el.disabled=true;
     const submission=pending;
     try{data=await request(submission.body,false,submission.owner);pending=null;persistPending();
       const receipt=data.lastReceipt||{requestId:submission.body.requestId,question:submission.question,lesson:submission.lesson,selected:submission.body.selected,feedback:data.feedback};
       if(visible()&&view!=="list")renderReceipt(receipt);else if(visible())renderList();
-      document.dispatchEvent(new CustomEvent("lexi:progress",{detail:{source:"board"}}));
+      document.dispatchEvent(new CustomEvent("lexi:progress",{detail:{source:namespace}}));
     }catch(error){
       if(error.message==="account_changed")return;
       try{if(!await reconcile()){
@@ -350,7 +408,7 @@
     }finally{finishWork(generation);}
   }
   async function recoverPending(){
-    if(working)return;working=true;const generation=ownerGeneration;status(t("unknown"));
+    if(working)return;beginWork();const generation=ownerGeneration;status(t("unknown"));
     try{const found=await reconcile();if(found)return;
       if(!pending)return;
       const unchanged=data.lesson?.index===pending.lesson.index&&data.lesson?.at===pending.lesson.at;
@@ -358,24 +416,29 @@
     }catch(error){errorStatus(error,recoverPending);return;}finally{finishWork(generation);}
     if(pending)await sendPending();
   }
+  function syncControls(){
+    $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(working||Boolean(pending)));
+    if(practice)$("board-map").querySelectorAll('.weak-skills input').forEach(el=>el.disabled=working||Boolean(pending));
+  }
+  function beginWork(){working=true;syncControls();}
   function finishWork(generation){
     if(generation!==ownerGeneration)return;
     working=false;
-    $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(Boolean(pending)));
+    syncControls();
     if(pauseAfterPending&&!pending){pauseAfterPending=false;pauseLesson(false);}
   }
   async function pauseLesson(showList=true){
     captureDraft();stopAudio();if(showList){view="list";if(data)renderList();}
     if(working||pending){pauseAfterPending=true;return;}
     if(!data?.lesson||data.lesson.paused)return;
-    working=true;const generation=ownerGeneration;
+    beginWork();const generation=ownerGeneration;
     if(showList&&visible())renderList();
     try{data=await request({action:"pause",revision:data.revision},document.visibilityState==="hidden");if(showList&&visible())renderList();}
     catch(error){if(showList)errorStatus(error,open);}
     finally{finishWork(generation);}
   }
   async function sendAction(body,showQuestion){
-    if(working)return;working=true;const generation=ownerGeneration;status(t("loading"));
+    if(working)return;beginWork();const generation=ownerGeneration;status(t("loading"));
     try{data=await request(body);status("");if(!visible())return;
       if(showQuestion&&data.lastReceipt)renderReceipt(data.lastReceipt);
       else if(showQuestion&&data.lesson)renderLesson();else renderList();
@@ -384,10 +447,12 @@
       else errorStatus(error,()=>sendAction({...body,revision:data.revision},showQuestion));
     }finally{finishWork(generation);}
   }
-  async function open(){
+  async function open(skill=null){
     if(!visible()||working||window.LexiApp?.loggedIn()===false)return;
-    working=true;const generation=ownerGeneration;status(t("loading"));restorePending();
-    try{data=await request();status("");if(data.lastReceipt){pending=null;persistPending();renderReceipt(data.lastReceipt);}else renderList();}
+    beginWork();const generation=ownerGeneration;status(t("loading"));restorePending();
+    try{data=await request();
+      if(practice&&data.skills.includes(skill)&&skill!==data.skill)data=await request({action:"skill",skill,revision:data.revision,requestId:uuid()});
+      status("");if(data.lastReceipt){pending=null;persistPending();renderReceipt(data.lastReceipt);}else renderList();}
     catch(error){errorStatus(error,open);}finally{finishWork(generation);}
   }
   function leave(){
@@ -404,7 +469,7 @@
       else renderLesson({...currentLesson,name:familyName(currentLesson.family)},currentQuestion);
     }else if(previous==="summary"&&currentSummary)renderSummary(currentSummary);
     else if(data)renderList();
-    if(working)return;working=true;const generation=ownerGeneration;
+    if(working)return;beginWork();const generation=ownerGeneration;
     try{
       data=await request();if(!visible())return;
       if(previous==="summary"&&currentSummary){
@@ -415,5 +480,7 @@
       else renderList();
     }catch(error){errorStatus(error,changeLanguage);}finally{finishWork(generation);}
   }
-  window.lexiBoard={onOpen:open,onLeave:leave,onLanguageChange:changeLanguage,refresh:open};
-})();
+  return {onOpen:open,onLeave:leave,onLanguageChange:changeLanguage,refresh:open};
+}
+window.lexiBoard=createLessonController("board");
+window.lexiWeak=createLessonController("weak");
