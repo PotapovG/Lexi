@@ -68,6 +68,48 @@ class MediaTests(unittest.TestCase):
         h = Handler(); media.serve(h, "/exam-media/a1-02-dialogue.mp3")
         self.assertEqual(h.status, 404)
         self.assertEqual(h.response_headers["Cache-Control"], "no-store")
+
+    def test_audio_revision_changes_without_mutating_frozen_paper(self):
+        paper = {"id": "a1-01", "listening": [{"audioId": "a1-01-dialogue"},
+                 {"audioId": "a1-01-profiles"}, {"kind": "pictures"}]}
+        frozen = copy.deepcopy(paper)
+        self.value["audio"]["a1-01-pictures.mp3"] = {"sha256": "a" * 64}
+        first = media.versioned_paper(paper)
+        self.assertEqual(first["listening"][0]["audioVersion"], self.info["sha256"])
+        self.assertEqual(first["listening"][2]["audioVersion"], "a" * 64)
+        self.assertNotIn("audioVersion", first["listening"][1])
+        self.value["audio"][self.name] = {"sha256": "b" * 64}
+        updated = media.versioned_paper(paper)
+        self.assertEqual(updated["listening"][0]["audioVersion"], "b" * 64)
+        self.assertEqual(paper, frozen)
+
+    def test_foreign_engine_cannot_be_reused_or_packaged(self):
+        generator = builder.generator
+        pocket = {"engine": generator.ENGINE, "source": "same-script", "variants": {}}
+        self.assertTrue(generator.cached_clip_matches(pocket, "same-script", {}, "sentences"))
+        self.assertFalse(generator.cached_clip_matches(pocket, "same-script", {}, "turns"))
+        self.assertFalse(generator.cached_clip_matches(pocket, "changed", {}, "sentences"))
+        self.assertFalse(generator.cached_clip_matches(pocket, "same-script", {"segment": 1}, "sentences"))
+        for engine in ("openai/gpt-4o-mini-tts-2025-12-15", "unknown", None):
+            receipt = dict(pocket, engine=engine)
+            self.assertFalse(generator.cached_clip_matches(receipt, "same-script", {}, "sentences"))
+            with self.assertRaisesRegex(ValueError, "unapproved speech engine"):
+                builder.encode_audio(self.root, "a1-01-dialogue", receipt)
+
+    def test_speech_pause_tuning_cannot_rewrite_words_or_questions(self):
+        generator = builder.generator
+        source = "Με λένε Έλενα και μένω στη Λάρνακα."
+        key = generator.digest(generator.PREFIX + "eleni\n" + source)
+        tuned = "Με λένε: Έλενα, και μένω στη Λάρνακα."
+        self.assertEqual(generator.spoken_text("eleni", source, {key: tuned}), tuned)
+        syllables = source.replace("Έλενα", "Έ-λενα")
+        self.assertEqual(generator.spoken_text("eleni", source, {key: syllables}), syllables)
+        for changed in (source.replace("Έλενα", "Λίνα"), source.replace("μένω", "μενω"), source + ";"):
+            with self.assertRaisesRegex(ValueError, "only pause punctuation"):
+                generator.spoken_text("eleni", source, {key: changed})
+        receipt = {"engine": generator.ENGINE, "source": "same", "renderings": {key: tuned}}
+        self.assertFalse(generator.cached_clip_matches(receipt, "same", {}, "sentences"))
+        self.assertTrue(generator.cached_clip_matches(receipt, "same", {}, "sentences", {key: tuned}))
     def test_content_version_required_and_all_assets_present(self):
         paper = {"id": "a1-01", "listening": [
             {"audioId": "a1-01-dialogue"}, {"audioId": "a1-01-profiles"},
@@ -144,7 +186,7 @@ class MediaTests(unittest.TestCase):
                 stream.writeframes(data)
             source = builder.generator.digest(builder.generator.PREFIX +
                 json.dumps([(question["voice"], question["text"])], ensure_ascii=False, separators=(",", ":")))
-            path.with_suffix(".json").write_text(json.dumps({"source": source, "engine": "test"}))
+            path.with_suffix(".json").write_text(json.dumps({"source": source, "engine": builder.generator.ENGINE}))
             encoded[audio_id + ".mp3"] = {"sha256": hashlib.sha256(data).hexdigest()}
         paper = {"id": "a1-01", "listening": [{}, {}, {"questions": questions}]}
         return paper, encoded, frames
@@ -181,6 +223,15 @@ class MediaTests(unittest.TestCase):
         (self.root / "audio" / self.name).write_bytes(b"x" * len(self.data))
         with self.assertRaisesRegex(ValueError, "previous asset changed"):
             builder.verify_preserved(self.root, self.value)
+
+    def test_picture_composition_cannot_hide_foreign_voice(self):
+        paper, encoded, _ = self._picture_sources()
+        receipt = self.root / "wav/a1-01-picture-1.json"
+        data = json.loads(receipt.read_text())
+        data["engine"] = "openai/gpt-4o-mini-tts-2025-12-15"
+        receipt.write_text(json.dumps(data))
+        with self.assertRaisesRegex(ValueError, "unapproved picture speech engine"):
+            builder.compose_picture_wave(paper, self.root, encoded)
 
 if __name__ == "__main__":
     unittest.main()

@@ -61,6 +61,8 @@ def check_png(path):
     return dimensions
 
 def encode_audio(media, audio_id, receipt):
+    if receipt.get("engine") not in (generator.ENGINE, SEQUENCE_ENGINE):
+        raise ValueError("unapproved speech engine: " + audio_id)
     wav = media / "wav" / (audio_id + ".wav")
     info = wav_info(wav)
     target = media / "audio" / (audio_id + ".mp3")
@@ -94,6 +96,8 @@ def compose_picture_wave(paper, media, audio_infos):
         clip_id = question["audioId"]
         source = media / "wav" / (clip_id + ".wav")
         source_receipt = json.loads(source.with_suffix(".json").read_text())
+        if source_receipt.get("engine") != generator.ENGINE:
+            raise ValueError("unapproved picture speech engine: " + clip_id)
         segments = [(question["voice"], question["text"])]
         expected_source = generator.digest(generator.PREFIX +
             json.dumps(segments, ensure_ascii=False, separators=(",", ":")))
@@ -198,6 +202,8 @@ def main():
     for audio_id, segments in generator.jobs(papers):
         wav = media / "wav" / (audio_id + ".wav")
         receipt = json.loads(wav.with_suffix(".json").read_text())
+        if receipt.get("engine") != generator.ENGINE:
+            raise ValueError("exam speech must use approved Pocket voices: " + audio_id)
         expected = generator.digest(generator.PREFIX +
             json.dumps(segments, ensure_ascii=False, separators=(",", ":")))
         if receipt.get("source") != expected:

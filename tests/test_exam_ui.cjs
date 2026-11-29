@@ -15,7 +15,7 @@ const clone=x=>JSON.parse(JSON.stringify(x));
 const assets=new Set(["styles.css","exam_ui.css","exam_ui.js","greek_input.js","greek_input.css","ui.js"]);
 const names=["Άννα","Νίκος","Ελένη"];
 const people=names.map((name,i)=>({id:"p"+i,name}));
-const listening=[0,1].map(index=>({id:"listening"+(index+1),audioId:"fixture-"+index,speakers:people,
+const listening=[0,1].map(index=>({id:"listening"+(index+1),audioId:"fixture-"+index,audioVersion:"a".repeat(64),speakers:people,
   facts:people.map((person,i)=>({id:"l"+index+"f"+i,text:"Μένει στην πόλη "+(i+1)+"."}))}));
 listening.push({id:"pictures",kind:"pictures",audioId:"fixture-pictures",atlas:"daily",items:Array.from({length:8},(_,i)=>({id:"scene"+i,tile:i})),
   questions:Array.from({length:5},(_,i)=>({id:"pic"+i}))});
@@ -76,7 +76,7 @@ async function go(page,index){await by(page,"step-"+index).click();await page.lo
 (async()=>{
  await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
  const base="http://127.0.0.1:"+server.address().port;
- const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+ const browser=await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.LEXI_BROWSER_CHANNEL?{channel:process.env.LEXI_BROWSER_CHANNEL}:{})});
  const context=await browser.newContext({viewport:{width:1280,height:1000},locale:"en",colorScheme:"light"});
  await context.addInitScript(()=>{
    window.micMode="granted";window.stoppedTracks=0;
@@ -213,6 +213,16 @@ async function go(page,index){await by(page,"step-"+index).click();await page.lo
   const resumedAt=await page.evaluate(()=>window.resumedAt),offsetEvents=await page.evaluate(()=>window.offsetEvents);
   assert.ok(resumedAt>=pausedPosition-.03,"two reloads before Play preserve the unfinished listening position: "+JSON.stringify({pausedPosition,savedPosition1,savedPosition2,savedPosition3,resumedAt,offsetEvents}));
   assert.equal(calls.filter(x=>x.body?.action==="listen_start").length,onePermit,"reload resumes the same unfinished permit");
+  await page.waitForFunction(()=>document.querySelector("audio").currentTime>.8);
+  await by(page,"listen-listening1").click();
+  run.paper.listening[0].audioVersion="b".repeat(64);
+  await page.reload();await by(page,"resume-"+run.id).click();await page.locator('[data-exam-task="0"]').waitFor();
+  assert.match(await page.locator("audio").getAttribute("src"),new RegExp("\\?v="+"b".repeat(64)+"$"),"replacement recording has a distinct cache URL");
+  await page.evaluate(()=>{window.replacedAt=null;document.querySelector("audio").addEventListener("playing",()=>window.replacedAt=document.querySelector("audio").currentTime,{once:true});});
+  await by(page,"listen-listening1").click();await page.waitForFunction(()=>window.replacedAt!==null);
+  assert.ok(await page.evaluate(()=>window.replacedAt)<.2,"old recording position is not applied to a replacement voice");
+  assert.equal(calls.filter(x=>x.body?.action==="listen_start").length,onePermit,"replacement preserves the unfinished permit");
+  assert.equal(run.listening.listening1.used,1,"replacement does not reset server listening count");
   await page.waitForFunction(()=>document.querySelector("audio").currentTime>.8);
   const errorPosition=await page.locator("audio").evaluate(audio=>{
     audio.pause();audio.dispatchEvent(new Event("error"));

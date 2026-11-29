@@ -163,10 +163,10 @@
       "sha256": "ba603195f9d2ea16e5594ced45a9c89f7e4bd0da033a8593c8df4812831ff0d9"
     },
     "a1-03-dialogue.mp3": {
-      "bytes": 1154924,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 96.163,
-      "sha256": "529b88e654002913ae776cbe63e54f194b08fb43a56b94882c77e44a5ed084e0"
+      "bytes": 881900,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 73.4,
+      "sha256": "0e7facc7d2d853e275dd5b075daa7014ad8d55a6ad25fa40d8df72a174735869"
     },
     "a1-03-picture-1.mp3": {
       "bytes": 40940,
@@ -244,10 +244,10 @@
       "sha256": "06c75bcfeb4d69b4e6ce03716918d3a52f5cf223ae47486b46b787c0b10bb955"
     },
     "a1-04-dialogue.mp3": {
-      "bytes": 911852,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 75.91,
-      "sha256": "2a2c26bd732cb8575ce8d9a909f0242b8597a66212b2818a4c006342e6c3c397"
+      "bytes": 591308,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 49.2,
+      "sha256": "090bc5fc9e81a09cf0e3f69650acd6ca4e690c44aba89c23bacfdcf5252a99ab"
     },
     "a1-04-picture-1.mp3": {
       "bytes": 70604,
@@ -325,10 +325,10 @@
       "sha256": "66e3d2d60003cd4ce62251649375f8458b567bd3819e3a186d39505ce159302b"
     },
     "a1-05-dialogue.mp3": {
-      "bytes": 885932,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 73.738,
-      "sha256": "5c53b48f78bc5fbcc236863145d9a04ef2b52fa1f50df8c7c52b583a0fdfa9e8"
+      "bytes": 642284,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 53.44,
+      "sha256": "eaba6285811d0957bf0a5ffe59a408bf50d703384dee286aa7e8d88677545deb"
     },
     "a1-05-picture-1.mp3": {
       "bytes": 51308,
@@ -400,16 +400,16 @@
       "sha256": "bcdd47b74f13b4ea30695b873a1155342eed0b7cf4e9f374c35d433e80448b0f"
     },
     "a1-05-profiles.mp3": {
-      "bytes": 762668,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 63.474,
-      "sha256": "4e10ca674fd1677da6efed2f5efeea0e34e6bdaa66a8e56c57a2a1d4456c89e8"
+      "bytes": 581228,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 48.36,
+      "sha256": "c334f6d85c9cba37860b0de4fa8ba40b9c95505e8dd05ddaee51f65eac4da56c"
     },
     "a1-06-dialogue.mp3": {
-      "bytes": 867500,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 72.193,
-      "sha256": "e30ffb7c683fdbaf673aeeec49e4d115af708dd15bfaaff15f1848d8bd7a83de"
+      "bytes": 627884,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 52.24,
+      "sha256": "6e6a34f5d621b136d96d5721089ae58216744f667788aac8af6ef0758f89b9a2"
     },
     "a1-06-picture-1.mp3": {
       "bytes": 39788,
@@ -724,10 +724,10 @@
       "sha256": "a5496cd670116d984ebabb04298b84f1e837ce378229d7a727c88a86efed1419"
     },
     "a1-09-profiles.mp3": {
-      "bytes": 799532,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 66.54,
-      "sha256": "1d965c35e9d6e4e01c539546fb12bbee18b6f920c9f679733042d57350a595c6"
+      "bytes": 583244,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 48.52,
+      "sha256": "38198eb0ba7dca3bcf4e07a1d5d14eb1c9001b75853f63846977710b5bc12116"
     },
     "a1-10-dialogue.mp3": {
       "bytes": 657548,
@@ -1372,10 +1372,10 @@
       "sha256": "ecfa229e9fc024697fd8827a3930f6ed0829939e7c9e2b5dd6eff5636648ae54"
     },
     "a1-17-profiles.mp3": {
-      "bytes": 762092,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 63.42,
-      "sha256": "801ecffab765c677ecb3b6bcd5a3fc284067a6f567b09a76b94b19a46a0db428"
+      "bytes": 630188,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 52.44,
+      "sha256": "5fa74ebcd7747830034afe26a552f7b47d9ac7657c8396a8d84ce72f7969ee7a"
     },
     "a1-18-dialogue.mp3": {
       "bytes": 633644,
@@ -1453,10 +1453,10 @@
       "sha256": "53043f1ffdb9ba2a0c5853bd92318277769ecd88bd63f33b59dcc7eb78f3deed"
     },
     "a1-18-profiles.mp3": {
-      "bytes": 826892,
-      "engine": "openai/gpt-4o-mini-tts-2025-12-15",
-      "seconds": 68.828,
-      "sha256": "9f667b2a6b21df688505dbbd90767b9d27a2974fbc9aea67ae4d1bafe5eee2b1"
+      "bytes": 614924,
+      "engine": "myned-ai/pocket-tts-greek",
+      "seconds": 51.16,
+      "sha256": "7747a6ea7977fb96ffd79df8b26710ae300ea7263d286889c32589e8b6aa0f94"
     },
     "a1-19-dialogue.mp3": {
       "bytes": 657548,
