@@ -23,7 +23,7 @@ for element in ("culture-start","culture-review","culture-exam","culture-status"
 assert 'id="culture-exam" disabled' in html, "no mock exam before secure session #39"
 for marker in (
     'window.lexiCultureBridge=', 'start:options=>startQuiz(',
-    'for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture"])',
+    'for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture","exam"])',
     'scope:"culture"', 'q.kind==="culture"', 'result.optionTranslations',
     'state.settings?.scope==="culture"', 'state.settings.srsOptIn'
 ):

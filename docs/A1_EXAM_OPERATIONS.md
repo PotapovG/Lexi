@@ -192,9 +192,14 @@ different spoken situations and answer choices. Voices are synthetic.
 
 Generate the independently authored listening scripts explicitly with
 `scripts/generate_exam_audio.py` in the installed offline Greek Pocket runtime.
-The web service never imports that model or starts synthesis. First turns name
+Eight final clips use one-time pre-rendered OpenAI built-in voices after
+source-fidelity review; the others use Pocket. Each audio entry records its
+engine provenance. This does not add a live Speech API dependency to Lexi.
+The web service never imports a synthesis model or starts synthesis. First turns name
 their speakers naturally; very short phrases are grouped with an adjacent
-sentence by the same speaker. Check audio fidelity before release: synthesis
+sentence by the same speaker. The deterministic seed overrides are in `content/exams/audio_variants.json`;
+cache fingerprints bind the exact model/configuration/preset audio. Check
+audio fidelity before release: synthesis
 and ASR can both confuse names, numbers and factual verbs.
 
 After review, encode and fingerprint the external assets:

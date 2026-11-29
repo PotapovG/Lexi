@@ -63,7 +63,7 @@ def main():
             target.chmod(0o644)
             encoding_receipt.write_text(json.dumps({"source":stamp})+"\n")
         if target.stat().st_size < 1000: raise ValueError("empty encoded audio: "+audio_id)
-        manifest["audio"][target.name] = {"bytes":target.stat().st_size,"sha256":file_hash(target),"seconds":round(seconds,3)}
+        manifest["audio"][target.name] = {"bytes":target.stat().st_size,"sha256":file_hash(target),"seconds":round(seconds,3),"engine":receipt.get("engine","unspecified")}
     for atlas in ("daily","city","leisure","home"):
         path = media/"images"/(atlas+".png")
         width,height = check_png(path)
