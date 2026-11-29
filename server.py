@@ -1035,6 +1035,11 @@ def _board_materials():
 def board_read(db,uid,lang):
     result=_board.board_get(db,uid,lang,*_board_materials())
     result["lastReceipt"]=_receipts.pending(db,uid,"board")
+    if not result["lastReceipt"] and result.get("lesson"):
+        run_id=result["lesson"].get("runId")
+        db.execute("""UPDATE learning_feedback_pending SET scope_id=''
+            WHERE user_id=? AND namespace='board' AND scope_id=?""",(uid,"run:"+run_id))
+        result["lastReceipt"]=_receipts.pending(db,uid,"board")
     return result
 
 
@@ -1048,6 +1053,20 @@ def board_write(db,uid,body):
         active=state.get("active")
         original=(_board._view(state,revision,lang).get("lesson") if active else None)
         result=_board.board_action(db,uid,lang,body,mark,_board_materials())
+        if body.get("action")=="scope":
+            # Park unread feedback with its lesson, alongside the frozen run.
+            # An answer in another selected chapter must not overwrite it.
+            updated,_,_=_board._load(db,uid)
+            run_id=(updated.get("active") or {}).get("runId")
+            pending=_receipts.pending(db,uid,"board")
+            if pending and pending.get("runId")!=run_id:
+                db.execute("""UPDATE learning_feedback_pending SET scope_id=?
+                    WHERE user_id=? AND namespace='board' AND scope_id=''""",
+                    ("run:"+pending["runId"],uid))
+            if run_id:
+                db.execute("""UPDATE learning_feedback_pending SET scope_id=''
+                    WHERE user_id=? AND namespace='board' AND scope_id=?""",
+                    (uid,"run:"+run_id))
         receipt=None
         if body.get("action") in ("answer","skip") and active:
             _evidence.record(db,uid,active,body,result,token)
@@ -1122,7 +1141,7 @@ def progress_scopes(db,uid):
     state,_,_=_board._load(db,uid)
     lessons=state.get("lessons",[])
     active=state.get("active")
-    records=lessons+([active] if active else [])
+    records=lessons+([active] if active else [])+list(state.get("parkedLessons",{}).values())
     board={"lessonsCompleted":len(lessons),
            "answers":sum(x.get("attempts",0) for x in records),
            "correct":sum(x.get("correct",0) for x in records),
@@ -1343,7 +1362,7 @@ class Handler(BaseHTTPRequestHandler):
         if path.startswith('/pronunciation/'):
             return self.send_pronunciation(path[len('/pronunciation/'):],head=True)
         files = {"/":"index.html","/index.html":"index.html",
-                 "/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
+                 "/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/chapter_picker.js":"chapter_picker.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
         filename = files.get(path)
         if filename:
             file = ROOT / filename
@@ -1674,7 +1693,7 @@ class Handler(BaseHTTPRequestHandler):
                  listeningByChapter={str(n):sum(x["chapter"]==n for x in LISTEN_CARDS) for n in range(1,21)},
                  printedUnits=20,reviewUnits=[5,10,15,20],pdfOffset=2,
                  pagePrecision="approximate",source="Verified printed unit start/end and pedagogy from uploaded Patakis PDF; independently authored practice questions, approximate within-unit page anchors"),new,uid)
-        files={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
+        files={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/chapter_picker.js":"chapter_picker.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
         file=files.get(path)
         if file:
             b=(ROOT/file).read_bytes()

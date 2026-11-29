@@ -50,6 +50,33 @@ Active time is approximate server event time, capped at 120 seconds per event.
 Paused intervals are excluded. The browser lifecycle should pause on leaving
 the lesson and stop its audio; a lost final request cannot prove exact time.
 
+## Selecting chapters
+
+The visible shared chapter picker accepts one chapter, an inclusive range or an
+arbitrary set. Its available IDs come from the existing catalog. An empty set
+can be saved but cannot start a lesson. Selection itself grants no completion.
+New lessons use only selected chapters at or before their current chapter;
+review, Life scenes and vocabulary/distractor pools follow the same filter.
+The course visits unfinished selected chapters in ascending order.
+
+Existing `chapterLimit` snapshots retain their original cursor and in-flight
+questions; the API exposes their equivalent selection. On explicit selection,
+an included active lesson continues unchanged. An excluded lesson is paused and
+parked by stable index, preserving its run ID, items, language, grades, timing
+and unread answer feedback. Returning restores it. Completed lessons, ordinary
+attempts and SRS are untouched, and guided totals include parked answers.
+
+A narrowly selected chapter may lack material for an existing lesson slot.
+Such slots are recorded as unavailable, without completion credit or borrowed
+material from unselected chapters. The learner sees an explanatory notice and
+can proceed to available work. Changing scope recomputes availability. This
+particularly matters for review chapters that normally draw on earlier chapters.
+
+The new scope and renderer contracts are covered by `test_chapter_scope.py`
+and `test_chapter_picker.cjs`, including real catalog completion, sparse scopes,
+park/resume, six interface locales and phone widths. Localized UI labels are
+not a claim of independent native-speaker review.
+
 ## Compatibility and review
 
 New lesson runs have a stable random runId; legacy started runs receive a
