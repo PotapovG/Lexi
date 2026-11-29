@@ -1074,7 +1074,7 @@ def board_write(db,uid,body,namespace="board"):
                    _board._view(state,revision,lang)).get("lesson") if active else None)
         result=(_weak.action(db,uid,lang,body,mark,_board_materials()) if practice else
                 _board.board_action(db,uid,lang,body,mark,_board_materials()))
-        if body.get("action") in ("scope","skill"):
+        if body.get("action") in ("scope","skill","skills"):
             # Park unread feedback with its lesson, alongside the frozen run.
             # An answer in another selected chapter must not overwrite it.
             updated,_,next_active=load_state()
