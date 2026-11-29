@@ -1558,10 +1558,13 @@
         if(answer)choose(-1,answer);
       };
       field.addEventListener("keydown",event=>{
+        if(event.isComposing)return;
         if(event.key==="Enter"){event.preventDefault();send();}
       });
       submit.addEventListener("click",send);
-      answers.append(field,submit);
+      answers.append(field);
+      if(window.LexiGreekInput)answers.append(window.LexiGreekInput.attach(field));
+      answers.append(submit);
       return;
     }
     answers.classList.remove("typed-grammar");
@@ -1779,7 +1782,7 @@
          sessionId:state.remoteSessionId,deviceId};
     state.pendingAnswer={index,overrideSelected,requestId,body:immutableBody};
     persistActiveSession();
-    const buttons=Array.from($("answers").children);buttons.forEach(b=>b.disabled=true);
+    const buttons=Array.from($("answers").querySelectorAll("button,input,textarea,select"));buttons.forEach(b=>b.disabled=true);
     try{
       const result=await api("answer",{method:"POST",
         headers:{"Content-Type":"application/json"},

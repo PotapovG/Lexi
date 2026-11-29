@@ -82,7 +82,9 @@
     input.addEventListener("keydown",event=>{if(event.key==="Enter"&&!event.shiftKey&&!event.isComposing){event.preventDefault();form.requestSubmit();}});
     actions.append(submit,button(t("toLessons"),()=>window.LexiApp?.setPage("board"),"secondary life-secondary"));
     const panel=text("section",undefined,"life-answer-feedback");panel.hidden=true;panel.setAttribute("role","status");panel.setAttribute("aria-live","polite");
-    form.append(label,input,error,actions,panel);body.append(form);wrapper.append(body);root().append(wrapper);
+    form.append(label,input);
+    if(window.LexiGreekInput)form.append(window.LexiGreekInput.attach(input));
+    form.append(error,actions,panel);body.append(form);wrapper.append(body);root().append(wrapper);
     form.addEventListener("submit",event=>{event.preventDefault();if(busy||currentReceipt)return;
       if(!input.value.trim()){error.textContent=t("emptyAnswer");error.hidden=false;return;}
       if(!pending)pending={owner:window.LexiApp?.accountKey(),body:{revision:current.revision,id:current.id,answer:input.value.trim(),requestId:uuid(),lang:lang()}};

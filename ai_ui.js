@@ -636,7 +636,9 @@
   function field(label,id,value,onInput){
     const group=el("div",undefined,"lexi-ai-field"),caption=el("label",label),input=el("textarea");
     caption.htmlFor=id;input.id=id;input.value=value||"";input.lang="el";input.dir="ltr";input.maxLength=2000;input.rows=3;
-    input.dataset.aiFocus=id;input.addEventListener("input",()=>onInput(input.value));group.append(caption,input);return group;
+    input.dataset.aiFocus=id;input.addEventListener("input",()=>onInput(input.value));group.append(caption,input);
+    if(window.LexiGreekInput)group.append(window.LexiGreekInput.attach(input));
+    return group;
   }
   function controls(ctx,kind){
     const wrap=el("div",undefined,"lexi-ai-recorder"),media=ctx.media?.kind===kind?ctx.media:null;
