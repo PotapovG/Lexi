@@ -354,6 +354,10 @@ function createLessonController(namespace="board") {
     if(working)return;working=true;const generation=ownerGeneration;status(t("saving"));
     try{if(receipt?.requestId)data=await request({action:"ack_feedback",requestId:receipt.requestId,revision:data.revision});
       feedbackVisible=false;pending=null;persistPending();status("");
+      // A learner may return to setup or another page while the ACK is in flight.
+      // Preserve that navigation; finishWork will pause the same saved run.
+      if(!visible())return;
+      if(view==="list"){renderList();return;}
       if(result.lessonComplete)renderSummary(result.lessonComplete);
       else {if(data.lesson?.paused)data=await request({action:"lesson_start",revision:data.revision});renderLesson();}
     }catch(error){errorStatus(error,()=>acknowledge(receipt,result));}finally{finishWork(generation);}

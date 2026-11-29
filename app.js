@@ -934,11 +934,12 @@
   async function enterLearning(){
     show("auth-gate",false);window.LexiUI.shell("loading");
     try{
-      if(!await loadProfile())return;
+      if(!await loadProfile(null,accountEpoch,true))return;
       const examRestored=await restoreCultureExam();
       if(!examRestored)await restoreActiveSession();
       if(new URLSearchParams(location.search).has("exam"))setPage("exam");
       else if(!state.deadline)setPage(initialPage());
+      window.LexiUI.shell("ready");
     }catch(error){window.LexiUI.shell("error",enterLearning);}
   }
   async function copyAccessCode(){
@@ -2288,7 +2289,7 @@
       txt("leader-enrollment-hint",t("failed")+err.message);
     }finally{button.disabled=false;}
   }
-  async function loadProfile(suppliedProfile=null,epoch=accountEpoch){
+  async function loadProfile(suppliedProfile=null,epoch=accountEpoch,deferReady=false){
     let profile=suppliedProfile;
     if(!profile){
       try{profile=await api("profile");}
@@ -2299,7 +2300,7 @@
     }
     if(epoch!==accountEpoch)return false;
     state.profile=profile;state.loggedIn=Boolean(profile.registered);
-    window.LexiUI.shell("ready");
+    if(!deferReady||!state.loggedIn)window.LexiUI.shell("ready");
     if(state.loggedIn){
       txt("student-avatar",profile.avatar||"λ");txt("student-nickname",profile.nickname);
       showAccountCode("");show("auth-gate",false);refreshStats();
@@ -2496,11 +2497,12 @@
       try{
         if(!state.catalog){state.catalog=await api("catalog");renderChapters();}
         if(!state.topicCatalog){state.topicCatalog=await api("topics");renderTopics();renderVerbReference();renderVerbStageSummary();}
-        if(!await loadProfile())return;
+        if(!await loadProfile(null,accountEpoch,true))return;
         const examRestored=await restoreCultureExam();
         if(!examRestored)await restoreActiveSession();
         if(new URLSearchParams(location.search).has("exam"))setPage("exam");
-      else if(!state.deadline)setPage(initialPage());
+        else if(!state.deadline)setPage(initialPage());
+        window.LexiUI.shell("ready");
       }catch(error){window.LexiUI.shell("error",finishStartup);}
     }
     await finishStartup();

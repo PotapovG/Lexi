@@ -38,8 +38,35 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     const saved=await read(),run=saved.lesson.runId,receipt=saved.lastReceipt.requestId;
     await back();await skill("grammar");await scope("6");await start();await back();
     await skill("words");await scope("1,3,6");assert.equal((await read()).lesson.runId,run);
-    await start();assert.equal((await read()).lastReceipt.requestId,receipt);await play.locator(".lesson-next").click();await back();
-    await page.reload();await page.locator('.tabs > button[data-page="weak"]').click();await home.locator(".weak-skills").waitFor();
+    await start();assert.equal((await read()).lastReceipt.requestId,receipt);
+    // Returning to setup while the acknowledgement response is delayed must
+    // not let the response reopen the question or lose the saved position.
+    let releaseAck,ackHeld;
+    const ackGate=new Promise(resolve=>{releaseAck=resolve;});
+    const ackReady=new Promise(resolve=>{ackHeld=resolve;});
+    await page.route('**/api/weak',async route=>{
+      if(route.request().postDataJSON()?.action!=="ack_feedback")return route.continue();
+      const response=await route.fetch();ackHeld();await ackGate;await route.fulfill({response});
+    });
+    await play.locator(".lesson-next").click();await ackReady;
+    await play.locator(".lesson-play-top button").click();await home.waitFor({state:"visible"});
+    releaseAck();await page.waitForFunction(()=>!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
+    await home.waitFor({state:"visible"});assert.equal((await read()).lastReceipt,null);
+    await page.unroute('**/api/weak');
+    // Keep navigation inert until old-session recovery has finished; a fast
+    // tab click must not be overwritten by a late startup redirect.
+    let releaseStartup,startupHeld;
+    const startupGate=new Promise(resolve=>{releaseStartup=resolve;});
+    const startupReady=new Promise(resolve=>{startupHeld=resolve;});
+    await page.route('**/api/session',async route=>{
+      if(route.request().method()!=="GET")return route.continue();
+      const response=await route.fetch();startupHeld();await startupGate;await route.fulfill({response});
+    });
+    await page.reload();await startupReady;
+    assert.equal(await page.locator('.site').evaluate(el=>el.inert),true,"startup recovery keeps navigation inert");
+    releaseStartup();await page.waitForFunction(()=>!document.querySelector('.site').inert);
+    await page.unroute('**/api/session');
+    await page.locator('.tabs > button[data-page="weak"]').click();await home.locator(".weak-skills").waitFor();
     assert.equal((await read()).lesson.runId,run,"reload preserves run");
     for(const width of [320,390,1280])for(const locale of ["ru","en","zh","ar","es","pt"]){
       await page.setViewportSize({width,height:900});await page.locator("#lang").selectOption(locale);
