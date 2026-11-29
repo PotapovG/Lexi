@@ -17,6 +17,9 @@ RECIPROCAL_WEIGHTS = {"understanding": 25, "meaning": 25, "interaction": 20, "re
 RECIPROCAL_DIALOGUE_LIMIT = 1200
 RECIPROCAL_SPEAKING_LIMIT = MAX_EXAM_OUTPUT_TOKENS
 RECIPROCAL_PROMPT_BYTES = 720
+DIALOGUE_COVERAGE_POLICY = "intro_coverage_v1"
+INTRO_QUESTIONS = {"name": "Πώς σε λένε;", "origin": "Από πού είσαι;"}
+INTRO_BOTH = "Πώς σε λένε και από πού είσαι;"
 NEUTRAL_ACKNOWLEDGEMENTS = ("", "Μάλιστα.", "Καταλαβαίνω.", "Ας το πούμε πιο απλά.")
 LOCALES = {"ru", "en", "zh", "ar", "es", "pt"}
 
@@ -321,6 +324,35 @@ final recall prompt. The conversation is private raw ASR: never request a transc
 check, correction or confirmation from the learner.
 """
 
+# The compound introduction is shared by all 20 authored papers. Track each
+# learner fact separately; questions about the partner are not self-answers.
+COVERAGE_INSTRUCTIONS = """
+The server chooses the next authored goal after a successful answer. Do not
+return to an earlier fulfilled goal. Only clarify a genuinely unanswered
+part of the current goal. If introEvidence is in the schema, give separately
+the learner's own name and place of origin, using an exact short quotation
+of their self-answer from answer or history. Use an empty string for a
+missing fact. Never quote a question, the partner's reply, or an origin
+mentioned for someone else as the learner's own origin. An already known
+introduction fact need not be supplied again. The server tracks both facts
+and chooses the missing question even if advanceGoal is false.
+"""
+
+def _covered_policy(payload):
+    return payload.get("dialoguePolicy") == DIALOGUE_COVERAGE_POLICY
+
+
+def _compound_intro(payload):
+    return (_covered_policy(payload)
+            and payload["goal"]["id"] == "s1"
+            and _plain(INTRO_BOTH) in _plain(payload["goal"]["prompt"]))
+
+
+def _known_intro(payload):
+    return {key for entry in payload["history"]
+            for key in entry.get("introCovered", []) if key in INTRO_QUESTIONS}
+
+
 RECIPROCAL_SPEAKING_INSTRUCTIONS = BASE + """
 Assess a reciprocal A1 dialogue, using the actual examiner prompt and raw ASR response
 for each of the six conversation turns, then a final spoken recall. No transcript was
@@ -371,10 +403,16 @@ def reciprocal_request(kind, payload):
                    "allowedAcknowledgements": list(NEUTRAL_ACKNOWLEDGEMENTS)}
         fact_answer = obj({"factId": {"type": "string", "enum": ids},
                            "questionEvidence": string(240)})
-        schema = obj({"acknowledgement": {"type": "string", "enum": list(NEUTRAL_ACKNOWLEDGEMENTS)},
+        properties = {"acknowledgement": {"type": "string", "enum": list(NEUTRAL_ACKNOWLEDGEMENTS)},
                       "factAnswers": array(fact_answer, 3),
-                      "advanceGoal": {"type": "boolean"}, "nextPrompt": string(240)})
-        return RECIPROCAL_DIALOGUE_INSTRUCTIONS, context, schema, RECIPROCAL_DIALOGUE_LIMIT
+                      "advanceGoal": {"type": "boolean"}, "nextPrompt": string(240)}
+        instructions = RECIPROCAL_DIALOGUE_INSTRUCTIONS
+        if _covered_policy(payload):
+            instructions += COVERAGE_INSTRUCTIONS
+        if _compound_intro(payload):
+            context["knownIntroduction"] = sorted(_known_intro(payload))
+            properties["introEvidence"] = obj({key: string(240) for key in INTRO_QUESTIONS})
+        return instructions, context, obj(properties), RECIPROCAL_DIALOGUE_LIMIT
     count = payload["conversationTurns"]
     context = {**common, "goals": payload["goals"], "conversationTurns": count,
                "minQuestions": payload["minQuestions"], "minRecallFacts": payload["minRecallFacts"],
@@ -417,7 +455,9 @@ def _safe_next_prompt(text):
 def reciprocal_validate(kind, value, payload):
     facts = _fact_map(payload)
     if kind == "dialogue":
-        _keys(value, ["acknowledgement", "factAnswers", "advanceGoal", "nextPrompt"])
+        intro = _compound_intro(payload)
+        _keys(value, ["acknowledgement", "factAnswers", "advanceGoal", "nextPrompt",
+                      *(["introEvidence"] if intro else [])])
         if value["acknowledgement"] not in NEUTRAL_ACKNOWLEDGEMENTS or type(value["advanceGoal"]) is not bool:
             raise ValueError("invalid_model_result")
         if not isinstance(value["factAnswers"], list) or len(value["factAnswers"]) > 3:
@@ -439,11 +479,36 @@ def reciprocal_validate(kind, value, payload):
         # Never let a positive continuation decision turn a generic nonanswer into success.
         empty_answer = nonanswer(payload["transcript"])
         advance = value["advanceGoal"] and not empty_answer
+        next_prompt = value["nextPrompt"]
+        coverage = {}
+        if intro:
+            evidence = value["introEvidence"]
+            _keys(evidence, INTRO_QUESTIONS)
+            known = _known_intro(payload)
+            sources = [payload["transcript"], *(turn["transcript"] for turn in payload["history"])]
+            for key, quote in evidence.items():
+                _text(quote, 240, empty=True)
+                if not quote.strip():
+                    continue
+                if (not any(quote in source for source in sources)
+                        or nonanswer(quote) or re.search(r"[;?\u037e]", quote)):
+                    raise ValueError("ungrounded_model_result")
+                known.add(key)
+            missing = [key for key in INTRO_QUESTIONS if key not in known]
+            advance = not missing
+            coverage["introCovered"] = sorted(known)
+            if not payload["lastConversationTurn"]:
+                next_prompt = (payload["nextGoal"]["prompt"] if advance else
+                               INTRO_QUESTIONS[missing[0]] if len(missing) == 1 else INTRO_BOTH)
+        elif _covered_policy(payload) and advance and not payload["lastConversationTurn"]:
+            # The model may acknowledge and answer a reciprocal question, but
+            # cannot select a previously fulfilled topic as the next goal.
+            next_prompt = payload["nextGoal"]["prompt"]
         acknowledgement = "Ας το πούμε πιο απλά." if empty_answer else value["acknowledgement"]
         reply = " ".join(part for part in [acknowledgement,
                          *(facts[key]["statement"] for key in selected)] if part)
-        return {**value, "acknowledgement": acknowledgement, "advanceGoal": advance, "reply": reply,
-                "disclosedFactIds": selected}
+        return {**value, **coverage, "acknowledgement": acknowledgement, "advanceGoal": advance,
+                "nextPrompt": next_prompt, "reply": reply, "disclosedFactIds": selected}
     _keys(value, ["criteria", "turns", "questions", "recall", "corrections", "summary", "nextSteps"])
     _criteria(value["criteria"], RECIPROCAL_WEIGHTS)
     _common(value, 10)

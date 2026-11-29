@@ -86,6 +86,8 @@ class ReciprocalProvider(Provider):
                 "factAnswers":[{"factId":QUESTION_FACTS[i],"questionEvidence":QUESTION_QUOTES[i]}] if i<5 else [],
                 "advanceGoal":True,
                 "nextPrompt":"" if context["lastConversationTurn"] else context["nextGoal"]["prompt"]}
+            if "introEvidence" in schema["properties"]:
+                value["introEvidence"] = {"name":"Με λένε Πέτρο","origin":"είμαι από την Ελλάδα"}
         else:
             value = reciprocal_assessment(context)
         return value, {"input_tokens":10,"output_tokens":10}
@@ -309,6 +311,44 @@ class ReciprocalRubricTests(unittest.TestCase):
         self.assertFalse(result["advanceGoal"])
         self.assertEqual(result["acknowledgement"], "Ας το πούμε πιο απλά.")
 
+    def test_compound_introduction_uses_grounded_missing_facts(self):
+        paper = exam_content.get_paper("a1-02")["speaking"]
+        policy = exam_ai.DIALOGUE_COVERAGE_POLICY
+        payload = {"lang":"ru",**paper,"history":[],"prompt":paper["opening"],
+            "transcript":"Με λένε Γιώργο και είμαι από τη Ρωσία. Εσύ από πού είσαι;",
+            "goal":paper["goals"][0],"nextGoal":paper["goals"][1],
+            "lastConversationTurn":False,"dialoguePolicy":policy}
+        value = {"acknowledgement":"Μάλιστα.","factAnswers":[{"factId":"origin","questionEvidence":"Εσύ από πού είσαι;"}],
+                 "advanceGoal":False,"nextPrompt":"Από πού είσαι;",
+                 "introEvidence":{"name":"Με λένε Γιώργο","origin":"είμαι από τη Ρωσία"}}
+        _, context, schema, _ = exam_ai.request("dialogue", payload)
+        self.assertIn("introEvidence",schema["properties"])
+        self.assertEqual(context["knownIntroduction"],[])
+        result = exam_ai.validate("dialogue",value,payload)
+        self.assertEqual(result["reply"],"Μάλιστα. Είμαι από την Ιταλία.")
+        self.assertTrue(result["advanceGoal"])
+        self.assertEqual(result["nextPrompt"],paper["goals"][1]["prompt"])
+        partial = {**payload,"transcript":"Με λένε Γιώργο. Εσύ από πού είσαι;"}
+        partial_value = {**value,"advanceGoal":True,"introEvidence":{"name":"Με λένε Γιώργο","origin":""}}
+        result = exam_ai.validate("dialogue",partial_value,partial)
+        self.assertFalse(result["advanceGoal"])
+        self.assertEqual(result["introCovered"],["name"])
+        self.assertEqual(result["nextPrompt"],"Από πού είσαι;")
+        with self.assertRaisesRegex(ValueError,"ungrounded"):
+            exam_ai.validate("dialogue",{**partial_value,"introEvidence":{"name":"Με λένε Γιώργο","origin":"Εσύ από πού είσαι;"}},partial)
+        followup = {**partial,"prompt":result["nextPrompt"],"transcript":"Από τη Ρωσία.",
+                    "history":[{"transcript":partial["transcript"],"prompt":partial["prompt"],
+                                "reply":result["reply"],"introCovered":result["introCovered"]}]}
+        result = exam_ai.validate("dialogue",{**partial_value,"factAnswers":[],
+                    "introEvidence":{"name":"","origin":"Από τη Ρωσία"}},followup)
+        self.assertTrue(result["advanceGoal"])
+        self.assertEqual(result["nextPrompt"],paper["goals"][1]["prompt"])
+        later = {**payload,"goal":paper["goals"][1],"nextGoal":paper["goals"][2],
+                 "transcript":"Μένω στο κέντρο."}
+        result = exam_ai.validate("dialogue",{"acknowledgement":"Μάλιστα.","factAnswers":[],
+                    "advanceGoal":True,"nextPrompt":"Από πού είσαι;"},later)
+        self.assertEqual(result["nextPrompt"],paper["goals"][2]["prompt"])
+
     def test_next_prompt_allows_one_question_and_brief_invitation(self):
         paper = reciprocal_paper()["speaking"]
         payload = {"lang":"ru",**paper,"history":[],"prompt":paper["opening"],
@@ -383,7 +423,8 @@ class ReciprocalBudgetEnvelopeTests(unittest.TestCase):
                     for goal in range(6):
                         payload = {**common,"history":history[:turn],"prompt":history[turn]["prompt"],
                             "transcript":transcript,"goal":speaking["goals"][goal],
-                            "nextGoal":speaking["goals"][min(goal+1,5)],"lastConversationTurn":turn==5}
+                            "nextGoal":speaking["goals"][min(goal+1,5)],"lastConversationTurn":turn==5,
+                            "dialoguePolicy":exam_ai.DIALOGUE_COVERAGE_POLICY}
                         with self.subTest(paper=paper["id"],kind="dialogue",turn=turn,goal=goal):
                             self.assertLessEqual(exam_ai.reservation("dialogue",payload),limit)
 

@@ -141,6 +141,9 @@
 .lexi-exam .exam-history-entry small{color:var(--muted);font-size:.875rem}
 .lexi-exam .exam-history-prompt,.lexi-exam .exam-history-reply{padding-inline-start:.75rem;border-inline-start:2px solid var(--line)}
 .lexi-exam .exam-latest-exchange{display:grid;gap:.4rem;padding:1rem 1.15rem;border:1px solid var(--line);border-radius:.8rem;margin-block:1rem;background:var(--bg)}
+/* The expanded history already contains the latest exchange. Hide its
+   compact preview while open, including from the accessibility tree. */
+.lexi-exam .exam-history[open]+.exam-latest-exchange{display:none}
 .lexi-exam .exam-answer-sent{color:var(--muted);font-size:.875rem;line-height:1.6}
 .lexi-exam .exam-answer-sent::before{content:'✓ ';color:var(--good,#267448)}
 .lexi-exam .exam-recall-question{border-inline-start-color:var(--good,#267448)}

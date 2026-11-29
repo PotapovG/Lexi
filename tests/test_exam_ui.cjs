@@ -320,7 +320,15 @@ async function go(page,index){await by(page,"step-"+index).click();await page.lo
     assert.equal(await by(page,"confirm-turn").count(),0,"no confirmation step");
     assert.match(await page.locator(".exam-latest-exchange").innerText(),/Голосовой ответ отправлен/);
     if(turn<6)assert.equal(await page.locator(".exam-latest-exchange .exam-history-reply").isVisible(),true,"the partner's response is visible");
-    if(turn===0){await page.locator("#lang").selectOption("en");await page.locator("#lang").selectOption("ru");}
+    if(turn===0){
+      const history=page.locator(".exam-history");
+      await history.locator("summary").click();
+      assert.equal(await history.locator(".exam-history-reply").last().isVisible(),true,"expanded history shows the latest reply");
+      assert.equal(await page.locator(".exam-latest-exchange").isVisible(),false,"expanded history must not duplicate its latest reply");
+      await history.locator("summary").click();
+      assert.equal(await page.locator(".exam-latest-exchange .exam-history-reply").isVisible(),true,"collapsed history restores the compact preview");
+      await page.locator("#lang").selectOption("en");await page.locator("#lang").selectOption("ru");
+    }
   }
   assert.equal(run.speaking.turn,7);
   assert.equal(calls.filter(x=>x.body?.action==="confirm_turn").length,0);
