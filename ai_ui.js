@@ -1142,7 +1142,7 @@
   }
   async function openCompletion(event){
     const detail=event.detail||{},runId=detail.runId||detail.lesson?.runId;
-    const host=document.getElementById("lesson-summary-ai");
+    const host=document.getElementById(detail.hostId||"lesson-summary-ai");
     if(!host||!runId||!app()?.loggedIn?.())return;
     // The board replaces its result DOM while translating the same lesson.
     // Reattach the existing owner/run context so drafts, conversation identity
@@ -1173,7 +1173,7 @@
   }
   document.addEventListener("lexi:lesson-complete",openCompletion);
   document.addEventListener("lexi:page-leave",()=>suspend(current));
-  document.addEventListener("lexi:page-enter",event=>{if(event.detail?.page==="board"&&current?.host.isConnected&&!current.host.parentElement?.closest("[hidden]"))resumeContext(current);});
+  document.addEventListener("lexi:page-enter",event=>{if(["board","weak"].includes(event.detail?.page)&&current?.host.isConnected&&!current.host.parentElement?.closest("[hidden]"))resumeContext(current);});
   document.addEventListener("lexi:logout",()=>destroy(true));
   document.addEventListener("visibilitychange",()=>{
     if(document.hidden)suspend(current);

@@ -146,7 +146,7 @@ async function testAccountSwitch(browser){
 }
 
 (async () => {
-  const browser = await chromium.launch({headless:true,args:["--no-sandbox"]});
+  const browser = await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.LEXI_BROWSER_CHANNEL?{channel:process.env.LEXI_BROWSER_CHANNEL}:{})});
   const context = await browser.newContext({viewport:{width:1280,height:900},locale:"en",colorScheme:"light"});
   const page = await context.newPage();
   const errors = [];
@@ -385,35 +385,11 @@ async function testAccountSwitch(browser){
     await noOverflow("vocabulary feedback");
 
     await page.evaluate(()=>window.LexiApp.setPage("life"));
-    await page.locator(".life-adventure-card .life-continue").waitFor();
-    await page.locator(".life-adventure-card .life-continue").click();
-    await page.locator("#life-answer").waitFor();
-    const lifeBefore=(await api("stats")).data.progressScopes.life.attempts;
-    const sceneId=(await page.evaluate(()=>JSON.parse(sessionStorage.getItem("lexi-life-scene-v1")).id));
-    let lifeDropped=false,lifePosts=0;
-    const dropLife=async route=>{
-      const request=route.request(),body=request.method()==="POST"?request.postDataJSON():null;
-      if(body?.answer){lifePosts++;if(!lifeDropped){lifeDropped=true;const response=await route.fetch();assert.equal(response.status(),200);return route.abort("failed");}}
-      return route.continue();
-    };
-    await page.route("**/greek/api/life/scene?*",dropLife);
-    await page.locator("#life-answer").fill("δοκιμή");
-    await page.locator(".life-answer-form button[type=submit]").click();
-    await page.locator(".life-answer-feedback .life-continue").waitFor();
-    assert.equal(lifePosts,1);
-    assert.equal(await page.locator("#life-answer").isDisabled(),true,"revealed Life answer is final");
-    assert.equal((await api("stats")).data.progressScopes.life.attempts,lifeBefore+1);
-    await page.locator(".life-answer-feedback .life-continue").click();
-    await page.waitForFunction(oldId=>{
-      const pending=document.querySelector(".life-answer-feedback:not([hidden])");
-      const saved=JSON.parse(sessionStorage.getItem("lexi-life-scene-v1")||"null");
-      return !pending&&(!saved||saved.id!==oldId);
-    },sceneId);
-    assert.equal((await api("stats")).data.progressScopes.life.attempts,lifeBefore+1,"deferral cannot grade again");
-    await page.unroute("**/greek/api/life/scene?*",dropLife);
-    await noOverflow("Life receipt and deferral");
+    await page.locator('#weak-map input[value="writing"]:checked').waitFor();
+    assert.equal(await page.locator("#life-view").isVisible(),false,"legacy Life route uses the common skill trainer");
+    await noOverflow("Weak Points legacy route");
 
-    await page.evaluate(()=>window.LexiApp.setPage("practice"));
+    await page.evaluate(()=>window.LexiApp.setPage("practice",{legacyRun:true}));
     await page.locator("#start").click();
     await page.locator("#quiz").waitFor({state:"visible"});
     let hiddenAnswerCalls=0;

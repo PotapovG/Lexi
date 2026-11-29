@@ -1328,5 +1328,16 @@ body.lesson-active .site-header{height:70px;border-bottom:0}
 .chapter-options{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
 .chapter-option{position:relative;min-width:0;min-height:44px;padding:0}
 .chapter-option input{position:absolute;opacity:0;width:1px;height:1px}
-.chapter-option:has(input:checked){background:var(--accent);color:var(--accent-text)}
+.site .chapter-picker .chapter-option:has(input:checked){background:var(--accent);color:var(--accent-text)}
 @media(min-width:600px){.chapter-options{grid-template-columns:repeat(10,minmax(0,1fr))}}
+.weak-skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;border:0;padding:0;margin:24px 0}
+.weak-skills legend{font-weight:650;margin-bottom:12px}
+.weak-skill{display:flex;align-items:center;gap:10px;min-height:60px;padding:14px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:var(--panel);color:var(--text)}
+.weak-skill:has(input:checked){border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.weak-skill:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:3px}
+.weak-skill input{flex:0 0 auto;accent-color:var(--accent)}
+.weak-skill span{overflow-wrap:anywhere}
+.weak-reading-texts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.weak-reading-texts article{padding:16px;border:1px solid var(--line);border-radius:12px;line-height:1.7}
+#weak-speech-run{display:block;max-width:100%;margin:16px 0}
+@media(max-width:600px){.weak-skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.weak-skill{padding:9px;gap:6px;font-size:13px}.weak-skill input{width:14px;margin:0}.weak-reading-texts{grid-template-columns:1fr}}

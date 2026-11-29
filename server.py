@@ -26,6 +26,7 @@ import study_tracks as _tracks
 import practice_games as _games
 import greek_life as _life
 import board_course as _board
+import weak_practice as _weak
 import verb_phrase
 import personalized
 import accepted_glosses
@@ -1032,41 +1033,63 @@ def _board_materials():
             lambda gr:_word_audio.lookup(gr,listening))
 
 
-def board_read(db,uid,lang):
-    result=_board.board_get(db,uid,lang,*_board_materials())
-    result["lastReceipt"]=_receipts.pending(db,uid,"board")
+def board_read(db,uid,lang,namespace="board"):
+    practice=namespace=="weak"
+    result=(_weak.get(db,uid,lang,_board_materials()) if practice else
+            _board.board_get(db,uid,lang,*_board_materials()))
+    if practice:
+        caps=_ai_routes.engine(sys.modules[__name__]).capabilities(uid)
+        if caps["features"].get("reading") or caps["features"].get("dialogue"):
+            result["skills"].append("speech")
+            result["speechRuns"]=_weak.speech_runs(db,uid,result["selectedChapters"])
+    result["lastReceipt"]=_receipts.pending(db,uid,namespace)
     if not result["lastReceipt"] and result.get("lesson"):
         run_id=result["lesson"].get("runId")
         db.execute("""UPDATE learning_feedback_pending SET scope_id=''
-            WHERE user_id=? AND namespace='board' AND scope_id=?""",(uid,"run:"+run_id))
-        result["lastReceipt"]=_receipts.pending(db,uid,"board")
+            WHERE user_id=? AND namespace=? AND scope_id=?""",(uid,namespace,"run:"+run_id))
+        result["lastReceipt"]=_receipts.pending(db,uid,namespace)
     return result
 
 
-def board_write(db,uid,body):
-    lang=body.get("lang","ru")
-    if body.get("action")=="ack_feedback":
-        ack=_receipts.acknowledge(db,uid,"board",body.get("requestId"))
-        return dict(board_read(db,uid,lang),**ack)
-    def perform(token):
+def board_write(db,uid,body,namespace="board"):
+    practice=namespace=="weak"
+    if practice:_ai_routes.engine(sys.modules[__name__])
+    def load_state():
+        if practice:
+            state,revision=_weak._load(db,uid)
+            return state,revision,_weak.active(state)
         state,revision,_=_board._load(db,uid)
-        active=state.get("active")
-        original=(_board._view(state,revision,lang).get("lesson") if active else None)
-        result=_board.board_action(db,uid,lang,body,mark,_board_materials())
-        if body.get("action")=="scope":
+        return state,revision,state.get("active")
+    lang=body.get("lang","ru")
+    if practice and body.get("action")=="skill" and body.get("skill")=="speech":
+        caps=_ai_routes.engine(sys.modules[__name__]).capabilities(uid)
+        if not any(caps["features"].get(k) for k in ("reading","dialogue")):
+            raise ValueError("ai_feature_disabled")
+    if body.get("action")=="ack_feedback":
+        ack=_receipts.acknowledge(db,uid,namespace,body.get("requestId"))
+        return dict(board_read(db,uid,lang,namespace),**ack)
+    def perform(token):
+        state,revision,active=load_state()
+        original=((_weak._view(state,revision,lang,_board_materials()) if practice else
+                   _board._view(state,revision,lang)).get("lesson") if active else None)
+        result=(_weak.action(db,uid,lang,body,mark,_board_materials()) if practice else
+                _board.board_action(db,uid,lang,body,mark,_board_materials()))
+        if body.get("action") in ("scope","skill"):
             # Park unread feedback with its lesson, alongside the frozen run.
             # An answer in another selected chapter must not overwrite it.
-            updated,_,_=_board._load(db,uid)
-            run_id=(updated.get("active") or {}).get("runId")
-            pending=_receipts.pending(db,uid,"board")
+            updated,_,next_active=load_state()
+            run_id=(next_active or {}).get("runId")
+            if practice and not run_id:
+                run_id=(result.get("lastCompletedLesson") or {}).get("runId")
+            pending=_receipts.pending(db,uid,namespace)
             if pending and pending.get("runId")!=run_id:
                 db.execute("""UPDATE learning_feedback_pending SET scope_id=?
-                    WHERE user_id=? AND namespace='board' AND scope_id=''""",
-                    ("run:"+pending["runId"],uid))
+                    WHERE user_id=? AND namespace=? AND scope_id=''""",
+                    ("run:"+pending["runId"],uid,namespace))
             if run_id:
                 db.execute("""UPDATE learning_feedback_pending SET scope_id=''
-                    WHERE user_id=? AND namespace='board' AND scope_id=?""",
-                    (uid,"run:"+run_id))
+                    WHERE user_id=? AND namespace=? AND scope_id=?""",
+                    (uid,namespace,"run:"+run_id))
         receipt=None
         if body.get("action") in ("answer","skip") and active:
             _evidence.record(db,uid,active,body,result,token)
@@ -1077,20 +1100,24 @@ def board_write(db,uid,body):
                      "lesson":{k:v for k,v in (original or {}).items() if k!="question"},
                      "feedback":result.get("feedback"),"revision":result["revision"]}
         else:
-            updated,_,_=_board._load(db,uid)
-            _evidence.begin(db,uid,updated.get("active"))
+            updated,_,next_active=load_state()
+            _evidence.begin(db,uid,next_active)
         _evidence.prune(db,uid)
         return result,receipt
-    result=_receipts.commit(db,uid,"board",body,perform,
+    result=_receipts.commit(db,uid,namespace,body,perform,
         scope_id="" if body.get("action") in ("answer","skip") else None)
     # A replay retains its original feedback while returning today's course
     # position. Another tab may have advanced or paused after the first commit.
     if result.get("replayed"):
-        fresh=board_read(db,uid,lang)
+        fresh=board_read(db,uid,lang,namespace)
         fresh.update({k:result[k] for k in ("feedback","lastReceipt","requestId","replayed") if k in result})
         result=fresh
     elif "lastReceipt" not in result:
-        result["lastReceipt"]=_receipts.pending(db,uid,"board")
+        result["lastReceipt"]=_receipts.pending(db,uid,namespace)
+    if practice:
+        fresh=board_read(db,uid,lang,namespace)
+        fresh.update({k:result[k] for k in ("feedback","lastReceipt","requestId","replayed") if k in result})
+        result=fresh
     return result
 
 
@@ -1149,7 +1176,7 @@ def progress_scopes(db,uid):
            "unverifiedOrSkipped":sum(x.get("skips",0) for x in records),
            "reviewDue":sum(bool(x.get("due")) for x in state.get("backlog",{}).values()),
            "destination":"board"}
-    life={"attempts":0,"correct":0,"errors":0,"unverified":0,"skipped":0,"destination":"life"}
+    life={"attempts":0,"correct":0,"errors":0,"unverified":0,"skipped":0,"destination":"weak"}
     for row in db.execute("SELECT data FROM learning_tracks WHERE user_id=? AND name='life'",(uid,)):
         values=json.loads(row["data"]).get("results",{}).values()
         for item in values:
@@ -1163,9 +1190,13 @@ def progress_scopes(db,uid):
         vocabulary["correct"]+=row["correct"]
         vocabulary["reviewDue"]+=int(row["miss_debt"]>0)
         vocabulary["practicedWords"]+=1
+    practice, _ = _weak._load(db,uid)
+    practice_records=practice["results"]+[c["active"] for c in practice["contexts"].values() if c.get("active")]
+    weak={key:sum(r.get(key,0) for r in practice_records) for key in ("attempts","correct","errors")}
+    weak["destination"]="weak"
     return {"countsAreAdditive":False,"quizCoverage":"scored_book_cards",
             "quizIncludesBoardQuizAnswers":True,
-            "board":board,"life":life,"vocabulary":vocabulary}
+            "board":board,"life":life,"vocabulary":vocabulary,"weak":weak}
 
 
 def stats(user_id,scope="book"):
@@ -1555,7 +1586,7 @@ class Handler(BaseHTTPRequestHandler):
                  nickname=account["nickname"] if account else None,
                  accountKey=profile_owner_key(uid) if account else None,
                  avatar=pseudonym(uid)["avatar"] if account else None),new,token)
-        if path in ("/api/culture/exam","/api/quiz","/api/capacity","/api/stats","/api/leaderboard","/api/vocab/lesson","/api/personalized/status","/api/srs/status","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board") and not account:
+        if path in ("/api/culture/exam","/api/quiz","/api/capacity","/api/stats","/api/leaderboard","/api/vocab/lesson","/api/personalized/status","/api/srs/status","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board","/api/weak") and not account:
             return self.send_json(401,{"error":"login_required"},new,token)
         if path=="/api/culture/exam":
             qp=parse_qs(urlparse(self.path).query)
@@ -1565,11 +1596,11 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_json(200,output,new,uid)
             except ValueError:
                 return self.send_json(400,{"error":"invalid exam request"},new,uid)
-        if path=="/api/board":
+        if path in ("/api/board","/api/weak"):
             qp=parse_qs(urlparse(self.path).query)
             language=qp.get("lang",["ru"])[0]
             with conn() as db:
-                result=board_read(db,uid,language)
+                result=board_read(db,uid,language,"weak" if path=="/api/weak" else "board")
             return self.send_json(200,result,new,uid)
         if path=="/api/session":
             with conn() as db:result=_lesson_sync.read(db,uid)
@@ -1709,7 +1740,7 @@ class Handler(BaseHTTPRequestHandler):
             return _ai_routes.post(self,sys.modules[__name__],path)
         if path not in ("/api/culture/exam","/api/answer","/api/leaderboard/join","/api/leaderboard/leave",
                          "/api/auth/register","/api/auth/login","/api/auth/logout",
-                         "/api/vocab/answer","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board"):
+                         "/api/vocab/answer","/api/session","/api/tracks/anki","/api/tracks/route","/api/tracks/likes","/api/tracks/periptero","/api/life","/api/life/scene","/api/board","/api/weak"):
             self.close_connection=True  # Avoid leaving unread POST bodies on reused HTTP/1.1 connections.
             return self.send_json(404,{"error":"not found"})
         if self.headers.get("Origin") != ORIGIN:
@@ -1751,9 +1782,9 @@ class Handler(BaseHTTPRequestHandler):
                 with conn() as db:
                     result=_culture_exam.action(db,uid,body,CULTURE_BY_ID,CULTURE_CONFIG)
                 return self.send_json(200,result,new,uid)
-            if path=="/api/board":
+            if path in ("/api/board","/api/weak"):
                 with conn() as db:
-                    result=board_write(db,uid,body)
+                    result=board_write(db,uid,body,"weak" if path=="/api/weak" else "board")
                 return self.send_json(200,result,new,uid)
             if path=="/api/session":
                 with conn() as db:result=_lesson_sync.action(db,uid,body)

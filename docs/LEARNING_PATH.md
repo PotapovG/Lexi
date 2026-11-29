@@ -6,6 +6,24 @@ family. It does not certify correspondence to an exact commercial-book page or
 independent linguistic review. IDs, canonical Greek text and historical grades
 are unchanged.
 
+## Optional skill practice
+
+Weak Points uses the same first-response engine and question renderer as guided
+lessons, with `learning_tracks(name='weak', lang='shared')` and its own receipt
+namespace. Each skill and exact chapter set has a saved active run and finite
+cycle; results never grant course completion. Batches contain up to twelve
+existing cards (all gaps of each dialogue remain ordered). Prior errors and
+unseen vocabulary determine order; the learner explicitly requests another
+batch, error repeat or new cycle. A scope with no eligible material is empty.
+
+Reading uses existing independently authored A1 passages and their objective
+comprehension scorer, without creating exam attempts. The existing content
+contract declares chapters 1–10 together, so all ten must be selected. Listening
+requires the existing ready Pocket files and never substitutes text tasks.
+Writing includes existing ordered phrases and Greek Life free-response scenes.
+The optional speech entry reuses the existing gated AI completion experience,
+owned recent evidence and selected chapter scope. No content/answer IDs change.
+
 ## Learning and progress contract
 
 Eight existing lesson slots remain in each chapter. A lesson draws only from

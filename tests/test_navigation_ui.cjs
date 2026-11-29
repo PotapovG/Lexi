@@ -55,7 +55,7 @@ function measureNavigation(){
   };
 }
 (async()=>{
-  const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+  const browser=await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.LEXI_BROWSER_CHANNEL?{channel:process.env.LEXI_BROWSER_CHANNEL}:{})});
   const context=await browser.newContext({viewport:{width:1280,height:900},locale:"ru",colorScheme:"light",reducedMotion:"reduce"});
   const page=await context.newPage(),errors=[];
   page.setDefaultTimeout(15000);
@@ -86,7 +86,7 @@ function measureNavigation(){
     await account.locator(":scope > summary").click();
     await page.locator("#theme-select").selectOption(theme);
     await account.locator(":scope > summary").click();
-    await page.locator('.tabs > .tab[data-page="vocab"]').click();
+    await openMore();await more.locator('.tab[data-page="vocab"]').click();
     await page.locator("#vocab-view").waitFor({state:"visible"});
     await page.locator("#vocab-topic option").first().waitFor({state:"attached"});
     await page.evaluate(()=>window.scrollTo(0,0));
@@ -101,7 +101,7 @@ function measureNavigation(){
     check(Math.abs(value.menu[edge]-value.anchor[edge])<=1.5,label+" popup follows logical end anchor",{menu:value.menu[edge],anchor:value.anchor[edge]});
     check(value.focus.visible&&value.focus.width>=2,label+" keyboard focus ring is visible",value.focus);
     check(value.focus.contrast>=3,label+" focus ring contrast >= 3",value.focus);
-    check(value.rows.length>=6,label+" existing menu destinations remain available",value.rows.length);
+    check(value.rows.length===3,label+" auxiliary menu destinations remain available",value.rows.length);
     for(const row of value.rows){
       check(row.contrast>=4.5,label+" "+row.page+" text contrast >= 4.5",row);
       check(row.rect.height>=44-.5,label+" "+row.page+" target remains at least 44px",row.rect.height);

@@ -29,3 +29,5 @@ python3 tests/test_content_guard.py
 python3 tests/test_selfhost.py
 ```
 The PR must include per-chapter/card-type counts, coverage goals, grammar limitations, content originality affirmation, and anything not reviewed. Tests are structural checks, **not linguistic or copyright certification**.
+
+- **Owner-approved replacement (2026-11-29, #106):** Weak Points replaces legacy Classic/Greek Life training entry points. The primary menu is Lessons, Flashcards, Weak Points and Exams; Culture remains under Exams. Reuse the existing catalogue, scoring, audio, receipts, chapter scope and progress. Preserve old results and saved-session compatibility. This authorizes the specified backend/UI changes and the normal reviewed two-slot release, without adding another independent trainer or changing AI gates.

@@ -190,7 +190,7 @@ def _scoped_quiz_options(q,card,chapter,cards,uid,pos,slot):
     pool=[c for c in cards if c["kind"] in kinds and c["id"]!=card["id"]
           and c.get("chapter",99)<=chapter and c.get("chapter",0)>0
           and (chapter>7 or c.get("source","original") in
-               ("original","original-from-book-syllabus"))]
+               ("original","original-from-book-syllabus","review-original"))]
     rng.shuffle(pool)
     pool.sort(key=lambda c:(c.get("chapter")!=card.get("chapter"),
                             c["kind"]!=card["kind"],
@@ -611,6 +611,82 @@ def _update_time(active):
         active["activeSeconds"]+=min(120,_elapsed(active["lastAt"],now))
     active["lastAt"]=now
 
+def answer_active(db,uid,s,body,scorer,extra_scorer=None):
+    """Shared first-response scoring, time and backlog contract for lessons/practice."""
+    action=body.get("action")
+    active=s.get("active")
+    if not active or active["paused"]:raise ValueError("no_active_lesson")
+    q=active["items"][active["at"]]
+    if body.get("questionId")!=q["id"] or body.get("lessonIndex")!=active["index"]:
+        raise ValueError("stale_track")
+    _update_time(active)
+    if action=="skip":
+        if not s.get("canSkip"):raise ValueError("skip_not_allowed")
+        feedback={"correct":False,"skipped":True,"unverified":True}
+        active["skips"]+=1
+        s["canSkip"]=False
+        active["at"]+=1
+    else:
+        selected=body.get("selected")
+        if not isinstance(selected,str) or len(selected)>500:raise ValueError("invalid_answer")
+        if q["type"]=="reading" and extra_scorer:
+            feedback=extra_scorer(q,selected)
+            s["canSkip"]=False
+        elif q["type"]=="life":
+            scene=greek_life.BY_ID[q["id"]]
+            result=life_answer_check.evaluate(selected,scene["accepted"],q["lang"])
+            feedback={"correct":result["correct"],"unverified":result["unverified"],
+                      "answer":result["closest"],"closestAnswer":result["closest"],
+                      "explanation":result["explanation"],"orthographyNote":result["orthographyNote"],
+                      "alternatives":list(life_answer_check.reviewed_answers(scene["accepted"])),
+                      "translation":scene_text(scene,"translation",q["lang"]),
+                      "translationLang":q["lang"]}
+            s["canSkip"]=bool(result["unverified"])
+        elif q["type"]=="lexicon":
+            if selected not in q["choices"]:raise ValueError("invalid_choice")
+            import vocab_lessons as vocab_mod
+            original=vocab_mod.VOCAB_BY_ID[q["id"]]
+            correct=tracks._normalized(selected)==tracks._normalized(original[q["lang"]])
+            feedback={"correct":correct,"answer":original[q["lang"]],
+                      "explanation":None if correct else
+                      _text(q["lang"],"lexicon_review")}
+            s["canSkip"]=False
+        else:
+            # Grammar-fill cards may use an authored free-text answer,
+            # with no multiple-choice options at all.
+            if (not q.get("typedAnswer") and q["kind"] not in ("order","accent")
+                    and selected not in _public_question(active).get("choices",[])):
+                raise ValueError("invalid_choice")
+            feedback=scorer(uid,{"id":q["id"],"direction":q["direction"],"lang":q["lang"],
+                          "selected":selected},injected_db=db)
+            s["canSkip"]=False
+        if q["kind"]=="dialogue":
+            q["revealedAnswer"]=feedback.get("answer",selected)
+            if q.get("activeGap",0)<q.get("gapCount",1)-1:
+                for key in ("dialogueFullTemplate","dialogueFullGlosses","dialogueFullLang"):
+                    feedback.pop(key,None)
+            feedback.update(activeGap=q.get("activeGap",0),gapCount=q.get("gapCount",1))
+        # One submission = one finalized question. The learner sees the
+        # correction, then moves on with Next; repeating the just-shown
+        # correct option is not evidence of learning. Incorrect items
+        # enter the durable review backlog for a *later* lesson.
+        if feedback["correct"]:
+            active["attempts"]+=1
+            active["correct"]+=1
+            _review_success(s,q)
+        elif feedback.get("unverified"):
+            # A creative phrasing may be valid Greek; neither score nor
+            # mistake debt is assigned to a verdict we cannot justify.
+            active["skips"]+=1
+        else:
+            active["attempts"]+=1
+            active["errors"]+=1
+            _record_error(s,q,active["chapter"])
+        active["at"]+=1
+        s["canSkip"]=False
+    return feedback
+
+
 def board_action(db,uid,lang,body,scorer,materials=None):
     if lang not in tracks.LANGUAGES:raise ValueError("invalid_language")
     if not db.in_transaction:db.execute("BEGIN IMMEDIATE")
@@ -658,6 +734,7 @@ def board_action(db,uid,lang,body,scorer,materials=None):
             while s["position"]<_cap(s)*PER_CHAPTER:
                 try:
                     s["active"]=_build_lesson(s,uid,lang,*materials)
+                    s["active"]["selectedChapters"]=chapter_scope.selected(s)
                     s["hasStarted"]=True
                     break
                 except ValueError as error:
@@ -682,76 +759,12 @@ def board_action(db,uid,lang,body,scorer,materials=None):
         if not active:raise ValueError("no_active_lesson")
         _update_time(active);active["paused"]=True
     elif action in ("answer","skip"):
-        active=s.get("active")
-        if not active or active["paused"]:raise ValueError("no_active_lesson")
-        q=active["items"][active["at"]]
-        if body.get("questionId")!=q["id"] or body.get("lessonIndex")!=active["index"]:
-            raise ValueError("stale_track")
-        _update_time(active)
-        if action=="skip":
-            if not s.get("canSkip"):raise ValueError("skip_not_allowed")
-            feedback={"correct":False,"skipped":True,"unverified":True}
-            active["skips"]+=1
-            s["canSkip"]=False
-            active["at"]+=1
-        else:
-            selected=body.get("selected")
-            if not isinstance(selected,str) or len(selected)>500:raise ValueError("invalid_answer")
-            if q["type"]=="life":
-                scene=greek_life.BY_ID[q["id"]]
-                result=life_answer_check.evaluate(selected,scene["accepted"],q["lang"])
-                feedback={"correct":result["correct"],"unverified":result["unverified"],
-                          "answer":result["closest"],"closestAnswer":result["closest"],
-                          "explanation":result["explanation"],"orthographyNote":result["orthographyNote"],
-                          "alternatives":list(life_answer_check.reviewed_answers(scene["accepted"])),
-                          "translation":scene_text(scene,"translation",q["lang"]),
-                          "translationLang":q["lang"]}
-                s["canSkip"]=bool(result["unverified"])
-            elif q["type"]=="lexicon":
-                if selected not in q["choices"]:raise ValueError("invalid_choice")
-                import vocab_lessons as vocab_mod
-                original=vocab_mod.VOCAB_BY_ID[q["id"]]
-                correct=tracks._normalized(selected)==tracks._normalized(original[q["lang"]])
-                feedback={"correct":correct,"answer":original[q["lang"]],
-                          "explanation":None if correct else
-                          _text(q["lang"],"lexicon_review")}
-                s["canSkip"]=False
-            else:
-                # Grammar-fill cards may use an authored free-text answer,
-                # with no multiple-choice options at all.
-                if (not q.get("typedAnswer") and q["kind"] not in ("order","accent")
-                        and selected not in _public_question(active).get("choices",[])):
-                    raise ValueError("invalid_choice")
-                feedback=scorer(uid,{"id":q["id"],"direction":q["direction"],"lang":q["lang"],
-                              "selected":selected},injected_db=db)
-                s["canSkip"]=False
-            if q["kind"]=="dialogue":
-                q["revealedAnswer"]=feedback.get("answer",selected)
-                if q.get("activeGap",0)<q.get("gapCount",1)-1:
-                    for key in ("dialogueFullTemplate","dialogueFullGlosses","dialogueFullLang"):
-                        feedback.pop(key,None)
-                feedback.update(activeGap=q.get("activeGap",0),gapCount=q.get("gapCount",1))
-            # One submission = one finalized question. The learner sees the
-            # correction, then moves on with Next; repeating the just-shown
-            # correct option is not evidence of learning. Incorrect items
-            # enter the durable review backlog for a *later* lesson.
-            if feedback["correct"]:
-                active["attempts"]+=1
-                active["correct"]+=1
-                _review_success(s,q)
-            elif feedback.get("unverified"):
-                # A creative phrasing may be valid Greek; neither score nor
-                # mistake debt is assigned to a verdict we cannot justify.
-                active["skips"]+=1
-            else:
-                active["attempts"]+=1
-                active["errors"]+=1
-                _record_error(s,q,active["chapter"])
-            active["at"]+=1
-            s["canSkip"]=False
+        feedback=answer_active(db,uid,s,body,scorer)
+        active=s["active"]
         if active["at"]>=len(active["items"]):
             complete=dict(index=active["index"],chapter=active["chapter"],family=active["family"],
                           name=active["name"],nameKey=active.get("nameKey"),
+                          selectedChapters=active.get("selectedChapters",list(range(1,active["chapter"]+1))),
                           runId=active.get("runId"),lang=active.get("lang",lang),
                           attempts=active["attempts"],errors=active["errors"],
                           correct=active["correct"],skips=active["skips"],

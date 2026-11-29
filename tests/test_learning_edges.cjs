@@ -47,7 +47,20 @@ async function focusBody(page){
   assert.equal(await page.evaluate(()=>document.activeElement===document.body),true);
 }
 async function nav(page,destination){
-  const tab=page.locator('.tab[data-page="'+destination+'"]');
+  if(destination==="practice"){
+    // Saved pre-migration sessions still use the legacy renderer internally.
+    await page.evaluate(()=>window.LexiApp.setPage("practice",{legacyRun:true}));
+    await page.locator("#practice-view").waitFor({state:"visible"});return;
+  }
+  if(destination==="life"){
+    await page.evaluate(()=>window.LexiApp.setPage("life"));
+    await page.locator("#weak-view").waitFor({state:"visible"});return;
+  }
+  if(destination==="culture"){
+    await page.evaluate(()=>window.LexiApp.setPage("culture"));
+    await page.locator("#culture-view").waitFor({state:"visible"});return;
+  }
+  const tab=page.locator('.tabs .tab[data-page="'+destination+'"]');
   if(!await tab.isVisible())await page.locator("#additional-modes > summary").click();
   await tab.click();await page.locator("#"+destination+"-view").waitFor({state:"visible"});
 }
@@ -103,7 +116,7 @@ async function assertBlockedStartup(page,retry,label){
   assert.equal(visible,0,label+": no premature learner view");
 }
 (async()=>{
-  const browser=await chromium.launch({headless:true,args:["--no-sandbox"]});
+  const browser=await chromium.launch({headless:true,args:["--no-sandbox"],...(process.env.LEXI_BROWSER_CHANNEL?{channel:process.env.LEXI_BROWSER_CHANNEL}:{})});
   const contexts=[],pages=[],errors=[],release=[];
   const makePage=async context=>{
     const page=await context.newPage();pages.push(page);page.setDefaultTimeout(15000);

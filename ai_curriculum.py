@@ -117,6 +117,7 @@ def build(app, snapshot, lang="ru"):
     chapter = int(snapshot["chapter"])
     if not 1 <= chapter <= 20:
         raise ValueError("invalid_chapter")
+    selected=set(snapshot.get("summary",{}).get("selectedChapters",range(1,chapter+1)))
     evidence = []
     targets = []
     for item in snapshot.get("evidence", [])[:64]:
@@ -124,7 +125,7 @@ def build(app, snapshot, lang="ru"):
         card_id = str(item.get("cardId", ""))
         card = app.book_or_audio_card(card_id)
         eligible = bool(card and not card_id.startswith("cyq_") and
-                        0 < int(card.get("chapter", 0)) <= chapter and
+                        int(card.get("chapter", 0)) in selected and
                         grammar_scope_guard.milestone(card) <= chapter)
         eid = "e" + str(item.get("ordinal", len(evidence)))
         fact = {
@@ -162,7 +163,7 @@ def build(app, snapshot, lang="ru"):
     seen = set()
     for cid in PILOT_IDS:
         card = app.book_or_audio_card(cid)
-        if not card or int(card.get("chapter", 99)) > chapter:
+        if not card or int(card.get("chapter", 99)) not in selected:
             continue
         if grammar_scope_guard.milestone(card) > chapter:
             continue

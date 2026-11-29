@@ -74,6 +74,9 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
       });
       assert.equal(colors.color,colors.text,"selected chip uses the theme's readable text color");
       assert.notEqual(colors.bg,"rgba(0, 0, 0, 0)");
+      const luminance=rgb=>rgb.match(/[\d.]+/g).slice(0,3).map(Number).map(v=>v/255).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4).reduce((sum,v,i)=>sum+v*[.2126,.7152,.0722][i],0);
+      const a=luminance(colors.color),b=luminance(colors.bg);
+      assert.ok((Math.max(a,b)+.05)/(Math.min(a,b)+.05)>=4.5,"selected chapter text has readable painted contrast");
     }
     const first=picker.locator('input[type="checkbox"]').first();
     await first.focus();const checked=await first.isChecked();await page.keyboard.press("Space");

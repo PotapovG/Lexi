@@ -123,7 +123,7 @@ def commit(db, uid, namespace, body, perform, scope_id=None):
     # Board replays always rebuild the live course view in server.py. Retain
     # only the original grade/feedback, not 64 copies of the full course map.
     stored = ({k: result[k] for k in ("revision", "feedback", "lastReceipt", "requestId")
-               if k in result} if namespace == "board" else result)
+               if k in result} if namespace in ("board", "weak") else result)
     db.execute("""INSERT INTO learning_action_receipts
         (user_id,namespace,request_id,request_hash,response,receipt,created_at)
         VALUES(?,?,?,?,?,?,?)""",

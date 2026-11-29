@@ -23,6 +23,7 @@ jobs:
           python3 tests/test_learning_audit.py
           python3 tests/test_learning_reliability.py
           python3 tests/test_chapter_scope.py
+          python3 tests/test_weak_practice.py
           python3 qa_lessons.py
           python3 qa_greek_life.py
           python3 qa_life_answer_check.py
@@ -168,6 +169,7 @@ jobs:
           python3 -c 'import urllib.request,time; exec("for _ in range(100):\n try:\n  urllib.request.urlopen(\"http://localhost:18560/health\",timeout=1); break\n except OSError: time.sleep(.1)\nelse: raise SystemExit(\"isolated server did not start\")")'
           node tests/test_navigation_ui.cjs
           node tests/test_chapter_picker.cjs
+          node tests/test_weak_practice.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
