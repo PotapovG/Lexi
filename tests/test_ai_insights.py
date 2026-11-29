@@ -97,6 +97,14 @@ class InsightsTests(IsolatedDatabase):
         self.seed(10,correct=True);self.seed()
         self.assertEqual(self.current()['context']['patterns'][0]['mode'],'consolidate')
         self.seed();self.assertEqual(self.current()['context']['patterns'][0]['mode'],'repair')
+    def test_changed_locale_never_uses_grammar_instruction_as_translation(self):
+        card=next(c for c in server.PRACTICE_ALL if c.get('group')=='possessive')
+        def bilingual(s):
+            s['evidence'][0]['result'].update(clozeGreek=card['prompt'].replace('___',card['correct']),
+                clozeTranslation='Проверенный исходный перевод.',clozeTranslationLang='ru')
+        self.seed(cards=[card],mutate=bilingual)
+        self.assertEqual(self.current('ru')['events'][0]['source']['translation'],'Проверенный исходный перевод.')
+        self.assertEqual(self.current('en')['events'][0]['source']['translation'],'')
     def test_contract_binds_examples_plan_counts_and_rejects_fabrication(self):
         self.seed(10);context=self.current()['context'];good=answer(context)
         result=insights.validate(good,context)

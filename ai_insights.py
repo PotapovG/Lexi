@@ -109,8 +109,12 @@ def _event(app, item, snapshot, run_id, completed, activity, lang):
     if card["kind"] == "listening":
         target = str(card.get("sourceId") or target)
     example = _text(result.get("clozeGreek") or card.get("gr") or card.get("accented"), 1000)
+    # On grammar/article/dialogue cards, card[locale] can be an instruction,
+    # not a translation of the Greek. Never present it as a bilingual example,
+    # including when the report locale differs from the recorded lesson.
     translation = _text(result.get("clozeTranslation") if result.get("clozeTranslationLang") == lang
-                        else card.get(lang), 700)
+                        else card.get(lang) if card["kind"] in
+                        ("word","number","lexicon","phrase","sentence","listening","accent") else None, 700)
     # Preserve dialogue context which the old summary dropped.
     lines = q.get("dialogueLines") or q.get("lines")
     prompt = "\n".join(lines) if isinstance(lines, list) and all(isinstance(x, str) for x in lines) else q.get("prompt")
