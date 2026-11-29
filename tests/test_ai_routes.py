@@ -74,6 +74,98 @@ class RoutesTests(unittest.TestCase):
         self.assertEqual(status,200)
         self.assertEqual(json.loads(body)["progressScope"],"guided_lessons")
         self.assertEqual(self.request("GET","/api/ai/jobs/nonexistent-job")[0],404)
+    def test_owner_approval_shared_with_exam_and_revocation(self):
+        import exam_service
+        service=server._lexi_ai_engine
+        service.config.stage="internal"
+        service.config.key="synthetic-not-a-secret"
+        service.config.cohort=frozenset({self.uid})
+        service.config.approvers=frozenset({self.uid})
+        service.config.features=frozenset({"summary","reading"})
+        service.config.speech_validated=False
+        with server.conn() as db:
+            student=server.auth.register(db,"synthetic-student","Synthetic learner","student-fixture")
+            stranger=server.auth.register(db,"synthetic-stranger","Synthetic stranger","stranger-fixture")
+        def headers(account,uid):
+            return {"Cookie":server.COOKIE+"="+account["token"],"X-Lexi-Owner":server.profile_owner_key(uid)}
+        learner=headers(student,"synthetic-student")
+        other=headers(stranger,"synthetic-stranger")
+        exam_saved=getattr(server,"_lexi_exam_engine",None)
+        config=exam_service.Config(stage="internal",key="synthetic-not-a-secret",
+            cohort=frozenset({self.uid}),approvers=frozenset({self.uid}),speech_validated=False)
+        exam=exam_service.Service(server.conn,server,self.tmp.name,config,start_workers=False)
+        server._lexi_exam_engine=exam
+        def get(path="/api/ai/access",hdr=None):
+            status,raw,_=self.request("GET",path,headers=hdr)
+            self.assertEqual(status,200,raw)
+            return json.loads(raw)
+        def post(body,hdr=None,expected=200):
+            status,raw,_=self.request("POST","/api/ai/access",body,headers=hdr)
+            self.assertEqual(status,expected,raw)
+            return json.loads(raw)
+        try:
+            self.assertEqual(self.request("GET","/api/ai/access",authorized=False)[0],401)
+            self.assertEqual(self.request("POST","/api/ai/access",{"action":"request"},headers={**learner,"Origin":"https://foreign.invalid"})[0],403)
+            self.assertEqual(self.request("POST","/api/ai/access",{"action":"request"},headers={**learner,"X-Lexi-Owner":"stale"})[0],409)
+            self.assertEqual(get(hdr=learner)["state"],"none")
+            self.assertFalse(get("/api/ai/capabilities",learner)["enabled"])
+            self.assertFalse(get("/api/exam/capabilities",learner)["enabled"])
+            self.assertEqual(post({"action":"request"},learner)["state"],"pending")
+            self.assertEqual(post({"action":"request"},learner)["state"],"pending")
+            self.assertNotIn("requests",get(hdr=learner))
+            self.assertNotIn("requests",get(hdr=other))
+            admin=get()
+            self.assertTrue(admin["admin"])
+            self.assertEqual(len(admin["requests"]),1)
+            row=admin["requests"][0]
+            self.assertEqual(row["nickname"],"Synthetic learner")
+            self.assertNotIn("owner",row)
+            approve={"action":"approve","id":row["id"],"revision":row["revision"]}
+            post(approve,learner,403)
+            post(approve,other,403)
+            self.assertFalse(get("/api/ai/capabilities",learner)["enabled"])
+            approved=post(approve)["requests"][0]
+            self.assertEqual(approved["state"],"approved")
+            self.assertEqual(post(approve)["requests"][0]["revision"],approved["revision"])
+            self.assertTrue(get("/api/ai/capabilities",learner)["features"]["summary"])
+            self.assertFalse(get("/api/ai/capabilities",learner)["features"]["reading"])
+            self.assertTrue(get("/api/exam/capabilities",learner)["enabled"])
+            self.assertFalse(get("/api/exam/capabilities",learner)["audio"])
+            self.assertFalse(get("/api/ai/capabilities",other)["enabled"])
+            self.assertFalse(get(hdr=learner)["admin"])
+            # Approval survives a fresh service over the same persistent DB.
+            fresh=Service(server.conn,server,self.tmp.name,service.config,start_workers=False)
+            try:self.assertTrue(fresh.capabilities("synthetic-student")["enabled"])
+            finally:fresh.close()
+            service.config.stage="disabled"
+            self.assertFalse(get("/api/ai/capabilities",learner)["enabled"])
+            service.config.stage="enabled"
+            self.assertFalse(get("/api/ai/capabilities",other)["enabled"])
+            config.stage="disabled"
+            self.assertFalse(get("/api/exam/capabilities",learner)["enabled"])
+            config.stage="internal"
+            revoked=post({"action":"revoke","id":row["id"],"revision":approved["revision"]})["requests"][0]
+            self.assertEqual(revoked["state"],"revoked")
+            self.assertEqual(get(hdr=learner)["state"],"revoked")
+            self.assertFalse(get("/api/ai/capabilities",learner)["enabled"])
+            self.assertFalse(get("/api/exam/capabilities",learner)["enabled"])
+            self.assertTrue(get("/api/ai/capabilities")["enabled"])
+            self.assertEqual(self.request("POST","/api/ai/summary",{"runId":"synthetic-run","operationId":"synthetic-operation","lang":"en"},headers=learner)[0],503)
+            self.assertEqual(self.request("POST","/api/exam",{"action":"start","paperId":"a1-01","requestId":"00000000-0000-4000-8000-000000000001","lang":"en"},headers=learner)[0],503)
+            post(approve,expected=409)
+            post({"action":"request"},learner,429)
+            post({"action":"request"},other)
+            second=next(x for x in get()["requests"] if x["nickname"]=="Synthetic stranger")
+            post({"action":"reject","id":second["id"],"revision":second["revision"]})
+            self.assertEqual(get(hdr=other)["state"],"rejected")
+            with server.conn() as db:
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_access_audit").fetchone()[0],5)
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM ai_jobs").fetchone()[0],0)
+                self.assertEqual(db.execute("SELECT COUNT(*) FROM exam_jobs").fetchone()[0],0)
+        finally:
+            exam.close()
+            server._lexi_exam_engine=exam_saved
+
     def test_optional_static_assets_and_blob_playback_csp(self):
         for path in ("/ai_ui.js","/ai_ui.css"):
             status,body,headers=self.request("GET",path)

@@ -89,3 +89,15 @@
 .lexi-ai-upgrade{margin-block:.5rem 1rem}
 .lexi-ai-followup{margin-block:1rem}
 @media(max-width:420px){.lexi-ai-focus{padding:.85rem}.lexi-ai-check>.lexi-ai-button{width:100%}.lexi-ai-examples li{padding-inline:.65rem}}
+
+/* Access requests are a private account setting, not a new learning mode. */
+.account-popover:has(.lexi-access-panel:not([hidden])){max-height:min(76vh,620px);overflow-y:auto;overscroll-behavior:contain}
+.lexi-access-panel{border-top:1px solid var(--line);padding-block-start:12px;margin-block-start:12px;display:grid;gap:8px}
+.lexi-access-panel[hidden]{display:none}
+.lexi-access-panel h3,.lexi-access-panel h4,.lexi-access-panel p{margin:0}
+.lexi-access-panel h3{font-size:1rem}
+.lexi-access-panel h4{font-size:.9rem}
+.lexi-access-panel .lexi-ai-button{min-height:44px;font-size:.875rem}
+.lexi-access-request{border:1px solid var(--line);border-radius:9px;padding:10px;display:grid;gap:6px;overflow-wrap:anywhere}
+.lexi-access-request small{color:var(--muted)}
+.lexi-access-request .lexi-ai-actions{margin:0;gap:6px}

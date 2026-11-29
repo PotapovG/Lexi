@@ -136,7 +136,25 @@
     eraseUnknown:["Не удалось подтвердить удаление. Повтори запрос, чтобы завершить его.","Deletion could not be confirmed. Retry the request to finish it.","无法确认是否删除。请重试以完成删除。","تعذّر تأكيد الحذف. أعد الطلب لإتمامه.","No se pudo confirmar el borrado. Repite la solicitud para terminar.","Não foi possível confirmar a eliminação. Repete o pedido para a concluir."],
     retryErase:["Повторить удаление","Retry deletion","重试删除","إعادة محاولة الحذف","Reintentar borrado","Repetir eliminação"],
     contentLanguage:["Язык сохранённого разбора: {language}.","Saved feedback language: {language}.","已保存反馈的语言：{language}。","لغة الملاحظات المحفوظة: {language}.","Idioma de los comentarios guardados: {language}.","Idioma dos comentários guardados: {language}."],
-    stale:["Состояние изменилось в другой вкладке. Загружаем сохранённый результат.","State changed in another tab. Loading the saved result.","状态已在另一标签页中改变，正在加载已保存的结果。","تغيّرت الحالة في تبويب آخر. جارٍ تحميل النتيجة المحفوظة.","El estado cambió en otra pestaña. Cargando el resultado guardado.","O estado mudou noutro separador. A carregar o resultado guardado."]
+    stale:["Состояние изменилось в другой вкладке. Загружаем сохранённый результат.","State changed in another tab. Loading the saved result.","状态已在另一标签页中改变，正在加载已保存的结果。","تغيّرت الحالة في تبويب آخر. جارٍ تحميل النتيجة المحفوظة.","El estado cambió en otra pestaña. Cargando el resultado guardado.","O estado mudou noutro separador. A carregar o resultado guardado."],
+    accessTitle:["Доступ к ИИ","AI access","AI 访问权限","الوصول إلى الذكاء الاصطناعي","Acceso a IA","Acesso a IA"],
+    accessRequest:["Запросить доступ к ИИ","Request AI access","申请 AI 访问权限","طلب الوصول إلى الذكاء الاصطناعي","Solicitar acceso a IA","Pedir acesso a IA"],
+    accessNone:["Доступ предоставляется после одобрения администратором.","Access requires administrator approval.","访问权限需管理员批准。","يتطلب الوصول موافقة المسؤول.","El acceso requiere aprobación del administrador.","O acesso requer aprovação do administrador."],
+    accessPending:["Ожидает одобрения","Pending approval","等待批准","بانتظار الموافقة","Pendiente de aprobación","A aguardar aprovação"],
+    accessApproved:["Доступ одобрен","Access approved","访问权限已批准","تمت الموافقة على الوصول","Acceso aprobado","Acesso aprovado"],
+    accessExisting:["Доступ уже предоставлен","Access already granted","已有访问权限","تم منح الوصول مسبقًا","Acceso ya concedido","Acesso já concedido"],
+    accessRejected:["Запрос отклонён","Request declined","申请已拒绝","رُفض الطلب","Solicitud rechazada","Pedido recusado"],
+    accessRevoked:["Доступ отозван","Access revoked","访问权限已撤销","تم إلغاء الوصول","Acceso revocado","Acesso revogado"],
+    accessCooldown:["Повторный запрос доступен через сутки после решения.","You can request again 24 hours after the decision.","决定作出 24 小时后可再次申请。","يمكنك تقديم طلب جديد بعد 24 ساعة من القرار.","Puedes volver a solicitarlo 24 horas después de la decisión.","Podes pedir novamente 24 horas após a decisão."],
+    accessAdmin:["Заявки учеников","Learner requests","学习者申请","طلبات المتعلمين","Solicitudes de estudiantes","Pedidos de alunos"],
+    accessApprove:["Одобрить","Approve","批准","موافقة","Aprobar","Aprovar"],
+    accessReject:["Отклонить","Decline","拒绝","رفض","Rechazar","Recusar"],
+    accessRevoke:["Отозвать","Revoke","撤销","إلغاء","Revocar","Revogar"],
+    accessRefresh:["Обновить статус","Refresh status","刷新状态","تحديث الحالة","Actualizar estado","Atualizar estado"],
+    accessEmpty:["Нет заявок","No requests","暂无申请","لا توجد طلبات","No hay solicitudes","Sem pedidos"],
+    accessLimited:["Показаны первые 500 заявок.","Showing the first 500 requests.","显示前 500 个申请。","تُعرض أول 500 طلب.","Se muestran las primeras 500 solicitudes.","A mostrar os primeiros 500 pedidos."],
+    accessError:["Не удалось подтвердить запрос. Обнови статус.","The request could not be confirmed. Refresh status.","无法确认申请，请刷新状态。","تعذّر تأكيد الطلب. حدّث الحالة.","No se pudo confirmar la solicitud. Actualiza el estado.","Não foi possível confirmar o pedido. Atualiza o estado."],
+    accessGate:["Доступность функций зависит от настроек и бюджета.","Feature availability depends on settings and budget.","功能可用性取决于设置和预算。","يعتمد توفر الميزات على الإعدادات والميزانية.","Las funciones disponibles dependen de la configuración y del presupuesto.","A disponibilidade depende das definições e do orçamento."]
   };
   for(const [key,value] of Object.entries(rows))if(value.length!==6)throw new Error("Incomplete AI locale: "+key);
   const names={ru:"Русский",en:"English",zh:"中文",ar:"العربية",es:"Español",pt:"Português"};
@@ -158,6 +176,86 @@
     const node=el("button",label,"lexi-ai-button"+(primary?" lexi-ai-button-primary":""));node.type="button";
     if(id)node.dataset.aiFocus=id;node.addEventListener("click",()=>{Promise.resolve(action()).catch(()=>{});});return node;
   }
+  const accessMenu=document.getElementById("account-menu");
+  let accessEpoch=0,accessPanel=null,accessState=null,accessOwner=null,accessBusy=false;
+  const accessValid=(epoch,owner)=>accessMenu?.open&&accessEpoch===epoch&&app()?.loggedIn?.()&&app()?.accountKey?.()===owner;
+  function resetAccess(){
+    accessEpoch++;accessState=null;accessOwner=null;accessBusy=false;
+    accessPanel?.replaceChildren();
+    if(accessPanel)accessPanel.hidden=true;
+  }
+  function accessButton(label,action,id){
+    const b=button(t(label),action,id);b.disabled=accessBusy;return b;
+  }
+  function accessLink(){
+    return button(t("accessTitle"),()=>{
+      if(!accessMenu||!app()?.loggedIn?.())return;
+      accessMenu.open=true;accessMenu.querySelector("summary")?.focus();
+      loadAccess();
+    },"ai-access-link");
+  }
+  window.LexiAiAccess={link:accessLink};
+  const accessLabel=state=>t({none:"accessNone",pending:"accessPending",approved:"accessApproved",
+    existing:"accessExisting",rejected:"accessRejected",revoked:"accessRevoked"}[state]||"accessNone");
+  function renderAccess(error=false){
+    if(!accessPanel||!accessMenu.open||accessOwner!==app()?.accountKey?.())return;
+    accessPanel.hidden=false;accessPanel.replaceChildren(el("h3",t("accessTitle")));
+    if(error){const message=el("p",t("accessError"),"lexi-ai-muted");message.setAttribute("role","alert");accessPanel.append(message);}
+    if(!accessState){
+      accessPanel.append(accessBusy?el("p",t("loading")):accessButton("accessRefresh",()=>loadAccess(),"access-refresh"));return;
+    }
+    if(!accessState.configured){accessPanel.hidden=true;accessPanel.replaceChildren();return;}
+    const state=el("p",accessLabel(accessState.state));state.setAttribute("role","status");accessPanel.append(state);
+    if(accessState.canRequest)accessPanel.append(accessButton("accessRequest",()=>writeAccess({action:"request"}),"access-request"));
+    else if(["rejected","revoked"].includes(accessState.state))accessPanel.append(el("p",t("accessCooldown"),"lexi-ai-muted"));
+    if(["approved","existing"].includes(accessState.state))accessPanel.append(el("p",t("accessGate"),"lexi-ai-muted"));
+    accessPanel.append(accessButton("accessRefresh",()=>loadAccess(),"access-refresh"));
+    if(accessState.admin){
+      accessPanel.append(el("h4",t("accessAdmin")));
+      const requests=accessState.requests||[];
+      if(!requests.length)accessPanel.append(el("p",t("accessEmpty")));
+      for(const request of requests){
+        const card=el("article",undefined,"lexi-access-request");
+        const name=el("strong",request.nickname);name.dir="auto";
+        const stamp=el("small",new Date(request.requestedAt).toLocaleString(lang()));stamp.dir="auto";
+        card.append(name,el("p",accessLabel(request.state)),stamp);
+        const actions=el("div",undefined,"lexi-ai-actions");
+        const add=(action,label)=>actions.append(accessButton(label,()=>writeAccess({action,id:request.id,revision:request.revision}),"access-"+action+"-"+request.id));
+        if(request.state==="pending"){add("approve","accessApprove");add("reject","accessReject");}
+        else if(request.state==="approved")add("revoke","accessRevoke");
+        card.append(actions);accessPanel.append(card);
+      }
+      if(accessState.truncated)accessPanel.append(el("p",t("accessLimited")));
+    }
+  }
+  async function loadAccess(){
+    if(!accessMenu?.open||!app()?.loggedIn?.())return;
+    if(!accessPanel){
+      accessPanel=el("section",undefined,"lexi-access-panel");accessPanel.id="lexi-ai-access";
+      accessMenu.querySelector(".account-popover")?.append(accessPanel);
+    }
+    const owner=app().accountKey(),epoch=++accessEpoch;
+    accessOwner=owner;accessState=null;accessBusy=true;renderAccess();
+    try{
+      const result=await app().api("ai/access");
+      if(accessValid(epoch,owner)){accessState=result;accessBusy=false;renderAccess();}
+    }catch{
+      if(accessValid(epoch,owner)){accessBusy=false;renderAccess(true);}
+    }
+  }
+  async function writeAccess(body){
+    if(accessBusy||!accessState||!accessMenu.open||accessOwner!==app()?.accountKey?.())return;
+    const owner=accessOwner,epoch=++accessEpoch;accessBusy=true;renderAccess();
+    try{
+      const result=await app().api("ai/access",{method:"POST",headers:{"Content-Type":"application/json","X-Lexi-Owner":owner},body:JSON.stringify(body)});
+      if(accessValid(epoch,owner)){accessState=result;accessBusy=false;renderAccess();}
+    }catch{
+      if(accessValid(epoch,owner)){accessState=null;accessBusy=false;renderAccess(true);}
+    }
+  }
+  accessMenu?.addEventListener("toggle",()=>accessMenu.open?loadAccess():resetAccess());
+  document.addEventListener("lexi:logout",resetAccess);
+  document.getElementById("lang")?.addEventListener("change",()=>{if(accessMenu?.open&&accessState)renderAccess();});
   function persist(ctx){
     try{
       if(ctx?.operation){
@@ -1062,7 +1160,14 @@
     current=ctx;restore(ctx);
     try{
       const capabilities=await request(ctx,"ai/capabilities");
-      if(!valid(ctx)||!capabilities.enabled){host.hidden=true;return;}
+      if(!valid(ctx)){host.hidden=true;return;}
+      if(!capabilities.enabled){
+        if(capabilities.accessRequests&&accessMenu){
+          host.hidden=false;host.className="lexi-ai";
+          host.append(el("p",t("accessNone")),accessLink());
+        }else host.hidden=true;
+        return;
+      }
       ctx.caps=capabilities;render(ctx);await reload(ctx);
     }catch{if(current===ctx)host.hidden=true;}
   }

@@ -18,6 +18,7 @@ import time
 import uuid
 
 import ai_audio
+import ai_access
 import exam_ai
 import exam_content
 import exam_media
@@ -69,9 +70,10 @@ class Config(LessonConfig):
             "LEXI_EXAM_COHORT", os.getenv("LEXI_AI_COHORT", "")).split(",")))
         return cls(**values)
 
-    def permits(self, uid, kind="exam"):
+    def permits(self, uid, kind="exam", *, approved=False):
         return bool(self.key and self.stage in ("internal", "pilot", "enabled")
-                    and (self.stage == "enabled" or uid in self.cohort))
+                    and ((self.stage == "enabled" and not self.approvers)
+                         or uid in self.cohort or self.approvers and approved))
 
 def schema(db):
     lesson_ai_schema(db)
@@ -170,8 +172,14 @@ class Service:
         finally:
             db.close()
 
-    def _permission(self, uid, audio=False):
-        if not self.config.permits(uid):
+    def _permitted(self, uid, db=None):
+        if db is not None:
+            return ai_access.permits(db,self.config,uid,"exam")
+        with self.db() as db:
+            return ai_access.permits(db,self.config,uid,"exam")
+
+    def _permission(self, uid, audio=False, db=None):
+        if not self._permitted(uid,db):
             raise ExamError("exam_unavailable", 503)
         if audio and not self.config.speech_validated:
             raise ExamError("exam_speech_unavailable", 503)
@@ -179,11 +187,11 @@ class Service:
             raise ExamError("audio_decoder_unavailable", 503)
 
     def capabilities(self, uid):
-        enabled = self.config.permits(uid)
+        enabled = self._permitted(uid)
         reason = None if enabled else "exam_unavailable"
         media = exam_media.status()
         media_ready = media["audio"] == media["expectedAudio"] and media["expectedAudio"] >= 60 and media["images"] == media["expectedImages"] == 4
-        return {"mediaReady": media_ready, "media": media, "enabled": enabled, "audio": enabled and self.config.speech_validated and ai_audio.available(), "reason": reason,
+        return {"mediaReady": media_ready, "media": media, "enabled": enabled, "accessRequests": bool(self.config.approvers), "audio": enabled and self.config.speech_validated and ai_audio.available(), "reason": reason,
                 "maxAudioSeconds": 90, "recommendedMaxEssayWords": 250, "minEssayWords": 100,
                 "maxEssayChars": MAX_ESSAY_CHARS, "speakingTurns": 7, "conversationTurns": 6,
                 "maxListeningPlays": MAX_LISTENING_PLAYS, "minQuestions": 2, "minRecallFacts": 3,
@@ -291,7 +299,7 @@ class Service:
         return db.execute("SELECT generation FROM ai_owner_generation WHERE owner=?", (uid,)).fetchone()[0]
 
     def _enqueue(self, db, row, kind, payload, reserve, replaces=None):
-        self._permission(row["owner"])
+        self._permission(row["owner"],db=db)
         check_shared_budget(db, row["owner"], reserve, self.config, self.clock(), owner_queue_limit=3)
         jid, now = str(uuid.uuid4()), self.clock()
         db.execute("""INSERT INTO exam_jobs
@@ -323,7 +331,7 @@ class Service:
             if prior:
                 return self._snapshot(db, prior)
             if action == "start":
-                self._permission(uid)
+                self._permission(uid,db=db)
                 lang = body.get("lang", "ru")
                 if lang not in exam_ai.LOCALES:
                     raise ExamError("invalid_language")
@@ -417,7 +425,7 @@ class Service:
     def _continue(self, db, row, body):
         """Advance an existing private ASR result; no client-supplied transcript."""
         self._revision(row, body["revision"])
-        self._permission(row["owner"])
+        self._permission(row["owner"],db=db)
         state, paper = json.loads(row["speaking"]), json.loads(row["paper"])
         preview = state.get("preview")
         total = paper["speaking"]["turns"]
@@ -459,7 +467,7 @@ class Service:
 
     def _submit(self, db, row, body):
         self._revision(row, body["revision"])
-        self._permission(row["owner"])
+        self._permission(row["owner"],db=db)
         state, paper = json.loads(row["speaking"]), json.loads(row["paper"])
         if len(state["history"]) != paper["speaking"]["turns"] or state.get("pending") or state.get("preview"):
             raise ExamError("speaking_incomplete", 409)
@@ -477,7 +485,7 @@ class Service:
             WHERE id=?""", (dump(objective), self.clock(), row["id"]))
 
     def _retry(self, db, row, body):
-        self._permission(row["owner"])
+        self._permission(row["owner"],db=db)
         source = db.execute("SELECT * FROM exam_jobs WHERE id=? AND run_id=? AND owner=?",
                             (body.get("jobId"), row["id"], row["owner"])).fetchone()
         if not source or source["status"] not in RETRYABLE or source["kind"] == "asr" or not source["payload"]:
@@ -573,7 +581,7 @@ class Service:
                     and current["lease_until"] > self.clock() and run["status"] not in ("deleted", "completed")
                     and run["generation"] == current["generation"] == job["generation"]
                     and generation[0] == current["owner_generation"] == job["owner_generation"]
-                    and self.config.permits(job["owner"]))
+                    and self._permitted(job["owner"],db))
         if live and job["kind"] in ("asr", "dialogue"):
             state = json.loads(run["speaking"])
             live = state.get("pending") == job["id"] and len(state["history"]) == json.loads(job["payload"])["turn"]
@@ -591,7 +599,7 @@ class Service:
             row = db.execute("SELECT * FROM exam_jobs WHERE status='queued' ORDER BY created,rowid LIMIT 1").fetchone()
             if not row:
                 return None
-            if not self.config.permits(row["owner"]):
+            if not self._permitted(row["owner"],db):
                 db.execute("UPDATE exam_jobs SET status='cancelled',actual=0,error_code='exam_unavailable',updated=? WHERE id=?",
                            (self.clock(), row["id"]))
                 self._clear_pending(db, row)

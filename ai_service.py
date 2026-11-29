@@ -20,6 +20,7 @@ import threading
 import time
 
 import ai_audio
+import ai_access
 import ai_curriculum as curriculum
 import lesson_evidence
 from ai_provider import (OpenAIProvider, ProviderError, TEXT_MODEL, AUDIO_MODEL,
@@ -139,6 +140,7 @@ class Config:
     text_model: str = TEXT_MODEL
     audio_model: str = AUDIO_MODEL
     timeout: int = 30
+    approvers: frozenset = field(default_factory=frozenset)
 
     @classmethod
     def environment(cls):
@@ -150,17 +152,19 @@ class Config:
             speech_validated=os.getenv("LEXI_AI_SPEECH_VALIDATED") == "1",
             month_limit=_usd(os.getenv("LEXI_AI_MONTH_USD"), 10_000_000),
             day_limit=_usd(os.getenv("LEXI_AI_DAY_USD"), 500_000),
-            per_job_limit=_usd(os.getenv("LEXI_AI_JOB_USD"), 100_000))
+            per_job_limit=_usd(os.getenv("LEXI_AI_JOB_USD"), 100_000),
+            approvers=frozenset(filter(None, (part.strip() for part in os.getenv("LEXI_AI_APPROVERS", "").split(",")))))
 
-    def permits(self, uid, kind):
+    def permits(self, uid, kind, *, approved=False):
         if self.stage not in ("internal", "pilot", "enabled") or not self.key:
             return False
-        if self.stage != "enabled" and uid not in self.cohort:
+        if (self.stage != "enabled" or self.approvers) and uid not in self.cohort and not (self.approvers and approved):
             return False
         feature = "dialogue" if kind in ("dialogue", "dialogue_edit") else kind
         return feature in self.features and (feature == "summary" or self.speech_validated)
 
 def schema(db):
+    ai_access.schema(db)
     db.executescript("""
     CREATE TABLE IF NOT EXISTS ai_owner_generation(
       owner TEXT PRIMARY KEY,generation INTEGER NOT NULL DEFAULT 0);
@@ -276,13 +280,21 @@ class Service:
         finally:
             db.close()
 
-    def _permission(self, uid, kind):
-        if not self.config.permits(uid, kind):
+    def _permitted(self, uid, kind, db=None):
+        if db is not None:
+            return ai_access.permits(db,self.config,uid,kind)
+        with self.db() as db:
+            return ai_access.permits(db,self.config,uid,kind)
+
+    def _permission(self, uid, kind, db=None):
+        if not self._permitted(uid,kind,db):
             raise AIError("ai_unavailable", 503)
 
     def capabilities(self, uid):
-        return {"enabled": any(self.config.permits(uid, k) for k in ("summary","reading","dialogue")),
-                "features": {k: self.config.permits(uid,k) for k in ("summary","reading","dialogue")},
+        with self.db() as db:
+            features = {k: self._permitted(uid,k,db) for k in ("summary","reading","dialogue")}
+        return {"enabled": any(features.values()),
+                "features": features, "accessRequests": bool(self.config.approvers),
                 "pronunciation": False, "audioDecoder": ai_audio.available(),
                 "limits": {"uploadBytes": ai_audio.MAX_BYTES, "readingSeconds": 90,
                            "dialogueSeconds": 45, "dialogueTurns": [4,5]},
@@ -322,7 +334,7 @@ class Service:
 
     def options(self, uid, run_id, lang):
         context = self._context(uid, run_id, lang)
-        if not any(self.config.permits(uid,k) for k in ("summary","reading","dialogue")):
+        if not any(self._permitted(uid,k) for k in ("summary","reading","dialogue")):
             raise AIError("ai_unavailable", 503)
         allowed_turns = [count for count in (4, 5) if len(context["questions"]) >= count]
         first_questions = {}
@@ -529,6 +541,7 @@ class Service:
         if type(reserve) is not int or reserve < 0:
             raise AIError("ai_usage_unavailable",503)
         with self.db(True) as db:
+            self._permission(uid,kind,db)
             generation = self._require_generation(db,uid,expected_generation)
             if expected_generation is not None:
                 self._require_evidence(db,uid,run_id)
@@ -626,6 +639,7 @@ class Service:
                "question":first,"history":[],"asked":[first["id"]],"revision":0,
                "assisted":False,"started":self.clock()}
         with self.db(True) as db:
+            self._permission(uid,"dialogue",db)
             self._require_generation(db,uid,generation)
             self._require_evidence(db,uid,run_id)
             row=db.execute("SELECT * FROM ai_conversations WHERE owner=? AND operation_id=?",
@@ -1045,7 +1059,7 @@ class Service:
             row=db.execute("SELECT * FROM ai_jobs WHERE status='queued' ORDER BY created LIMIT 1").fetchone()
             if not row:
                 return None
-            if not self.config.permits(row["owner"],row["kind"]):
+            if not self._permitted(row["owner"],row["kind"],db):
                 db.execute("""UPDATE ai_jobs SET status='cancelled',actual=0,
                    error_code='ai_unavailable',updated=? WHERE id=?""",(self.clock(),row["id"]))
                 db.execute("UPDATE ai_conversations SET pending_job=NULL WHERE pending_job=?",(row["id"],))
@@ -1059,11 +1073,12 @@ class Service:
         with self.db() as db:
             current=db.execute("SELECT status,generation,worker_id,lease_until FROM ai_jobs WHERE id=?",(row["id"],)).fetchone()
             generation=db.execute("SELECT generation FROM ai_owner_generation WHERE owner=?",(row["owner"],)).fetchone()
+            permitted=self._permitted(row["owner"],row["kind"],db)
         return bool(current and generation and current["status"]=="running" and
                     current["worker_id"]==self.worker_id and
                     current["lease_until"] is not None and current["lease_until"]>self.clock() and
                     current["generation"]==generation[0]==row["generation"] and
-                    self.config.permits(row["owner"],row["kind"]))
+                    permitted)
 
     def _text_call(self,instructions,context,schema,calls,row=None,max_output_tokens=MAX_OUTPUT_TOKENS):
         if row is not None and not self._live(row):

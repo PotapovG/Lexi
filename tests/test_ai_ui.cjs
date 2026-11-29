@@ -69,7 +69,7 @@ const html=["<!doctype html><html><head><meta charset='utf-8'><meta name='viewpo
   "<link rel='stylesheet' href='/ai_ui.css'></head><body><main id='board-view'><h1>Lesson result</h1>",
   "<label for='lang'>Interface language</label><select id='lang'>",
   ["ru","en","zh","ar","es","pt"].map(x=>"<option value='"+x+"'>"+x+"</option>").join(""),
-  "</select><section id='lesson-summary-ai'></section><button id='continue-course'>Continue course</button></main>",
+  "</select><details id='account-menu'><summary>Account</summary><div class='account-popover'></div></details><section id='lesson-summary-ai'></section><button id='continue-course'>Continue course</button></main>",
   "<script>("+fixture.toString()+")()</script><script src='/ai_ui.js'></script></body></html>"].join("");
 const server=http.createServer((req,res)=>{
   if(req.url==="/ai_ui.js"||req.url==="/ai_ui.css"||req.url==="/board.js"){
@@ -94,6 +94,7 @@ const server=http.createServer((req,res)=>{
     const state={caps:copy(caps),jobs:new Map(),ops:new Map(),conversations:new Map(),readingJobs:new Map(),summary:null,
       readingRepeats:new Map(),calls:[],count:0,pendingAlways:false,dropAfterCommit:false,dropBeforeCommit:false,uncertainNext:false,erased:false,...config};
     if(config.disabled)state.caps.enabled=false;
+    if(config.accessRequests)state.caps.accessRequests=true;
     if(config.cached||config.summaryStatus){
       const status=config.summaryStatus||"succeeded";
       state.summary={id:"cached-summary",kind:"summary",runId,status,result:status==="succeeded"?copy(config.cachedResult||summaryResult):null,upgradeAvailable:config.upgradeAvailable===true,reported:false,usageState:status==="unknown"?"unknown":"known"};
@@ -140,6 +141,19 @@ const server=http.createServer((req,res)=>{
         return send({revision:1,round:3,chapterLimit:3,roundReady:false,finished:false,backlog:{due:0,items:[]},lastCompletedLesson:lesson,
           nodes:[{index:16,number:1,state:"completed",name:lesson.name,stats:lesson}],
           roundStats:{lessons:[lesson],lessonsCompleted:1,attempts:2,errors:1,activeSeconds:25}});
+      }
+      if(endpoint==="ai/access"){
+        const value=state.accessState||{configured:false,admin:false,state:"none",canRequest:false};
+        if(method==="POST"){
+          if(body.action==="request"){value.state="pending";value.canRequest=false;}
+          else {
+            assert.equal(value.admin,true);
+            const row=value.requests.find(x=>x.id===body.id);
+            assert.equal(row.revision,body.revision);
+            row.state={approve:"approved",reject:"rejected",revoke:"revoked"}[body.action];row.revision++;
+          }
+        }
+        return send(value);
       }
       if(method==="GET"&&endpoint==="ai/capabilities")return send(state.caps);
       if(method==="GET"&&endpoint==="ai/options"){
@@ -232,6 +246,29 @@ const server=http.createServer((req,res)=>{
       assert.equal(await page.locator("#lesson-summary-ai").isVisible(),false);
       assert.deepEqual(state.calls.map(x=>x.endpoint),["ai/capabilities"]);await close();
       console.log("PASS disabled AI silently hides without options or paid requests");
+    }
+    {
+      const {page,state,close}=await fresh({disabled:true,accessRequests:true,accessState:{configured:true,admin:false,state:"none",canRequest:true}});
+      await click(page,"ai-access-link");
+      await click(page,"access-request");
+      await page.locator("#lexi-ai-access").getByText("Pending approval").waitFor();
+      assert.equal(await page.locator("[data-ai-focus='access-request']").count(),0);
+      assert.equal(state.calls.filter(x=>x.method==="POST"&&x.endpoint==="ai/access").length,1);
+      assert.equal(state.calls.filter(x=>x.method==="POST"&&x.endpoint!=="ai/access").length,0);
+      await page.evaluate(()=>{window.__loggedIn=false;window.__account=null;document.dispatchEvent(new Event("lexi:logout"));});
+      assert.equal(await page.locator("#lexi-ai-access").isVisible(),false);
+      await close();
+      const admin={configured:true,admin:true,state:"existing",canRequest:false,requests:[{id:"request-1",nickname:"Synthetic learner",state:"pending",revision:1,requestedAt:"2026-11-29T10:00:00Z"}]};
+      const owner=await fresh({accessRequests:true,accessState:admin});
+      await owner.page.locator("#account-menu summary").click();
+      await click(owner.page,"access-approve-request-1");
+      await owner.page.locator("#lexi-ai-access").getByText("Access approved",{exact:true}).waitFor();
+      await click(owner.page,"access-revoke-request-1");
+      await owner.page.locator("#lexi-ai-access").getByText("Access revoked",{exact:true}).waitFor();
+      assert.equal(owner.state.calls.filter(x=>x.method==="POST"&&x.endpoint==="ai/access").length,2);
+      await noOverflow(owner.page,"owner access UI");
+      await owner.close();
+      console.log("PASS AI learner request, pending state, owner approve/revoke and logout cleanup without paid calls");
     }
     {
       const {page,state,close}=await fresh();

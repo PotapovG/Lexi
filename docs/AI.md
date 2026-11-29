@@ -461,3 +461,27 @@ TTL usage and Responses service-tier contracts rechecked 2026-11-28:
 - [Create transcription API](https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create)
 - [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses)
 - [Data controls](https://developers.openai.com/api/docs/guides/your-data)
+
+### Owner-approved learner access
+
+Set \`LEXI_AI_APPROVERS\` to the explicit, server-side account IDs of trusted
+approvers (not nicknames or browser owner hashes). Default: empty; the
+request workflow is then disabled and the previous deployment gates remain
+unchanged. Do not copy the learner cohort into this setting after it grows.
+For the current owner-only cohort, verify the owner account independently
+before provisioning the singleton approver. Never print account IDs,
+credentials, or access codes in logs or PRs.
+
+When configured, the account menu exposes AI access and owner-only request
+management. A learner may request once, then see pending, approved, declined
+or revoked. A declined/revoked learner can request again after 24 hours.
+Approval allows both lesson and exam features only when their respective
+stage, key, features, speech validation, media and shared budget permit.
+Explicit static cohort grants remain valid and are not revoked by the request
+UI. When approvers are configured even an enabled stage requires a cohort
+or approval; disabling all stages still prevents paid requests. Existing
+requests and audit records survive restarts in SQLite. Requests/decisions
+do not invoke the provider. Revocation blocks new jobs, claims and live
+checks; it cannot retract a provider request already in flight. Read-only
+past results and ordinary lessons remain accessible. The audit records
+contain internal account IDs and are private operational data.
