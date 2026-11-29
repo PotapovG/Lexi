@@ -18,7 +18,7 @@ def script_hash(paper):
 def manifest():
     try:
         value = json.loads(MANIFEST.read_text(encoding="utf-8"))
-        return value if value.get("schema") == 1 else {}
+        return value if value.get("schema") in (1, 2) else {}
     except (OSError, ValueError):
         return {}
 
@@ -34,7 +34,7 @@ def _verify(path, size, mtime, expected):
 def asset(kind, name):
     if kind not in ("audio", "images") or not isinstance(name, str):
         return None
-    pattern = r"a1-(?:0[1-9]|1[0-9]|20)-(?:dialogue|profiles|picture-[1-5])\.mp3" if kind == "audio" else r"(?:daily|city|leisure|home)\.png"
+    pattern = r"a1-(?:0[1-9]|1[0-9]|20)-(?:dialogue|profiles|pictures|picture-[1-5])\.mp3" if kind == "audio" else r"(?:daily|city|leisure|home)\.png"
     if not re.fullmatch(pattern, name):
         return None
     info = manifest().get(kind, {}).get(name)
@@ -55,7 +55,16 @@ def asset(kind, name):
     return path, info
 
 def paper_ready(paper):
-    if manifest().get("papers", {}).get(paper["id"]) != script_hash(paper):
+    value = manifest()
+    version = paper.get("version", 1)
+    expected = value.get("papers", {}).get(paper["id"])
+    # A frozen v1 attempt keeps its original exact listening hash. Publishing
+    # a v2 paper must never silently authorize a different v1 payload.
+    if isinstance(expected, dict):
+        expected = expected.get(str(version))
+    elif version != 1:
+        expected = None
+    if not isinstance(expected, str) or expected != script_hash(paper):
         return False
     for task in paper["listening"][:2]:
         if not asset("audio", task["audioId"] + ".mp3"):
@@ -63,7 +72,15 @@ def paper_ready(paper):
     picture = paper["listening"][2]
     if not asset("images", picture["atlas"] + ".png"):
         return False
-    return all(asset("audio", q["audioId"] + ".mp3") for q in picture["questions"])
+    if version >= 2 or value.get("schema") == 2:
+        # The public v1 adapter also uses the combined track; the frozen paper
+        # itself is not changed and legacy source clips remain addressable.
+        audio_id = picture.get("audioId", paper["id"] + "-pictures")
+        if not asset("audio", audio_id + ".mp3"):
+            return False
+    if version == 1:
+        return all(asset("audio", q["audioId"] + ".mp3") for q in picture["questions"])
+    return True
 
 @lru_cache(maxsize=4)
 def _status_cached(root, epoch):

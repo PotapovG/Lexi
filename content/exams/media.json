@@ -36,6 +36,45 @@
       "seconds": 4.84,
       "sha256": "53d0605bb7df9be28d3e97fc8ebc82d1107f4206846346f8116f04ed34a351d3"
     },
+    "a1-01-pictures.mp3": {
+      "bytes": 478412,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-01-picture-1",
+            "mp3Sha256": "934e934d6c0038df961d587cfc4551a2b205abb1d21202bba4f5eccc02c6c151",
+            "wavSha256": "5e2c16f7d6402bf3bac65aa522aca24d5f3f45c49720e16481e378df339c44ac"
+          },
+          {
+            "audioId": "a1-01-picture-2",
+            "mp3Sha256": "ff59f42b2b86756fdcd7ddd3a0e2398b41b14033e06abf78cffd092b52d0107a",
+            "wavSha256": "604191478d5aab6ea325c30f0b17c2df2cf4442288d0a16bc26eb554d1e232ce"
+          },
+          {
+            "audioId": "a1-01-picture-3",
+            "mp3Sha256": "a7a65a24c4c230cdbfa243e312972141be922ff205ca03ab7895ef5affa70cc6",
+            "wavSha256": "c24758ad290e455ea66d22430a0593ff6fbe865cf1fd36c1c95bcaa09e5ba15d"
+          },
+          {
+            "audioId": "a1-01-picture-4",
+            "mp3Sha256": "3bdd311a69e868eb3391d2157ae7036f096e3d56eb892ced1ed597af8a7a572f",
+            "wavSha256": "eb88a7a33a3c00c73b2f24fbdbc7229ee1591d4d8ce842243c6f7ac55c80a7cd"
+          },
+          {
+            "audioId": "a1-01-picture-5",
+            "mp3Sha256": "53d0605bb7df9be28d3e97fc8ebc82d1107f4206846346f8116f04ed34a351d3",
+            "wavSha256": "c6dc116667519d8f114d2f3ce775a309449b3c1680b96727e2536a4b9edbb9a9"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 39.79,
+      "sha256": "1b222c020241d8b09ade659801f4fdc1822a9d0db7264a53ba6827f236e773fd"
+    },
     "a1-01-profiles.mp3": {
       "bytes": 576620,
       "engine": "myned-ai/pocket-tts-greek",
@@ -77,6 +116,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.96,
       "sha256": "37ccfa3312f2b3b7e567ad4918dcefa35af553cb92d6c02b2acb7bd1d102f28e"
+    },
+    "a1-02-pictures.mp3": {
+      "bytes": 483308,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-02-picture-1",
+            "mp3Sha256": "2a3a662e392703e89cb8c3e411139d978522404012a5a482874911ec13c5b9e8",
+            "wavSha256": "c2da9ec0688e1c21377095fa9cf5a27ef17387c75f795a28b5c976b9c4331955"
+          },
+          {
+            "audioId": "a1-02-picture-2",
+            "mp3Sha256": "54fdaa0520a2e289a1c9b02037c3edff6dfe63d571db165f4cfcaa9be4282521",
+            "wavSha256": "d9f86ea74ade033b54af3afbb3adc51e25120429c4af1f4935e1db6a7fa62c1b"
+          },
+          {
+            "audioId": "a1-02-picture-3",
+            "mp3Sha256": "28b2a352836564ba1720b0a904d1734ce78bf206589c3fca36151cbc57bc0651",
+            "wavSha256": "54d5e2e47da6841010c9fd2a349179bd2bf174eb70ed8758fd10ac45410155d7"
+          },
+          {
+            "audioId": "a1-02-picture-4",
+            "mp3Sha256": "1ab8357e3a8bf230ed2427f276949e93007e382fb249c7a5bab2e7c99169326b",
+            "wavSha256": "cf884d5b56a55f016d6acc79d720e674aa7c193569c399d7600b71bbf80a2f0d"
+          },
+          {
+            "audioId": "a1-02-picture-5",
+            "mp3Sha256": "37ccfa3312f2b3b7e567ad4918dcefa35af553cb92d6c02b2acb7bd1d102f28e",
+            "wavSha256": "e16976f3d27682fa7738ea0e0c582d9f49d8e820c3680bcc4e8a4c1cb71a8809"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 40.19,
+      "sha256": "b11c822341bdd21c8ac22ea199ac0d8d2824c4bce1e51851df4b2228b2ee7b47"
     },
     "a1-02-profiles.mp3": {
       "bytes": 584108,
@@ -120,6 +198,45 @@
       "seconds": 4.52,
       "sha256": "3fe9d1323a8d41e2747a020f94bf6481d83bbf091d39ffe33eb246cf581bb95c"
     },
+    "a1-03-pictures.mp3": {
+      "bytes": 474668,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-03-picture-1",
+            "mp3Sha256": "62c804fe778684b042979484f92412966b0130f5f378750e94955913ae187e0f",
+            "wavSha256": "ccbb50a1ec1ba62643fbb01cc06e19e75e071ea8a8ab6aedae707fd30bfba243"
+          },
+          {
+            "audioId": "a1-03-picture-2",
+            "mp3Sha256": "f69852aa7102a629a27c01917d8659ec7bdd387f965ca9f4d5cd274703945314",
+            "wavSha256": "2524778a0de6b46dd1bbbce5f418702c981ccb1830a91fe804680c8fd15e9ee4"
+          },
+          {
+            "audioId": "a1-03-picture-3",
+            "mp3Sha256": "83a770f00357c793e41fc01ba839edfc56f9c7d225d2d28cd65e2579e15452b2",
+            "wavSha256": "111522ff4e77666fdde73b0276b17f55da7e346e7ca8e50f09db492ba299db60"
+          },
+          {
+            "audioId": "a1-03-picture-4",
+            "mp3Sha256": "c5b08d461672c63ca9ec4f23ff2fca254c4fdf7702d4dc2b5b521592584b4367",
+            "wavSha256": "f604908e6649d8394dbe5f6042409443f5b31fe09f2a17c40068b0768a228f16"
+          },
+          {
+            "audioId": "a1-03-picture-5",
+            "mp3Sha256": "3fe9d1323a8d41e2747a020f94bf6481d83bbf091d39ffe33eb246cf581bb95c",
+            "wavSha256": "2eaefab9ed50a92603e915123495034f07b96303aab9aab1d8091173e62410a2"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 39.47,
+      "sha256": "a9899d58297b695590676da3fc88e0d8924d127cd270e921c4bd814474132b7b"
+    },
     "a1-03-profiles.mp3": {
       "bytes": 597644,
       "engine": "myned-ai/pocket-tts-greek",
@@ -161,6 +278,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.96,
       "sha256": "b48fa21daea468575a0114eb7a3adddcb86094ec98135f8c22fa8207a1cba45b"
+    },
+    "a1-04-pictures.mp3": {
+      "bytes": 468908,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-04-picture-1",
+            "mp3Sha256": "7b461368bd5e6000cea0d3baf39c11bb5f2fb4523fcab7a5cc4dfdb9570a03f2",
+            "wavSha256": "ec9a92a310e5a22b61979905a6827b57a3f7cc457ee107cba69e182e0f22a05a"
+          },
+          {
+            "audioId": "a1-04-picture-2",
+            "mp3Sha256": "634af288f115512d75e300800e6203795f58c9b0e88c037ffff6332b4851f33a",
+            "wavSha256": "019ce4c1e4bbbc89a9584c8b40fdf8919f6d98334962fbd29d28d7adb22c86f0"
+          },
+          {
+            "audioId": "a1-04-picture-3",
+            "mp3Sha256": "574237cbfb642879a33ec5ed6b70f0e202b55919dccb33bc46ff35f7e35787e1",
+            "wavSha256": "24858af447c523c5c3265c510c0f7f7a1ae02a9d0c528054dae08f31679e78ee"
+          },
+          {
+            "audioId": "a1-04-picture-4",
+            "mp3Sha256": "6184ee0f8da02a02ca97a7b99a9a7027bfb30a0a6ffe3e504371784575b4a4ef",
+            "wavSha256": "fb7518678d40aa1c53264b79e64886b6d0dcfdee9e4b1f52f72d3e0a2e403514"
+          },
+          {
+            "audioId": "a1-04-picture-5",
+            "mp3Sha256": "b48fa21daea468575a0114eb7a3adddcb86094ec98135f8c22fa8207a1cba45b",
+            "wavSha256": "01f7f2f4113dc0224614b5faa5897995ff6482e3e09bd604758d95f1824ca81d"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 38.99,
+      "sha256": "08426a8b9e68755a80db3566f4c1f18380a22c829a63eb8f5b121226b3846725"
     },
     "a1-04-profiles.mp3": {
       "bytes": 536300,
@@ -204,6 +360,45 @@
       "seconds": 3.4,
       "sha256": "624b8d5d1c8cbaa873670ec2e95b6886e30dcfdd9ad676fbb2fcd97624b3e47f"
     },
+    "a1-05-pictures.mp3": {
+      "bytes": 445868,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-05-picture-1",
+            "mp3Sha256": "bbdd064ba6e55207a70bc477091db77f3b5e322aa6195f02fe098df82300f220",
+            "wavSha256": "3bdb59b1cf3cf4c8061b7b5a7ac41410bb665c92b85d69068bad8ab264671a3f"
+          },
+          {
+            "audioId": "a1-05-picture-2",
+            "mp3Sha256": "9e070595df35ab7e60debb287a36f73853f8dac3e9089d794a2b7b29c9fa57bb",
+            "wavSha256": "d27355e15f8d1f796adf7ee75d0b45c49cd2eb9fa77408cf10498cfd253fde54"
+          },
+          {
+            "audioId": "a1-05-picture-3",
+            "mp3Sha256": "ae6e9634a43250b7dc7affcd218661b1e1198793b2f7f1c6f0995fcc232ef82e",
+            "wavSha256": "27bf75de0638adbbb9d75ee67c9c27450912018b54ed9183229239e4c8499818"
+          },
+          {
+            "audioId": "a1-05-picture-4",
+            "mp3Sha256": "f48e96be55057c6fb9a971c2476746a9602b9563bde7215e5baf7454efd0ddb8",
+            "wavSha256": "1729515945cf4bfa1116ddaefbed47b0f8de982dcb5ccd4f3dcb90bc75d8b1da"
+          },
+          {
+            "audioId": "a1-05-picture-5",
+            "mp3Sha256": "624b8d5d1c8cbaa873670ec2e95b6886e30dcfdd9ad676fbb2fcd97624b3e47f",
+            "wavSha256": "08efa03ac94e0b258bca48e51bf26b778d064b8becc00e672e1af31024f6cdf2"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 37.07,
+      "sha256": "bcdd47b74f13b4ea30695b873a1155342eed0b7cf4e9f374c35d433e80448b0f"
+    },
     "a1-05-profiles.mp3": {
       "bytes": 762668,
       "engine": "openai/gpt-4o-mini-tts-2025-12-15",
@@ -245,6 +440,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 4.44,
       "sha256": "e70b63a29a95cc299101a916f05b4b1ac9b4b04eebfcbfe028e852edc9472434"
+    },
+    "a1-06-pictures.mp3": {
+      "bytes": 435212,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-06-picture-1",
+            "mp3Sha256": "420bcda678e7e3b5724a2e918dc3c41d34ca691c9e24866f1495b6e3eb57c0da",
+            "wavSha256": "4ee2c0ab1d3d81e78ecf430043f8b524f1206fe6dcb8e30afdafe6aeb2e82c56"
+          },
+          {
+            "audioId": "a1-06-picture-2",
+            "mp3Sha256": "c5e5b2c598fe01932496418149136ef9796ac5da870e91159125fc891c1bbf44",
+            "wavSha256": "cc0bb4f475f24fc402d46380041ba480cce4109e145f2aaefc4cabf6728aafe0"
+          },
+          {
+            "audioId": "a1-06-picture-3",
+            "mp3Sha256": "0518387be4eb9675d52606f312d6584007c85d197308ad5386583e4b3955713c",
+            "wavSha256": "4e6301b23793ec2bdd7e4bcb10643eae4007e033ac8565aaa176a976ccff1ba0"
+          },
+          {
+            "audioId": "a1-06-picture-4",
+            "mp3Sha256": "7f7d6d80dd7b1a622f38cc989b8aba5853c949f8a5ed3f167de7d348d81026f9",
+            "wavSha256": "0b81b08091fc73d7255481582461a75fe8d4ec087e328cef41286f822f31082c"
+          },
+          {
+            "audioId": "a1-06-picture-5",
+            "mp3Sha256": "e70b63a29a95cc299101a916f05b4b1ac9b4b04eebfcbfe028e852edc9472434",
+            "wavSha256": "4ba6041a9728ce5af4ac56ab9ee1a7cc830e937045c02d3d695e65173a4807f9"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 36.19,
+      "sha256": "43619aa1b71ec62f8c2ea9f2debc188e3e04e2aa54d41077548e69f3fe59b5bf"
     },
     "a1-06-profiles.mp3": {
       "bytes": 557324,
@@ -288,6 +522,45 @@
       "seconds": 3.88,
       "sha256": "b2c541dfab34e795d6b3197a13cda15a1d96a0045648521a91b3a3bfafb23475"
     },
+    "a1-07-pictures.mp3": {
+      "bytes": 430604,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-07-picture-1",
+            "mp3Sha256": "7639679e6b464b520ab6c307076f5f768dd6ac26d5b11cba40b6b783c0ef9dbe",
+            "wavSha256": "8b0d503ebefe282ecbc3ce559ced8b75770e390e3d233f9d8b591d491fe3b5f7"
+          },
+          {
+            "audioId": "a1-07-picture-2",
+            "mp3Sha256": "915f32583b9e8e1ec34ce6d1490fb4024d69740a54b15246ea78349223b8f523",
+            "wavSha256": "c680d954be1a1b06b5d921c5f72836c6665976f646bb4bb3d38e1da19ab9d165"
+          },
+          {
+            "audioId": "a1-07-picture-3",
+            "mp3Sha256": "f5700ccc8b6c377ddb5ae382b8fc6a2a35f632460893d8e50e251d4ea0653474",
+            "wavSha256": "65a2fe00da1dfb990a65f877bcb41a4b984fc8a2a1908bceef7348bef55fe682"
+          },
+          {
+            "audioId": "a1-07-picture-4",
+            "mp3Sha256": "d210ea22e495b93154ce7f5ee0c53220327a1668d777ee3a1e6d7dc1f75a4231",
+            "wavSha256": "90c5977bca80665a9617814a92c52dd7b908f39d26eacecc9345c0398c04ef5e"
+          },
+          {
+            "audioId": "a1-07-picture-5",
+            "mp3Sha256": "b2c541dfab34e795d6b3197a13cda15a1d96a0045648521a91b3a3bfafb23475",
+            "wavSha256": "cda55fad82da5b7920705e621d8867d5dfb5658ac1501d14078b8fb31eb1ffec"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 35.79,
+      "sha256": "be76e8bfd461aab90bb2897e397698602d32daccd142f96c757ca9259e07ed9b"
+    },
     "a1-07-profiles.mp3": {
       "bytes": 561068,
       "engine": "myned-ai/pocket-tts-greek",
@@ -329,6 +602,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.64,
       "sha256": "b3d2afe4c6f41406131ab1d1981e1b8e790c6cdfcbee66338c49caee9aa6a67f"
+    },
+    "a1-08-pictures.mp3": {
+      "bytes": 421964,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-08-picture-1",
+            "mp3Sha256": "4efae077e219068a1ee1139fcda499e0ffbbf0cd721113c58933f10c8b078cc6",
+            "wavSha256": "05f81ab6146d4cc5adae792a8ff0eb4dbfdaa0e80052cc65eebe40a8ffb6d666"
+          },
+          {
+            "audioId": "a1-08-picture-2",
+            "mp3Sha256": "0b8828784b9b380c9717fbfe13cc963a2598880b0a461fb51e8994d5ffae53da",
+            "wavSha256": "9dae02800fab34c088339e1f7b7af31579a1c81c0484c4bb41caaa4d6358d4bb"
+          },
+          {
+            "audioId": "a1-08-picture-3",
+            "mp3Sha256": "b984264c7ebd8742ec20e14cec7f78060c61d90236c1ee9eaf5a4345e9b016fc",
+            "wavSha256": "8b230eddc219c81d0cba676e762012e9fb7da0531269981c7d7d55ecd2ecf398"
+          },
+          {
+            "audioId": "a1-08-picture-4",
+            "mp3Sha256": "a822bef037cf62223446a08ba616194e7a5e18145d0d016b9f7572ca01c2671b",
+            "wavSha256": "5e764e551f0eabe1027e63e1ff9f269f11ed38ce51a5a3fe9b1c44fcc75b1a68"
+          },
+          {
+            "audioId": "a1-08-picture-5",
+            "mp3Sha256": "b3d2afe4c6f41406131ab1d1981e1b8e790c6cdfcbee66338c49caee9aa6a67f",
+            "wavSha256": "ae005f267240010fdfe62f4cd609744ace4b7937a9c5014409b7bf99b94cf273"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 35.07,
+      "sha256": "72ba26d5c5ef9fc8efb0ea9ef475e327de9637219b951ec48e15018dbd98e91d"
     },
     "a1-08-profiles.mp3": {
       "bytes": 591884,
@@ -372,6 +684,45 @@
       "seconds": 3.4,
       "sha256": "42d9b82776dfdb391d752bc251d2434687020bab6a0a134c6a8c072ba7a66850"
     },
+    "a1-09-pictures.mp3": {
+      "bytes": 433484,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-09-picture-1",
+            "mp3Sha256": "320c5ada4dad3e8a8e6c3bd24b97628ec6b85767f15401d3b43b30681a18e196",
+            "wavSha256": "5cc3dc2e44807fa9c49494cfc7c64ddbfc1628a8f89de979bde44d3a3dd4b4c8"
+          },
+          {
+            "audioId": "a1-09-picture-2",
+            "mp3Sha256": "08133d2ef0c646d7abc960ed42e2a920de10f682ac94ecacddbdf2e37316edd8",
+            "wavSha256": "786aa9f97d254a906b6dfec7b1146d315498e5caa41af818992d5f0e0a9902db"
+          },
+          {
+            "audioId": "a1-09-picture-3",
+            "mp3Sha256": "df16111859d31d2070459d32c8ab266857af4ec224abed5ff276635770461365",
+            "wavSha256": "e44f5119865372d28833fecee64a4322353cacf8806d3c3847a7c5d5fb92502a"
+          },
+          {
+            "audioId": "a1-09-picture-4",
+            "mp3Sha256": "b1ce1529dffefb8f131378e5215cf657328f48f92b32598446e02cfb3d51b79f",
+            "wavSha256": "3c595aa5d849364579c32105c5c913f01fa6201bd02b418b7240f870e367df12"
+          },
+          {
+            "audioId": "a1-09-picture-5",
+            "mp3Sha256": "42d9b82776dfdb391d752bc251d2434687020bab6a0a134c6a8c072ba7a66850",
+            "wavSha256": "cb947caaf5d674ace4c433dd775458c662f985b832b73f0cf06d3828de35448c"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 36.03,
+      "sha256": "a5496cd670116d984ebabb04298b84f1e837ce378229d7a727c88a86efed1419"
+    },
     "a1-09-profiles.mp3": {
       "bytes": 799532,
       "engine": "openai/gpt-4o-mini-tts-2025-12-15",
@@ -413,6 +764,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.56,
       "sha256": "2701445c5e9b214cf0bea584894627f467fd6b23b023414658680907e4ec13f4"
+    },
+    "a1-10-pictures.mp3": {
+      "bytes": 446732,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-10-picture-1",
+            "mp3Sha256": "04fa6a345adc3b4f15ac2e750524d7c5b7299018c9f3cb0cd066d2651008cbc5",
+            "wavSha256": "a67ec630b017f4cee3f9718b5b8759f68f1fe60a78bf2d57316ec17e0f734e33"
+          },
+          {
+            "audioId": "a1-10-picture-2",
+            "mp3Sha256": "603539187cc78360c8c2bf71c52c6f499696860c4e3534c9629917ed8be84a64",
+            "wavSha256": "21ed499c5bd0872d40848240fadf29864a6f9f05ab1b316e68fd3d72d4dd9121"
+          },
+          {
+            "audioId": "a1-10-picture-3",
+            "mp3Sha256": "48106e4c5caa58e6054b852283174f37b20abeeb339b9e1cb19ab484a490a2a1",
+            "wavSha256": "23f66b95a86ad559f8a04f99b4cf6a91e24e81e3040815857a976cc6f6f28ef5"
+          },
+          {
+            "audioId": "a1-10-picture-4",
+            "mp3Sha256": "c4ff5b7f952e335d7bbc399e45515d54c4b920de9f89ac342c0d73ff55429033",
+            "wavSha256": "a9093064fc17a6867fd94039c675e27a15f9a643527aec05084a7891199d4f47"
+          },
+          {
+            "audioId": "a1-10-picture-5",
+            "mp3Sha256": "2701445c5e9b214cf0bea584894627f467fd6b23b023414658680907e4ec13f4",
+            "wavSha256": "9830463e84905d832d528071b3bd9dcd0c2cc33c9e010636df3e6891802a3bef"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 37.15,
+      "sha256": "fc00522087e6fe8da526784e0f9412687a0ccbc242d6ee1c75e8847ea72b19e5"
     },
     "a1-10-profiles.mp3": {
       "bytes": 601388,
@@ -456,6 +846,45 @@
       "seconds": 3.72,
       "sha256": "ef404010345b6357e8b198eb933bf786747204d21f190f6478fee839f54d3c6b"
     },
+    "a1-11-pictures.mp3": {
+      "bytes": 434348,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-11-picture-1",
+            "mp3Sha256": "8aa14f71d8770bbdb9953f92d774f5e5b2ba48aaa105d2be93bf2bc46ad2e61c",
+            "wavSha256": "bdb8de5e777981d8df2a363c3bd3f17598bdb1a4279030010bd1a56b7203e5a2"
+          },
+          {
+            "audioId": "a1-11-picture-2",
+            "mp3Sha256": "421363ea9c79f3283f828adf41f3589880c3e30dc512557dc306cde68abd9a2b",
+            "wavSha256": "098ad3f2787cb897dac8427cde7a5c73884f21f5e9936cbd7b378c6d7beaed1f"
+          },
+          {
+            "audioId": "a1-11-picture-3",
+            "mp3Sha256": "18dbddd40fe40bb2c41f616538ccf5097f691718d1ccb3b6f61c535626d1d1fc",
+            "wavSha256": "0137c1ee40881644fffc0da65c46b4645bd92b9785a245d2ca85bb50f86c049d"
+          },
+          {
+            "audioId": "a1-11-picture-4",
+            "mp3Sha256": "4ba8de963244d7cdb2ead349e6955843dd7aea9778728e8aaab9c5d61c980d6a",
+            "wavSha256": "5859c600a20348ae699c39a68a789b6014fd07a076d453314ae74a3f3bb14c60"
+          },
+          {
+            "audioId": "a1-11-picture-5",
+            "mp3Sha256": "ef404010345b6357e8b198eb933bf786747204d21f190f6478fee839f54d3c6b",
+            "wavSha256": "7b770ffce82f6eeff88d66df040b5a4aa73ecdae62bde271d3e6ee763f0519e3"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 36.11,
+      "sha256": "cdc564e781591ddf538fd3e7948e07af1a7da74e95350f076b045e12e0b7ae1c"
+    },
     "a1-11-profiles.mp3": {
       "bytes": 623564,
       "engine": "myned-ai/pocket-tts-greek",
@@ -497,6 +926,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.64,
       "sha256": "76a9f71cd35ad5e6068120a0d3d404a1a2096a3b6480b8c9b75bd22740f092d4"
+    },
+    "a1-12-pictures.mp3": {
+      "bytes": 430604,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-12-picture-1",
+            "mp3Sha256": "73e0be2b1db8fb3a0b5b4fad53e94a9e0a6faa2f34aa83493624485653fd8fbf",
+            "wavSha256": "776d9981c92e1cd4460759843b8220eedd71fe02064019f7a8ad498c4c875bfc"
+          },
+          {
+            "audioId": "a1-12-picture-2",
+            "mp3Sha256": "d7db633c6e30c3615f714e464a2be0c45cbcea28db9da14305ea64a53ed27c59",
+            "wavSha256": "52fc4e63e160656ac3a73ec36e225d2dccf0c0e867bf676c2a781bf34435b234"
+          },
+          {
+            "audioId": "a1-12-picture-3",
+            "mp3Sha256": "c76d830a06ee25df507662f0bac8e1d3eef62bf1013b4e3446897014048673fb",
+            "wavSha256": "149c040761b4d868c27aadd9c06c62eeffd691f59b8599be1363734ba4bbfcbf"
+          },
+          {
+            "audioId": "a1-12-picture-4",
+            "mp3Sha256": "4642ff62f5fbae045e5748c7dfdb5d08afc2278b5bafe670f8c064f35b56843d",
+            "wavSha256": "2e00ee2664e2ccdbfe1ab534bd27d949a368dd49e1d926d889f9b3cad9a91a42"
+          },
+          {
+            "audioId": "a1-12-picture-5",
+            "mp3Sha256": "76a9f71cd35ad5e6068120a0d3d404a1a2096a3b6480b8c9b75bd22740f092d4",
+            "wavSha256": "a0bc60ab648fedee61643a80a0906d2a4ac4b7a4f6dea8be3c270646592ba1ac"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 35.79,
+      "sha256": "53fb7a0ecda073ab1c249db32f3920d65eecb05ccb1a7a26cf578cd858ccec5b"
     },
     "a1-12-profiles.mp3": {
       "bytes": 607148,
@@ -540,6 +1008,45 @@
       "seconds": 3.32,
       "sha256": "a6e43fa9b07b055b835f00fa34df733d9648558fa98f30d8f7ae024601fb88f4"
     },
+    "a1-13-pictures.mp3": {
+      "bytes": 434348,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-13-picture-1",
+            "mp3Sha256": "b9f03a0c917a82f3ec46189b51ca29e5bd829d108967fe725e4a83b1cc0ba861",
+            "wavSha256": "f9b35db0e9225ae4434fd845d89d3a71fef5c5ee12132d073a2cbbf32c8de40c"
+          },
+          {
+            "audioId": "a1-13-picture-2",
+            "mp3Sha256": "a92b635dc3cf662ad359dc18123e3942f97c0339ceef1f3bc082747db3d05145",
+            "wavSha256": "0b71e7e6db0119b282e8f6ef53c1e60509560eb04b2f2955f5999960c40d7c63"
+          },
+          {
+            "audioId": "a1-13-picture-3",
+            "mp3Sha256": "b25c6931feb94357582283406dd34ed512c503458adeed03743288ddd3dd20c0",
+            "wavSha256": "3b1bf24302b29295d4991e58b51118575f26975a3a36663a36cc049b08bdfd75"
+          },
+          {
+            "audioId": "a1-13-picture-4",
+            "mp3Sha256": "b520bcacd093a3d06f1fbaa983ca99e1c46558d40c5ed87942c8c7868f5c70f6",
+            "wavSha256": "cdf84b87992402534e7885964f490a6e216ef70c947caee43d3ebb3d5a941dde"
+          },
+          {
+            "audioId": "a1-13-picture-5",
+            "mp3Sha256": "a6e43fa9b07b055b835f00fa34df733d9648558fa98f30d8f7ae024601fb88f4",
+            "wavSha256": "202187a31bc7fb3d909edaf9bb8d771d5274beb629e7285dfe61cfe9ed736133"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 36.11,
+      "sha256": "c359ccede9d82621fb16f0240420235e0c6a3f7ecdbfd653eb52d8b62531a187"
+    },
     "a1-13-profiles.mp3": {
       "bytes": 635084,
       "engine": "myned-ai/pocket-tts-greek",
@@ -581,6 +1088,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.8,
       "sha256": "de5743848052231a06d36a52b2ea171a0dce35397b47aee6b29e41717940c486"
+    },
+    "a1-14-pictures.mp3": {
+      "bytes": 432332,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-14-picture-1",
+            "mp3Sha256": "f50a8d7cad3fc59f15d8c807a15e9820934e7a25d25960d38e496dbdf74c030a",
+            "wavSha256": "0f45025049a3b0ea4e1a8c0436a7289773190516377c12732c8878f598537fc2"
+          },
+          {
+            "audioId": "a1-14-picture-2",
+            "mp3Sha256": "8990eb3b9a6a729b2820cee3c8fcfc2af346c555dea3afeb472ee69afc159397",
+            "wavSha256": "1b28e89f650d7c7e9b1d02a71e49e5682a055bcee48847fd6ac5350a8efd6131"
+          },
+          {
+            "audioId": "a1-14-picture-3",
+            "mp3Sha256": "5fa5d19d748f99b03f162affe6fc956f4a260adae2cfe35e3d9193305c0d8e02",
+            "wavSha256": "dc60e95407488c76871672ee02b89aabfcc6ba7056a9d298a657595ab0784e20"
+          },
+          {
+            "audioId": "a1-14-picture-4",
+            "mp3Sha256": "61ac5931376e3df21ea6dc6ef2d69694e41daf011a331f575c42261dd5680c1d",
+            "wavSha256": "90bad4668ad0a7ba4b5b665e862d055757ae503300ec4f2063a4b06b9cbc851f"
+          },
+          {
+            "audioId": "a1-14-picture-5",
+            "mp3Sha256": "de5743848052231a06d36a52b2ea171a0dce35397b47aee6b29e41717940c486",
+            "wavSha256": "085a4434d3fb72423a990a46bdfcec422c9f3a4783ebe20152dae0e555ca3cb3"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 35.95,
+      "sha256": "0768afab35ff4c8235ae20cf24eeb77d3477b291b6f6da118dad1f3426b30d28"
     },
     "a1-14-profiles.mp3": {
       "bytes": 589868,
@@ -624,6 +1170,45 @@
       "seconds": 3.56,
       "sha256": "cda5ff87cf967f3e51b3fc901ac20a38359398963e79fa0ea36c5474fc33f494"
     },
+    "a1-15-pictures.mp3": {
+      "bytes": 442124,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-15-picture-1",
+            "mp3Sha256": "1ec6ddf926729634cc2e9ff61f36ff04ab8fc84a52c5e4d5646fe854cf4abb12",
+            "wavSha256": "1ed03dfc7f712d21700ec7f464fc5c9e42d4d7ff71412d07884cf7fbf892a48d"
+          },
+          {
+            "audioId": "a1-15-picture-2",
+            "mp3Sha256": "905d3f74cfd748aa11cf80175f61588b804412bbf661f3ef8a0e7b1b3fe4ebce",
+            "wavSha256": "a99775af0d672841f1fae3a6cce33185dbfa9f7455599fd37a9fbc1228010ff7"
+          },
+          {
+            "audioId": "a1-15-picture-3",
+            "mp3Sha256": "1f894c4e785b6c31d5c3bf5665e0bd75bd03be4acec4894d6fe1fe3bf3240cb1",
+            "wavSha256": "31a21184b882b658f7a7c581e4807d4f8a7f6e60d3e90fe3f3ea9a358611badf"
+          },
+          {
+            "audioId": "a1-15-picture-4",
+            "mp3Sha256": "53753fc250058938015b4c29f950d6ab8d2be050a11a9086f71b73da2a22c0cb",
+            "wavSha256": "4a2f94cceee6c23df042e5824ebd447f14e84a1c0853567d17817c54ffa4cedf"
+          },
+          {
+            "audioId": "a1-15-picture-5",
+            "mp3Sha256": "cda5ff87cf967f3e51b3fc901ac20a38359398963e79fa0ea36c5474fc33f494",
+            "wavSha256": "3c6d241527f9e5e72b2a94a59a636795eef1992fd79da640fbf78413d705131c"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 36.75,
+      "sha256": "08b6b27e729f5bc53914139b7f5ec361bf861a67c31f25eb79e914ceb80954b1"
+    },
     "a1-15-profiles.mp3": {
       "bytes": 617804,
       "engine": "myned-ai/pocket-tts-greek",
@@ -665,6 +1250,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 3.56,
       "sha256": "24e232ad37d2eaee30370cb67e05715d1d2968fe4175f723128b91459950cd8d"
+    },
+    "a1-16-pictures.mp3": {
+      "bytes": 427724,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-16-picture-1",
+            "mp3Sha256": "19f9174cba961c6fccc7da653aee2ab428f486159bb373ba07a84badb12278eb",
+            "wavSha256": "d72906d5a3a1923d9217329e2ff4d0aaa10bcc45d44491bcbb10f29fc32c6fa6"
+          },
+          {
+            "audioId": "a1-16-picture-2",
+            "mp3Sha256": "35d6aa04262a13ce6e9b91a2f8dd3eb40bb0ea0541c4b101c30806b86bf2037e",
+            "wavSha256": "69780c8dcc0f1be1607bbf9ef0d8f97409148aed251b75e4c600cf40c2d1880c"
+          },
+          {
+            "audioId": "a1-16-picture-3",
+            "mp3Sha256": "60a1001352b3db4733296eadbea69dc6603cd0a70462a61e907a745f9fc35354",
+            "wavSha256": "5ce68c514a492ad149c7531d22594bfc589590d4dbbfb9f25af3d66001b5f1b4"
+          },
+          {
+            "audioId": "a1-16-picture-4",
+            "mp3Sha256": "f7c9f231adae1f96afa2d92f2665fb0dc59cdb72fc211cdc19fe67e37363820b",
+            "wavSha256": "d3d60589453c0ba28982a94f8ab17f485fab2b7dd76730c9f53717c17250dff0"
+          },
+          {
+            "audioId": "a1-16-picture-5",
+            "mp3Sha256": "24e232ad37d2eaee30370cb67e05715d1d2968fe4175f723128b91459950cd8d",
+            "wavSha256": "670e4b16433c667e7232c8cc6057cc1012c701a1988d5131c87500b554a7672f"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 35.55,
+      "sha256": "c985419eafd6c283f580a91a0d58494c081a91b07b299796a9830471636965d9"
     },
     "a1-16-profiles.mp3": {
       "bytes": 619820,
@@ -708,6 +1332,45 @@
       "seconds": 3.32,
       "sha256": "937b0f23fae4ee93f928c14c3d1a8a5255a5d745484277152279ae7249310c98"
     },
+    "a1-17-pictures.mp3": {
+      "bytes": 432332,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-17-picture-1",
+            "mp3Sha256": "91598292904675bfc8873aece57d414219e11311ed70e9f40cb71b9166977ba4",
+            "wavSha256": "d206997bbff970315f79361f5d116d4ac4217f2813d9f9063b0876347309a97b"
+          },
+          {
+            "audioId": "a1-17-picture-2",
+            "mp3Sha256": "5ca58b5e5eb663813576cda167f1b726764fef0e4a872cdb30a70db088e005d9",
+            "wavSha256": "a8be4c9f2725948ae5f7e877fad8ab354ecffe97b200cac338b3a2cc7d1cd560"
+          },
+          {
+            "audioId": "a1-17-picture-3",
+            "mp3Sha256": "f2c94f7f5b72f124bf8b91e849930f2b4ce206bf037971bb48025cd1ccfd776a",
+            "wavSha256": "1a4b26a6132aa78a5eb69c4301c1b194d1415b6b73752d631c11a2fe600e4007"
+          },
+          {
+            "audioId": "a1-17-picture-4",
+            "mp3Sha256": "fb6b0065ab1db3aeb767905bfd8cfd17048f43559f6b43517e44c12a32db4d56",
+            "wavSha256": "23ca7de0416f015e879a21509e48bed8563bd8b3d43df5dc412de187e2a229ad"
+          },
+          {
+            "audioId": "a1-17-picture-5",
+            "mp3Sha256": "937b0f23fae4ee93f928c14c3d1a8a5255a5d745484277152279ae7249310c98",
+            "wavSha256": "633fae812b9610ecf56a350b2819d3d845dcf5f22f6b4adefffcb5e24eb8ee4b"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 35.95,
+      "sha256": "ecfa229e9fc024697fd8827a3930f6ed0829939e7c9e2b5dd6eff5636648ae54"
+    },
     "a1-17-profiles.mp3": {
       "bytes": 762092,
       "engine": "openai/gpt-4o-mini-tts-2025-12-15",
@@ -749,6 +1412,45 @@
       "engine": "myned-ai/pocket-tts-greek",
       "seconds": 4.6,
       "sha256": "fe8b897c1b9df780e0aa30f346549062df10258bfeddb26858d54c3f1c5924fd"
+    },
+    "a1-18-pictures.mp3": {
+      "bytes": 459404,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-18-picture-1",
+            "mp3Sha256": "315b31661a95a5231851e7612729cdd8b7fe47b948baf9b4f8b5c0752200b8fb",
+            "wavSha256": "a428263952a400f5a376cb84feeb0b3e74a961d970d1c822ddcd4942392bf9c1"
+          },
+          {
+            "audioId": "a1-18-picture-2",
+            "mp3Sha256": "d8fac840130060788d055969d1e64bf41560081562b65cd29957930070215528",
+            "wavSha256": "2ae0e06bc176e6044222889265f302060435f079db957e68d75e2fc0ae7d0d35"
+          },
+          {
+            "audioId": "a1-18-picture-3",
+            "mp3Sha256": "10984f65f27cbd4a1c4ac784010c2ef4af149b28f958c6027c2536ee49904e1f",
+            "wavSha256": "f37723c726d90fa5d2212babe9b3e4cae51817588445cce76f6a55e910edf395"
+          },
+          {
+            "audioId": "a1-18-picture-4",
+            "mp3Sha256": "1072d370ce0c9464e1442a95ab9175665c2e17c1811d00e7c3a36f2fac66f9ad",
+            "wavSha256": "3953dce87f35c689f29f82964f3c1d22ea20dcf8e082e34d0b30dbb10a322cac"
+          },
+          {
+            "audioId": "a1-18-picture-5",
+            "mp3Sha256": "fe8b897c1b9df780e0aa30f346549062df10258bfeddb26858d54c3f1c5924fd",
+            "wavSha256": "1d2648c190405eb9b9407affc28dc7107a1c6e7a88b79aec35b4b7bcc3b90ba1"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 38.19,
+      "sha256": "53043f1ffdb9ba2a0c5853bd92318277769ecd88bd63f33b59dcc7eb78f3deed"
     },
     "a1-18-profiles.mp3": {
       "bytes": 826892,
@@ -792,6 +1494,45 @@
       "seconds": 3.96,
       "sha256": "10984f65f27cbd4a1c4ac784010c2ef4af149b28f958c6027c2536ee49904e1f"
     },
+    "a1-19-pictures.mp3": {
+      "bytes": 456524,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-19-picture-1",
+            "mp3Sha256": "a939150097f8af8ac8f37e6ba2c2fc0f65fd8c37d026ee73141bc651bfce45ed",
+            "wavSha256": "814d44fc7884878331fffe0f865f77ab2262924ba427da346ac37e047f3edb2b"
+          },
+          {
+            "audioId": "a1-19-picture-2",
+            "mp3Sha256": "cb866cfbdf02c16b9610093678e492c72030f477ee0e8561a40b0e71d4b0f4ab",
+            "wavSha256": "debd14cf151c19b7cc89f344371a6b38651c7149be965b9871037d7e9e1eeb9e"
+          },
+          {
+            "audioId": "a1-19-picture-3",
+            "mp3Sha256": "fa2a358770e5d57d4a08635470f4b799f301fef11b7cf0194a875df31e700da9",
+            "wavSha256": "de0ca509238a7b3a7b6eeeb14e9ee858803bd180c602f8dc258fd3b434d0cf8f"
+          },
+          {
+            "audioId": "a1-19-picture-4",
+            "mp3Sha256": "d8fac840130060788d055969d1e64bf41560081562b65cd29957930070215528",
+            "wavSha256": "2ae0e06bc176e6044222889265f302060435f079db957e68d75e2fc0ae7d0d35"
+          },
+          {
+            "audioId": "a1-19-picture-5",
+            "mp3Sha256": "10984f65f27cbd4a1c4ac784010c2ef4af149b28f958c6027c2536ee49904e1f",
+            "wavSha256": "f37723c726d90fa5d2212babe9b3e4cae51817588445cce76f6a55e910edf395"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 37.95,
+      "sha256": "9d93bfaa3e8ee479f49e87f852b2e7fa1c370cf308dc3e2cb37586eb0ad974d4"
+    },
     "a1-19-profiles.mp3": {
       "bytes": 589004,
       "engine": "myned-ai/pocket-tts-greek",
@@ -834,6 +1575,45 @@
       "seconds": 3.64,
       "sha256": "26c7e70888a98385430817f9bc486ab988721e7552e46e375f0fce785b13b457"
     },
+    "a1-20-pictures.mp3": {
+      "bytes": 448748,
+      "composition": {
+        "clips": [
+          {
+            "audioId": "a1-20-picture-1",
+            "mp3Sha256": "d67c363313af8dc971aca24a8389e3e15aaa36d928972e0d510c491acb9ffae2",
+            "wavSha256": "c6fa877099056e1832e1b5b458ca3d516b1aa85c4fca0b4c79b7f006726e88fb"
+          },
+          {
+            "audioId": "a1-20-picture-2",
+            "mp3Sha256": "36b465e8645d14ba2a2b4c06d25852e9128cf70090c7f854cb409a66fec42260",
+            "wavSha256": "06b415953485f4663d8319953b16078b66531378affae55b286795d8d9127132"
+          },
+          {
+            "audioId": "a1-20-picture-3",
+            "mp3Sha256": "175b41369b23fdeca6031b9e2af5473695da402b4cf8bd7d3752f7d696aaa6e0",
+            "wavSha256": "4e9403be428d0b888b20f31ae111661f5ea730eb02f5f2b50d2000f71f641986"
+          },
+          {
+            "audioId": "a1-20-picture-4",
+            "mp3Sha256": "a0cd5b0a7174c8816ecab9988555a143eb471820be561cda249bdaabe1671f85",
+            "wavSha256": "ea457c533d6722f1c7d066496137d2f8783e3667878f050fea2bd94307b3f9fc"
+          },
+          {
+            "audioId": "a1-20-picture-5",
+            "mp3Sha256": "26c7e70888a98385430817f9bc486ab988721e7552e46e375f0fce785b13b457",
+            "wavSha256": "6a0edef8faf1853ea956003b9d16753e1959c949e2895fd6ffc333baae6a714b"
+          }
+        ],
+        "gapSeconds": 4.0,
+        "leadSeconds": 0.75,
+        "schema": 1,
+        "tailSeconds": 1.0
+      },
+      "engine": "sequence-of-verified-clues-v1",
+      "seconds": 37.31,
+      "sha256": "7235a3f278a0930c752bf9e19d491b124b1dfeee33eaaa418da05716d4df2538"
+    },
     "a1-20-profiles.mp3": {
       "bytes": 595628,
       "engine": "myned-ai/pocket-tts-greek",
@@ -869,26 +1649,86 @@
     }
   },
   "papers": {
-    "a1-01": "19264afd3f2a905832255c49adbf135912d1f4cce39ce1d9b573aff528d7ab98",
-    "a1-02": "c0f39d2a033dc437b9b4bf2311170d26bb1265fe9e6d0ad54198b184c6d5269b",
-    "a1-03": "624d123a77e60a3efb9c004a157912daa36cda2fc5ba5b9ab223119055972e48",
-    "a1-04": "5f24d3c1e1465c9e8ea471a3058625a9082e58ebafaec8ba1a5690c4a6bfb4ee",
-    "a1-05": "b51c601233e4f4ca17997d47f752e3c00bb0aa9a56e15c6b4699981c0634e590",
-    "a1-06": "a71c0830cd6333403a86b4a9e36a7710b7dd92f9ea9f7e0cb2861316caf90d92",
-    "a1-07": "92ac48a85e0047a277770f5c16f64274ee0e9e063ffd434ea42747fc1da651ac",
-    "a1-08": "bae0c31b97d87bd0d406aaa1997b53d718c02914bc2017fda210c20d2ef43de6",
-    "a1-09": "67ecd51e94ae32b0bea3104b314cc56c08e2d9e7a6f9a5008bd3ac907185db89",
-    "a1-10": "a80e8f0e1b11e4134c3ba5a2abccb75964954065fc2aa4e5617267fb212e296e",
-    "a1-11": "53dc4d98b48b2d4220d13c618fe679e1325e5fd51fc5955d1bee4f3fa5cef048",
-    "a1-12": "12d9982881ee13240f436f59e7d09425e847a46626427c05d6a389686302a622",
-    "a1-13": "11af045f3a6ba879c08329d23373c34689e1a690efbdb88e1235b72ab89565f2",
-    "a1-14": "1966ae0e912486648332dcf4bf6b3ed18bc009d6757119b2c9ff3c959381862e",
-    "a1-15": "850da5a5dbd9db8e36f036ad4cb459dd024775a716405ba15d0a42e41985b12b",
-    "a1-16": "79460d98201158b9a33f17cd5a1e592d5d4d2e03843d7a11d33b74c21b539bd6",
-    "a1-17": "e25435de5e5cd56b5dd1e3addc29e74b3a141cc58cdbca9d5058b662127d406d",
-    "a1-18": "f36114abe8d0cbb09058a9488d866f5ea75110b6ddeef253a7e6c1cd847e7fbc",
-    "a1-19": "92ebb149dbf8f6d47d7b2b14b48254cd00da56247fba6910fc4954516f658b2a",
-    "a1-20": "18841314ddba2f23516acf5606cb837e2e1d3be332759d51b155ab46a49b3c4b"
+    "a1-01": {
+      "1": "19264afd3f2a905832255c49adbf135912d1f4cce39ce1d9b573aff528d7ab98",
+      "2": "4b017b3929937ae2716cbf1b00a57d646996a0e5909d81ed7d2613a6d9e2a30b"
+    },
+    "a1-02": {
+      "1": "c0f39d2a033dc437b9b4bf2311170d26bb1265fe9e6d0ad54198b184c6d5269b",
+      "2": "40ae7f34f41bf69aaf6518d70b0bdfa099cfe834f2786391cb20c6ef0dcd3a35"
+    },
+    "a1-03": {
+      "1": "624d123a77e60a3efb9c004a157912daa36cda2fc5ba5b9ab223119055972e48",
+      "2": "f0cbc65d80b9812efa1a96414a08cbcb3cfcbbf37ca790f252881150f865e75f"
+    },
+    "a1-04": {
+      "1": "5f24d3c1e1465c9e8ea471a3058625a9082e58ebafaec8ba1a5690c4a6bfb4ee",
+      "2": "f21fa80bd908027ecdacd2848d146f169c10fd1c30aa821e3b8a37bd15420f04"
+    },
+    "a1-05": {
+      "1": "b51c601233e4f4ca17997d47f752e3c00bb0aa9a56e15c6b4699981c0634e590",
+      "2": "aca60cf5e529f045e1a770d828e92387b1db181e91218ad7bf3be03e3c0cc61c"
+    },
+    "a1-06": {
+      "1": "a71c0830cd6333403a86b4a9e36a7710b7dd92f9ea9f7e0cb2861316caf90d92",
+      "2": "08bce3bb3e21f0f25b49cb08d8bc2373963163a1cc2bd71de787075201b1a887"
+    },
+    "a1-07": {
+      "1": "92ac48a85e0047a277770f5c16f64274ee0e9e063ffd434ea42747fc1da651ac",
+      "2": "4162544df16aad413024058dee825b7255660ba88acefff650572e2175531b63"
+    },
+    "a1-08": {
+      "1": "bae0c31b97d87bd0d406aaa1997b53d718c02914bc2017fda210c20d2ef43de6",
+      "2": "a52194d98f7cd2b255c0ff4cd46c08f5a2a3f2cd58679f12948e5cb30d5737b7"
+    },
+    "a1-09": {
+      "1": "67ecd51e94ae32b0bea3104b314cc56c08e2d9e7a6f9a5008bd3ac907185db89",
+      "2": "5b9cc00392bb9a9c1c11c8af50e97749fd947c6c7a24e952dd40b0cd22b6ce09"
+    },
+    "a1-10": {
+      "1": "a80e8f0e1b11e4134c3ba5a2abccb75964954065fc2aa4e5617267fb212e296e",
+      "2": "00ce460f8518e5809ca337183082f50a6545ef0f61b6429d9f7bc5266ebfd41b"
+    },
+    "a1-11": {
+      "1": "53dc4d98b48b2d4220d13c618fe679e1325e5fd51fc5955d1bee4f3fa5cef048",
+      "2": "d6472aa2616fcdea7792314fa65f39ecc5176d62a8ddb92ce548b7978cc30fa9"
+    },
+    "a1-12": {
+      "1": "12d9982881ee13240f436f59e7d09425e847a46626427c05d6a389686302a622",
+      "2": "d99b61bd0cdffed4e90731f38709a6bdef9a2f38dcd789010a4059ed887357f6"
+    },
+    "a1-13": {
+      "1": "11af045f3a6ba879c08329d23373c34689e1a690efbdb88e1235b72ab89565f2",
+      "2": "1f107cc2b24388b75e16bcafefab1d165ce02be4c1d1dcd187759384c3bae2d5"
+    },
+    "a1-14": {
+      "1": "1966ae0e912486648332dcf4bf6b3ed18bc009d6757119b2c9ff3c959381862e",
+      "2": "f6d28de5243a6b882c3e36b452401447104bd2eae8b8b4c5868f48e2fa1f5fa9"
+    },
+    "a1-15": {
+      "1": "850da5a5dbd9db8e36f036ad4cb459dd024775a716405ba15d0a42e41985b12b",
+      "2": "1c8e67a6b14ab96e24372db2d11b9a1fed734db79743afbadf2b0630eacd119f"
+    },
+    "a1-16": {
+      "1": "79460d98201158b9a33f17cd5a1e592d5d4d2e03843d7a11d33b74c21b539bd6",
+      "2": "12860d434cbb35cbd56a9834277f987849aa6814331e21e277dbe9d9775a7697"
+    },
+    "a1-17": {
+      "1": "e25435de5e5cd56b5dd1e3addc29e74b3a141cc58cdbca9d5058b662127d406d",
+      "2": "a2975ba78fa4434692b18433ecffb9dc1bc0553a1dd7ed2f91724338472d7026"
+    },
+    "a1-18": {
+      "1": "f36114abe8d0cbb09058a9488d866f5ea75110b6ddeef253a7e6c1cd847e7fbc",
+      "2": "58b975c8de0dcef50ee51e71bb2cc68ec042cbdd71b432c3d55d71a8b36b4eb8"
+    },
+    "a1-19": {
+      "1": "92ebb149dbf8f6d47d7b2b14b48254cd00da56247fba6910fc4954516f658b2a",
+      "2": "ea7432afe21eff472c08e09ddad4010528c4a862810a1ed05f7f9b6aa17780c4"
+    },
+    "a1-20": {
+      "1": "18841314ddba2f23516acf5606cb837e2e1d3be332759d51b155ab46a49b3c4b",
+      "2": "77d487218fb62fae77baa2e31882e32bbf3a7391d54f5545e0b64c1098096e1e"
+    }
   },
-  "schema": 1
+  "schema": 2
 }

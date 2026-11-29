@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Exact-media integrity, URL allowlist, Range and readiness boundaries."""
+import copy
 import hashlib
 import io
 import json
@@ -8,9 +9,11 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+import wave
 from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import exam_media as media
+from scripts import build_exam_media_manifest as builder
 
 class Handler:
     def __init__(self, headers=None):
@@ -78,6 +81,106 @@ class MediaTests(unittest.TestCase):
             self.assertFalse(media.paper_ready(paper))
         self.assertEqual(media.status()["audio"], 1)
         self.assertEqual(media.status()["images"], 0)
+
+
+    def test_combined_audio_has_the_same_hash_and_range_guards(self):
+        name = "a1-01-pictures.mp3"
+        (self.root / "audio" / name).write_bytes(self.data)
+        self.value["audio"][name] = self.info
+        self.assertIsNotNone(media.asset("audio", name))
+        h = Handler({"Range": "bytes=4-18"})
+        media.serve(h, "/exam-media/" + name)
+        self.assertEqual(h.status, 206)
+        self.assertEqual(h.wfile.getvalue(), self.data[4:19])
+        (self.root / "audio" / name).write_bytes(b"x" * len(self.data))
+        self.assertIsNone(media.asset("audio", name))
+        self.assertIsNone(media.asset("audio", "a1-01-pictures-2.mp3"))
+
+    def test_frozen_v1_and_new_v2_require_their_exact_hashes_and_combined_audio(self):
+        legacy = {"id": "a1-01", "version": 1, "listening": [
+            {"audioId": "a1-01-dialogue"}, {"audioId": "a1-01-profiles"},
+            {"atlas": "daily", "questions": [{"audioId": "a1-01-picture-" + str(n)}
+                                           for n in range(1, 6)]}]}
+        current = copy.deepcopy(legacy)
+        current["version"] = 2
+        current["listening"][2]["audioId"] = "a1-01-pictures"
+        self.value.update(schema=2, papers={"a1-01": {
+            "1": media.script_hash(legacy), "2": media.script_hash(current)}})
+        with patch.object(media, "asset", return_value=True):
+            self.assertTrue(media.paper_ready(legacy))
+            self.assertTrue(media.paper_ready(current))
+            changed = copy.deepcopy(legacy)
+            changed["listening"][2]["questions"][0]["text"] = "A different source"
+            self.assertFalse(media.paper_ready(changed))
+            self.value["papers"]["a1-01"]["1"] = media.script_hash(current)
+            self.assertFalse(media.paper_ready(legacy))
+        self.value["papers"]["a1-01"]["1"] = media.script_hash(legacy)
+        with patch.object(media, "asset", side_effect=lambda kind, name: not name.endswith("-pictures.mp3")):
+            self.assertFalse(media.paper_ready(current))
+            self.assertFalse(media.paper_ready(legacy))
+
+    def test_manifest_keeps_version_one_hash_without_loose_fallback(self):
+        paper = {"id": "a1-01", "version": 2, "listening": [{"new": "source"}]}
+        old = "a" * 64
+        self.assertEqual(builder.version_hashes({"papers": {"a1-01": old}}, paper),
+                         {"1": old, "2": media.script_hash(paper)})
+        with self.assertRaises(ValueError):
+            builder.version_hashes({"papers": {"a1-01": {"1": "not-a-hash"}}}, paper)
+        with self.assertRaises(ValueError):
+            builder.version_hashes({"papers": {"a1-01": {"future": old}}}, paper)
+
+    def _picture_sources(self):
+        (self.root / "wav").mkdir(exist_ok=True)
+        questions, encoded, frames = [], {}, []
+        for n in range(1, 6):
+            audio_id = "a1-01-picture-" + str(n)
+            question = {"audioId": audio_id, "voice": "eleni", "text": "Περιγραφή " + str(n)}
+            questions.append(question)
+            path = self.root / "wav" / (audio_id + ".wav")
+            data = bytes([n, 0]) * 6000
+            frames.append(data)
+            with wave.open(str(path), "wb") as stream:
+                stream.setnchannels(1); stream.setsampwidth(2); stream.setframerate(24000)
+                stream.writeframes(data)
+            source = builder.generator.digest(builder.generator.PREFIX +
+                json.dumps([(question["voice"], question["text"])], ensure_ascii=False, separators=(",", ":")))
+            path.with_suffix(".json").write_text(json.dumps({"source": source, "engine": "test"}))
+            encoded[audio_id + ".mp3"] = {"sha256": hashlib.sha256(data).hexdigest()}
+        paper = {"id": "a1-01", "listening": [{}, {}, {"questions": questions}]}
+        return paper, encoded, frames
+
+    def test_combined_picture_wave_preserves_all_five_clues_and_exact_pauses(self):
+        paper, encoded, frames = self._picture_sources()
+        audio_id, receipt = builder.compose_picture_wave(paper, self.root, encoded)
+        self.assertEqual(audio_id, "a1-01-pictures")
+        recipe = receipt["composition"]
+        self.assertEqual([x["audioId"] for x in recipe["clips"]],
+                         ["a1-01-picture-" + str(n) for n in range(1, 6)])
+        self.assertEqual((recipe["leadSeconds"], recipe["gapSeconds"], recipe["tailSeconds"]), (.75, 4.0, 1.0))
+        with wave.open(str(self.root / "wav" / (audio_id + ".wav"))) as stream:
+            combined = stream.readframes(stream.getnframes())
+        expected = b"\0" * (18000 * 2)
+        expected += (b"\0" * (96000 * 2)).join(frames)
+        expected += b"\0" * (24000 * 2)
+        self.assertEqual(combined, expected)
+        self.assertEqual(receipt["wavSha256"], builder.file_hash(self.root / "wav" / (audio_id + ".wav")))
+        before = receipt["wavSha256"]
+        _, repeated = builder.compose_picture_wave(paper, self.root, encoded)
+        self.assertEqual(repeated["wavSha256"], before)
+        paper["listening"][2]["questions"][0]["text"] = "Διαφορετική περιγραφή"
+        with self.assertRaisesRegex(ValueError, "stale picture source"):
+            builder.compose_picture_wave(paper, self.root, encoded)
+
+    def test_sequence_order_and_previous_asset_corruption_are_rejected(self):
+        paper, encoded, _ = self._picture_sources()
+        questions = paper["listening"][2]["questions"]
+        questions[0], questions[1] = questions[1], questions[0]
+        with self.assertRaisesRegex(ValueError, "clue order"):
+            builder.compose_picture_wave(paper, self.root, encoded)
+        builder.verify_preserved(self.root, self.value)
+        (self.root / "audio" / self.name).write_bytes(b"x" * len(self.data))
+        with self.assertRaisesRegex(ValueError, "previous asset changed"):
+            builder.verify_preserved(self.root, self.value)
 
 if __name__ == "__main__":
     unittest.main()

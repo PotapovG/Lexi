@@ -51,7 +51,7 @@ class ExamContentTests(unittest.TestCase):
             self.assertIn("μόνο μία φορά", cloze["instruction"])
 
     def test_candidate_payload_has_no_answers_scripts_or_descriptive_scene_ids(self):
-        forbidden = {"answer", "evidence", "expected", "scene"}
+        forbidden = {"answer", "evidence", "expected", "scene", "persona", "openingFactIds", "statement"}
         def inspect(value):
             if isinstance(value, dict):
                 self.assertFalse(forbidden.intersection(value))
@@ -67,8 +67,12 @@ class ExamContentTests(unittest.TestCase):
                 self.assertNotIn("turns", task)
                 for clue in task.get("questions", []):
                     self.assertNotIn("text", clue)
-                    self.assertIn("audioId", clue)
+                    self.assertNotIn("audioId", clue)
             self.assertNotIn("goals", public["speaking"])
+            self.assertEqual(public["listening"][2]["audioId"], full["id"] + "-pictures")
+            self.assertEqual(public["speaking"]["conversationTurns"], 6)
+            self.assertEqual(public["speaking"]["minQuestions"], 2)
+            self.assertEqual(public["speaking"]["minRecallFacts"], 3)
             self.assertEqual(len(public["writing"]), 2)
             self.assertEqual(public["reading"][0]["people"], full["reading"][0]["people"])
 
@@ -169,6 +173,56 @@ class ExamContentTests(unittest.TestCase):
         self.assertEqual(content.word_count("Γεια σου, Άννα!"), 3)
         self.assertEqual(content.word_count("Γεια σου, Α\u0301ννα!"), 3)
         self.assertEqual(content.word_count("{{g1}} 123 — και γι’ αυτό"), 3)
+
+
+    def test_reciprocal_personas_and_final_recall_are_complete(self):
+        self.assertEqual(len({p["speaking"]["persona"]["name"] for p in self.papers}), 20)
+        for paper in self.papers:
+            self.assertEqual(paper["version"], 2)
+            speaking = paper["speaking"]
+            self.assertEqual(speaking["format"], "reciprocal_v2")
+            self.assertEqual(speaking["turns"], 7)
+            self.assertEqual(len(speaking["goals"]), 7)
+            facts = speaking["persona"]["facts"]
+            self.assertEqual({x["id"] for x in facts},
+                             {"name", "origin", "residence", "job", "languages", "routine"})
+            self.assertEqual(len({x["statement"] for x in facts}), 6)
+            self.assertEqual(speaking["openingFactIds"], ["name"])
+            name = next(x["statement"] for x in facts if x["id"] == "name")
+            self.assertIn(name, speaking["opening"])
+            self.assertIn("από τη συζήτησή μας", speaking["goals"][-1]["prompt"])
+            self.assertIn("τρεις", speaking["goals"][-1]["prompt"])
+
+    def test_private_persona_must_have_unique_grounded_facts(self):
+        for mutation in ("duplicate", "missing_name_disclosure", "wrong_turns", "wrong_minimum"):
+            paper = copy.deepcopy(self.papers[0])
+            speaking = paper["speaking"]
+            if mutation == "duplicate":
+                speaking["persona"]["facts"][1]["id"] = "name"
+            elif mutation == "missing_name_disclosure":
+                speaking["opening"] = speaking["goals"][0]["prompt"] = "Γεια σου! Πώς σε λένε;"
+            elif mutation == "wrong_turns":
+                speaking["turns"] = 5
+            else:
+                speaking["minRecallFacts"] = 0
+            with self.subTest(mutation=mutation), self.assertRaises(ValueError):
+                content.validate_paper(paper)
+
+    def test_frozen_v1_paper_remains_valid_and_public_adapter_does_not_mutate_it(self):
+        paper = copy.deepcopy(self.papers[0])
+        paper["version"] = 1
+        paper["listening"][2].pop("audioId")
+        speaking = paper["speaking"]
+        paper["speaking"] = {key: speaking[key] for key in ("id", "role", "opening")}
+        paper["speaking"].update(turns=5, goals=copy.deepcopy(speaking["goals"][:5]))
+        frozen = copy.deepcopy(paper)
+        self.assertEqual(content.validate_paper(paper), paper)
+        public = content.public_paper(paper)
+        self.assertEqual(paper, frozen)
+        self.assertEqual(public["speaking"]["turns"], 5)
+        self.assertEqual(public["listening"][2]["audioId"], "a1-01-pictures")
+        self.assertTrue(all("audioId" not in q for q in public["listening"][2]["questions"]))
+        self.assertEqual(content.objective_score(paper, full_answers(paper))["listening"], 100)
 
 
 if __name__ == "__main__":

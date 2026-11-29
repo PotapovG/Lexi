@@ -155,6 +155,34 @@ class RoutesTests(unittest.TestCase):
         for path in ("/exam_service.py", "/exam_ai.py", "/content/exams/a1/a1-01.json", "/content/exams/../a1/a1-01.json"):
             self.assertEqual(self.request("GET", path)[0], 404, path)
 
+    def test_three_listening_plays_and_private_automatic_speaking_over_http(self):
+        run = self.start()
+        for used in range(1, 4):
+            body = {"action":"listen_start","runId":run["id"],"revision":run["revision"],
+                    "requestId":str(uuid.uuid4()),"taskId":"listen_pictures"}
+            status, raw, _ = self.request("POST", "/api/exam", body)
+            self.assertEqual(status, 200, raw)
+            run = json.loads(raw)
+            self.assertEqual(run["listening"]["listen_pictures"]["used"], used)
+        body = {"action":"listen_start","runId":run["id"],"revision":run["revision"],
+                "requestId":str(uuid.uuid4()),"taskId":"listen_pictures"}
+        status, raw, _ = self.request("POST", "/api/exam", body)
+        self.assertEqual((status,json.loads(raw)["error"]), (409,"listening_limit"))
+        query = "?runId=" + run["id"] + "&revision=" + str(run["revision"]) + "&requestId=" + str(uuid.uuid4())
+        self.assertEqual(self.request("POST", "/api/exam/audio" + query, audio_bytes(),
+                         headers={"Content-Type":"audio/wav"})[0], 200)
+        server._lexi_exam_engine.process_one()
+        server._lexi_exam_engine.process_one()
+        status, raw, _ = self.request("GET", "/api/exam?runId=" + run["id"])
+        run = json.loads(raw)
+        self.assertEqual(status, 200)
+        self.assertEqual(run["speaking"]["turn"], 1)
+        self.assertNotIn("transcript", json.dumps(run["speaking"]))
+        self.assertNotIn("preview", run["speaking"])
+        body = {"action":"confirm_turn","runId":run["id"],"revision":run["revision"],
+                "requestId":str(uuid.uuid4()),"transcript":"typed bypass"}
+        self.assertEqual(self.request("POST", "/api/exam", body)[0], 400)
+
 
 if __name__ == "__main__":
     unittest.main()

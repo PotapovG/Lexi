@@ -40,6 +40,7 @@ jobs:
           python3 tests/test_exam_media.py
           python3 tests/test_exam_service.py
           python3 tests/test_exam_routes.py
+          python3 tests/test_exam_reciprocal.py
           node --check exam_ui.js
       - name: Cyprus Culture content contract and regression tests
         run: |

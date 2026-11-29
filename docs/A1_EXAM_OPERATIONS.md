@@ -1,226 +1,289 @@
 # A1 practice exam operations
 
-## Scope and content
+## Scope and versions
 
-This is Lexi's authored practice format, covering the independently described learning
-objectives of printed chapters 1–10. It is not an official examination paper,
-certification, or publisher reproduction. The owner requested this specific exam
-experience on 2026-11-29. It reuses the existing login, language choice and Greek
-input assistance. Ordinary course grades, learning receipts, card IDs and SRS
-remain separate.
+Lexi's twenty original practice papers follow the independently described learning
+objectives of printed chapters 1–10. They are practice material, not official
+examination papers or publisher reproductions. The owner requested the first
+release on 29 November 2026 and then requested this mobile/listening/conversation
+revision after trying it on a phone.
 
-There are 20 independently authored papers. Each has three listening tasks,
-two reading tasks, two compositions of at least 100 words, and five spoken
-responses to a text examiner. For writing, 100–250 words is suggested practice
-length; 250 is **not** an upper scoring limit. A 6,000-character technical limit
-applies to each composition.
+The section reuses existing login, locale and Greek input assistance. Ordinary
+course grades, learning receipts, card IDs and SRS remain separate.
 
-Pre-rendered synthetic listening audio and generated illustrations are public
-assets. They require no per-listen paid request. Answer keys, evidence excerpts,
-listening scripts and image scene descriptions are omitted from candidate
-responses. Full keys/scripts are returned only for the authenticated owner's
-completed attempt. Raw JSON papers and Python sources must not be in the HTTP
-static allowlist. Papers and media must pass their content/manifest validation
-before production activation.
+New attempts freeze version 2 of a paper. Each contains three listening tasks,
+two reading tasks, two compositions of at least 100 words, six reciprocal spoken
+interactions and a final spoken recall. Writing's 100–250-word range is a
+suggestion; 250 is not an upper scoring limit. Each composition has a
+6,000-character technical limit.
+
+Version 1 attempts retain their frozen paper and completed grades. Unfinished
+version 1 conversations can finish their original five turns through the new
+private-ASR path. A stored, previously recognized answer can continue without
+asking the learner to edit or confirm it. Finished historical scores are never
+silently recalculated.
+
+## Mobile tasks and listening
+
+Fact matching uses readable fact cards and named choices on phones, including
+the six-person reading task. Picture matching presents eight tappable scenes,
+a five-question selector and visible selected-image summaries. Desktop retains
+a compact comparison layout.
+
+Each of the three listening tasks has one player and three permitted playback
+starts per attempt. The picture task's single recording contains all five
+descriptions in order, separated by four seconds of silence. Its lead and tail
+silence are 0.75 and 1.0 seconds. The five individual source recordings remain
+available for frozen version 1 content and build provenance, but are not five
+separate learner players.
+
+The server atomically persists listening counters and the most recent permit.
+An idempotent `listen_start` request consumes at most one permit; a different
+request cannot exceed three even across tabs. Pause/resume uses the same
+playback, while an explicit restart or completed replay uses another permit.
+The UI retains the current permit and position for ordinary reload/resume.
+A browser autoplay rejection can be retried with a user tap using the same
+permit rather than charging another playback.
+
+This is an application-level practice limit. Pre-rendered synthetic MP3s and
+illustrations remain public assets; it is not a claim of DRM or access control
+over downloaded audio. Playback itself does not call a paid provider.
+
+## Reciprocal conversation
+
+Version 2 uses `format=reciprocal_v2` and seven recordings:
+
+1. Six conversation exchanges with one consistent fictional interlocutor.
+2. A final spoken account of what the learner learned about that interlocutor.
+
+Each persona has six canonical facts: name, origin, residence, work/study,
+languages and a relevant daily routine. Only the name is disclosed in the
+opening. Other facts are supplied in response to meaningful learner questions.
+The server renders the exact authored statements selected by validated fact
+IDs; the model cannot write a new biography in its response.
+
+The model chooses a neutral acknowledgement, identifies questions with exact
+private evidence, and asks one short contextual follow-up. It advances the
+learning goal only after a meaningful answer. A generic nonanswer leads to a
+simpler clarification of the current goal. The six-exchange limit still leads
+to the final recall prompt, so repeated nonanswers cannot produce an endless
+or unbounded paid conversation. The partner does not praise correctness, tutor,
+correct grammar or announce a provisional grade during the dialogue.
+
+The final assessment uses the actual prompts and privately recognized speech.
+A learner question can be short or imperfect if its meaning is clear, including
+a contextual “and you?”. Repeating a question about an already disclosed fact
+does not earn a new interaction point. Final recall receives credit only for
+correct facts that were actually disclosed in the opening or partner replies.
+
+### Recording and privacy
+
+The learner records, stops, optionally listens to the local recording, and
+sends it. Re-recording before sending is local and makes no provider request.
+
+After upload, ASR automatically advances to the partner reply; the final recall
+is stored without an extra partner-generation call. There is no displayed
+transcript, typed replacement, recognition-confirmation question or
+`confirm_turn` action. A typed-only request cannot create a spoken response.
+
+For version 2, each NFC-normalized recognized response must fit both 2,000
+UTF-8 bytes and 2,000 bytes for its JSON-escaped string contents. An overlong
+response returns recoverable `answer_too_long` before advancing or storing a
+turn in the conversation history. The learner records a shorter answer to the
+same prompt; no recognized text is shown or silently truncated. The limit
+keeps every accepted conversation within the existing per-job reservation
+ceiling. Worst-case reservations across all twenty papers are regression
+checked. Frozen version 1 history and completed results are not rewritten.
+
+Recognized text is private server-side evidence. Candidate API snapshots omit
+raw/edited/original transcript fields, recognition previews and evidence quotes
+from speaking results. The interface shows submitted-answer markers, the
+partner's text, scores and concise feedback. The assessment basis is
+`private_asr`; no pronunciation, accent, speaking-speed or acoustic-quality
+score is claimed. Historical stored results remain unchanged even where their
+original basis was a previously confirmed transcript.
 
 ## Scoring
 
-All scores are percentages. Five objective tasks use their fixed answer keys:
-each task is a fraction of correct items, unanswered items count as incorrect.
+All scores are percentages. Five objective tasks use fixed answer keys:
+each task is the fraction of correct items, and unanswered items are incorrect.
 The three listening tasks have equal weights within listening; the two reading
 tasks have equal weights within reading.
-
-The three final blocks are:
 
 | Block | Computation |
 | --- | --- |
 | Understanding | 60% listening + 40% reading |
-| Writing | Equal mean of the two composition scores |
-| Dialogue | AI rubric for the five confirmed responses |
+| Writing | Equal mean of the two composition scores, with required-task caps |
+| Dialogue | Versioned semantic conversation assessment |
 
-Each of the **three blocks must be at least 60%**. The overall mean is informative
-and cannot compensate for a failed block. Listening and reading remain visible
-diagnostic sub-scores. Fractions are compared before display rounding.
+Each of the three blocks must reach at least 60%. The overall mean is
+informative and cannot compensate for a failed block. Listening and reading
+remain visible diagnostic sub-scores, not additional independent pass gates.
+Fractions are compared before display rounding.
 
-Writing feedback covers each distinct detected error in up to thirty concise groups, grouping
-repeated instances. The writing response has a 4,000-token cap, with 2,200 for
-dialogue assessment and 500 for each examiner reply; ordinary lesson defaults
-remain 900/1,400. Feedback is evidence-checked, but is not a claim of infallible
-linguistic certification.
+Writing weights remain task completion 40, intelligibility 25, organization 15,
+vocabulary 10 and grammar 10. An off-topic essay is capped at 39; a missing
+critical condition or fewer than 100 words is capped at 59. Predominantly
+non-Greek text is capped at 39. If either required essay has one of these caps,
+the writing block cannot exceed 59. More than 250 words alone is not penalized.
+Feedback identifies distinct detected errors in up to thirty concise groups.
 
-Each composition's rubric is task completion 40, intelligibility 25, organization
-15, vocabulary 10 and grammar 10. The server caps an off-topic composition at 39,
-and a missing critical topic condition or fewer than 100 words at 59. Predominantly
-non-Greek text is capped at 39. If either required composition has one of these
-caps, the writing block cannot exceed 59: a second strong composition cannot
-replace the omitted required task. More than 250 words is not penalized merely
-for length.
+Version 2 dialogue weights are:
 
-Dialogue weights are understanding 40, communicated meaning 30, interaction 20,
-and language 10. Fewer than three fulfilled communicative goals caps the dialogue
-score at 59. Short, relevant A1 answers can fully meet simple goals. There is no
-acoustic pronunciation, accent, fluency-speed, or voice-quality score.
+| Criterion | Maximum |
+| --- | ---: |
+| Understanding | 25 |
+| Communicated meaning | 25 |
+| Reciprocal interaction | 20 |
+| Recall of disclosed facts | 20 |
+| Language | 10 |
 
-The learner explicitly confirms each recognized transcript and can correct an
-ASR error. A recording and successful ASR job are required before confirmation;
-a typed-only request cannot create a speaking turn. The original and confirmed
-transcripts plus an edited flag are retained. Only the confirmed transcript and
-edited flag are sent for dialogue/meaning assessment. The result records
-`assessmentBasis=confirmed_transcript`, `transcriptEdited`, and
-`pronunciationAssessed=false`.
+A passing dialogue additionally requires at least three meaningful responses,
+two distinct relevant learner questions that seek new persona information, and
+three accurately recalled disclosed facts. If any condition is missing, the
+dialogue score is capped at 59. Interaction and recall criterion points are
+also bounded by the number of credited questions/facts. Repeated bare “I don't
+know”, incomprehensible words, unrelated Greek and invented biography cannot
+be upgraded into success merely by an optimistic model score. Numeric-only
+answers are left to semantic context rather than automatically rejected.
 
-## Configuration and activation
+Version 1's historical rubric remains available for frozen attempts:
+understanding 40, meaning 30, interaction 20, language 10, and its original
+three-fulfilled-goal pass condition. Completed results are immutable.
 
-The feature defaults off and uses the existing protected `LEXI_OPENAI_API_KEY`.
-Do not print the secret, place it in source, or pass it to the browser.
+## Configuration and cost boundaries
 
-- `LEXI_EXAM_STAGE=disabled|internal|pilot|enabled`; default `disabled`.
+The feature defaults off and reuses the protected `LEXI_OPENAI_API_KEY`.
+Never expose the key to the browser, source, logs or public receipts.
+
+- `LEXI_EXAM_STAGE=disabled|internal|pilot|enabled`; default disabled.
 - `LEXI_EXAM_COHORT` defaults to the existing `LEXI_AI_COHORT`.
-- `LEXI_EXAM_MEDIA_ROOT` is the read-only external directory containing `audio/`
-  (140 MP3 files) and `images/` (four 4-by-2 PNG atlases). Its default is
-  `exam-media/` beside the application. Both workers must see the same media.
+- `LEXI_EXAM_MEDIA_ROOT` is the external read-only media directory, with
+  160 MP3 files and four illustration atlases. Sixty tracks are used by new
+  papers; the other hundred are retained source/legacy picture clips.
 - `LEXI_EXAM_SPEECH_VALIDATED=1` permits exam microphone processing after
-  validation; it defaults false. This does **not** enable ordinary lesson
-  speech or alter `LEXI_AI_SPEECH_VALIDATED`.
-- Financial limits reuse `LEXI_AI_MONTH_USD`, `LEXI_AI_DAY_USD`, and
-  `LEXI_AI_JOB_USD`. Owner/global reservations include both lesson and exam
-  jobs in one SQLite transaction. Exam queue allowance is three pending jobs
-  for the two compositions and dialogue assessment submitted atomically;
+  validation. Ordinary lesson speech has its own unchanged flag.
+- Shared monetary limits remain `LEXI_AI_MONTH_USD`,
+  `LEXI_AI_DAY_USD` and `LEXI_AI_JOB_USD`. Owner/global reservations include
+  ordinary lesson and exam jobs in the same SQLite transaction.
+- Shared defaults remain two workers, sixteen globally pending jobs and forty
+  daily jobs per owner. The exam permits three pending final-assessment jobs;
   ordinary lesson enqueue retains its two-job allowance.
-- Shared default concurrency is two, global pending queue sixteen, and daily
-  jobs per owner forty. One complete exam normally uses thirteen paid jobs:
-  five transcriptions, five text replies, two composition assessments and
-  one dialogue assessment. Re-recordings and explicit retries add jobs.
-- `ffmpeg` and `ffprobe` must be available for browser WebM/Ogg/MP4 decoding.
-  No new browser/device TTS dependency is added.
+- A complete new exam normally makes sixteen paid jobs: seven ASR jobs, six
+  partner replies, two essay assessments and one dialogue assessment.
+  Explicit retries and recordings sent again add jobs. Local preview and
+  listening replay do not.
+- Essay and reciprocal-dialogue assessment output limits are 4,000 tokens;
+  a reciprocal partner reply has a 1,200-token limit. Legacy dialogue limits
+  and ordinary lesson limits remain versioned and unchanged.
+- `ffmpeg` and `ffprobe` decode browser WebM/Ogg/MP4 recordings. There is
+  no device TTS dependency or runtime synthesis of listening materials.
 
-A non-disabled stage with a key starts bounded workers. No paid request occurs
-on import, catalog lookup, starting a paper, saving a draft, objective scoring,
-or audio replay. Upload only queues work; provider requests run off the HTTP
-request thread. Use an owner-only cohort for initial deployment. Root-owned
-configuration changes and deployment must follow the existing reviewed
-applicator and CI gates.
+The initial owner cohort retains the shared $1 daily, $5 monthly and $0.10
+per-job ceilings. They are spending ceilings, not prepaid credit. A blocked
+follow-up preserves the recognized answer and allows explicit continuation
+without recording or transcribing it again.
 
-## HTTP and persistence contract
+No paid call occurs on import, catalog lookup, starting a paper, draft saving,
+objective scoring or audio playback. Upload only queues bounded work; provider
+calls run off the HTTP request thread.
 
-`GET /api/exam` returns the paper catalog, current owner's recent attempts,
-and capabilities. `GET /api/exam?runId=<UUID>` returns an owned attempt.
+## HTTP and durable state
+
+`GET /api/exam` returns the authenticated owner's catalog/recent attempts.
+`GET /api/exam?runId=<UUID>` returns an owned attempt, and
 `GET /api/exam/capabilities` returns the independent exam capabilities.
 
-`POST /api/exam` accepts an action and a new canonical UUID `requestId`.
-Actions are `start`, `save`, `confirm_turn`, `submit`, `retry`, and
-`erase_run`. Except for `start`, writes include `runId` and the current
-integer `revision`. A repeated request ID with the exact same body returns
-current owned state without paying again; a changed body conflicts.
+`POST /api/exam` accepts `start`, `save`, `listen_start`,
+`continue_turn`, `submit`, `retry` and `erase_run`, with a canonical UUID
+`requestId`. Except for start, writes include the owned `runId` and current
+integer `revision`. Listening adds `taskId`. Continuation accepts no
+transcript text. Repeating an identical request ID returns current owned state
+without repeating the action or paid work; a changed body conflicts.
 
 Drafts use `answers: {itemId: optionId}` and
-`essays: {writing1: text, writing2: text}`. Submission freezes the attempt
-and enqueues all three final assessments atomically. Each composition must
-contain text; under-length work may be submitted and gets explicit feedback
-and a score cap. Five confirmed dialogue turns are required. Objective blanks
-remain zero. No provisional passing result is emitted while AI jobs are
-pending or failed.
+`essays: {writing1: text, writing2: text}`. Submission freezes the attempt and
+atomically enqueues both essay grades and the dialogue grade. Both essays must
+contain text; under-length work can be submitted and receives its explicit cap.
+The required number of spoken responses depends on the frozen paper version.
 
-`POST /api/exam/audio?runId=...&revision=...&requestId=...` accepts one raw
-audio blob with its supported MIME. Origin, login, displayed-owner header,
-feature gate, body/MIME limits and shared decoder-preparation capacity are
-checked before body buffering. Audio is restricted to ten MiB and ninety
-seconds and validated server-side. The shared preparation semaphore allows
-two buffered/decoding uploads across both lesson and exam routes.
+`POST /api/exam/audio?runId=...&revision=...&requestId=...` accepts one raw blob.
+Origin, authentication, displayed-owner header, feature gate, MIME/body limits
+and shared preparation capacity are checked before buffering. Uploads remain
+limited to ten MiB and ninety seconds, with server-side decoder validation.
 
-Every write requires same-origin `Origin` and a current `X-Lexi-Owner`
-matching the account shown in the UI. Reads scope by authenticated owner.
-Revision checks prevent a stale tab from replacing a newer draft.
+Every write requires same-origin `Origin` and `X-Lexi-Owner` matching the
+account displayed in the UI. Revision checks prevent a stale tab overwriting a
+newer draft. Listening counters use an additive `exam_runs.listening` column;
+the existing runs/jobs/operations tables and frozen paper snapshots remain
+authoritative. No ordinary learner/SRS table is repurposed.
 
-The new tables are `exam_runs`, `exam_jobs`, and `exam_operations`.
-They are additive to existing SQLite data. Exam attempts freeze their own
-paper version and rubrics, so a later content revision does not rewrite
-historical grading.
+## Failure handling and retention
 
-## Error handling, accounting and privacy
+Provider, network and schema failures are unavailable/retryable work, not
+invented zero grades or a pass. Retry is explicit. Unknown paid calls retain
+their reservation. A failed reply can retry against the stored private ASR
+answer; it need not make another ASR call. Failed recognition requires a new
+recording rather than a typed workaround.
 
-Provider/network/schema failures are displayed as unavailable assessments,
-not invented zero grades or a pass. A retry is explicit and replaces only
-the failed/unknown request. Unknown paid calls retain their financial
-reservation. Model refusals or invalid evidence never become passing scores.
-Feedback requires exact source quotations; arbitrary extra fields, fabricated
-quotes, out-of-range criterion points and duplicated/missing rubric entries
-are rejected.
+Exact quoted evidence, IDs, criterion ranges and schema shapes are checked.
+Generation fences and worker leases prevent late responses restoring erased
+content. Interrupted jobs become unknown and are not automatically billed twice.
 
-Worker leases, owner-generation fences and run-generation fences prevent a
-late response from restoring deleted content. Interrupted jobs become
-unknown and are never automatically billed for a second attempt.
+Server audio files are private, randomized and mode 0600, removed after
+processing; orphan recordings expire within one hour. Private transcript,
+draft and result text retains its existing thirty-day window. Global AI erase
+also scrubs exam attempts and audio while preserving ordinary course progress.
+Minimal financial/idempotency tombstones remain. Raw provider bodies, access
+codes, learner recordings and credentials never enter Git or public logs.
 
-Audio files are private, randomized, mode 0600 and removed after processing;
-orphan/expired recordings are removed within the one-hour retention window.
-Transcript/draft/result text is retained for thirty days, then scrubbed.
-The existing global AI erase action also scrubs exam attempts and recordings;
-ordinary course progress is preserved. Minimal financial/idempotency
-tombstones remain. Raw provider bodies, credentials and learner audio are
-never logged or committed.
+## Media packaging and compatibility
 
-## Validation
+The four original atlases contain 32 scenes, reused across papers with different
+clues and order. Existing listening source text and all 144 published version 1
+assets remain byte-identical in this revision.
 
-Offline:
-```sh
-python3 tests/test_exam_content.py
-python3 tests/test_exam_media.py
-python3 tests/test_exam_service.py
-python3 tests/test_exam_routes.py
-node tests/test_exam_ui.cjs
-```
-
-Also run the repository's required content/self-hosting gates and existing AI
-service/route regressions, since the financial ledger and privacy erase path
-are shared. The service tests use fake providers, synthetic WAVs and temporary
-SQLite data; the route tests use an isolated HTTP server. They verify three-block
-thresholds, two essays, topic/word caps, exact evidence, original/edited ASR,
-no typed speaking bypass, queue/budget atomicity, explicit retry, ownership,
-privacy races, lease expiry, retention and server-side key protection.
-
-Before enabling speech for a cohort, conduct a bounded synthetic live-provider
-check for relevant/off-topic writing, natural text dialogue, transcript
-recognition and validation failures. Record the actual charge/reservations
-privately and public only aggregate metadata. Automated structure checks are
-not a substitute for human linguistic review.
-
-## Packaging listening media
-
-The 32 original illustrations are arranged in four atlases; each paper presents
-eight pictures and five clues. The atlases are reused across papers, with
-different spoken situations and answer choices. Voices are synthetic.
-
-Generate the independently authored listening scripts explicitly with
-`scripts/generate_exam_audio.py` in the installed offline Greek Pocket runtime.
-Eight final clips use one-time pre-rendered OpenAI built-in voices after
-source-fidelity review; the others use Pocket. Each audio entry records its
-engine provenance. This does not add a live Speech API dependency to Lexi.
-The web service never imports a synthesis model or starts synthesis. First turns name
-their speakers naturally; very short phrases are grouped with an adjacent
-sentence by the same speaker. The deterministic seed overrides are in `content/exams/audio_variants.json`;
-cache fingerprints bind the exact model/configuration/preset audio. Check
-audio fidelity before release: synthesis
-and ASR can both confuse names, numbers and factual verbs.
-
-After review, encode and fingerprint the external assets:
+The offline builder validates all source WAV receipts, joins the five picture
+clips as exact PCM with the fixed silence recipe, encodes twenty new MP3s and
+records ordered source WAV/MP3 hashes. No TTS model, key, provider call or new
+spoken wording is used.
 
 ```sh
-python3 scripts/build_exam_media_manifest.py --media-root /path/to/exam-media
+python3 -B scripts/build_exam_media_manifest.py \
+  --media-root /path/to/exam-media \
+  --previous-manifest /path/to/previous/content/exams/media.json \
+  --preserve-existing
 ```
 
-This requires the generated `wav/` receipts and four complete PNGs in `images/`.
-It writes `audio/` and `content/exams/media.json`. Commit the manifest only.
-Publish `audio/*.mp3` and `images/*.png` in `LEXI_EXAM_MEDIA_ROOT`; the WAVs,
-model weights, ASR audit and generation caches are offline build artifacts.
-The server checks size and SHA-256, binds each paper to its listening source
-hash, supports audio range requests, and refuses a paper with missing or stale
-media. Assets never expose listening scripts or answer keys.
+Manifest schema 2 binds each paper's exact listening hash separately for
+versions 1 and 2. A version 2 hash cannot authorize a changed version 1 payload.
+Every asset remains size/SHA-256 checked with HEAD and Range support. New
+combined entries also carry the ordered composition recipe. Publish only
+`audio/*.mp3` and `images/*.png`, never WAVs, build receipts or model weights.
 
-For optional self-hosted exams, use `compose.yaml`, `compose.ai.yaml` and
-`compose.exam.yaml` together, with verified assets in `./exam-media`. Ordinary
-self-hosting continues to work with the exam feature disabled and no media.
+The web service never imports a synthesis model. Self-hosted exams still use
+`compose.yaml`, `compose.ai.yaml` and `compose.exam.yaml` with separately
+verified media; ordinary self-hosting works with exams disabled.
 
-The initial owner cohort uses a shared $1 daily and $5 monthly envelope, with
-the existing $0.10 per-job limit. The old $0.20 daily allowance could reject
-the three final assessments at maximum input sizes. These limits are spending
-ceilings shared with ordinary AI activities, not prepaid credit.
+## Validation and release
+
+Run content, media, service, route and reciprocal-policy tests plus the mobile
+browser journey and real-shell canary. Shared AI accounting/privacy changes
+require their existing service/route regressions. Required repository gates
+remain community content, originality, self-hosting and the full CI workflow.
+
+New gates cover persistent concurrent playback limits; exact combined audio
+order/silence; strict versioned manifests; hidden persona and ASR fields;
+automatic ASR/reply/recall; no typed bypass; meaningful answers/questions/recall;
+legacy attempts; and readable mobile facts/pictures at narrow widths and RTL.
+
+Before release, run bounded synthetic live-provider checks for a meaningful
+reciprocal conversation, generic nonanswers, missing questions and fabricated
+or missing final recall. Report actual results and reservations, not a promise
+of infallible language assessment. Never use real learner submissions as QA
+fixtures or read a purchased textbook.
+
+Deployment uses the existing reviewed applicator after exact merged-main CI.
+Only the versioned media-root setting needs to change; credentials, cohort,
+budgets, feature and ordinary speech flags stay unchanged. Preserve exact
+prior code/media for rollback and verify existing completed result bytes.

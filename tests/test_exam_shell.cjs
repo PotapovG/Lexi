@@ -64,7 +64,7 @@ const catalogResponse = response => response.request().method() === "GET" &&
     if (request.method() === "POST" &&
         (endpoint.startsWith("/api/ai") || endpoint.startsWith("/api/exam"))) {
       const body = examAction(request);
-      if (endpoint !== "/api/exam" || !["start", "save"].includes(body?.action)) {
+      if (endpoint !== "/api/exam" || !["start", "save", "listen_start"].includes(body?.action)) {
         blocked.push("paid, microphone or unsupported exam action");
         await route.abort("blockedbyclient");
         return;
@@ -74,11 +74,11 @@ const catalogResponse = response => response.request().method() === "GET" &&
     await route.continue();
   });
 
-  async function shot(name) {
+  async function shot(name, fullPage = true) {
     if (!artifactDir) return;
     fs.mkdirSync(artifactDir, {recursive: true});
     await page.screenshot({
-      path: path.join(artifactDir, name + ".png"), fullPage: true,
+      path: path.join(artifactDir, name + ".png"), fullPage,
       mask: [page.locator("#auth-created-code:visible,#account-code:visible,#auth-input-code:visible," +
         "#auth-name:visible,#student-nickname:visible,#account-nickname:visible")]
     });
@@ -147,7 +147,7 @@ const catalogResponse = response => response.request().method() === "GET" &&
     assert.equal(catalog.capabilities.audio, false,
       "Speech validation remains disabled for this shell-only canary.");
     assert.equal(catalog.capabilities.mediaReady, true, "All external exam media is ready.");
-    assert.equal(catalog.capabilities.media.audio, 140);
+    assert.equal(catalog.capabilities.media.audio, 160);
     assert.equal(catalog.capabilities.media.images, 4);
     assert.equal(catalog.papers.length, 20);
     assert.ok(catalog.papers.every(paper => paper.mediaReady), "Every paper has verified media.");
@@ -185,20 +185,70 @@ const catalogResponse = response => response.request().method() === "GET" &&
 
     const audio = page.locator("#exam-view audio");
     assert.equal(await audio.count(), 1);
-    await audio.evaluate(element => element.play());
+    assert.equal(await audio.getAttribute("controls"), null);
+    const firstTask = paper.listening[0], firstPlay = by(page, "listen-" + firstTask.id);
+    await firstPlay.click();
     await page.waitForFunction(() => {
       const element = document.querySelector("#exam-view audio");
       return element && !element.error && Number.isFinite(element.duration) &&
-        element.duration > 0 && element.currentTime > 0 && element.readyState >= 2;
+        element.duration > 0 && element.currentTime > .55 && element.readyState >= 2;
     });
-    await audio.evaluate(element => element.pause());
+    await firstPlay.click();
+    assert.equal((await readRun(run.id)).listening[firstTask.id].used, 1);
+    const pausedAt = await audio.evaluate(element => element.currentTime);
+    for (let reloads = 0; reloads < 2; reloads++) {
+      await page.reload();
+      await page.locator(".exam-paper-card").first().waitFor();
+      await by(page, "resume-" + run.id).click();
+      await page.locator('[data-exam-task="0"]').waitFor({state: "visible"});
+    }
+    await audio.evaluate(element => {
+      window.shellResumeAt = null;
+      element.addEventListener("playing", () => { window.shellResumeAt = element.currentTime; }, {once: true});
+    });
+    await firstPlay.click();
+    await page.waitForFunction(() => window.shellResumeAt !== null);
+    assert.ok(await page.evaluate(() => window.shellResumeAt) >= pausedAt - .1,
+      "Two reloads before pressing Play preserve the real MP3 offset.");
+    assert.equal((await readRun(run.id)).listening[firstTask.id].used, 1, "Pause/resume uses one server permit.");
+    const failedAt = await audio.evaluate(element => {
+      element.pause();
+      element.dispatchEvent(new Event("error"));
+      window.shellRetryAt = null;
+      element.addEventListener("playing", () => { window.shellRetryAt = element.currentTime; }, {once: true});
+      return element.currentTime;
+    });
+    await firstPlay.click();
+    await page.waitForFunction(() => window.shellRetryAt !== null);
+    assert.ok(await page.evaluate(() => window.shellRetryAt) >= failedAt - .1,
+      "Media-error retry preserves the already-heard position in a real MP3.");
+    assert.equal((await readRun(run.id)).listening[firstTask.id].used, 1, "Media retry reuses the permitted play.");
+    for (let used = 1; used <= 3; used++) {
+      if (used > 1) {
+        await firstPlay.click();
+        await page.waitForFunction(() => !document.querySelector("#exam-view audio").paused);
+      }
+      // Accelerate only the test's clock; the learner control has no seek input.
+      await audio.evaluate(element => { element.currentTime = Math.max(0, element.duration - .12); });
+      await page.waitForFunction(() => document.querySelector("#exam-view audio").ended);
+      assert.equal((await readRun(run.id)).listening[firstTask.id].used, used);
+    }
+    assert.equal(await firstPlay.isDisabled(), true, "The real server's third permit exhausts the player.");
     assert.equal(await page.locator(".exam-audio-error").isVisible(), false);
-    const audioIds = [paper.listening[0].audioId, paper.listening[1].audioId,
-      ...paper.listening[2].questions.map(question => question.audioId)];
-    assert.equal(new Set(audioIds).size, 7);
+    const audioIds = paper.listening.map(task => task.audioId);
+    assert.equal(new Set(audioIds).size, 3);
     for (const id of audioIds) {
       await checkMedia(base + "/greek/exam-media/" + encodeURIComponent(id) + ".mp3", "audio/mpeg");
     }
+    await page.setViewportSize({width: 360, height: 800});
+    assert.equal(await page.locator(".exam-matrix-scroll").count(), 0);
+    const factChoices = await page.locator(".exam-fact-choice").evaluateAll(nodes => nodes.map(node => {
+      const rect = node.getBoundingClientRect(); return {height: rect.height, width: rect.width};
+    }));
+    assert.ok(factChoices.every(rect => rect.height >= 48 && rect.width >= 90), "Real mobile named choices are usable tap targets.");
+    await page.setViewportSize({width: 320, height: 844});
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await shot("exam-shell-mobile-facts");
 
     for (const step of [0, 1]) {
       if (step) await go(step);
@@ -212,7 +262,7 @@ const catalogResponse = response => response.request().method() === "GET" &&
     await go(2);
     assert.equal(await page.locator(".exam-picture").count(), 8);
     assert.equal(await page.locator(".exam-picture-question").count(), 5);
-    assert.equal(await page.locator("#exam-view audio").count(), 5);
+    assert.equal(await page.locator("#exam-view audio").count(), 1);
     await page.waitForFunction(() =>
       document.querySelector(".exam-picture-grid")?.getAttribute("aria-busy") === "false");
     assert.equal(await page.locator(".exam-image-error").isVisible(), false,
@@ -221,8 +271,36 @@ const catalogResponse = response => response.request().method() === "GET" &&
     await checkMedia(atlas, "image/png");
     const picture = paper.listening[2].questions[0], image = paper.listening[2].items[0];
     expectedAnswers[picture.id] = image.id;
-    await saveChange(() => page.locator('[data-answer="' + picture.id + '"][value="' + image.id + '"]').check(),
+    await saveChange(() => page.locator('.exam-picture:has([data-answer="' + picture.id + '"][value="' + image.id + '"])').click(),
       state => state.answers[picture.id] === image.id);
+    for (const width of [320, 360, 390]) {
+      await page.setViewportSize({width, height: 844});
+      const layout = await page.locator(".exam-picture").evaluateAll(nodes => nodes.map(node => {
+        const rect = node.getBoundingClientRect(); return {x: Math.round(rect.x), width: rect.width};
+      }));
+      assert.equal(new Set(layout.map(rect => rect.x)).size, 2);
+      assert.ok(layout.every(rect => rect.width >= 110));
+      assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), true);
+    }
+    await page.setViewportSize({width: 320, height: 844});
+    await page.evaluate(() => window.scrollTo(0, 0));
+    const pictureSpacing = await page.locator(".exam-picture-workspace").evaluate(workspace => {
+      const player = document.querySelector(".exam-listening-player");
+      return workspace.getBoundingClientRect().top - player.getBoundingClientRect().bottom;
+    });
+    assert.ok(pictureSpacing >= 0 && pictureSpacing < 32, "Picture workspace follows audio without excess spacing.");
+    await shot("exam-shell-mobile-pictures");
+    const picture2 = paper.listening[2].questions[1], image2 = paper.listening[2].items[7];
+    expectedAnswers[picture2.id] = image2.id;
+    await by(page, "picture-question-1").click();
+    await saveChange(() => page.locator('.exam-picture:has([data-answer="' + picture2.id + '"][value="' + image2.id + '"])').click(),
+      state => state.answers[picture2.id] === image2.id);
+    await page.locator(".exam-picture").nth(5).scrollIntoViewIfNeeded();
+    assert.equal(await page.locator(".exam-picture-dock").evaluate(node => {
+      const rect = node.getBoundingClientRect();
+      return rect.top >= 0 && rect.bottom <= innerHeight;
+    }), true, "Active description and selected thumbnails stay reachable while scrolling pictures.");
+    await shot("exam-shell-mobile-pictures-scroll", false);
 
     await go(3);
     assert.equal(await page.locator(".exam-profile").count(), paper.reading[0].people.length);
@@ -279,6 +357,16 @@ const catalogResponse = response => response.request().method() === "GET" &&
     assert.equal(saved.speaking.turn, 0);
     assert.equal(saved.result, null);
 
+    await go(7);
+    assert.equal(await page.locator(".exam-transcript-editor,#exam-transcript").count(), 0);
+    assert.equal(await by(page, "confirm-transcript").count(), 0);
+    assert.equal(await page.locator(".exam-dialogue-prompt").count(), 1);
+    assert.equal(saved.speaking.totalTurns, 7);
+    assert.equal(saved.speaking.phase, "conversation");
+    await page.setViewportSize({width: 320, height: 844});
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await shot("exam-shell-mobile-dialogue");
+
     // Reload normally: pagehide intentionally preserves the current local step.
     // Clear that draft in the fresh catalog before resume to prove server persistence.
     await page.reload();
@@ -293,6 +381,8 @@ const catalogResponse = response => response.request().method() === "GET" &&
     const firstFact = paper.listening[0].facts[0];
     assert.equal(await page.locator('[data-answer="' + firstFact.id + '"][value="' +
       expectedAnswers[firstFact.id] + '"]').isChecked(), true);
+    assert.equal(await by(page, "listen-" + paper.listening[0].id).isDisabled(), true,
+      "Three consumed listening permits stay exhausted after server-backed resume.");
     await go(4);
     assert.equal(await page.locator('[data-answer="' + gapId1 + '"]').inputValue(), option1);
     assert.equal(await page.locator('[data-answer="' + gapId2 + '"]').inputValue(), option2);
@@ -313,12 +403,13 @@ const catalogResponse = response => response.request().method() === "GET" &&
     assert.equal(finalRun.result, null);
     assert.equal(writes.filter(write => write.action === "start").length, 1);
     assert.ok(writes.filter(write => write.action === "save").length >= 7);
+    assert.equal(writes.filter(write => write.action === "listen_start").length, 3);
     assert.ok(writes.every(write => write.correctOwner),
       "All real exam writes carry the displayed account owner.");
     assert.deepEqual(blocked, [], "No external, paid, submit or microphone request was attempted.");
     assert.deepEqual(errors, [], "The real application shell has no uncaught browser exceptions.");
     console.log("PASS: real index/app/server; auth deep link and More menu; 20 ready papers; " +
-      "real MP3 playback, seven audio HEAD/Range and PNG atlas; reading/cloze; Greek keyboard; " +
+      "real MP3 playback with3durable permits andpause/resume,3audio HEAD/Range andPNG atlas; mobilefact/picturechoices320–390px; reading/cloze; Greek keyboard; " +
       "objective and two essay drafts restored from server after reload; zero provider jobs.");
   } catch (error) {
     await shot("exam-shell-failure").catch(() => {});

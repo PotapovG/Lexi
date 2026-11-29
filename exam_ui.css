@@ -76,30 +76,42 @@
 .lexi-exam audio{display:block;width:100%;min-width:0;max-width:100%;height:54px}
 .lexi-exam .exam-audio-error{border-inline-start:3px solid var(--bad,#b42330);padding:.65rem .8rem;font-size:.875rem}
 .lexi-exam .exam-audio-error .exam-button{margin-block-start:.5rem}
-.lexi-exam .exam-matrix-scroll{max-width:100%;min-width:0;overflow:auto;border:1px solid var(--line);border-radius:.75rem;overscroll-behavior-inline:contain;margin-block:1.25rem}
-.lexi-exam .exam-matrix{width:100%;min-width:35rem;border-collapse:separate;border-spacing:0;text-align:center;font-size:.9375rem}
-.lexi-exam .exam-matrix th,.lexi-exam .exam-matrix td{padding:.65rem .5rem;border-block-end:1px solid var(--line);border-inline-end:1px solid var(--line)}
-.lexi-exam .exam-matrix tr:last-child>*{border-block-end:0}
-.lexi-exam .exam-matrix tr>*:last-child{border-inline-end:0}
-.lexi-exam .exam-matrix thead th{font-weight:650;background:color-mix(in srgb,var(--accent) 8%,var(--panel,var(--bg)));text-align:center;white-space:normal}
-.lexi-exam .exam-matrix th[scope=row]{min-width:13rem;max-width:25rem;text-align:start;font-weight:500;line-height:1.65}
-.lexi-exam .exam-matrix td{width:6rem}
-.lexi-exam .exam-matrix-choice{position:relative;display:grid;place-items:center;min-width:44px;min-height:44px;cursor:pointer;border-radius:.5rem}
-.lexi-exam .exam-matrix-choice:hover{background:color-mix(in srgb,var(--accent) 8%,transparent)}
-.lexi-exam .exam-matrix-choice input{appearance:auto;width:1.25rem;height:1.25rem;min-height:0;margin:0;padding:0;accent-color:var(--accent)}
-.lexi-exam .exam-radio-mark{display:none}
-.lexi-exam .exam-picture-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-block:1.2rem 1.5rem}
-.lexi-exam .exam-picture{overflow:hidden;min-width:0;border:1px solid var(--line);border-radius:.8rem;background:var(--bg)}
-.lexi-exam .exam-picture-scene{width:100%;aspect-ratio:3/4;background-size:400% 200%;background-repeat:no-repeat}
-.lexi-exam .exam-picture figcaption{font-size:1rem;font-weight:750;text-align:center;padding:.35rem}
+.lexi-exam .exam-play-controls{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+.lexi-exam .exam-listening-player{max-width:none;border:1px solid var(--line);border-radius:.8rem;padding:1rem;background:var(--bg)}
+.lexi-exam .exam-play-controls .exam-button{min-width:8rem}
+.lexi-exam .exam-listen-count{font-size:.875rem;font-weight:650;font-variant-numeric:tabular-nums}
+.lexi-exam .exam-audio-timing{display:flex;align-items:center;gap:.65rem;direction:ltr}
+.lexi-exam .exam-audio-timing progress{flex:1;min-width:0;height:.5rem;accent-color:var(--accent)}
+.lexi-exam .exam-audio-time{font-size:.8125rem;font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.lexi-exam .exam-facts{display:grid;gap:1rem;margin-block:1.25rem;min-width:0}
+.lexi-exam .exam-fact-card{border:1px solid var(--line);border-radius:.85rem;padding:1rem;margin:0;min-inline-size:0;background:var(--bg)}
+.lexi-exam .exam-fact-title{display:flex;align-items:flex-start;gap:.65rem;float:left;width:100%;padding:0;margin-block:0 .85rem;font-size:1.1rem;font-weight:600;line-height:1.65}
+.lexi-exam .exam-fact-title+*{clear:both}
+.lexi-exam .exam-fact-number{display:grid;place-items:center;flex:0 0 1.75rem;min-height:1.75rem;margin-block-start:.1rem;border-radius:50%;background:color-mix(in srgb,var(--accent) 13%,var(--panel,var(--bg)));font-size:.8125rem;font-weight:750;color:var(--text)}
+.lexi-exam .exam-fact-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.55rem}
+.lexi-exam .exam-fact-choice{display:flex;align-items:center;gap:.55rem;min-height:50px;min-width:0;padding:.65rem .75rem;border:1px solid var(--line);border-radius:.65rem;background:var(--panel,var(--bg));cursor:pointer;touch-action:manipulation;font-size:1rem;line-height:1.5}
+.lexi-exam .exam-fact-choice input{appearance:auto;flex:0 0 1.15rem;width:1.15rem;height:1.15rem;min-height:0;margin:0;padding:0;accent-color:var(--accent)}
+.lexi-exam .exam-fact-choice:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--panel,var(--bg)));font-weight:700}
+.lexi-exam .exam-picture-workspace{position:relative;min-width:0;margin-block:1rem}
+.lexi-exam .exam-picture-dock{position:sticky;top:.5rem;z-index:3;display:grid;gap:.55rem;padding:.7rem;border:1px solid var(--line);border-radius:.85rem;background:var(--panel,var(--bg));box-shadow:0 5px 18px #00000012}
+.lexi-exam .exam-picture-questions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.35rem;min-width:0}
+.lexi-exam .exam-picture-questions .exam-picture-question{display:grid;align-content:center;gap:.25rem;min-width:0;min-height:70px;padding:.4rem .15rem;border-radius:.6rem;line-height:1.2}
+.lexi-exam .exam-picture-question[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -3px 0 var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--panel,var(--bg)))}
+.lexi-exam .exam-picture-question-number{font-weight:750;font-size:1rem}
+.lexi-exam .exam-picture-answer-mini{display:flex;align-items:center;justify-content:center;gap:.2rem;min-height:27px;font-size:.8rem}
+.lexi-exam .exam-picture-answer-mini .exam-picture-thumbnail{display:block;width:22px;height:27px;flex:0 0 22px;border-radius:.2rem;background-color:var(--bg)}
+.lexi-exam .exam-picture-current{font-size:.9375rem;line-height:1.5}
+.lexi-exam .exam-picture-actions{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.lexi-exam .exam-picture-actions .exam-button{font-size:.8125rem;padding:.4rem .6rem;min-height:44px}
+.lexi-exam .exam-picture-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-block:1rem}
+.lexi-exam .exam-picture{position:relative;display:block;overflow:hidden;min-width:0;border:2px solid var(--line);border-radius:.8rem;background:var(--bg);cursor:pointer;touch-action:manipulation}
+.lexi-exam .exam-picture-radio{position:absolute!important;width:1px!important;height:1px!important;min-height:0!important;margin:-1px!important;padding:0!important;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0!important}
+.lexi-exam .exam-picture:has(input:checked){border-color:var(--accent);box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 25%,transparent)}
+.lexi-exam .exam-picture:has(input:focus-visible){outline:3px solid var(--accent);outline-offset:3px}
+.lexi-exam .exam-picture-scene{display:block;width:100%;aspect-ratio:3/4;background-size:400% 200%;background-repeat:no-repeat}
+.lexi-exam .exam-picture-caption{display:flex;align-items:center;justify-content:space-between;gap:.35rem;min-height:36px;padding:.4rem .65rem;font-size:1rem}
+.lexi-exam .exam-picture-assigned:not(:empty){display:inline-grid;place-items:center;min-width:1.5rem;min-height:1.5rem;padding-inline:.35rem;border-radius:.4rem;background:var(--accent);color:var(--accent-text,#17212d);font-size:.8125rem;font-weight:750}
 .lexi-exam .exam-picture-grid[aria-busy=true]{opacity:.65}
-.lexi-exam .exam-picture-question{border:0;border-block-start:1px solid var(--line);padding:1rem 0;margin:1.25rem 0 0;min-inline-size:0}
-.lexi-exam .exam-picture-question legend{font-size:1rem;font-weight:700;padding-inline:0 .7rem}
-.lexi-exam .exam-picture-question .exam-audio{margin-block:.5rem .9rem}
-.lexi-exam .exam-picture-options{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:.45rem;max-width:36rem;direction:ltr}
-.lexi-exam .exam-letter-choice{position:relative;display:flex;align-items:center;justify-content:center;gap:.4rem;min-height:48px;padding:.5rem;border:1px solid var(--line);border-radius:.6rem;cursor:pointer;line-height:1}
-.lexi-exam .exam-letter-choice input{appearance:auto;width:1.05rem;height:1.05rem;min-height:0;margin:0;padding:0;accent-color:var(--accent)}
-.lexi-exam .exam-letter-choice:has(input:checked){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,var(--panel,var(--bg)));font-weight:750}
 .lexi-exam .exam-profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-block:1.3rem}
 .lexi-exam .exam-profile{padding:1rem 1.1rem;border:1px solid var(--line);border-radius:.75rem;min-width:0;background:var(--bg)}
 .lexi-exam .exam-profile p[lang=el]{font-size:1.065rem;line-height:1.8}
@@ -129,9 +141,10 @@
 .lexi-exam .exam-history-entry small{color:var(--muted);font-size:.875rem}
 .lexi-exam .exam-history-prompt,.lexi-exam .exam-history-reply{padding-inline-start:.75rem;border-inline-start:2px solid var(--line)}
 .lexi-exam .exam-latest-exchange{display:grid;gap:.4rem;padding:1rem 1.15rem;border:1px solid var(--line);border-radius:.8rem;margin-block:1rem;background:var(--bg)}
-.lexi-exam .exam-latest-exchange .exam-latest-answer{margin-block:0 .65rem;font-size:1.05rem}
+.lexi-exam .exam-answer-sent{color:var(--muted);font-size:.875rem;line-height:1.6}
+.lexi-exam .exam-answer-sent::before{content:'✓ ';color:var(--good,#267448)}
+.lexi-exam .exam-recall-question{border-inline-start-color:var(--good,#267448)}
 .lexi-exam .exam-latest-exchange .exam-history-reply{border-inline-start-color:var(--accent);font-size:1.15rem}
-.lexi-exam .exam-transcript{margin-block:1rem;padding:1rem;border:1px solid var(--line);border-radius:.8rem}
 .lexi-exam .exam-notice{border-inline-start:3px solid var(--accent);padding:.8rem 1rem;margin-block:1rem;background:color-mix(in srgb,var(--accent) 7%,var(--panel,var(--bg)));font-size:.9375rem;line-height:1.6}
 .lexi-exam .exam-error{border-color:var(--bad,#b42330)}
 .lexi-exam .exam-error .exam-button{margin-block-start:.7rem}
@@ -186,13 +199,21 @@
   .lexi-exam .exam-task{padding:1rem .8rem}
   .lexi-exam .exam-step-nav{gap:.4rem}
   .lexi-exam .exam-step-nav .exam-button{font-size:.875rem;padding:.6rem}
-  .lexi-exam .exam-picture-options{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .lexi-exam .exam-fact-card{padding:.85rem .7rem}
+  .lexi-exam .exam-fact-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lexi-exam .exam-fact-choice{padding:.65rem .55rem;font-size:1rem}
+  .lexi-exam .exam-picture-workspace{margin-inline:-.8rem}
+  .lexi-exam .exam-picture-dock{padding:.6rem;border-radius:0;border-inline:0}
+  .lexi-exam .exam-picture-grid{gap:.6rem;padding-inline:.6rem}
+  .lexi-exam .exam-listening-player{padding:.8rem}
+  .lexi-exam .exam-play-controls{gap:.5rem}
+  .lexi-exam .exam-play-controls .exam-button{flex:1;min-width:7rem}
+  .lexi-exam .exam-listen-count{font-size:.8125rem}
   .lexi-exam .exam-actions>.exam-button{flex:1 1 100%}
   .lexi-exam .exam-score-grid{grid-template-columns:1fr}
   .lexi-exam .exam-score{grid-template-columns:1fr auto;align-items:center;gap:.5rem}
   .lexi-exam .exam-score progress{grid-column:1/-1}
   .lexi-exam .exam-score>strong{font-size:1.7rem}
-  .lexi-exam .exam-transcript{padding:.75rem}
   .lexi-exam .exam-attempt{padding:.8rem;gap:.5rem;align-items:flex-start}
   .lexi-exam .exam-attempt .exam-button{font-size:.875rem;padding-inline:.65rem}
   .lexi-exam .exam-question-bubble{padding:1rem}
