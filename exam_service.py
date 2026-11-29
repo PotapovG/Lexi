@@ -22,7 +22,7 @@ import ai_access
 import exam_ai
 import exam_content
 import exam_media
-from ai_provider import OpenAIProvider, ProviderError, text_cost, audio_cost, audio_usage_cost
+from ai_provider import OpenAIProvider, ProviderError, text_cost, reserve_audio_cost, audio_usage_cost
 from ai_service import (AIError, Config as LessonConfig, schema as lesson_ai_schema,
                         check_shared_budget, shared_ledger_totals, _usage_metadata)
 
@@ -543,7 +543,7 @@ class Service:
                 if previous:
                     db.execute("UPDATE exam_jobs SET status='superseded' WHERE id=? AND status='succeeded'",
                                (previous["jobId"],))
-                state["pending"] = self._enqueue(db, row, "asr", payload, audio_cost(info["seconds"]))
+                state["pending"] = self._enqueue(db, row, "asr", payload, reserve_audio_cost(info["seconds"]))
                 # A deliberate re-recording replaces obsolete errors for this turn.
                 # Keep their actual/reserved accounting; only the UI state changes.
                 for old in db.execute("""SELECT id,payload FROM exam_jobs WHERE run_id=?

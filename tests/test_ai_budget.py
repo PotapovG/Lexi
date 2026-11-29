@@ -1,6 +1,7 @@
 """Offline allowance tests: funding periods, reservations, isolation and gates."""
 import datetime as dt
 import json
+import math
 import sqlite3
 import sys
 from pathlib import Path
@@ -8,6 +9,7 @@ import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import ai_budget
+import ai_provider
 from ai_service import Config, AIError, check_shared_budget
 
 
@@ -100,6 +102,15 @@ class BudgetTests(unittest.TestCase):
         self.config.day_limit=40_000
         with self.assertRaisesRegex(AIError,"ai_budget_limit"):
             check_shared_budget(self.db,"me",1,self.config,self.now)
+
+    def test_audio_admission_covers_observed_whole_second_billing(self):
+        for duration in (0.001, 9.08, 9.999, 10, 89.999):
+            reserve=ai_provider.reserve_audio_cost(duration)
+            usage={"type":"duration","seconds":math.ceil(duration)}
+            self.assertEqual(reserve,ai_provider.audio_usage_cost(usage))
+            self.assertGreaterEqual(reserve,ai_provider.audio_cost(duration))
+        for duration in (True,-1,float('nan'),float('inf'),None):
+            self.assertIsNone(ai_provider.reserve_audio_cost(duration))
 
 
 if __name__ == "__main__":

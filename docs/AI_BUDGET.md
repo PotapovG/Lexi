@@ -9,8 +9,10 @@ Lesson AI and A1 exams share one ledger and admission transaction. The display
 counts settled tariff estimates plus unresolved reservations; a settled zero
 does not retain its old reservation. Failed, superseded and deleted jobs still
 count when they incurred cost. Known usage releases the excess reservation;
-ambiguous usage never becomes a fabricated zero. A separate daily request-count
-limit can run out before the financial allowance. Existing per-job, UTC-day,
+ambiguous usage never becomes a fabricated zero. Audio admission rounds decoded
+duration up to a whole second to cover provider duration rounding; settlement
+still uses the reported usage. A separate daily request-count limit can run out
+before the financial allowance. Existing per-job, UTC-day,
 calendar-month, queue, cohort and feature gates continue to apply.
 
 ## Optional promotional-credit period

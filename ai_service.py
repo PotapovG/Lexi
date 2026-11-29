@@ -25,7 +25,7 @@ import ai_budget
 import ai_curriculum as curriculum
 import lesson_evidence
 from ai_provider import (OpenAIProvider, ProviderError, TEXT_MODEL, AUDIO_MODEL,
-                         text_cost, audio_cost, audio_usage_cost, reserve_text_cost,
+                         text_cost, reserve_audio_cost, audio_usage_cost, reserve_text_cost,
                          MAX_OUTPUT_TOKENS, MAX_SUMMARY_OUTPUT_TOKENS)
 
 PROMPT_VERSION = "lexi-ai-prompt-1"
@@ -805,7 +805,7 @@ class Service:
             payload.update({"audioPath":str(filename),"audioMime":info["mime"],
                             "audioExtension":info["extension"],"audioSeconds":info["seconds"],
                             "audioHash":hashlib.sha256(data).hexdigest()})
-            reserve=audio_cost(info["seconds"])
+            reserve=reserve_audio_cost(info["seconds"])
             if kind=="dialogue":
                 reserve+=reserve_text_cost(len((_dump(state)+curriculum.DIALOGUE_INSTRUCTIONS).encode())+24000)
             result=self._enqueue(uid,operation_id,kind,run_id,payload,reserve,
