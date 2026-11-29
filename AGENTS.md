@@ -20,6 +20,8 @@ These are **instructions to AI coding assistants and human contributors**, not a
 - The owner also authorized the audit/design backlog #66–88 on 2026-11-26. Preserve existing modes, learning material IDs, answer history and scoped progress.
 - Do not add device TTS, ads, compulsory paid services or other production dependencies. The AI exception does not authorize unrelated integrations or bypass of deployment guards.
 
+- **Owner-approved A1 exam exception (2026-11-29):** the owner explicitly requested twenty independently authored practice papers covering printed chapters 1–10, with three listening tasks, two reading tasks, two 100+ word essays and microphone-answer/text-response dialogue, plus a live trial link. This authorizes a single A1 exam section, its isolated attempt/AI/media infrastructure and the normal reviewed deployment. Reuse existing authentication and server-side credentials; retain the separate owner cohort and bounded accounting. Require at least 60% in each of three practice blocks (understanding, writing, dialogue). It is not an official exam or pronunciation assessment. Existing lesson IDs, grades and SRS stay authoritative; the exception does not authorize other new modes.
+
 ## Validate before PR
 ```bash
 python3 tests/test_community_content.py

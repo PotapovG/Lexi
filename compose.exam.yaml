@@ -1,0 +1,10 @@
+# Optional exam media mount; combine with compose.ai.yaml for audio decoding.
+services:
+  lexi:
+    environment:
+      LEXI_EXAM_STAGE: ${LEXI_EXAM_STAGE:-disabled}
+      LEXI_EXAM_COHORT: ${LEXI_EXAM_COHORT:-}
+      LEXI_EXAM_SPEECH_VALIDATED: ${LEXI_EXAM_SPEECH_VALIDATED:-0}
+      LEXI_EXAM_MEDIA_ROOT: /app/exam-media
+    volumes:
+      - ./exam-media:/app/exam-media:ro

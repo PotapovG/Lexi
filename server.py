@@ -12,6 +12,8 @@ import secrets
 import sqlite3
 import sys
 import ai_routes as _ai_routes
+import exam_routes as _exam_routes
+import exam_media as _exam_media
 import unicodedata
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -1334,12 +1336,14 @@ class Handler(BaseHTTPRequestHandler):
         if path=="/tts-demo/mms" or path.startswith("/tts-demo/mms/"):
             return self.serve_mms_demo("/tts-demo/mms/" if path=="/tts-demo/mms" else path,head=True)
 
+        if path.startswith(("/exam-media/", "/exam-assets/")):
+            return _exam_media.serve(self,path,head=True)
         if path.startswith('/audio/'):
             return self.send_audio(path[len('/audio/'):],head=True)
         if path.startswith('/pronunciation/'):
             return self.send_pronunciation(path[len('/pronunciation/'):],head=True)
         files = {"/":"index.html","/index.html":"index.html",
-                 "/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css"}
+                 "/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
         filename = files.get(path)
         if filename:
             file = ROOT / filename
@@ -1508,6 +1512,8 @@ class Handler(BaseHTTPRequestHandler):
         if path=="/tts-demo/mms" or path.startswith("/tts-demo/mms/"):
             return self.serve_mms_demo("/tts-demo/mms/" if path=="/tts-demo/mms" else path)
 
+        if path.startswith(("/exam-media/", "/exam-assets/")):
+            return _exam_media.serve(self,path)
         if path.startswith('/audio/'):
             return self.send_audio(path[len('/audio/'):])
         if path.startswith('/pronunciation/'):
@@ -1517,6 +1523,10 @@ class Handler(BaseHTTPRequestHandler):
         token,new=self.identity()
         with conn() as db:account=auth.current(db,token)
         uid=account["user_id"] if account else token
+        if path=="/api/exam" or path.startswith("/api/exam/"):
+            if not account:
+                return self.send_json(401,{"error":"login_required"},new,token)
+            return _exam_routes.get(self,sys.modules[__name__],uid,path,new,token)
         if path.startswith("/api/ai/"):
             if not account:
                 return self.send_json(401,{"error":"login_required"},new,token)
@@ -1664,7 +1674,7 @@ class Handler(BaseHTTPRequestHandler):
                  listeningByChapter={str(n):sum(x["chapter"]==n for x in LISTEN_CARDS) for n in range(1,21)},
                  printedUnits=20,reviewUnits=[5,10,15,20],pdfOffset=2,
                  pagePrecision="approximate",source="Verified printed unit start/end and pedagogy from uploaded Patakis PDF; independently authored practice questions, approximate within-unit page anchors"),new,uid)
-        files={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css"}
+        files={"/":"index.html","/index.html":"index.html","/app.js":"app.js","/ui.js":"ui.js","/ai_ui.js":"ai_ui.js","/culture_ui.js":"culture_ui.js","/vocab.js":"vocab.js","/tracks.js":"tracks.js","/board.js":"board.js","/life.js":"life.js","/life_art.js":"life_art.js","/greek_word_audio.js":"greek_word_audio.js","/styles.css":"styles.css","/ai_ui.css":"ai_ui.css","/greek_input.js":"greek_input.js","/greek_input.css":"greek_input.css","/exam_ui.js":"exam_ui.js","/exam_ui.css":"exam_ui.css"}
         file=files.get(path)
         if file:
             b=(ROOT/file).read_bytes()
@@ -1674,6 +1684,8 @@ class Handler(BaseHTTPRequestHandler):
         self.send_json(404,{"error":"not found"},new,uid)
     def do_POST(self):
         path=request_path(self.path)
+        if path=="/api/exam" or path.startswith("/api/exam/"):
+            return _exam_routes.post(self,sys.modules[__name__],path)
         if path.startswith("/api/ai/"):
             return _ai_routes.post(self,sys.modules[__name__],path)
         if path not in ("/api/culture/exam","/api/answer","/api/leaderboard/join","/api/leaderboard/leave",
@@ -1785,6 +1797,11 @@ if __name__=="__main__":
         ai_engine = _ai_routes.engine(sys.modules[__name__])
     except Exception as error:
         print("Optional AI initialization unavailable: " + type(error).__name__, file=sys.stderr)
+    exam_engine = None
+    try:
+        exam_engine = _exam_routes.engine(sys.modules[__name__])
+    except Exception as error:
+        print("Optional exam initialization unavailable: " + type(error).__name__, file=sys.stderr)
     port=int(os.environ.get("GREEK_PORT","18560"))
     httpd = ThreadingHTTPServer((os.environ.get("GREEK_HOST","127.0.0.1"),port),Handler)
     try:
@@ -1793,4 +1810,6 @@ if __name__=="__main__":
         httpd.server_close()
         if ai_engine:
             ai_engine.close()
+        if exam_engine:
+            exam_engine.close()
 

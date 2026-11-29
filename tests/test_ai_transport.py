@@ -15,7 +15,7 @@ import wave
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import ai_audio
-from ai_provider import OpenAIProvider, ProviderError, reserve_text_cost
+from ai_provider import OpenAIProvider, ProviderError, reserve_text_cost, MAX_EXAM_OUTPUT_TOKENS
 
 class Response:
     def __init__(self,value):
@@ -85,8 +85,23 @@ class TransportTests(unittest.TestCase):
                          reserve_text_cost(1000), 2500)
         self.assertEqual(len(op.requests), 2)
 
+    def test_exam_output_limit_and_reservation_preserve_ordinary_calls(self):
+        response = {"status": "completed", "usage": {"input_tokens": 3, "output_tokens": 4},
+                    "output": [{"content": [{"type": "output_text", "text": "{}"}]}]}
+        op = Opener(response)
+        provider = OpenAIProvider("test-only", opener=op)
+        provider.text("exam rubric", {"answer": "synthetic"}, {}, max_output_tokens=MAX_EXAM_OUTPUT_TOKENS)
+        provider.text("ordinary", {}, {})
+        payloads = [json.loads(request.data) for request, _ in op.requests]
+        self.assertEqual(payloads[0]["max_output_tokens"], 4000)
+        self.assertEqual(payloads[1]["max_output_tokens"], 900)
+        self.assertEqual(reserve_text_cost(1000, max_output_tokens=4000) -
+                         reserve_text_cost(1000, max_output_tokens=1400), 13000)
+        self.assertFalse(payloads[0]["store"])
+        self.assertNotIn("tools", payloads[0])
+
     def test_invalid_output_override_never_contacts_provider(self):
-        for limit in (0, -1, True, "1400", 1400.0, 1401):
+        for limit in (0, -1, True, "1400", 1400.0, MAX_EXAM_OUTPUT_TOKENS + 1):
             with self.subTest(limit=limit):
                 op = Opener({})
                 with self.assertRaisesRegex(ValueError, "invalid_output_limit"):

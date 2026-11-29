@@ -2,6 +2,7 @@
 (() => {
   const locales=["ru","en","zh","ar","es","pt"];
   const rows={
+  "practiceExam": ["Экзамен A1", "A1 exam", "A1 考试", "اختبار A1", "Examen A1", "Exame A1"],
   "lessons": [
     "Уроки",
     "Lessons",

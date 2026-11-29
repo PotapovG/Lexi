@@ -7,10 +7,11 @@
 <link rel="stylesheet" href="/greek/styles.css?v=45">
 <link rel="stylesheet" href="/greek/ai_ui.css?v=1">
 <link rel="stylesheet" href="/greek/greek_input.css?v=1">
+<link rel="stylesheet" href="/greek/exam_ui.css?v=1">
 <script src="/greek/greek_word_audio.js?v=4" defer></script>
-<script src="/greek/ui.js?v=2" defer></script>
+<script src="/greek/ui.js?v=3" defer></script>
 <script src="/greek/greek_input.js?v=1" defer></script>
-<script src="/greek/app.js?v=50" defer></script>
+<script src="/greek/app.js?v=51" defer></script>
 <script src="/greek/board.js?v=5" defer></script>
 <script src="/greek/tracks.js?v=6" defer></script>
 <script src="/greek/life_art.js?v=1" defer></script>
@@ -18,6 +19,7 @@
 <script src="/greek/vocab.js?v=8" defer></script>
 <script src="/greek/culture_ui.js?v=3" defer></script>
 <script src="/greek/ai_ui.js?v=2" defer></script>
+<script src="/greek/exam_ui.js?v=1" defer></script>
 </head>
 <body>
 <div id="app-state" class="app-state" role="status" aria-live="polite"><p>Загружаем занятие…</p><button type="button" class="secondary" hidden>Повторить</button></div>
@@ -90,6 +92,7 @@
    <details class="tab-more" id="additional-modes">
     <summary id="additional-modes-label" data-ui="more">Ещё</summary>
     <div class="tab-more-menu">
+     <button class="tab" data-page="exam" data-ui="practiceExam">Экзамен A1</button>
      <button class="tab" data-page="practice" id="legacy-practice-tab" data-ui="classic">Классический тренажёр</button>
      <button class="tab" data-page="tracks" data-i18n="tracksTab">Карточки · 30</button>
      <button class="tab" data-page="life" data-i18n="lifeTab">Ελληνική Ζωή</button>
@@ -304,6 +307,7 @@
     <div class="finish-actions"><button class="primary" id="again" data-i18n="anotherSession">Новое занятие ↗</button><button class="secondary" id="review" data-i18n="reviewMistakes">Повторить ошибки</button></div>
    </section>
   </section>
+  <section id="exam-view" hidden></section>
   <section id="culture-view" hidden>
    <div class="panel culture-panel">
     <div class="panel-heading">

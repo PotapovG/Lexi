@@ -805,6 +805,7 @@
     if(state.loggedIn&&!$("life-view").hidden)window.lexiLife?.onLanguageChange?.();
     if(state.loggedIn&&!$("tracks-view").hidden)window.lexiTracks?.onOpen?.();
     window.lexiCulture?.onLanguageChange();
+    window.LexiExam?.onLanguageChange?.();
     if(state.catalog)renderChapters();
     showScope();
     if(state.profile?.registered)txt("student-nickname",state.profile.nickname);
@@ -935,7 +936,8 @@
       if(!await loadProfile())return;
       const examRestored=await restoreCultureExam();
       if(!examRestored)await restoreActiveSession();
-      if(!state.deadline)setPage(localStorage.getItem("lexi-home-interface")==="practice"?"practice":"board");
+      if(new URLSearchParams(location.search).has("exam"))setPage("exam");
+      else if(!state.deadline)setPage(localStorage.getItem("lexi-home-interface")==="practice"?"practice":"board");
     }catch(error){window.LexiUI.shell("error",enterLearning);}
   }
   async function copyAccessCode(){
@@ -1085,7 +1087,7 @@
     finally{button.disabled=false;}
   }
   function setPage(page){
-    if(!state.loggedIn){for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture"])show(id+"-view",false);return;}
+    if(!state.loggedIn){for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture","exam"])show(id+"-view",false);return;}
     if(page==="culture"&&state.exam?.status==="active")page="practice";
     const previous=state.page;
     if(previous&&previous!==page){
@@ -1097,7 +1099,7 @@
     state.page=page;
     $("lang").disabled=page==="practice"&&!$("quiz").hidden&&!state.finishing;
     document.body.classList.remove("lesson-active");
-    for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture"])show(id+"-view",id===page);
+    for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture","exam"])show(id+"-view",id===page);
     const extra=$("additional-modes");
     if(extra){
       extra.open=false;
@@ -1120,6 +1122,7 @@
     else if(page==="life")window.lexiLife?.onOpen();
     else if(page==="board")window.lexiBoard?.onOpen();
     else if(page==="culture")window.lexiCulture?.onOpen();
+    else if(page==="exam")window.LexiExam?.onOpen();
     else if(page==="tracks")window.lexiTracks?.onOpen();
     else if(page!=="practice")refreshStats();
     document.dispatchEvent(new CustomEvent("lexi:page-enter",{detail:{page,previousPage:previous}}));
@@ -2481,7 +2484,8 @@
         if(!await loadProfile())return;
         const examRestored=await restoreCultureExam();
         if(!examRestored)await restoreActiveSession();
-        if(!state.deadline)setPage(localStorage.getItem("lexi-home-interface")==="practice"?"practice":"board");
+        if(new URLSearchParams(location.search).has("exam"))setPage("exam");
+      else if(!state.deadline)setPage(localStorage.getItem("lexi-home-interface")==="practice"?"practice":"board");
       }catch(error){window.LexiUI.shell("error",finishStartup);}
     }
     await finishStartup();

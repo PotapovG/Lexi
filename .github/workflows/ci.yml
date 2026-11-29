@@ -34,6 +34,13 @@ jobs:
           python3 tests/test_ai_transport.py
           python3 tests/test_ai_evaluation.py
           python3 tests/test_ai_egress.py
+      - name: A1 practice exam content, media, ownership and grading
+        run: |
+          python3 tests/test_exam_content.py
+          python3 tests/test_exam_media.py
+          python3 tests/test_exam_service.py
+          python3 tests/test_exam_routes.py
+          node --check exam_ui.js
       - name: Cyprus Culture content contract and regression tests
         run: |
           python3 culture_content.py
@@ -136,6 +143,7 @@ jobs:
           node tests/test_learning_edges.cjs
           node tests/test_greek_input.cjs
           node tests/test_ai_ui.cjs
+          node tests/test_exam_ui.cjs
       - name: Open navigation contrast, layout and keyboard
         # Separate disposable state preserves production auth throttles without sharing signup quota.
         env:
