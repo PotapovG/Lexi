@@ -1019,11 +1019,17 @@
     const menu=document.querySelector(".tab-more[open] .tab-more-menu");
     // Retain a conservative short-screen ceiling while fonts/localized tabs
     // finish layout; the measured remaining space can only reduce it further.
-    if(menu)menu.style.maxHeight=Math.max(0,Math.min(448,innerHeight-192,innerHeight-menu.getBoundingClientRect().top-8))+"px";
+    if(menu)menu.style.maxHeight=Math.max(0,Math.min(448,innerHeight-248,innerHeight-menu.getBoundingClientRect().top-8))+"px";
   }
   window.addEventListener("resize",fitNavigation);
   window.addEventListener("scroll",fitNavigation,{passive:true,capture:true});
+  // Locale/font reflow can move the anchor without a window resize.
+  if(window.ResizeObserver){
+    const layout=new ResizeObserver(fitNavigation);
+    document.querySelectorAll(".site-header,.learning-directions,.tabs").forEach(node=>layout.observe(node));
+  }
   for(const details of popovers){
+    details.querySelector(":scope > summary")?.addEventListener("click",()=>requestAnimationFrame(fitNavigation));
     details.addEventListener("toggle",()=>{
       if(details.open)for(const other of popovers)if(other!==details)other.open=false;
       fitNavigation();requestAnimationFrame(()=>requestAnimationFrame(fitNavigation));

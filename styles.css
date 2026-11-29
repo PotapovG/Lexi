@@ -936,7 +936,7 @@ main{padding-block:0 28px}
 /* Reset physical legacy offsets before logical anchoring; keep the open panel in the viewport. */
 .tab-more>summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .tab-more-menu{left:auto;right:auto;inset-inline-end:0;min-width:0;width:min(272px,calc(100vw - 30px));max-width:none;
-  max-height:min(28rem,calc(100dvh - 11rem));overflow-y:auto;overscroll-behavior:contain;
+  max-height:min(28rem,calc(100dvh - 15.5rem));overflow-y:auto;overscroll-behavior:contain;
   border-color:var(--line);background:var(--panel);box-shadow:var(--shadow);padding:6px;gap:2px;border-radius:12px}
 .tab-more-menu .tab{background:transparent;color:var(--text);text-align:start;border:0;font-size:14px;font-weight:500;line-height:1.45;min-height:44px;padding:10px 12px;gap:8px;border-radius:6px;overflow-wrap:anywhere}
 .tab-more-menu .tab:hover,.tab-more-menu .tab:focus-visible,.tab-more-menu .tab.active{color:var(--text);background:var(--accent-soft)}

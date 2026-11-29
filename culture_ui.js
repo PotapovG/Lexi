@@ -6,7 +6,7 @@
   const ui = {
     ru: {
       beta:"Бета · факты сверены с источниками. Независимая проверка носителем греческого ещё не завершена.",
-      title:"Культура Кипра", intro:"14 тем о государстве, истории, географии и жизни Кипра. Вопросы на греческом, объяснения на русском.",
+      title:"Культура Кипра", intro:"14 тем о государстве, истории, географии и жизни Кипра. Вопросы на греческом, переводы и объяснения на русском или английском.",
       unofficial:"Независимый учебный тренажёр — не официальный государственный экзамен.",
       available:"Опубликовано вопросов",mastered:"Освоено фактов",weak:"Мои ошибки",
       language:"Язык перевода",duration:"Тренировка",srs:"Интервальное повторение (SRS)",
@@ -23,7 +23,7 @@
     },
     en: {
       beta:"Beta · facts checked against sources. Independent native Greek review is still pending.",
-      title:"Cyprus Culture", intro:"14 topics on Cypriot government, history, geography and daily life. Greek questions with English explanations.",
+      title:"Cyprus Culture", intro:"14 topics on Cypriot government, history, geography and daily life. Greek questions with Russian or English translations and explanations.",
       unofficial:"Independent study tool — not an official government examination.",
       available:"Published questions",mastered:"Facts mastered",weak:"Mistakes",
       language:"Translation language",duration:"Study session",srs:"Spaced repetition (SRS)",
