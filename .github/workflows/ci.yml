@@ -134,6 +134,7 @@ jobs:
           python3 -c 'import urllib.request,time; exec("for _ in range(100):\n try:\n  urllib.request.urlopen(\"http://localhost:18560/health\",timeout=1); break\n except OSError: time.sleep(.1)\nelse: raise SystemExit(\"isolated server did not start\")")'
           node tests/test_learning_ui.cjs
           node tests/test_learning_edges.cjs
+          node tests/test_greek_input.cjs
           node tests/test_ai_ui.cjs
       - name: Open navigation contrast, layout and keyboard
         # Separate disposable state preserves production auth throttles without sharing signup quota.

@@ -592,13 +592,17 @@
     root.append(routeSVG(route));
     const form=document.createElement("form");form.className="route-answer-form";root.append(form);
     for(const key of route.fields){
-      const field=document.createElement("label");field.className="route-field";
-      field.append(text("span",t(key),"track-small"));
+      const field=document.createElement("div");field.className="route-field";
+      const label=text("label",t(key),"track-small");label.htmlFor="route-answer-"+key;
+      field.append(label);
       const prefix=text("strong",labels[key],"route-prefix");prefix.lang="el";field.append(prefix);
       const input=document.createElement("input");input.type="text";input.name=key;
+      input.id=label.htmlFor;
       input.lang="el";input.dir="ltr";input.autocomplete="off";input.maxLength=160;
       input.placeholder=key==="number"?"αριθμός με λέξεις":"...";
-      field.append(input);form.append(field);
+      field.append(input);
+      if(window.LexiGreekInput)field.append(window.LexiGreekInput.attach(input));
+      form.append(field);
     }
     const feedback=document.createElement("div");feedback.className="track-route-feedback";feedback.setAttribute("role","status");feedback.setAttribute("aria-live","polite");
     const submit=document.createElement("button");
@@ -657,6 +661,7 @@
     input.setAttribute("aria-label",window.LexiUI.t("typeGreek"));input.required=true;
     input.placeholder=likes.requiresNa?"… μου αρέσει να …":"… μου αρέσει …";
     form.append(input);
+    if(window.LexiGreekInput)form.append(window.LexiGreekInput.attach(input));
     const submit=document.createElement("button");
     submit.type="submit";submit.className="primary track-button";
     submit.textContent=t("likeAction");form.append(submit);
@@ -703,6 +708,7 @@
       input.dir="ltr";input.maxLength=250;input.autocomplete="off";
       input.placeholder=(shop.requestPrefix||"Θέλω")+" …, παρακαλώ.";input.setAttribute("aria-label",t("shopLabel")+" "+item.name);
       form.append(input);
+      if(window.LexiGreekInput)form.append(window.LexiGreekInput.attach(input));
       const btn=document.createElement("button");
       btn.type="submit";btn.className="secondary track-button";
       btn.textContent=t("buy");form.append(btn);

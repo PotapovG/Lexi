@@ -219,7 +219,9 @@
       if(pending?.body?.questionId===q.id)input.value=String(pending.body.selected||"");
       input.addEventListener("input",()=>{selected=input.value;check.disabled=!input.value.trim()||working;error.hidden=true;});
       input.addEventListener("keydown",event=>{if(event.key==="Enter"&&!event.shiftKey&&!event.isComposing){event.preventDefault();form.requestSubmit();}});
-      answers.append(input);selected=input.value;check.disabled=!selected.trim();
+      answers.append(input);
+      if(window.LexiGreekInput)answers.append(window.LexiGreekInput.attach(input));
+      selected=input.value;check.disabled=!selected.trim();
     }else if(q.kind==="order"){
       const chosen=restored?.order?.slice()||[],built=node("div",undefined,"lesson-order-built");built.lang="el";built.dir="ltr";
       const pool=node("div",undefined,"lesson-order-pool");const tokens=q.tokens||[];
