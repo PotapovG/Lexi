@@ -15,8 +15,8 @@ are **40 writing prompts and 620 objective answer selections**.
 The picture tasks use **four generated atlases containing 32 distinct scenes**.
 Each paper displays eight pictures; scenes are reused with different clue
 selections and order. The media inventory is **140 pre-rendered MP3 files**
-(seven per paper), approximately **42 minutes** in total. The final duration and
-manifest must be refreshed after the eight replacement clips described below.
+(seven per paper), **44 minutes 15.786 seconds** in total. The final manifest
+includes all eight reviewed replacements described below and verifies every asset.
 
 Greek texts, situations, keys and illustrations were independently authored or
 generated for this project. No private textbook PDF, publisher exercise or
