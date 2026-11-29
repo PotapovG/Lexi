@@ -7,6 +7,7 @@ import copy
 import datetime as dt
 import json
 import uuid
+from collections import deque
 
 import board_course as board
 import chapter_scope
@@ -20,11 +21,27 @@ BATCH = 12
 
 
 def _initial():
-    return {"skill": None, "selectedChapters": None, "contexts": {}, "results": [], "backlog": {}}
+    return {"skill": None, "selectedSkills": [], "selectedChapters": None,
+            "contexts": {}, "results": [], "backlog": {}}
+
+
+def selected_skills(state):
+    # Old saved runs keep their single-skill keys and frozen question/receipt IDs.
+    values = state.get("selectedSkills")
+    return list(values) if values is not None else ([state["skill"]] if state.get("skill") else [])
+
+
+def _validate_skills(values):
+    if (not isinstance(values, list) or len(values) > len(SKILLS) or
+            any(not isinstance(s, str) or s not in SKILLS for s in values) or
+            len(set(values)) != len(values)):
+        raise ValueError("invalid_skill")
+    return [s for s in SKILLS if s in values]
 
 
 def _load(db, uid):
     state, revision = tracks._load(db, uid, "weak", "shared", _initial)
+    state["selectedSkills"] = selected_skills(state)
     if state["selectedChapters"] is None:
         course, _, _ = board._load(db, uid)
         state["selectedChapters"] = chapter_scope.selected(course)
@@ -32,7 +49,7 @@ def _load(db, uid):
 
 
 def _key(state):
-    return str(state["skill"]) + ":" + ",".join(map(str, state["selectedChapters"]))
+    return ("+".join(selected_skills(state)) or "None") + ":" + ",".join(map(str, state["selectedChapters"]))
 
 
 def _context(state):
@@ -48,7 +65,13 @@ def _pool(state, materials):
     selected = state["selectedChapters"]
     maximum = max(selected, default=0)
     scoped = [c for c in cards if c.get("chapter") in selected and ready(c) <= maximum]
-    skill = state["skill"]
+    pool = []
+    for skill in selected_skills(state):
+        pool.extend(_skill_pool(skill, scoped, selected, maximum, listening_on))
+    return pool, scoped
+
+
+def _skill_pool(skill, scoped, selected, maximum, listening_on):
     kinds = {"words": {"word", "number"},
              "grammar": {"verb", "grammar", "article", "plural", "accent", "syllable", "enclitic", "clock"},
              "writing": {"order"}, "dialogue": {"dialogue"},
@@ -69,7 +92,23 @@ def _pool(state, materials):
             for fact in paper["reading"][0]["facts"]:
                 pool.append({"id": paper["id"] + ":" + fact["id"], "type": "reading",
                              "chapter": 10, "paper": paper["id"], "fact": fact["id"]})
-    return pool, scoped
+    return [dict(item, skill=skill) for item in pool]
+
+
+def _balanced_batch(eligible, skills, seen, debts):
+    """Prioritize within each skill, then rotate so small pools are represented."""
+    queues = []
+    for skill in skills:
+        items = [p for p in eligible if p["skill"] == skill]
+        items.sort(key=lambda p: ((p["id"] in seen, -debts.get(p["id"], 0)) if skill == "words"
+                   else (-debts.get(p["id"], 0), p["id"] in seen)) + (p["chapter"], p["id"]))
+        queues.append(deque(items))
+    result = []
+    while len(result) < BATCH and any(queues):
+        for queue in queues:
+            if queue and len(result) < BATCH:
+                result.append(queue.popleft())
+    return result
 
 
 def _priority(db, uid, state, materials):
@@ -159,12 +198,16 @@ def _view(state, revision, lang, materials):
         lesson = {k: current[k] for k in ("index", "runId", "name", "family", "lang", "chapter",
                   "at", "activeSeconds", "attempts", "errors", "correct", "paused", "selectedChapters")}
         lesson.update(count=len(current["items"]), question=task,
+                      selectedSkills=current.get("selectedSkills", [current["family"]]),
                       cardAt=task.get("cardIndex", current["at"]) if task else 0,
                       cardCount=len({q["cardIndex"] for q in current["items"]}))
     relevant = [r for r in state["results"] if r["context"] == _key(state)]
     ids = {item["id"] for item in pool}
     due = sum(bool(x.get("due")) and x["id"] in ids for x in state["backlog"].values())
     return {"revision": revision, "skill": state["skill"], "skills": list(SKILLS),
+            "selectedSkills": selected_skills(state),
+            "unavailableSkills": [s for s in selected_skills(state) if s in SKILLS
+                                  and not any(p["skill"] == s for p in pool)],
             "selectedChapters": state["selectedChapters"], "chapters": chapter_scope.catalog(),
             "emptyScope": not state["selectedChapters"], "poolSize": len(pool),
             "remaining": remaining, "exhausted": bool(pool) and remaining == 0 and not current,
@@ -201,16 +244,22 @@ def action(db, uid, lang, body, scorer, materials):
     context = _context(state)
     current = context["active"]
     feedback = None
-    if command in ("scope", "skill"):
+    if command in ("scope", "skill", "skills"):
         if current:
             board._update_time(current)
             current["paused"] = True
         if command == "scope": state["selectedChapters"] = chapter_scope.validate(body.get("chapters"))
-        else:
+        elif command == "skill":
             if body.get("skill") not in (*SKILLS, "speech"): raise ValueError("invalid_skill")
             state["skill"] = body["skill"]
+            state["selectedSkills"] = [body["skill"]]
+        else:
+            values = _validate_skills(body.get("skills"))
+            state["selectedSkills"] = values
+            state["skill"] = values[0] if len(values) == 1 else "mixed" if values else None
     elif command in ("lesson_start", "repeat_errors", "new_cycle"):
-        if state["skill"] not in SKILLS: raise ValueError("invalid_skill")
+        skills = selected_skills(state)
+        if not skills or any(s not in SKILLS for s in skills): raise ValueError("invalid_skill")
         if not state["selectedChapters"]: raise ValueError("empty_chapter_scope")
         pool, scoped = _pool(state, materials)
         if command == "new_cycle":
@@ -226,22 +275,21 @@ def action(db, uid, lang, body, scorer, materials):
                 due = {e["id"] for e in state["backlog"].values() if e.get("due")}
                 eligible = [p for p in pool if p["id"] in due]
             else: eligible = [p for p in pool if p["id"] not in context["seen"]]
-            eligible.sort(key=lambda p: ((p["id"] in seen, -debts.get(p["id"], 0)) if state["skill"] == "words"
-                          else (-debts.get(p["id"], 0), p["id"] in seen)) + (p["chapter"], p["id"]))
             if eligible:
                 items = []
-                for slot, item in enumerate(eligible[:BATCH]):
+                for slot, item in enumerate(_balanced_batch(eligible, skills, seen, debts)):
                     questions = _questions(item, scoped, uid, len(state["results"]), slot, lang, materials)
                     for q in questions:
-                        q.update(cardIndex=slot, review=bool(debts.get(item["id"])))
+                        q.update(cardIndex=slot, practiceSkill=item["skill"], review=bool(debts.get(item["id"])))
                     items.extend(questions)
                     if item["id"] not in context["seen"]: context["seen"].append(item["id"])
                 stamp = board._stamp()
                 context["active"] = dict(index=len(state["results"]), runId=uuid.uuid4().hex,
                     name=state["skill"], family=state["skill"], chapter=max(state["selectedChapters"]),
+                    selectedSkills=skills[:],
                     selectedChapters=state["selectedChapters"][:], lang=lang, items=items, at=0,
                     attempts=0, errors=0, correct=0, skips=0, activeSeconds=0, startedAt=stamp,
-                    lastAt=stamp, paused=False, generatorVersion=1, repeat=command == "repeat_errors")
+                    lastAt=stamp, paused=False, generatorVersion=2, repeat=command == "repeat_errors")
     elif command == "pause":
         if not current: raise ValueError("no_active_lesson")
         board._update_time(current)
@@ -253,6 +301,7 @@ def action(db, uid, lang, body, scorer, materials):
             result = {k: copy.deepcopy(current[k]) for k in ("index", "runId", "name", "family", "chapter",
                 "selectedChapters", "lang", "attempts", "errors", "correct", "skips", "activeSeconds", "startedAt")}
             result.update(context=_key(state), finishedAt=board._stamp(), total=len(current["items"]),
+                          selectedSkills=current.get("selectedSkills", [current["family"]]),
                           progressScope="weak_points", cycle=context["cycle"], repeat=current["repeat"])
             state["results"].append(result)
             context["active"] = None

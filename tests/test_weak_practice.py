@@ -1,6 +1,7 @@
 """Exercise real catalog practice, isolation, durable receipts and finite cycles."""
 from pathlib import Path
 import copy
+from collections import Counter
 import json
 import sys
 import unittest
@@ -169,6 +170,16 @@ class WeakPractice(IsolatedDatabase):
             self.assertEqual(q["kind"],"listening");self.assertEqual(q["chapter"],1)
             self.assertRegex(q["audioUrl"],r"/greek/audio/[ab]{32}\.wav")
             self.answer()
+            self.action("skills",skills=list(weak.SKILLS))
+            self.action("scope",chapters=list(range(1,11)))
+            self.action("lesson_start")
+            with server.conn() as db:
+                state,_=weak._load(db,self.uid)
+                items=weak.active(state)["items"]
+            cards={q["cardIndex"]:q for q in items}
+            self.assertEqual(Counter(q["practiceSkill"] for q in cards.values()),dict.fromkeys(weak.SKILLS,2))
+            self.assertTrue(all(q.get("audioUrl") for q in items if q["practiceSkill"]=="listening"))
+            self.assertTrue(all(q.get("passages") for q in items if q["practiceSkill"]=="reading"))
 
     def test_every_single_chapter_formats_its_available_skills(self):
         materials=server._board_materials()
@@ -180,6 +191,111 @@ class WeakPractice(IsolatedDatabase):
                         questions=weak._questions(item,scoped,self.uid,0,0,"ru",materials)
                         self.assertTrue(questions)
                         self.assertTrue(all(q["chapter"]==chapter for q in questions))
+
+    def test_mixed_batch_covers_each_available_skill_without_widening_chapters(self):
+        selected=["dialogue","grammar","words","writing"]
+        view=self.action("skills",skills=selected)
+        self.assertEqual(view["selectedSkills"],["words","grammar","writing","dialogue"])
+        self.action("scope",chapters=[1,3,6])
+        view=self.action("lesson_start")
+        self.assertEqual(view["skill"],"mixed")
+        with server.conn() as db:
+            state,_=weak._load(db,self.uid)
+            questions=weak.active(state)["items"]
+        cards={q["cardIndex"]:q for q in questions}
+        self.assertEqual(len(cards),weak.BATCH)
+        self.assertEqual(Counter(q["practiceSkill"] for q in cards.values()),dict.fromkeys(selected,3))
+        self.assertTrue(all(q["chapter"] in (1,3,6) for q in questions))
+        self.assertTrue(all(not q["id"].startswith(("cyq_","cyv_")) for q in questions))
+        self.assertEqual(len({q["id"] for q in cards.values()}),len(cards))
+        first=True
+        while self.read()["lesson"]:
+            self.answer(wrong=first);first=False
+        done=self.read()["lastCompletedLesson"]
+        self.assertEqual(done["selectedSkills"],view["selectedSkills"])
+        self.assertEqual(done["errors"],1)
+        with server.conn() as db:
+            snapshot=json.loads(db.execute("SELECT completed_snapshot FROM lesson_evidence_runs WHERE run_id=?",(done["runId"],)).fetchone()[0])
+            self.assertTrue(snapshot["evidenceComplete"])
+            self.assertEqual(server.board_read(db,self.uid,"ru")["totals"]["answers"],0)
+        self.assertEqual(server.stats(self.uid,scope="culture")["attempts"],0)
+        repeat=self.action("repeat_errors")
+        self.assertEqual(repeat["lesson"]["cardCount"],1)
+        self.answer()
+        self.assertEqual(self.read()["backlog"]["due"],0)
+
+    def test_selection_order_restores_mixed_run_and_unread_receipt(self):
+        self.action("skills",skills=["grammar","words"])
+        self.action("scope",chapters=[3])
+        view=self.action("lesson_start");lesson=view["lesson"];q=lesson["question"]
+        result=self.action("answer",questionId=q["id"],lessonIndex=lesson["index"],selected=q["choices"][0])
+        receipt=result["lastReceipt"]["requestId"]
+        self.action("skills",skills=["writing"]);self.action("lesson_start")
+        self.assertIsNone(self.read()["lastReceipt"])
+        restored=self.action("skills",skills=["words","grammar"])
+        self.assertEqual(restored["lesson"]["runId"],lesson["runId"])
+        self.assertEqual(restored["lesson"]["attempts"],1)
+        self.assertEqual(restored["lastReceipt"]["requestId"],receipt)
+        self.assertEqual(self.read("other")["selectedSkills"],[])
+
+    def test_pre_multiselect_state_retains_single_run_and_question_ids(self):
+        self.action("skill",skill="words");self.action("scope",chapters=[3]);self.action("lesson_start")
+        with server.conn() as db:
+            state,revision=weak._load(db,self.uid)
+            state.pop("selectedSkills")
+            old=weak.active(state);old.pop("selectedSkills");old["generatorVersion"]=1
+            for q in old["items"]:q.pop("practiceSkill",None)
+            frozen=copy.deepcopy(old)
+            weak.tracks._save(db,self.uid,"weak","shared",state,revision)
+        self.assertEqual(self.read()["selectedSkills"],["words"])
+        self.action("skills",skills=["words","grammar"]);self.action("lesson_start")
+        restored=self.action("skills",skills=["words"])
+        self.assertEqual(restored["lesson"]["runId"],frozen["runId"])
+        with server.conn() as db:
+            state,_=weak._load(db,self.uid)
+            self.assertEqual(weak.active(state)["items"],frozen["items"])
+        self.action("lesson_start")
+        self.answer()
+        self.assertEqual(self.read()["lesson"]["attempts"],1)
+
+    def test_empty_and_invalid_multi_selection_never_falls_back_or_enables_ai(self):
+        self.action("skills",skills=["words","grammar"]);self.action("scope",chapters=[3])
+        started=self.action("lesson_start")["lesson"]["runId"]
+        self.action("skills",skills=[])
+        self.assertEqual(self.read()["poolSize"],0)
+        self.assertIsNone(self.read()["lesson"])
+        self.assertEqual(self.read()["selectedChapters"],[3])
+        with self.assertRaisesRegex(ValueError,"invalid_skill"):self.action("lesson_start")
+        for invalid in (None,"words",["words","words"],["speech"],["culture"],[True],[{}],["words","speech"]):
+            with self.subTest(invalid=invalid):
+                revision=self.read()["revision"]
+                with self.assertRaisesRegex(ValueError,"invalid_skill"):self.action("skills",skills=invalid)
+                self.assertEqual(self.read()["revision"],revision)
+        self.assertEqual(self.action("skills",skills=["grammar","words"])["lesson"]["runId"],started)
+
+    def test_partly_unavailable_selection_stays_explicit_and_scoped(self):
+        with patch.object(server,"LISTENING_ENABLED",False):
+            self.action("skills",skills=["reading","words","listening"])
+            self.action("scope",chapters=[3])
+            view=self.action("lesson_start")
+            self.assertEqual(view["unavailableSkills"],["reading","listening"])
+            self.assertEqual(view["selectedSkills"],["reading","words","listening"])
+            with server.conn() as db:
+                state,_=weak._load(db,self.uid)
+                self.assertTrue(all(q["practiceSkill"]=="words" and q["chapter"]==3 for q in weak.active(state)["items"]))
+
+    def test_mixed_cycle_remains_finite_and_requires_explicit_restart(self):
+        self.action("skills",skills=["words","grammar"]);self.action("scope",chapters=[3])
+        original_pool=weak._pool
+        def tiny(*args):
+            pool,scoped=original_pool(*args)
+            return [next(p for p in pool if p["skill"]==s) for s in ("words","grammar")],scoped
+        with patch.object(weak,"_pool",side_effect=tiny):
+            self.action("lesson_start")
+            while self.read()["lesson"]:self.answer()
+            self.assertTrue(self.read()["exhausted"])
+            self.assertIsNone(self.action("lesson_start")["lesson"])
+            self.assertEqual(self.action("new_cycle")["cycle"],2)
 
 
 if __name__ == "__main__": unittest.main()

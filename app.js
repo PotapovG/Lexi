@@ -1115,6 +1115,12 @@
     for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture","exam"])show(id+"-view",id===page);
     const cultureArea=page==="culture"||(page==="practice"&&state.settings?.scope==="culture");
     show("greek-tabs",!cultureArea);
+    if(options.navigation){
+      const destination=page==="practice"?(cultureArea?"culture":"weak"):page;
+      const address=new URL(location.href);address.searchParams.delete("page");
+      if(destination!=="exam")address.searchParams.delete("exam");
+      address.hash=destination;history.replaceState(history.state,"",address);
+    }
     document.querySelectorAll(".direction-button").forEach(button=>{
       const active=(button.dataset.direction==="culture")===cultureArea;
       button.classList.toggle("active",active);
@@ -2445,7 +2451,7 @@
     document.querySelectorAll(".tab,.direction-button").forEach(b=>b.addEventListener("click",()=>{
       if(b.dataset.page==="practice"||b.dataset.page==="board")
         localStorage.setItem("lexi-home-interface",b.dataset.page);
-      setPage(b.dataset.page);
+      setPage(b.dataset.page,{navigation:true});
     }));
     $("legacy-switch-board").addEventListener("click",()=>{
       localStorage.setItem("lexi-home-interface","board");setPage("board");

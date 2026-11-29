@@ -121,13 +121,21 @@ function createLessonController(namespace="board") {
   function renderPracticeList(){
     const main=$("board-map");main.replaceChildren();
     main.append(node("h1",t("weakPoints"),"lesson-title"),node("p",t("weakIntro"),"lesson-muted"));
+    const selected=data.selectedSkills||(data.skill?[data.skill]:[]);
     const choices=node("fieldset",undefined,"weak-skills");choices.append(node("legend",t("weakSkill")));
-    for(const skill of data.skills){
-      const label=node("label",undefined,"weak-skill"),input=node("input");input.type="radio";input.name="weak-skill";input.value=skill;input.checked=data.skill===skill;input.disabled=working||Boolean(pending);
-      input.addEventListener("change",()=>sendAction({action:"skill",skill,revision:data.revision,requestId:uuid()},false));
+    for(const skill of data.skills.filter(value=>value!=="speech")){
+      const label=node("label",undefined,"weak-skill"),input=node("input");input.type="checkbox";input.name="weak-skill";input.value=skill;input.checked=selected.includes(skill);input.disabled=working||Boolean(pending);
+      input.addEventListener("change",()=>{
+        const skills=[...choices.querySelectorAll("input:checked")].map(el=>el.value);
+        sendAction({action:"skills",skills,revision:data.revision,requestId:uuid()},false);
+      });
       label.append(input,node("span",t("weak_"+skill)));choices.append(label);
     }main.append(choices);
-    if(!data.skill)return;
+    if(data.skills.includes("speech")){
+      const speech=button(t("weak_speech"),()=>sendAction({action:"skill",skill:"speech",revision:data.revision,requestId:uuid()},false),"secondary weak-speech-toggle");
+      speech.setAttribute("aria-pressed",String(data.skill==="speech"));speech.disabled=working||Boolean(pending);main.append(speech);
+    }
+    if(!selected.length)return;
     scopeControl(main);
     if(data.emptyScope){main.append(node("p",window.LexiChapterPicker.empty(lang()),"lesson-muted"));return;}
     if(data.skill==="speech"){
@@ -138,7 +146,9 @@ function createLessonController(namespace="board") {
       for(const run of runs){const option=node("option",run.finishedAt.slice(0,10)+" · "+t("chapter")+" "+run.chapter);option.value=run.runId;select.append(option);}
       main.append(label,select,button(t("weakStart"),()=>renderPracticeSummary(runs.find(r=>r.runId===select.value),true)));return;
     }
-    if(data.skill==="reading")main.append(node("p",t("weakReadingScope"),"lesson-muted"));
+    if(selected.includes("reading"))main.append(node("p",t("weakReadingScope"),"lesson-muted"));
+    if(selected.length>1&&data.poolSize&&data.unavailableSkills?.length)
+      main.append(node("p",t("weakUnavailable",{skills:data.unavailableSkills.map(skill=>t("weak_"+skill)).join(", ")}),"notice weak-unavailable"));
     const start=node("section",undefined,"lesson-resume");
     start.append(node("p",t(data.exhausted?"weakExhausted":data.poolSize?"weakPool":"weakEmpty",{remaining:data.remaining,total:data.poolSize,cycle:data.cycle}),"lesson-muted"));
     const actions=node("div",undefined,"lesson-summary-actions");practiceActions(actions);start.append(actions);main.append(start);
@@ -236,7 +246,7 @@ function createLessonController(namespace="board") {
     stopAudio();feedbackVisible=false;currentQuestion=q;currentLesson=lesson;setView("lesson");const holder=$("board-play");holder.replaceChildren();
     const bar=node("div",undefined,"lesson-play-top");bar.append(button("← "+t("toLessons"),pauseLesson,"text-button"));
     bar.append(node("span",practice?t("weakPoints")+" · "+(lesson.selectedChapters||data.selectedChapters).join(", "):t("chapter")+" "+lesson.chapter+" · "+t("lesson")+" "+(lesson.index%8+1)+"/8"));holder.append(bar);
-    const wrap=node("article",undefined,"lesson-question");wrap.append(node("span",practice?familyName(lesson.family):lesson.name||familyName(lesson.family),"lesson-kicker"));
+    const wrap=node("article",undefined,"lesson-question");wrap.append(node("span",practice?familyName(q.practiceSkill||lesson.family):lesson.name||familyName(lesson.family),"lesson-kicker"));
     const at=lesson.cardAt??lesson.at,count=lesson.cardCount??lesson.count;
     const counter=node("p",t("question")+" "+(at+1)+" "+t("of")+" "+count,"lesson-progress-label");wrap.append(counter);
     const track=node("div",undefined,"lesson-progress-track");track.setAttribute("role","progressbar");track.setAttribute("aria-label",t("complete"));
@@ -418,7 +428,7 @@ function createLessonController(namespace="board") {
   }
   function syncControls(){
     $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(working||Boolean(pending)));
-    if(practice)$("board-map").querySelectorAll('.weak-skills input').forEach(el=>el.disabled=working||Boolean(pending));
+    if(practice)$("board-map").querySelectorAll('.weak-skills input,.weak-speech-toggle').forEach(el=>el.disabled=working||Boolean(pending));
   }
   function beginWork(){working=true;syncControls();}
   function finishWork(generation){

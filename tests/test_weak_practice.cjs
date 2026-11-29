@@ -12,12 +12,15 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
   const read=()=>page.evaluate(()=>fetch("/greek/api/weak?lang=en").then(r=>r.json()));
   const waitPost=action=>page.waitForResponse(r=>r.url().endsWith("/api/weak")&&r.request().method()==="POST"&&r.request().postDataJSON()?.action===action);
   const home=page.locator("#weak-map"),play=page.locator("#weak-play");
-  async function skill(value){
-    const input=home.locator(`input[name="weak-skill"][value="${value}"]`);
-    if(await input.isChecked())return;
-    const saved=waitPost("skill");await input.check();assert.equal((await saved).status(),200);
-    await input.waitFor();await page.waitForFunction(()=>!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
+  async function skills(values){
+    for(const value of await home.locator('input[name="weak-skill"]').evaluateAll(xs=>xs.map(x=>x.value))){
+      const input=home.locator(`input[name="weak-skill"][value="${value}"]`),checked=values.includes(value);
+      if(await input.isChecked()===checked)continue;
+      const saved=waitPost("skills");await input.setChecked(checked);assert.equal((await saved).status(),200);
+      await page.waitForFunction(()=>!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
+    }
   }
+  const skill=value=>skills([value]);
   async function scope(value){
     const picker=home.locator(".chapter-picker");await picker.locator('input[type="text"]').fill(value);
     const saved=waitPost("scope");await picker.locator('button[type="submit"]').click();assert.equal((await saved).status(),200);
@@ -32,7 +35,27 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     await page.locator("#auth-submit").click();await page.locator("#auth-enter").click();await page.locator("#board-map .chapter-picker").waitFor();
     assert.deepEqual(await page.locator(".tabs > button").evaluateAll(xs=>xs.map(x=>x.dataset.page)),["board","tracks","weak","exam"]);
     await page.locator('.tabs > button[data-page="weak"]').click();await home.locator(".weak-skills").waitFor();
+    assert.equal(new URL(page.url()).hash,"#weak","navigation URL names the visible section");
     assert.equal(await home.locator(".chapter-picker").count(),0,"skill comes first");
+    assert.equal(await home.locator('input[name="weak-skill"][type="checkbox"]').count(),6);
+    await skills(["words","dialogue"]);await scope("1,3,6");
+    assert.deepEqual((await read()).selectedSkills,["words","dialogue"]);
+    await page.reload();await home.waitFor({state:"visible"});
+    await page.waitForFunction(()=>!document.querySelector('.site').inert&&!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
+    assert.deepEqual(await home.locator('input[name="weak-skill"]:checked').evaluateAll(xs=>xs.map(x=>x.value)),["words","dialogue"]);
+    await start();assert.equal((await read()).lesson.question.practiceSkill,"words");
+    await answer();await play.locator(".lesson-next").click();
+    await play.locator(".lesson-answer-form").waitFor();assert.equal((await read()).lesson.question.practiceSkill,"dialogue");
+    const mixedRun=(await read()).lesson.runId;
+    await answer();const mixedReceipt=(await read()).lastReceipt.requestId;await back();
+    await skill("grammar");await skills(["words","dialogue"]);
+    assert.equal((await read()).lesson.runId,mixedRun);assert.equal((await read()).lastReceipt.requestId,mixedReceipt);
+    await skills([]);assert.equal(await home.locator(".chapter-picker").count(),0);
+    assert.equal((await read()).poolSize,0);
+    await skills(["reading","words","listening"]);await scope("3");
+    assert.deepEqual((await read()).unavailableSkills,["reading","listening"]);
+    await home.locator(".weak-unavailable").waitFor();assert.ok((await read()).poolSize>0);
+    await skills([]);
     assert.equal(await home.locator('input[value="speech"]').count(),0,"disabled AI has no speech entry");
     await skill("words");await scope("1,3,6");await start();await answer();
     const saved=await read(),run=saved.lesson.runId,receipt=saved.lastReceipt.requestId;
@@ -68,14 +91,16 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     await page.unroute('**/api/session');
     await page.locator('.tabs > button[data-page="weak"]').click();await home.locator(".weak-skills").waitFor();
     assert.equal((await read()).lesson.runId,run,"reload preserves run");
+    await skills(["words","grammar","dialogue"]);
     for(const width of [320,390,1280])for(const locale of ["ru","en","zh","ar","es","pt"]){
       await page.setViewportSize({width,height:900});await page.locator("#lang").selectOption(locale);
       await page.waitForFunction(l=>document.documentElement.lang===l&&document.querySelector('#weak-map h1')?.textContent===window.LexiUI.t("weakPoints"),locale);
       await page.waitForFunction(()=>!document.querySelector('#weak-map input[name="weak-skill"]')?.disabled);
+      assert.equal(await home.locator('input[name="weak-skill"]:checked').count(),3);
       assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${locale} ${width} overflow`);
       assert.ok(await home.locator(".weak-skills").evaluate(el=>el.getBoundingClientRect().bottom<=document.querySelector('#weak-map .chapter-picker').getBoundingClientRect().top));
-      if(process.env.LEXI_ARTIFACT_DIR&&width===320&&["ru","ar"].includes(locale)){
-        fs.mkdirSync(process.env.LEXI_ARTIFACT_DIR,{recursive:true});await page.screenshot({path:process.env.LEXI_ARTIFACT_DIR+`/weak-${locale}.png`,fullPage:true});
+      if(process.env.LEXI_ARTIFACT_DIR&&((width===320&&["ru","ar"].includes(locale))||(width===1280&&locale==="en"))){
+        fs.mkdirSync(process.env.LEXI_ARTIFACT_DIR,{recursive:true});await page.screenshot({path:process.env.LEXI_ARTIFACT_DIR+`/weak-${locale}-${width}.png`});
       }
     }
     let releaseLocale,localeHeld;
@@ -98,7 +123,7 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     await scope("");assert.equal(await home.locator(".lesson-resume .primary").count(),0);
     await page.locator('.tabs > button[data-page="tracks"]').click();await page.locator("#track-content").waitFor({state:"visible"});
     await page.waitForFunction(()=>document.querySelector("#track-content")?.innerText.length>10);
-    await page.locator('[data-direction="culture"]').click();await page.locator("#culture-view").waitFor({state:"visible"});
+    await page.locator('[data-direction="culture"]').click();await page.locator("#culture-view").waitFor({state:"visible"});assert.equal(new URL(page.url()).hash,"#culture");
     await page.locator('[data-direction="greek"]').click();await page.locator('.tabs > button[data-page="exam"]').click();await page.locator("#exam-view").waitFor({state:"visible"});
     for(const route of ["practice","classic","life","route","periptero","likes"]){
       await page.goto(base+"/greek/?page="+route);await home.waitFor({state:"visible"});
@@ -108,7 +133,7 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     // Both renderers can remain in the DOM; IDs and labels must stay unique.
     const duplicates=await page.evaluate(()=>{const ids=[...document.querySelectorAll("[id]")].map(x=>x.id);return ids.filter((id,i)=>ids.indexOf(id)!==i);});
     assert.deepEqual(duplicates,[]);assert.deepEqual(errors,[]);
-    console.log("PASS Weak Points: real grading, skill-first setup, scope/receipt/reload, connected reading, empty pools, six locales/RTL/mobile, Flashcards/Exams/Culture and legacy routing.");
+    console.log("PASS Weak Points: real grading, multiple skills, mixed rotation, legacy/mixed receipt recovery, empty/partial selection, scope/receipt/reload, connected reading, empty pools, six locales/RTL/mobile, Flashcards/Exams/Culture and legacy routing.");
   }catch(error){if(process.env.LEXI_ARTIFACT_DIR)await page.screenshot({path:process.env.LEXI_ARTIFACT_DIR+"/weak-failure.png",fullPage:true});throw error;}
   finally{await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;});
