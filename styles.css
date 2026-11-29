@@ -1312,3 +1312,21 @@ body.lesson-active .site-header{height:70px;border-bottom:0}
 .site .lesson-list-item.locked .lesson-list-copy strong{color:var(--muted)}
 .site .lesson-review h3{font-size:16px;margin:0}
 .site footer a{color:var(--accent)}
+
+/* Shared, always-visible chapter scope above the lesson entry. */
+.chapter-picker{margin:1rem 0 1.5rem;padding:1rem;border:1px solid var(--border);border-radius:16px;background:var(--panel)}
+.chapter-picker h2{margin:0;font-size:1.1rem}
+.chapter-expression-label{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.7rem 0}
+.chapter-expression-label input{flex:1;min-width:8rem;width:100%;max-width:24rem}
+.chapter-options{display:flex;flex-wrap:wrap;gap:.35rem;border:0;padding:0;margin:.6rem 0;min-width:0}
+.chapter-option{display:flex;align-items:center;justify-content:center;gap:.25rem;min-height:44px;min-width:48px;padding:.3rem;border:1px solid var(--border);border-radius:8px;cursor:pointer}
+.chapter-option:has(input:checked){border-color:var(--accent);background:var(--accent-soft);font-weight:700}
+.chapter-option:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.chapter-option input{width:16px;height:16px;margin:0;accent-color:var(--accent)}
+.chapter-actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.chapter-selection-summary{overflow-wrap:anywhere}
+.chapter-options{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.chapter-option{position:relative;min-width:0;min-height:44px;padding:0}
+.chapter-option input{position:absolute;opacity:0;width:1px;height:1px}
+.chapter-option:has(input:checked){background:var(--accent);color:var(--accent-text)}
+@media(min-width:600px){.chapter-options{grid-template-columns:repeat(10,minmax(0,1fr))}}

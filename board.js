@@ -100,16 +100,10 @@
     }root.append(panel);
   }
   function scopeControl(parent){
-    const details=node("details",undefined,"lesson-scope-settings");details.append(node("summary",t("scopeSettings")));
-    const label=node("label",t("scope"),"lesson-scope");const select=node("select");select.id="lesson-chapter-limit";
-    for(let i=1;i<=20;i++){const option=node("option",t("chapter")+" "+i);option.value=i;select.append(option);}
-    select.value=data.chapterLimit;select.disabled=working;
-    select.addEventListener("change",()=>sendAction({action:"scope",revision:data.revision,chapterLimit:Number(select.value)},false));
-    label.append(select);details.append(label,node("p",t("scopeNote"),"lesson-muted"));
-    if(data.canJump&&data.chapterLimit>1){
-      details.append(button(t("jump"),()=>sendAction({action:"jump",revision:data.revision,chapter:data.chapterLimit},false),"secondary"));
-      details.append(node("p",t("jumpNote"),"lesson-muted"));
-    }parent.append(details);
+    if(!data.chapters||!window.LexiChapterPicker)return;
+    parent.append(window.LexiChapterPicker.create({chapters:data.chapters,
+      selected:data.selectedChapters,lang:lang(),disabled:working||Boolean(pending),
+      onApply:chapters=>sendAction({action:"scope",revision:data.revision,requestId:uuid(),chapters},false)}));
   }
   function review(parent){
     const stats=data.backlog||{due:0,items:[],byFamily:{}};
@@ -132,6 +126,9 @@
     const head=node("header",undefined,"lesson-header");const intro=node("div");
     intro.append(node("span",t("nextStep"),"board-kicker"),node("h1",t("continueTitle"),"lesson-title"));
     head.append(intro,node("span",t("chapter")+" "+data.round,"lesson-context"));main.append(head);
+    scopeControl(main);
+    if(data.emptyScope){main.append(node("p",window.LexiChapterPicker.empty(lang()),"lesson-muted"));return;}
+    if(data.unavailableLessons?.length)main.append(node("p",window.LexiChapterPicker.unavailable(lang()),"lesson-muted"));
     const current=data.nodes.find(x=>x.state==="current");
     if(current&&!data.roundReady){
       const resume=node("section",undefined,"lesson-resume");
@@ -155,8 +152,8 @@
     for(const item of data.nodes){
       const row=node("li",undefined,"lesson-list-item "+item.state),body=node("div",undefined,"lesson-list-copy");
       row.append(node("span",String(item.number).padStart(2,"0"),"lesson-list-number"));
-      body.append(node("strong",item.state==="locked"?t("locked"):item.state==="skipped"?t("skipped"):item.name));
-      body.append(node("small",item.state==="completed"?t("complete"):item.state==="current"?t("current"):item.state==="skipped"?t("skipped"):t("lockedNote")));
+      body.append(node("strong",item.state==="locked"?t("locked"):["skipped","unavailable"].includes(item.state)?t("skipped"):item.name));
+      body.append(node("small",item.state==="completed"?t("complete"):item.state==="current"?t("current"):["skipped","unavailable"].includes(item.state)?t("skipped"):t("lockedNote")));
       row.append(body);
       if(item.state==="completed"){
         const saved=data.roundStats.lessons?.find(l=>l.index===item.index)||{...item.stats,index:item.index,name:item.name,chapter:data.round};
@@ -167,7 +164,6 @@
     }
     section.append(list);layout.append(section);review(layout);main.append(layout);
     const detail=node("details",undefined,"lesson-stat-details");detail.append(node("summary",t("chapterResult")));statsBox(detail,data.roundStats);main.append(detail);
-    scopeControl(main);
     if(pending)status(t("unknown"),true,recoverPending);
   }
   async function startLesson(){
@@ -365,6 +361,7 @@
   function finishWork(generation){
     if(generation!==ownerGeneration)return;
     working=false;
+    $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(Boolean(pending)));
     if(pauseAfterPending&&!pending){pauseAfterPending=false;pauseLesson(false);}
   }
   async function pauseLesson(showList=true){
@@ -372,6 +369,7 @@
     if(working||pending){pauseAfterPending=true;return;}
     if(!data?.lesson||data.lesson.paused)return;
     working=true;const generation=ownerGeneration;
+    if(showList&&visible())renderList();
     try{data=await request({action:"pause",revision:data.revision},document.visibilityState==="hidden");if(showList&&visible())renderList();}
     catch(error){if(showList)errorStatus(error,open);}
     finally{finishWork(generation);}
