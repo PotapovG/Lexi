@@ -100,5 +100,10 @@
       "ru": "Валюта и операции",
       "en": "Currency and transactions"
     }
-  ]
+  ],
+  "publication": {
+    "channel": "beta",
+    "owner_authorized_at": "2026-11-29",
+    "audit": "docs/CULTURE_BATCH01_REVIEW.md"
+  }
 }

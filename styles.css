@@ -936,7 +936,7 @@ main{padding-block:0 28px}
 /* Reset physical legacy offsets before logical anchoring; keep the open panel in the viewport. */
 .tab-more>summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 .tab-more-menu{left:auto;right:auto;inset-inline-end:0;min-width:0;width:min(272px,calc(100vw - 30px));max-width:none;
-  max-height:min(28rem,calc(100dvh - 11rem));overflow-y:auto;overscroll-behavior:contain;
+  max-height:min(28rem,calc(100dvh - 15.5rem));overflow-y:auto;overscroll-behavior:contain;
   border-color:var(--line);background:var(--panel);box-shadow:var(--shadow);padding:6px;gap:2px;border-radius:12px}
 .tab-more-menu .tab{background:transparent;color:var(--text);text-align:start;border:0;font-size:14px;font-weight:500;line-height:1.45;min-height:44px;padding:10px 12px;gap:8px;border-radius:6px;overflow-wrap:anywhere}
 .tab-more-menu .tab:hover,.tab-more-menu .tab:focus-visible,.tab-more-menu .tab.active{color:var(--text);background:var(--accent-soft)}
@@ -1341,3 +1341,14 @@ body.lesson-active .site-header{height:70px;border-bottom:0}
 .weak-reading-texts article{padding:16px;border:1px solid var(--line);border-radius:12px;line-height:1.7}
 #weak-speech-run{display:block;max-width:100%;margin:16px 0}
 @media(max-width:600px){.weak-skills{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.weak-skill{padding:9px;gap:6px;font-size:13px}.weak-skill input{width:14px;margin:0}.weak-reading-texts{grid-template-columns:1fr}}
+
+/* Greek's four tabs and the independently scoped Culture beta. */
+.learning-directions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+.direction-button{width:auto;min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:10px 14px;background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:12px;font-size:14px;text-align:start}
+.direction-button.active{color:var(--text);background:var(--accent-soft);border-color:var(--accent)}
+.direction-button small{font-size:12px;font-weight:700}
+.direction-button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+#greek-tabs[hidden]{display:none}
+#culture-view{margin-top:20px}
+@media(max-width:360px){.direction-button{font-size:13px;padding:9px 10px;flex:1 1 125px;justify-content:center}}
+@media(max-width:480px){.culture-stats{grid-template-columns:1fr}.culture-stats .tile{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px}.culture-stats .tile span{font-size:12px}.culture-stats .tile strong{margin:0;font-size:25px}}

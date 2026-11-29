@@ -1113,6 +1113,13 @@
     $("lang").disabled=page==="practice"&&!$("quiz").hidden&&!state.finishing;
     document.body.classList.remove("lesson-active");
     for(const id of ["practice","vocab","weak","stats","leaderboard","tracks","life","board","culture","exam"])show(id+"-view",id===page);
+    const cultureArea=page==="culture"||(page==="practice"&&state.settings?.scope==="culture");
+    show("greek-tabs",!cultureArea);
+    document.querySelectorAll(".direction-button").forEach(button=>{
+      const active=(button.dataset.direction==="culture")===cultureArea;
+      button.classList.toggle("active",active);
+      if(active)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");
+    });
     const extra=$("additional-modes");
     if(extra){
       extra.open=false;
@@ -1126,7 +1133,7 @@
       }
     }
     document.querySelectorAll(".tab").forEach(button=>{
-      const active=button.dataset.page===page||(page==="culture"&&button.dataset.page==="exam");
+      const active=button.dataset.page===page;
       button.classList.toggle("active",active);
       if(active)button.setAttribute("aria-current","page");else button.removeAttribute("aria-current");
     });
@@ -2435,7 +2442,7 @@
     };
     $("all-chapters").addEventListener("click",()=>{$("chapter-grid").querySelectorAll('input').forEach(x=>x.checked=true);persistChapterChecks();});
     $("clear-chapters").addEventListener("click",()=>{$("chapter-grid").querySelectorAll('input').forEach(x=>x.checked=false);persistChapterChecks();});
-    document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
+    document.querySelectorAll(".tab,.direction-button").forEach(b=>b.addEventListener("click",()=>{
       if(b.dataset.page==="practice"||b.dataset.page==="board")
         localStorage.setItem("lexi-home-interface",b.dataset.page);
       setPage(b.dataset.page);

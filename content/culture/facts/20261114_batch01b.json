@@ -1,0 +1,302 @@
+[
+  {
+    "id": "cyf_trad_0002",
+    "topic": "TRAD",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "UNESCO — Painted Churches in the Troodos Region, property 351",
+      "url": "https://whc.unesco.org/en/list/351/"
+    },
+    "statement_el": "Το μνημειακό σύνολο «Ζωγραφισμένες εκκλησίες στην περιοχή του Τροόδους» της UNESCO περιλαμβάνει δέκα μνημεία: εκκλησίες και μοναστήρι.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_econ_0001",
+    "topic": "ECON",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-05-31",
+    "valid_until": "2027-05-31",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Tourism Statistics 2025",
+      "url": "https://www.gov.cy/en/economy-and-finance/tourism-statistics-2025/"
+    },
+    "statement_el": "Σύμφωνα με τη Στατιστική Υπηρεσία, το Ηνωμένο Βασίλειο ήταν η μεγαλύτερη χώρα προέλευσης τουριστών το 2025 στις περιοχές που ελέγχει η Κυπριακή Δημοκρατία.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_health_0001",
+    "topic": "HEALTH",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Statistical Service — Health and Hospital Statistics 2024",
+      "url": "https://www.gov.cy/en/economy-and-finance/health-and-hospital-statistics-2024/"
+    },
+    "statement_el": "Η σταδιακή εφαρμογή του Γενικού Συστήματος Υγείας (ΓεΣΥ) ξεκίνησε τον Ιούνιο του 2019.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_holidays_0001",
+    "topic": "HOLIDAYS",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Deputy Ministry of Tourism — Public Holidays",
+      "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/"
+    },
+    "statement_el": "Η Ημέρα Ανεξαρτησίας της Κυπριακής Δημοκρατίας εορτάζεται την 1η Οκτωβρίου.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_transport_0001",
+    "topic": "TRANSPORT",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Visit Cyprus — Health & Safety, driving safely",
+      "url": "https://www.visitcyprus.com/useful-info/health-safety/"
+    },
+    "statement_el": "Στην Κύπρο τα οχήματα κινούνται στην αριστερή πλευρά του δρόμου.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_lang_0001",
+    "topic": "LANG",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "European Union — Cyprus country profile",
+      "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en"
+    },
+    "statement_el": "Η ελληνική και η τουρκική είναι επίσημες γλώσσες της Κυπριακής Δημοκρατίας, αλλά μόνο η ελληνική είναι επίσημη γλώσσα της ΕΕ.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_entry_0001",
+    "topic": "ENTRY",
+    "status": "published",
+    "freshness": "periodic",
+    "verified_at": "2026-11-29",
+    "review_due": "2027-02-28",
+    "valid_until": "2027-02-28",
+    "rights": "independently_authored",
+    "source": {
+      "kind": "official",
+      "title": "Gov.cy — Visa requirements and EU citizens",
+      "url": "https://www.gov.cy/en/information/visas/"
+    },
+    "statement_el": "Πολίτες της ΕΕ μπορούν να εισέλθουν στην Κύπρο με έγκυρη ταυτότητα που φέρει φωτογραφία.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_telecom_0001",
+    "topic": "TELECOM",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Cyta — Chronology of Telecommunications",
+      "url": "https://www.cyta.com.cy/chronology/en"
+    },
+    "statement_el": "Το 1961 η CITA μετονομάστηκε σε Αρχή Τηλεπικοινωνιών Κύπρου (CYTA).",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_climate_0001",
+    "topic": "CLIMATE",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Visit Cyprus — Climate & weather",
+      "url": "https://www.visitcyprus.com/useful-info/climate-weather/"
+    },
+    "statement_el": "Η Κύπρος έχει μεσογειακό κλίμα με μακρά ξηρά καλοκαίρια και ήπιους χειμώνες.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  },
+  {
+    "id": "cyf_currency_0001",
+    "topic": "CURRENCY",
+    "status": "published",
+    "freshness": "evergreen",
+    "verified_at": "2026-11-29",
+    "review_due": null,
+    "valid_until": null,
+    "rights": "independently_authored",
+    "source": {
+      "kind": "institutional",
+      "title": "Cyprus EU Council Presidency — Cyprus in the EU",
+      "url": "https://cyprus-presidency.consilium.europa.eu/en/presidency/cyprus-in-the-eu/"
+    },
+    "statement_el": "Η Κύπρος εντάχθηκε στην ΕΕ το 2004, υιοθέτησε το ευρώ το 2008 και άσκησε για δεύτερη φορά την Προεδρία του Συμβουλίου της ΕΕ το 2026.",
+    "review": {
+      "method": "source_checked_beta",
+      "editor": "Codex (AI source and language review)",
+      "at": "2026-11-29",
+      "human_reviewed": false,
+      "audit": "docs/CULTURE_BATCH01_REVIEW.md",
+      "checks": {
+        "greek": true,
+        "ru": true,
+        "en": true,
+        "facts": true,
+        "rights": true
+      }
+    }
+  }
+]

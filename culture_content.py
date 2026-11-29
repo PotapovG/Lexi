@@ -1,7 +1,8 @@
 """Cyprus Culture content contracts and offline validators (CULT-01).
 
 This module has no web, database or application imports. Content is authored in
-versioned JSON; publishing is gated by independent factual and language review.
+versioned JSON; publication records human review or the owner-authorized,
+explicitly disclosed source-checked beta review.
 """
 from __future__ import annotations
 
@@ -73,16 +74,24 @@ def _review(errors: list[str], path: str, row: dict) -> None:
         return
     review = row.get("review")
     if not isinstance(review, dict):
-        errors.append(f"{path}: reviewed/published content needs human review metadata")
+        errors.append(f"{path}: reviewed/published content needs documented review metadata")
         return
     if not _is_text(review.get("editor")) or _date(review.get("at")) is None:
         errors.append(f"{path}: review editor and ISO review date required")
+    method = review.get("method", "human")
+    if method not in {"human", "source_checked_beta"}:
+        errors.append(f"{path}: unknown review method")
+    if method == "source_checked_beta":
+        if review.get("human_reviewed") is not False or not _is_text(review.get("audit")):
+            errors.append(f"{path}: beta review must disclose no human review and link its audit")
+    elif review.get("human_reviewed") is False:
+        errors.append(f"{path}: human review cannot disclaim human review")
     checks = review.get("checks")
     if not isinstance(checks, dict) or any(checks.get(k) is not True for k in REVIEW_CHECKS):
         errors.append(f"{path}: Greek/RU/EN/fact/rights editorial checks must all pass")
 
 
-def _status_and_dates(errors: list[str], path: str, row: dict, today: date) -> None:
+def _status_and_dates(errors: list[str], path: str, row: dict, today: date, enforce_freshness=True) -> None:
     status = row.get("status")
     if status not in STATES:
         errors.append(f"{path}: invalid publication status")
@@ -110,7 +119,7 @@ def _status_and_dates(errors: list[str], path: str, row: dict, today: date) -> N
         errors.append(f"{path}: review_due precedes verified_at")
     if due and until and due > until:
         errors.append(f"{path}: review_due after valid_until")
-    if status == "published" and ((until and today > until) or (due and today > due)):
+    if enforce_freshness and status == "published" and ((until and today > until) or (due and today > due)):
         errors.append(f"{path}: published content is stale; reverify or archive")
     _review(errors, path, row)
     if row.get("rights") not in RIGHTS:
@@ -145,7 +154,7 @@ def _lang_map(errors: list[str], path: str, obj: object, keys: tuple[str, ...]) 
                     errors.append(f"{path}: {lang}.{key} translation missing")
 
 
-def _basic(errors: list[str], row: object, kind: str, idx: int, today: date) -> str | None:
+def _basic(errors: list[str], row: object, kind: str, idx: int, today: date, enforce_freshness=True) -> str | None:
     path = f"{kind}[{idx}]"
     if not isinstance(row, dict):
         errors.append(f"{path}: expected object")
@@ -156,7 +165,7 @@ def _basic(errors: list[str], row: object, kind: str, idx: int, today: date) -> 
         identifier = None
     if row.get("topic") not in TOPIC_CODES:
         errors.append(f"{path}: unknown topic")
-    _status_and_dates(errors, path, row, today)
+    _status_and_dates(errors, path, row, today, enforce_freshness)
     _source(errors, path, row.get("source"))
     return identifier
 
@@ -169,6 +178,7 @@ def validate(
     lessons: list,
     *,
     today: date | None = None,
+    enforce_freshness: bool = True,
 ) -> list[str]:
     """Return actionable errors; never mutate or silently repair authored content."""
     today = today or date.today()
@@ -206,7 +216,7 @@ def validate(
     for name, records in (("facts", facts), ("questions", questions),
                           ("vocabulary", vocabulary), ("lessons", lessons)):
         for index, row in enumerate(records):
-            ident = _basic(errors, row, name, index, today)
+            ident = _basic(errors, row, name, index, today, enforce_freshness)
             if ident:
                 if ident in seen_ids:
                     errors.append(f"{name}[{index}]: duplicate ID {ident}")
@@ -214,6 +224,12 @@ def validate(
             if not isinstance(row, dict):
                 continue
             path = f"{name}[{index}]"
+            if isinstance(row.get("review"), dict) and row["review"].get("method") == "source_checked_beta":
+                publication = config.get("publication") or {}
+                if (not isinstance(publication, dict) or publication.get("channel") != "beta" or
+                        publication.get("owner_authorized_at") != "2026-11-29" or
+                        row["review"].get("audit") != publication.get("audit")):
+                    errors.append(f"{path}: source-checked review requires the owner-authorized beta channel and audit")
             if name == "facts":
                 if ident:
                     facts_by_id[ident] = row

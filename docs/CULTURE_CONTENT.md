@@ -144,3 +144,19 @@ question generation, paid API, audio generation or production deployment.
 Follow-up: #35 (120 independently reviewed questions), #36 (isolated backend),
 #37 (UI), #38 (vocabulary), #39 (25×45 exam), #40 (analytics), #41 (QA),
 #42 (full coverage and release readiness).
+
+## Owner-authorized source-checked beta (2026-11-29)
+
+The owner explicitly requested fact-checking and beta publication of batch 01.
+This narrow route requires `config.publication.channel=beta`,
+`owner_authorized_at=2026-11-29`, and a matching audit path. Each record declares
+`review.method=source_checked_beta`, `human_reviewed=false`, the actual AI editor,
+review date, audit and completed EL/RU/EN/fact/rights checks. It must never be
+presented as independent human certification. Ordinary human review remains the
+default; changing the channel cannot silently promote these beta records.
+See [the 20-question evidence matrix](CULTURE_BATCH01_REVIEW.md) for precise scope.
+
+The loader validates structure/review but excludes stale individual records;
+strict offline validation continues to report overdue reviews as failures.
+Catalogue, capacity and new study/exam selections recheck deadlines during uptime.
+Culture has its own direction outside the four Greek-learning tabs.
