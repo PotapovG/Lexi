@@ -54,7 +54,8 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     for(const width of [320,390,1280]){
       await page.setViewportSize({width,height:900});
       for(const lang of ["ru","en","zh","ar","es","pt"]){
-        await page.locator("#lang").selectOption(lang);await picker.waitFor();
+        const localized=page.waitForResponse(r=>r.url().includes('/api/board?lang='+lang)&&r.request().method()==="GET");
+        await page.locator("#lang").selectOption(lang);await (await localized).finished();await picker.waitFor();
         await page.waitForFunction(l=>document.documentElement.lang===l,lang);
         assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${lang} ${width} overflow`);
         const ordered=await page.evaluate(()=>{const a=document.querySelector(".chapter-picker")?.getBoundingClientRect(); const b=document.querySelector(".lesson-resume")?.getBoundingClientRect();return Boolean(a&&b&&a.bottom<=b.top+1);});
@@ -67,10 +68,13 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     }
     for(const theme of ["light","dark"]){
       await page.evaluate(t=>document.documentElement.dataset.theme=t,theme);
-      const colors=await page.locator(".chapter-option:has(input:checked)").first().evaluate(el=>{
-        const style=getComputedStyle(el),root=getComputedStyle(document.documentElement);
+      const colors=await page.evaluate(()=>{
+        // Resolve in this same browser task: locale refresh can replace chips
+        // between a locator's element resolution and its evaluate callback.
+        const el=document.querySelector("#board-map .chapter-option:has(input:checked)");
+        const style=getComputedStyle(el),color=style.color,bg=style.backgroundColor;
         const sample=document.createElement("span");sample.style.color="var(--accent-text)";el.append(sample);
-        const text=getComputedStyle(sample).color;sample.remove();return {text,color:style.color,bg:style.backgroundColor};
+        const text=getComputedStyle(sample).color;sample.remove();return {text,color,bg};
       });
       assert.equal(colors.color,colors.text,"selected chip uses the theme's readable text color");
       assert.notEqual(colors.bg,"rgba(0, 0, 0, 0)");
