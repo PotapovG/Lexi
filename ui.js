@@ -2,6 +2,8 @@
 (() => {
   const locales=["ru","en","zh","ar","es","pt"];
   const rows={
+  "greekLearning": ["Греческий язык", "Greek language", "希腊语", "اللغة اليونانية", "Lengua griega", "Língua grega"],
+  "learningAreas": ["Направления обучения", "Learning areas", "学习领域", "مجالات التعلم", "Áreas de aprendizaje", "Áreas de aprendizagem"],
   "flashcards": ["Карточки", "Flashcards", "抽认卡", "البطاقات التعليمية", "Tarjetas", "Cartões"],
   "weakPoints": ["Слабые места", "Weak Points", "专项练习", "نقاط الضعف", "Puntos débiles", "Pontos fracos"],
   "exams": ["Экзамены", "Exams", "考试", "الاختبارات", "Exámenes", "Exames"],

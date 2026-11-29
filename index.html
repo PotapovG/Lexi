@@ -4,23 +4,23 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0a1220">
 <title>Λέξη — Greek practice</title>
-<link rel="stylesheet" href="/greek/styles.css?v=47">
+<link rel="stylesheet" href="/greek/styles.css?v=48">
 <link rel="stylesheet" href="/greek/ai_ui.css?v=2">
 <link rel="stylesheet" href="/greek/greek_input.css?v=1">
 <link rel="stylesheet" href="/greek/exam_ui.css?v=3">
 <script src="/greek/greek_word_audio.js?v=4" defer></script>
-<script src="/greek/ui.js?v=4" defer></script>
+<script src="/greek/ui.js?v=5" defer></script>
 <script src="/greek/greek_input.js?v=1" defer></script>
-<script src="/greek/app.js?v=52" defer></script>
+<script src="/greek/app.js?v=53" defer></script>
 <script src="/greek/chapter_picker.js?v=1" defer></script>
 <script src="/greek/board.js?v=7" defer></script>
 <script src="/greek/tracks.js?v=6" defer></script>
 <script src="/greek/life_art.js?v=1" defer></script>
 <script src="/greek/life.js?v=5" defer></script>
 <script src="/greek/vocab.js?v=8" defer></script>
-<script src="/greek/culture_ui.js?v=4" defer></script>
+<script src="/greek/culture_ui.js?v=5" defer></script>
 <script src="/greek/ai_ui.js?v=4" defer></script>
-<script src="/greek/exam_ui.js?v=4" defer></script>
+<script src="/greek/exam_ui.js?v=5" defer></script>
 </head>
 <body>
 <div id="app-state" class="app-state" role="status" aria-live="polite"><p>Загружаем занятие…</p><button type="button" class="secondary" hidden>Повторить</button></div>
@@ -87,7 +87,11 @@
     <div><span data-i18n="reviewDue">К повторению</span><strong id="hero-weak">—</strong><small data-i18n="cards">карточек</small></div>
    </div>
   </section>
-  <nav class="tabs" aria-label="Sections">
+  <nav class="learning-directions" aria-label="Learning areas" data-ui-aria="learningAreas">
+   <button type="button" class="direction-button active" data-page="board" data-direction="greek" data-ui="greekLearning" aria-current="page">Греческий язык</button>
+   <button type="button" class="direction-button" data-page="culture" data-direction="culture"><span data-ui="cultureExam">Культура Кипра</span><small>β</small></button>
+  </nav>
+  <nav class="tabs" id="greek-tabs" aria-label="Sections">
    <button class="tab active" data-page="board" data-ui="lessons" aria-current="page">Уроки</button>
    <button class="tab" data-page="tracks" data-ui="flashcards">Карточки</button>
    <button class="tab" data-page="weak" data-ui="weakPoints">Слабые места</button>
@@ -307,13 +311,13 @@
   </section>
   <section id="exam-view" hidden></section>
   <section id="culture-view" hidden>
-   <button class="tab text-button" data-page="exam" data-ui="exams">Экзамены</button>
    <div class="panel culture-panel">
     <div class="panel-heading">
       <span class="eyebrow">🇨🇾 Λέξη · Cyprus Culture</span>
       <h2 id="culture-title">Культура Кипра</h2>
       <p id="culture-intro">История, государство, география и современная жизнь Кипра — подготовка на греческом.</p>
     </div>
+    <p class="notice" id="culture-beta">Бета · факты сверены с источниками; независимая проверка носителем греческого ещё не завершена.</p>
     <p class="notice" id="culture-unofficial">Независимый учебный тренажёр, не официальный государственный экзамен.</p>
     <div class="culture-stats" aria-live="polite">
       <div class="tile"><span id="culture-available-label">Опубликовано вопросов</span><strong id="culture-available">0</strong></div>

@@ -98,8 +98,8 @@ assert.ok(["localhost","127.0.0.1"].includes(new URL(base).hostname));
     await scope("");assert.equal(await home.locator(".lesson-resume .primary").count(),0);
     await page.locator('.tabs > button[data-page="tracks"]').click();await page.locator("#track-content").waitFor({state:"visible"});
     await page.waitForFunction(()=>document.querySelector("#track-content")?.innerText.length>10);
-    await page.locator('.tabs > button[data-page="exam"]').click();await page.locator('[data-exam="culture-exam"]').click();await page.locator("#culture-view").waitFor({state:"visible"});
-    await page.locator('#culture-view [data-page="exam"]').click();await page.locator("#exam-view").waitFor({state:"visible"});
+    await page.locator('[data-direction="culture"]').click();await page.locator("#culture-view").waitFor({state:"visible"});
+    await page.locator('[data-direction="greek"]').click();await page.locator('.tabs > button[data-page="exam"]').click();await page.locator("#exam-view").waitFor({state:"visible"});
     for(const route of ["practice","classic","life","route","periptero","likes"]){
       await page.goto(base+"/greek/?page="+route);await home.waitFor({state:"visible"});
       await home.locator(".weak-skills").waitFor();

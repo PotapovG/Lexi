@@ -48,6 +48,7 @@ jobs:
         run: |
           python3 culture_content.py
           python3 qa_culture_content.py
+          python3 qa_culture_batch01.py
       - name: Cyprus Culture integration with existing quiz and SQLite/SRS
         run: |
           python3 qa_culture_integration.py
@@ -170,6 +171,7 @@ jobs:
           node tests/test_navigation_ui.cjs
           node tests/test_chapter_picker.cjs
           node tests/test_weak_practice.cjs
+          node tests/test_culture_beta.cjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:

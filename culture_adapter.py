@@ -48,7 +48,10 @@ def load(root, *, today: date | None = None):
     """Load only verified eligible items; never import synthetic test fixtures."""
     today = today or date.today()
     config, facts, questions, vocabulary, lessons = contract.read_bank(root / "content" / "culture")
-    errors = contract.validate(config, facts, questions, vocabulary, lessons, today=today)
+    # Expiry removes individual cards; it must not prevent all Greek lessons
+    # from starting after a review deadline. Structural/editorial errors still fail.
+    errors = contract.validate(config, facts, questions, vocabulary, lessons,
+                               today=today, enforce_freshness=False)
     # Fail closed on malformed real content; publication review is validated
     # before the server can serve any part of a changed content batch.
     if errors:
@@ -113,3 +116,11 @@ def topic_counts(config: dict, cards: dict) -> list[dict]:
         dict(topic, count=sum(c["topic"] == topic["code"] for c in cards.values()))
         for topic in config["topics"]
     ]
+
+
+def current_cards(cards: dict, *, today: date | None = None) -> dict:
+    """Recheck deadlines on every selection, including long-running processes."""
+    day = (today or date.today()).isoformat()
+    return {key: card for key, card in cards.items()
+            if all(card.get(field) is None or card[field] >= day
+                   for field in ("reviewDue", "validUntil", "factReviewDue", "factValidUntil"))}

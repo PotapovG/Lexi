@@ -9,6 +9,7 @@ from datetime import date
 from pathlib import Path
 
 import culture_content as culture
+import culture_adapter
 
 ROOT = Path(__file__).parent
 EXAMPLE = ROOT / "tests" / "fixtures" / "culture" / "sample_corpus.json"
@@ -39,11 +40,39 @@ class CultureContentContract(unittest.TestCase):
         self.assertEqual({q["format"] for q in self.payload[2]}, culture.QUESTION_FORMATS)
         self.assertEqual({q["origin"] for q in self.payload[2]}, {"original"})
 
-    def test_default_released_bank_starts_empty(self):
+    def test_released_bank_has_twenty_source_checked_beta_questions(self):
         root = ROOT / "content" / "culture"
         result = culture.read_bank(root)
-        self.assertEqual(validate(result), [])
-        self.assertTrue(all(not entries for entries in result[1:]))
+        self.assertEqual(culture.validate(*result, today=date(2026,11,29)), [])
+        self.assertEqual(len(result[1]),20)
+        self.assertEqual(len(result[2]),20)
+        self.assertFalse(result[3] or result[4])
+
+    def test_beta_cannot_impersonate_human_review_or_silently_become_stable(self):
+        bank = culture.read_bank(ROOT / "content" / "culture")
+        day = date(2026, 11, 29)
+        bank[0]["publication"]["channel"] = "stable"
+        assert_error(culture.validate(*bank, today=day), "owner-authorized beta")
+        bank[0]["publication"]["channel"] = "beta"
+        bank[2][0]["review"]["human_reviewed"] = True
+        assert_error(culture.validate(*bank, today=day), "disclose no human review")
+        bank[2][0]["review"]["human_reviewed"] = False
+        bank[2][0]["review"]["checks"]["facts"] = False
+        assert_error(culture.validate(*bank, today=day), "editorial checks")
+
+    def test_expiry_excludes_individual_items_without_breaking_app_startup(self):
+        bank = culture.read_bank(ROOT / "content" / "culture")
+        day = date(2027, 3, 1)
+        assert_error(culture.validate(*bank, today=day), "published content is stale")
+        _, current = culture_adapter.load(ROOT, today=date(2026, 11, 29))
+        _, restarted = culture_adapter.load(ROOT, today=day)
+        self.assertEqual(len(current), 20)
+        self.assertEqual(len(restarted), 19)
+        self.assertNotIn("cyq_entry_0001", restarted)
+        self.assertEqual(culture_adapter.current_cards(current, today=day), restarted)
+        _, later = culture_adapter.load(ROOT, today=date(2027, 6, 1))
+        self.assertEqual(len(later), 18)
+        self.assertNotIn("cyq_econ_0001", later)
 
     def test_reject_incomplete_topic_configuration(self):
         self.payload[0]["topics"].pop()
@@ -94,7 +123,7 @@ class CultureContentContract(unittest.TestCase):
 
     def test_reviewed_and_published_require_documented_review(self):
         self.payload[2][0]["status"] = "published"
-        assert_error(validate(self.payload), "human review metadata")
+        assert_error(validate(self.payload), "documented review metadata")
         review = {"editor": "TEST_ONLY", "at": "2026-11-14", "checks":
                   {name: True for name in culture.REVIEW_CHECKS}}
         self.payload[2][0]["review"] = review

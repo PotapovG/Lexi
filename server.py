@@ -505,7 +505,7 @@ def estimate_capacity(user_id,params):
     scope=params.get("scope",["pages"])[0]
     if scope=="culture":
         topics=set(params.get("topics",[""])[0].split(",")) & {t["code"] for t in CULTURE_CONFIG["topics"]}
-        eligible=[c for c in CULTURE_BY_ID.values() if not topics or c["topic"] in topics]
+        eligible=[c for c in _culture.current_cards(CULTURE_BY_ID).values() if not topics or c["topic"] in topics]
         unique=len({c["factId"] for c in eligible})
         return dict(scope="culture",uniqueCards=unique,available=unique,
                     enoughAt20Seconds=unique>=count,approximate=False)
@@ -607,7 +607,7 @@ def make_culture_quiz(user_id,params,lang,mode,count,exclude):
     if mode not in ("all","weak","weak_all","srs_due"):
         raise ValueError("invalid culture practice mode")
     topics=set(params.get("topics",[""])[0].split(",")) & {t["code"] for t in CULTURE_CONFIG["topics"]}
-    cards=[c for c in CULTURE_BY_ID.values() if not topics or c["topic"] in topics]
+    cards=[c for c in _culture.current_cards(CULTURE_BY_ID).values() if not topics or c["topic"] in topics]
     with conn() as db:
         records=db.execute("""SELECT card_key,miss_debt,attempts FROM progress
              WHERE user_id=? AND substr(card_key,1,4)='cyq_'""",(user_id,)).fetchall()
@@ -1019,8 +1019,8 @@ def culture_stats(user_id):
                 correct=sum(r["correct"] for r in rows),
                 assisted=sum(r["assisted"] for r in rows),
                 practicedFacts=len(practiced),masteredFacts=len(mastered),
-                availableQuestions=len(CULTURE_BY_ID),
-                availableFacts=len({c["factId"] for c in CULTURE_BY_ID.values()}),
+                availableQuestions=len(_culture.current_cards(CULTURE_BY_ID)),
+                availableFacts=len({c["factId"] for c in _culture.current_cards(CULTURE_BY_ID).values()}),
                 weak=len(weak),weakOverall=total_weak,srs=srs,
                 topics={code:{key:len(v) if isinstance(v,set) else v
                               for key,v in info.items()} for code,info in topics.items()},
@@ -1702,8 +1702,8 @@ class Handler(BaseHTTPRequestHandler):
                                groups=VERB_GROUPS,verbs=VERB_REFERENCE),new,token)
         if path=="/api/catalog":
             if parse_qs(urlparse(self.path).query).get("scope")==["culture"]:
-                return self.send_json(200,dict(scope="culture",topics=_culture.topic_counts(CULTURE_CONFIG,CULTURE_BY_ID),
-                    available=len(CULTURE_BY_ID),formats=sorted(_culture.contract.QUESTION_FORMATS),
+                return self.send_json(200,dict(scope="culture",topics=_culture.topic_counts(CULTURE_CONFIG,_culture.current_cards(CULTURE_BY_ID)),
+                    available=len(_culture.current_cards(CULTURE_BY_ID)),publication=CULTURE_CONFIG.get("publication",{}),formats=sorted(_culture.contract.QUESTION_FORMATS),
                     languages=["ru","en"],contentVersion=_culture.contract.SCHEMA_VERSION,
                     source="independently authored culture exam preparation, not an official exam"),
                     new,uid)

@@ -1,3 +1,8 @@
+> Current beta (2026-11-29): 20 source-checked questions are published, with
+> separate Culture navigation. The 25-question mock remains unavailable.
+> [Evidence, corrections and review limits](CULTURE_BATCH01_REVIEW.md).
+> Earlier empty-bank statements below describe the initial infrastructure release.
+
 # CULT-03 — Culture on the existing Lexi engine
 
 This is a deliberately small **adapter**, not a parallel application or second

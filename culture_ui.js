@@ -5,6 +5,7 @@
   const $ = id => document.getElementById(id);
   const ui = {
     ru: {
+      beta:"Бета · факты сверены с источниками. Независимая проверка носителем греческого ещё не завершена.",
       title:"Культура Кипра", intro:"14 тем о государстве, истории, географии и жизни Кипра. Вопросы на греческом, объяснения на русском.",
       unofficial:"Независимый учебный тренажёр — не официальный государственный экзамен.",
       available:"Опубликовано вопросов",mastered:"Освоено фактов",weak:"Мои ошибки",
@@ -21,13 +22,14 @@
       topicCount:n=>n+" вопросов",allTopics:"Все доступные темы"
     },
     en: {
+      beta:"Beta · facts checked against sources. Independent native Greek review is still pending.",
       title:"Cyprus Culture", intro:"14 topics on Cypriot government, history, geography and daily life. Greek questions with English explanations.",
       unofficial:"Independent study tool — not an official government examination.",
       available:"Published questions",mastered:"Facts mastered",weak:"Mistakes",
       language:"Translation language",duration:"Study session",srs:"Spaced repetition (SRS)",
       topics:"Exam topics",start:"Start practice",review:"Review mistakes",
       exam:"Mock exam · 25/45",
-      examInfo:"At least 25 independently reviewed and published distinct facts are required before starting the mock exam. Drafts do not count.",
+      examInfo:"At least 25 source-checked and published distinct facts are required before starting the mock exam. Drafts do not count.",
       examReady:"Mock exam available: 25 questions in 45 minutes, with no translations or hints until completion.",
       empty:"No questions have passed independent editorial review yet. Draft questions are not shown as verified material.",
       noWeak:"No mistakes to review yet.",loading:"Loading topics and progress…",
@@ -53,8 +55,10 @@
   }
   function render(){
     const data=ui[locale()];
+    $("culture-view").lang=locale();
+    $("culture-view").dir="ltr";
     for(const [id,key] of [
-      ["culture-title","title"],["culture-intro","intro"],["culture-unofficial","unofficial"],
+      ["culture-beta","beta"],["culture-title","title"],["culture-intro","intro"],["culture-unofficial","unofficial"],
       ["culture-available-label","available"],["culture-mastered-label","mastered"],
       ["culture-weak-label","weak"],["culture-lang-label","language"],
       ["culture-duration-label","duration"],["culture-srs-label","srs"],
