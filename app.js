@@ -1091,7 +1091,7 @@
     const params=new URLSearchParams(location.search);
     if(params.has("exam"))return "exam";
     const requested=params.get("page")||location.hash.replace(/^#(?:\/)?/,"").split("/")[0];
-    if(["board","lessons","tracks","flashcards","weak","practice","classic","life","culture","exam","exams","vocab","stats","leaderboard"].includes(requested))return requested;
+    if(["board","lessons","tracks","flashcards","weak","practice","classic","life","route","periptero","likes","culture","exam","exams","vocab","stats","leaderboard"].includes(requested))return requested;
     return localStorage.getItem("lexi-home-interface")==="practice"?"weak":"board";
   }
   function setPage(page,options={}){
@@ -2361,6 +2361,7 @@
   });
   window.addEventListener("focus",verifyAccountOnReturn);
   document.addEventListener("visibilitychange",()=>{if(!document.hidden)verifyAccountOnReturn();});
+  window.addEventListener("hashchange",()=>{if(state.loggedIn)setPage(initialPage());});
   window.LexiApp={
     api,reconcileAccount,loggedIn:()=>state.loggedIn,currentLang:()=>$("lang").value,
     accountKey:()=>state.profile?.accountKey||null,setPage,
