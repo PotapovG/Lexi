@@ -416,7 +416,7 @@
       let all=JSON.parse(sessionStorage.getItem(playbackStorageKey)||"null");
       if(all?.owner!==ctx.owner)all={owner:ctx.owner,runs:{}};
       all.runs||={};all.runs[state.runId]||={};
-      all.runs[state.runId][state.taskId]={audioId:state.audioId,permitId:state.permitId||null,pendingBody:state.pendingBody||null,
+      all.runs[state.runId][state.taskId]={audioId:state.audioId,audioVersion:state.audioVersion,permitId:state.permitId||null,pendingBody:state.pendingBody||null,
         position:Math.max(Number(state.restorePosition)||0,Number.isFinite(state.audio.currentTime)?state.audio.currentTime:0),ended:Boolean(state.ended)};
       sessionStorage.setItem(playbackStorageKey,JSON.stringify(all));
     }catch{}
@@ -429,13 +429,17 @@
     const key=ctx.run.id+":"+task.id;
     if(ctx.playbacks.has(key))return ctx.playbacks.get(key);
     const audioId=task.audioId||(task.kind==="pictures"?ctx.run.paper.id+"-pictures":null);
+    const audioVersion=/^[a-f0-9]{64}$/.test(task.audioVersion||"")?task.audioVersion:"";
     const audio=node("audio");audio.preload="none";audio.controls=false;audio.hidden=true;audio.setAttribute("aria-hidden","true");
-    if(audioId)audio.src="/greek/exam-media/"+encodeURIComponent(audioId)+".mp3";
+    if(audioId)audio.src="/greek/exam-media/"+encodeURIComponent(audioId)+".mp3"+(audioVersion?"?v="+audioVersion:"");
     const saved=savedPlayback(ctx,ctx.run.id,task.id),budget=listeningBudget(ctx,task.id);
     const allowed=Boolean(saved?.permitId&&saved.permitId===budget.lastPermitId&&!saved.ended&&saved.audioId===audioId);
-    const state={audio,audioId,runId:ctx.run.id,taskId:task.id,permitId:allowed?saved.permitId:null,
+    // A corrected recording keeps the unfinished server permit, but an offset
+    // from the old voice/duration cannot safely identify the same spoken words.
+    const sameRecording=(saved?.audioVersion||"")===audioVersion;
+    const state={audio,audioId,audioVersion,runId:ctx.run.id,taskId:task.id,permitId:allowed?saved.permitId:null,
       pendingBody:saved?.audioId===audioId?saved.pendingBody:null,authorized:allowed,ended:Boolean(saved?.ended),
-      started:allowed&&Number(saved.position)>0,restorePosition:allowed?Number(saved.position)||0:0,pending:false,
+      started:allowed&&sameRecording&&Number(saved.position)>0,restorePosition:allowed&&sameRecording?Number(saved.position)||0:0,pending:false,
       failed:false,gesture:false,update:()=>{},lastStored:0};
     audio.addEventListener("loadedmetadata",()=>{
       if(state.restorePosition>0&&Number.isFinite(audio.duration)){audio.currentTime=Math.min(state.restorePosition,Math.max(0,audio.duration-.05));state.restorePosition=0;}

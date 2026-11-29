@@ -236,7 +236,8 @@ class Service:
         jobs = db.execute("""SELECT * FROM exam_jobs WHERE run_id=? AND status!='deleted'
             ORDER BY created DESC,rowid DESC LIMIT 40""", (row["id"],)).fetchall() if not deleted else []
         return {"id": row["id"], "paperId": row["paper_id"],
-                "paper": exam_content.public_paper(paper, reveal=row["status"] == "completed") if paper else None,
+                "paper": exam_media.versioned_paper(exam_content.public_paper(
+                    paper, reveal=row["status"] == "completed")) if paper else None,
                 "status": row["status"], "revision": row["revision"],
                 "answers": json.loads(row["answers"]), "essays": json.loads(row["essays"]), "lang": row["lang"],
                 "listening": listening,

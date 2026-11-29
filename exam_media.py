@@ -25,6 +25,19 @@ def manifest():
 def media_root():
     return Path(os.environ.get("LEXI_EXAM_MEDIA_ROOT", str(ROOT / "exam-media")))
 
+def versioned_paper(paper):
+    """Add current audio revisions to a public copy, never to a frozen attempt."""
+    from copy import deepcopy
+    result = deepcopy(paper)
+    for task in result["listening"]:
+        audio_id = task.get("audioId")
+        if task.get("kind") == "pictures":
+            audio_id = audio_id or paper["id"] + "-pictures"
+        revision = manifest().get("audio", {}).get(str(audio_id) + ".mp3", {}).get("sha256")
+        if isinstance(revision, str) and re.fullmatch(r"[a-f0-9]{64}", revision):
+            task["audioVersion"] = revision
+    return result
+
 def _verify(path, size, mtime, expected):
     try:
         return hashlib.sha256(Path(path).read_bytes()).hexdigest() == expected

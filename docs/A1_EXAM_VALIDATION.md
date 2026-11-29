@@ -29,7 +29,7 @@ not recalculated.
 The picture tasks use **four generated atlases containing 32 distinct scenes**.
 Each paper displays eight pictures and uses one combined track containing its
 five descriptions in order. There are **60 active listening tracks**, totalling
-**3,010.786 seconds (50 minutes 10.786 seconds)**. The publication inventory
+**2,859.280 seconds (47 minutes 39.280 seconds)** after the Pocket voice correction. The publication inventory
 contains **160 MP3 files and four PNG files** because the 100 original individual
 picture clips remain available for legacy compatibility.
 
@@ -96,7 +96,12 @@ playback; the public pre-rendered media is not a DRM system.
 See [A1 exam operations](A1_EXAM_OPERATIONS.md) for the full API, rubric,
 retry, retention and budget contract.
 
-## Current automated checks
+## Version 2 launch automated checks
+
+The tables below retain the launch evidence. The subsequent
+[Pocket voice correction](EXAM_POCKET_REPAIR.md) replaces eight unapproved
+OpenAI substitutions, adds generation/packaging and browser-cache regressions,
+and retains all 20 paper hashes and the other 152 MP3/four PNG assets.
 
 The final isolated Python checks completed with **155 tests passed, one optional
 decoder test skipped, and all three required integration/content gates passed**.
@@ -275,9 +280,12 @@ an independent recognizer confirmed the name in `a1-18-profiles`. One faulty
 turn in `a1-06-dialogue` was regenerated with the same voice and then obtained an
 exact normalized match.
 
-The retained original set contains **132 Pocket clips and eight alternate
-clips**, totalling **2,655.786 seconds (44 minutes 15.786 seconds)**. These are
-offline assets; replaying a listening task does not call a provider.
+At that release the original set contained **132 Pocket clips and eight alternate
+clips**, totalling **2,655.786 seconds (44 minutes 15.786 seconds)**. The owner
+subsequently rejected that voice substitution. The Pocket correction replaces
+all eight: the current 140 source clips are Pocket and total **2,504.280 seconds
+(41 minutes 44.280 seconds)**. The additional 20 picture tracks are unchanged
+offline compositions. Replaying a listening task does not call a provider.
 
 A perfect ASR match means agreement between a recognizer and a script. It does
 not certify pronunciation, prosody or naturalness, and a recognizer discrepancy
