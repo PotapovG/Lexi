@@ -135,7 +135,7 @@
   $("culture-dictionary-topic").addEventListener("change",()=>{wordIds="";offset=0;dictionary();});
   $("culture-search-form").addEventListener("submit",event=>{event.preventDefault();wordIds="";offset=0;dictionary();});$("culture-saved-only").addEventListener("change",()=>{wordIds="";offset=0;dictionary();});
   $("culture-dictionary-prev").addEventListener("click",()=>{offset=Math.max(0,offset-50);dictionary();});$("culture-dictionary-next").addEventListener("click",()=>{offset+=50;dictionary();});
-  document.addEventListener("lexi:logout",()=>{generation++;dictionary.ticket++;meta=stats=null;offset=0;wordIds="";for(const id of ["culture-theory","culture-dictionary","culture-exam-history"])$(id).replaceChildren();});
+  document.addEventListener("lexi:logout",()=>{generation++;dictionary.ticket++;meta=stats=null;offset=0;wordIds="";for(const id of ["culture-theory","culture-dictionary","culture-exam-history"])$(id).replaceChildren();$("culture-dictionary-status").textContent="";err("");render();});
   window.lexiCulture={ensureTopics:async()=>{if(!meta)meta=await api("catalog?scope=culture");},onOpen:open,onLanguageChange:()=>{if(!$("culture-view").hidden){$("culture-lang").value=$("lang").value==="ru"?"ru":"en";render();choosePane(pane);}},onSessionFinished:()=>{stats=null;},onLeave:()=>window.lexiCultureVocab.onLeave(),
     showWords:async ids=>{wordIds=ids.join(",");offset=0;$("culture-search").value="";$("culture-dictionary-topic").value="all";$("culture-saved-only").checked=false;pane="vocabulary";await window.LexiApp.setPage("culture");},
     topicLabel:(code,lang)=>topicName(meta?.topics?.find(x=>x.code===code),lang||locale())};

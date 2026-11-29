@@ -54,7 +54,7 @@ const bank=fs.readdirSync(path.join(__dirname,"../content/culture/questions")).f
    }
    if(q.format==='NEGATIVE'||q.format==='CHRONOLOGY')await shot('culture-'+q.format.toLowerCase());
    const response=page.waitForResponse(r=>r.url().endsWith('/api/answer')&&r.request().method()==='POST');
-   await page.locator('#answers button').filter({hasText:selected}).click();
+   await page.locator('#answers button').filter({has:page.getByText(selected,{exact:true})}).click();
    const feedback=await (await response).json();assert.equal(feedback.correct,i!==0);assert.equal(feedback.optionTranslations.length,4);
    await page.locator('.culture-answer-detail').waitFor();assert.ok(await page.locator('.culture-answer-detail a').getAttribute('href'));
    assert.equal(await page.locator('#greek-tabs').isVisible(),false);
@@ -119,10 +119,13 @@ const bank=fs.readdirSync(path.join(__dirname,"../content/culture/questions")).f
     await page.locator('#culture-exam-grid button').nth(i).click();
     const q=attempt.questions[i],original=bank.find(x=>x.id===q.id);
     const answer=original.options_el[i<15?original.correct_index:(original.correct_index+1)%4];
-    const promise=page.waitForResponse(r=>r.url().endsWith('/api/culture/exam')&&r.request().method()==='POST');
-    await page.locator('#answers button').filter({hasText:answer}).click();await promise;
+    await Promise.all([
+      page.waitForResponse(r=>r.url().endsWith('/api/culture/exam')&&r.request().method()==='POST'),
+      page.locator('#answers button').filter({has:page.getByText(answer,{exact:true})}).click()
+    ]);
     await page.waitForFunction(n=>document.querySelectorAll('#culture-exam-grid .is-answered').length===n,i+1);
   }
+  for(const width of [320,390]){await page.setViewportSize({width,height:844});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));}
   await shot('culture-full-exam-mobile');
   const prior=await read('stats?scope=culture');
   await page.locator('#finish-now').click();await page.locator('#culture-exam-review details').first().waitFor({state:'visible'});
@@ -134,6 +137,11 @@ const bank=fs.readdirSync(path.join(__dirname,"../content/culture/questions")).f
   await page.locator('#culture-exam-history button').first().waitFor({state:'visible'});await page.locator('#culture-exam-history button').first().click();
   await page.locator('#culture-exam-review details').first().waitFor({state:'visible'});
   assert.equal((await read('stats?scope=culture')).attempts,prior.attempts+25);
+  page.on('dialog',dialog=>dialog.accept());
+  await page.locator('#account-menu summary').click();await page.locator('#account-logout').click();await page.locator('#auth-gate').waitFor({state:'visible'});
+  assert.equal(await page.locator('#culture-mastered').innerText(),'0');assert.equal(await page.locator('#culture-weak-count').innerText(),'0');
+  assert.equal(await page.locator('#culture-exam-history button').count(),0);
+  assert.equal(await page.evaluate(()=>sessionStorage.getItem('lexi-culture-vocab-session-v1')),null);
   assert.deepEqual(errors,[]);
   console.log(JSON.stringify({questions:320,vocabulary:500,lessons:14,formats:4,locales:6,layouts:18,greekProgressUnchanged:true,mistakeReview:true,mockScore:15,mockHistory:true,examStudyGuards:true,errors:0}));
  }finally{await browser.close();}
