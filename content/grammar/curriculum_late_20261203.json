@@ -1,0 +1,3955 @@
+{
+  "version": 1,
+  "objectives": {
+    "noun_genitive": {
+      "chapter": 11,
+      "titles": {
+        "ru": "Родительный падеж существительных",
+        "en": "Noun genitives",
+        "zh": "名词属格",
+        "ar": "المضاف إليه",
+        "es": "Genitivo de los sustantivos",
+        "pt": "Genitivo dos nomes"
+      },
+      "rule": {
+        "ru": "Родительный отвечает на вопрос «чей? / чего?». Меняются артикль и существительное; во множественном числе артикль — των. Проверяй также ударение.",
+        "en": "The genitive expresses ownership or an “of” relationship. Both article and noun change; the plural article is των. Check the stress as well.",
+        "zh": "属格表示所属或“……的”关系。冠词和名词都要变化；复数冠词是 των，也要注意重音。",
+        "ar": "تدل حالة المضاف إليه على الملكية أو علاقة الإضافة. تتغير أداة التعريف والاسم؛ وأداة الجمع هي των. انتبه إلى موضع النبر أيضًا.",
+        "es": "El genitivo expresa posesión o una relación con «de». Cambian el artículo y el sustantivo; en plural el artículo es των. Revisa también el acento.",
+        "pt": "O genitivo exprime posse ou uma relação com «de». Mudam o artigo e o nome; no plural o artigo é των. Confere também o acento."
+      }
+    },
+    "amai_present": {
+      "chapter": 11,
+      "titles": {
+        "ru": "Глаголы на -άμαι",
+        "en": "Verbs ending in -άμαι",
+        "zh": "以 -άμαι 结尾的动词",
+        "ar": "الأفعال المنتهية بـ -άμαι",
+        "es": "Verbos en -άμαι",
+        "pt": "Verbos em -άμαι"
+      },
+      "rule": {
+        "ru": "У глаголов этой группы окончания зависят от лица: -άμαι, -άσαι, -άται, -όμαστε, -άστε/-όσαστε, -ούνται. Это формы настоящего времени.",
+        "en": "In this group, present endings depend on the person: -άμαι, -άσαι, -άται, -όμαστε, -άστε/-όσαστε, -ούνται.",
+        "zh": "这一类动词的现在时词尾随人称变化：-άμαι、-άσαι、-άται、-όμαστε、-άστε/-όσαστε、-ούνται。",
+        "ar": "تتغير نهايات المضارع في هذه المجموعة حسب الشخص: -άμαι، -άσαι، -άται، -όμαστε، -άστε/-όσαστε، -ούνται.",
+        "es": "En este grupo las terminaciones del presente cambian según la persona: -άμαι, -άσαι, -άται, -όμαστε, -άστε/-όσαστε, -ούνται.",
+        "pt": "Neste grupo, as terminações do presente dependem da pessoa: -άμαι, -άσαι, -άται, -όμαστε, -άστε/-όσαστε, -ούνται."
+      }
+    },
+    "age_date_genitive": {
+      "chapter": 11,
+      "titles": {
+        "ru": "Возраст и даты",
+        "en": "Ages and dates",
+        "zh": "年龄和日期",
+        "ar": "العمر والتواريخ",
+        "es": "Edades y fechas",
+        "pt": "Idades e datas"
+      },
+      "rule": {
+        "ru": "Возраст выражается с χρονών или ενός χρόνου. Числительные могут менять форму. В дате название месяца стоит в родительном падеже.",
+        "en": "Age uses χρονών or ενός χρόνου; some numerals change form. In a date, the month name is genitive.",
+        "zh": "表示年龄时用 χρονών 或 ενός χρόνου，部分数词需要变形。日期中的月份名称用属格。",
+        "ar": "يُعبَّر عن العمر باستعمال χρονών أو ενός χρόνου؛ وتتغير صيغة بعض الأعداد. ويأتي اسم الشهر في التاريخ في حالة المضاف إليه.",
+        "es": "La edad se expresa con χρονών o ενός χρόνου; algunos numerales cambian. En una fecha el nombre del mes va en genitivo.",
+        "pt": "A idade exprime-se com χρονών ou ενός χρόνου; alguns numerais mudam de forma. Nas datas, o nome do mês fica no genitivo."
+      }
+    },
+    "direct_clitics": {
+      "chapter": 12,
+      "titles": {
+        "ru": "Краткие местоимения: прямой объект",
+        "en": "Short direct-object pronouns",
+        "zh": "直接宾语弱读代词",
+        "ar": "ضمائر المفعول به القصيرة",
+        "es": "Pronombres átonos de objeto directo",
+        "pt": "Pronomes átonos de objeto direto"
+      },
+      "rule": {
+        "ru": "Με, σε, τον, την, το, μας, σας, τους, τις, τα заменяют прямое дополнение. Выбирай лицо, род и число заменяемого объекта; в обычном утверждении местоимение стоит перед глаголом.",
+        "en": "Με, σε, τον, την, το, μας, σας, τους, τις, τα replace a direct object. Match its person, gender and number; in an ordinary statement the pronoun precedes the verb.",
+        "zh": "Με、σε、τον、την、το、μας、σας、τους、τις、τα 代替直接宾语。按被替代对象的人称、性和数选择；陈述句中代词放在动词前。",
+        "ar": "تحل με، σε، τον، την، το، μας، σας، τους، τις، τα محل المفعول به. اختر حسب الشخص والجنس والعدد؛ وفي الجملة الخبرية العادية يسبق الضمير الفعل.",
+        "es": "Με, σε, τον, την, το, μας, σας, τους, τις, τα sustituyen un objeto directo. Concuerdan en persona, género y número; en una afirmación normal preceden al verbo.",
+        "pt": "Με, σε, τον, την, το, μας, σας, τους, τις, τα substituem o objeto direto. Concordam em pessoa, género e número; numa afirmação normal vêm antes do verbo."
+      }
+    },
+    "object_role_contrast": {
+      "chapter": 12,
+      "titles": {
+        "ru": "Кому и кого: μου / με",
+        "en": "Recipient or direct object: μου / με",
+        "zh": "间接宾语与直接宾语：μου / με",
+        "ar": "المتلقي والمفعول به: μου / με",
+        "es": "Destinatario u objeto directo: μου / με",
+        "pt": "Destinatário ou objeto direto: μου / με"
+      },
+      "rule": {
+        "ru": "Смотри на связь с глаголом: με — прямой объект «меня», μου — адресат «мне». Перевод помогает, но управление греческого глагола нужно запоминать в контексте.",
+        "en": "Check the relationship to the verb: με is a direct object, while μου can mark a recipient. Learn each Greek verb pattern in context.",
+        "zh": "看代词与动词的关系：με 表示直接宾语，μου 可以表示接受者。要结合语境记住希腊语动词的搭配。",
+        "ar": "انظر إلى علاقة الضمير بالفعل: με مفعول به مباشر، وقد تدل μου على المتلقي. تعلّم تركيب كل فعل يوناني في سياقه.",
+        "es": "Observa la relación con el verbo: με es objeto directo; μου puede marcar al destinatario. Aprende el régimen de cada verbo griego en contexto.",
+        "pt": "Observa a relação com o verbo: με é objeto direto; μου pode indicar o destinatário. Aprende a construção de cada verbo grego no contexto."
+      }
+    },
+    "aorist_formation": {
+      "chapter": 12,
+      "titles": {
+        "ru": "Образование аориста",
+        "en": "Forming the aorist",
+        "zh": "构成简单过去时",
+        "ar": "تكوين الماضي البسيط",
+        "es": "Formación del aoristo",
+        "pt": "Formação do aoristo"
+      },
+      "rule": {
+        "ru": "Для завершённого события в прошлом используй аорист. Меняются основа, личное окончание и иногда ударение или начальная гласная. Проверяй всю форму, а не только окончание.",
+        "en": "Use the aorist for a completed past event. The stem, personal ending and sometimes stress or initial vowel change. Check the whole form.",
+        "zh": "过去已完成的事件用简单过去时。词干、人称词尾，有时重音或词首元音都会变化；应检查整个形式。",
+        "ar": "استعمل الماضي البسيط للحدث المكتمل في الماضي. قد يتغير الجذر ونهاية الشخص وموضع النبر أو حرف البداية؛ راجع الصيغة كاملة.",
+        "es": "Usa el aoristo para un hecho terminado en el pasado. Cambian la raíz, la terminación personal y a veces el acento o la vocal inicial. Revisa la forma completa.",
+        "pt": "Usa o aoristo para um acontecimento concluído no passado. Mudam a base, a terminação pessoal e, por vezes, o acento ou a vogal inicial. Confere a forma completa."
+      }
+    },
+    "aorist_irregular_biography": {
+      "chapter": 13,
+      "titles": {
+        "ru": "Аорист в рассказе о жизни",
+        "en": "Aorist in life stories",
+        "zh": "生平叙述中的过去时",
+        "ar": "الماضي في سرد الحياة",
+        "es": "Aoristo en relatos de vida",
+        "pt": "Aoristo em histórias de vida"
+      },
+      "rule": {
+        "ru": "Некоторые частые глаголы имеют особую основу аориста. Выбирай форму по конкретному событию и лицу; настоящее время не заменяет требуемую форму прошлого.",
+        "en": "Some frequent verbs have a special aorist stem. Choose the form for the event and person; a present form does not replace the required past form.",
+        "zh": "一些常用动词的简单过去时有特殊词干。根据事件和人称选择形式，不能用现在时替代要求的过去时。",
+        "ar": "لبعض الأفعال الشائعة جذر خاص في الماضي البسيط. اختر الصيغة بحسب الحدث والشخص؛ لا يحل المضارع محل صيغة الماضي المطلوبة.",
+        "es": "Algunos verbos frecuentes tienen una raíz especial de aoristo. Elige la forma según el hecho y la persona; el presente no sustituye al pasado solicitado.",
+        "pt": "Alguns verbos frequentes têm uma base especial no aoristo. Escolhe a forma de acordo com o acontecimento e a pessoa; o presente não substitui o passado pedido."
+      }
+    },
+    "indirect_questions": {
+      "chapter": 13,
+      "titles": {
+        "ru": "Косвенные вопросы",
+        "en": "Indirect questions",
+        "zh": "间接疑问句",
+        "ar": "الأسئلة غير المباشرة",
+        "es": "Preguntas indirectas",
+        "pt": "Perguntas indiretas"
+      },
+      "rule": {
+        "ru": "Вопрос можно встроить после «спрашиваю / не знаю». Сохраняй вопросительное слово; для вопроса с ответом «да/нет» используй αν. Это не условие.",
+        "en": "A question can follow “ask” or “do not know”. Keep its question word; use αν for a yes/no question. This use is not a condition.",
+        "zh": "疑问内容可以接在“问”或“不知道”后面。保留疑问词；一般疑问句用 αν 引导，这里不是条件句。",
+        "ar": "يمكن إدراج السؤال بعد «أسأل» أو «لا أعرف». احتفظ بأداة الاستفهام؛ واستعمل αν لسؤال نعم أو لا. هذا الاستعمال ليس شرطًا.",
+        "es": "Una pregunta puede integrarse tras «preguntar» o «no saber». Conserva el interrogativo; para una pregunta de sí/no usa αν. Aquí no expresa condición.",
+        "pt": "Uma pergunta pode seguir «perguntar» ou «não saber». Mantém a palavra interrogativa; numa pergunta de sim/não usa αν. Aqui não exprime uma condição."
+      }
+    },
+    "social_reactions": {
+      "chapter": 13,
+      "titles": {
+        "ru": "Пожелания и речевые реакции",
+        "en": "Wishes and social responses",
+        "zh": "祝愿与社交回应",
+        "ar": "التمنيات والردود الاجتماعية",
+        "es": "Deseos y respuestas sociales",
+        "pt": "Votos e respostas sociais"
+      },
+      "rule": {
+        "ru": "Выбирай устойчивую реакцию по событию: болезнь, достижение, утрата, праздник или новая покупка требуют разных выражений.",
+        "en": "Choose the conventional response for the event: illness, achievement, loss, celebrations and new purchases call for different expressions.",
+        "zh": "按事件选择惯用回应：生病、取得成就、失去亲人、庆祝和新购置物品需要不同表达。",
+        "ar": "اختر الرد المتعارف عليه بحسب الحدث؛ فالمرض والإنجاز والفقد والمناسبات والمشتريات الجديدة لها تعبيرات مختلفة.",
+        "es": "Elige la respuesta habitual según la situación: enfermedad, logro, pérdida, celebración o compra nueva requieren expresiones distintas.",
+        "pt": "Escolhe a resposta habitual para a situação: doença, conquista, perda, celebração ou uma compra nova pedem expressões diferentes."
+      }
+    },
+    "future_clitic_order": {
+      "chapter": 14,
+      "titles": {
+        "ru": "Будущее и порядок местоимений",
+        "en": "Future and pronoun order",
+        "zh": "将来时和代词顺序",
+        "ar": "المستقبل وترتيب الضمائر",
+        "es": "Futuro y orden de pronombres",
+        "pt": "Futuro e ordem dos pronomes"
+      },
+      "rule": {
+        "ru": "Простой будущий строится с θα и нужной основой и лицом. Краткое местоимение ставится между θα и глаголом; отрицание находится перед θα.",
+        "en": "The simple future uses θα with the appropriate stem and person. A short pronoun goes between θα and the verb; negation precedes θα.",
+        "zh": "简单将来时用 θα 加合适的词干和人称形式。弱读代词放在 θα 与动词之间；否定词在 θα 前。",
+        "ar": "يتكون المستقبل البسيط من θα مع الجذر وصيغة الشخص المناسبين. يقع الضمير القصير بين θα والفعل، ويأتي النفي قبل θα.",
+        "es": "El futuro simple lleva θα y la raíz y persona adecuadas. El pronombre átono va entre θα y el verbo; la negación precede a θα.",
+        "pt": "O futuro simples usa θα com a base e a pessoa adequadas. O pronome átono fica entre θα e o verbo; a negação vem antes de θα."
+      }
+    },
+    "tense_transfer": {
+      "chapter": 15,
+      "titles": {
+        "ru": "Выбор времени в контексте",
+        "en": "Choosing tense in context",
+        "zh": "根据语境选择时态",
+        "ar": "اختيار الزمن في السياق",
+        "es": "Elegir el tiempo en contexto",
+        "pt": "Escolher o tempo no contexto"
+      },
+      "rule": {
+        "ru": "Сопоставляй время события и грамматическую задачу: привычка, завершённое прошлое, будущий план. В повторении нужно также сохранить нужное лицо и объект.",
+        "en": "Match the event time and requested construction: habit, completed past or future plan. Also preserve the correct person and object.",
+        "zh": "结合事件时间和指定结构判断：习惯、过去已完成事件或未来计划，同时保留正确的人称和宾语。",
+        "ar": "اربط زمن الحدث بالتركيب المطلوب: عادة أو حدث ماضٍ مكتمل أو خطة مستقبلية. وحافظ أيضًا على الشخص والمفعول الصحيحين.",
+        "es": "Relaciona el momento del hecho con la construcción pedida: hábito, pasado terminado o plan futuro. Conserva también la persona y el objeto correctos.",
+        "pt": "Relaciona o momento do acontecimento com a construção pedida: hábito, passado concluído ou plano futuro. Mantém também a pessoa e o objeto corretos."
+      }
+    },
+    "subjunctive_subjects": {
+      "chapter": 16,
+      "titles": {
+        "ru": "Конструкции с να: лицо и отрицание",
+        "en": "Να constructions: subject and negation",
+        "zh": "να 结构：主语和否定",
+        "ar": "تراكيب να: الشخص والنفي",
+        "es": "Construcciones con να: sujeto y negación",
+        "pt": "Construções com να: sujeito e negação"
+      },
+      "rule": {
+        "ru": "После να форма глагола зависит от исполнителя действия; он может отличаться от субъекта первого глагола. Для отрицания действия используй να μην + глагол.",
+        "en": "After να, the verb agrees with the person performing that action, who may differ from the first verb’s subject. Negate the action with να μην + verb.",
+        "zh": "να 后的动词与执行该动作的人一致，此人可以不同于前一个动词的主语。否定该动作用 να μην 加动词。",
+        "ar": "يتفق الفعل بعد να مع من يقوم بذلك الفعل، وقد يختلف عن فاعل الفعل الأول. لنفي الفعل استعمل να μην ثم الفعل.",
+        "es": "Tras να, el verbo concuerda con quien realiza esa acción, que puede ser distinto del sujeto del primer verbo. Niega la acción con να μην + verbo.",
+        "pt": "Depois de να, o verbo concorda com quem pratica essa ação, que pode ser diferente do sujeito do primeiro verbo. Nega a ação com να μην + verbo."
+      }
+    },
+    "imperative_forms": {
+      "chapter": 17,
+      "titles": {
+        "ru": "Повеление: формы и отрицание",
+        "en": "Commands: forms and negation",
+        "zh": "命令式：形式和否定",
+        "ar": "الأمر: الصيغ والنفي",
+        "es": "Imperativo: formas y negación",
+        "pt": "Imperativo: formas e negação"
+      },
+      "rule": {
+        "ru": "Утвердительная команда имеет особую форму для εσύ и εσείς. Отрицательная команда строится с μη(ν) и соответствующей глагольной формой; это не простое добавление отрицания к утвердительному повелению.",
+        "en": "Affirmative commands have special εσύ and εσείς forms. A negative command uses μη(ν) with the appropriate verb form, not merely the affirmative imperative with a negative word.",
+        "zh": "肯定命令对 εσύ 和 εσείς 有专门形式。否定命令用 μη(ν) 加相应动词形式，不能只在肯定命令前加否定词。",
+        "ar": "للأمر المثبت صيغ خاصة مع εσύ وεσείς. يُبنى النهي بـ μη(ν) والصيغة الفعلية المناسبة، وليس بمجرد إضافة النفي إلى الأمر المثبت.",
+        "es": "El imperativo afirmativo tiene formas propias para εσύ y εσείς. El mandato negativo usa μη(ν) y la forma verbal correspondiente, no solo el imperativo afirmativo con negación.",
+        "pt": "O imperativo afirmativo tem formas próprias para εσύ e εσείς. A ordem negativa usa μη(ν) e a forma verbal adequada, não apenas o imperativo afirmativo com negação."
+      }
+    },
+    "imperative_clitics": {
+      "chapter": 17,
+      "titles": {
+        "ru": "Местоимения при повелении",
+        "en": "Pronouns with commands",
+        "zh": "命令中的弱读代词",
+        "ar": "الضمائر مع الأمر",
+        "es": "Pronombres con el imperativo",
+        "pt": "Pronomes com o imperativo"
+      },
+      "rule": {
+        "ru": "При утвердительном повелении краткое местоимение стоит после глагола, при отрицательном — перед ним. После глагола с ударением на третьем слоге от конца появляется дополнительное ударение.",
+        "en": "With an affirmative imperative, a short pronoun follows the verb; with a negative command, it precedes it. A verb stressed on the third-last syllable gains an extra accent before the following clitic.",
+        "zh": "肯定命令中弱读代词在动词后，否定命令中在动词前。若动词重音原在倒数第三音节，后接弱读代词时要加一个重音。",
+        "ar": "يأتي الضمير القصير بعد الفعل في الأمر المثبت وقبله في النهي. وإذا كان نبر الفعل على المقطع الثالث من النهاية، تضاف علامة نبر أخرى قبل الضمير المتصل التالي.",
+        "es": "En el imperativo afirmativo el pronombre átono sigue al verbo; en el negativo lo precede. Un verbo esdrújulo recibe un acento adicional ante el clítico posterior.",
+        "pt": "No imperativo afirmativo o pronome átono segue o verbo; no negativo precede-o. Um verbo acentuado na antepenúltima sílaba recebe um acento adicional antes do clítico seguinte."
+      }
+    },
+    "polys_adverb": {
+      "chapter": 18,
+      "titles": {
+        "ru": "Πολύς / πολλή / πολύ и наречие",
+        "en": "Πολύς / πολλή / πολύ and the adverb",
+        "zh": "πολύς / πολλή / πολύ 与副词",
+        "ar": "πολύς / πολλή / πολύ والظرف",
+        "es": "Πολύς / πολλή / πολύ y el adverbio",
+        "pt": "Πολύς / πολλή / πολύ e o advérbio"
+      },
+      "rule": {
+        "ru": "Перед существительным πολύς согласуется по роду, числу и падежу. Наречие πολύ, усиливающее глагол, прилагательное или наречие, не изменяется.",
+        "en": "Before a noun, πολύς agrees in gender, number and case. The adverb πολύ, modifying a verb, adjective or adverb, does not change.",
+        "zh": "修饰名词时，πολύς 按性、数、格变化。修饰动词、形容词或副词的副词 πολύ 不变化。",
+        "ar": "تتفق πολύς مع الاسم في الجنس والعدد والحالة. أما الظرف πολύ الذي يصف فعلًا أو صفة أو ظرفًا فلا يتغير.",
+        "es": "Ante un sustantivo, πολύς concuerda en género, número y caso. El adverbio πολύ, que modifica un verbo, adjetivo o adverbio, es invariable.",
+        "pt": "Antes de um nome, πολύς concorda em género, número e caso. O advérbio πολύ, que modifica um verbo, adjetivo ou advérbio, é invariável."
+      }
+    },
+    "adverb_comparison": {
+      "chapter": 18,
+      "titles": {
+        "ru": "Сравнение наречий",
+        "en": "Comparing adverbs",
+        "zh": "副词比较级",
+        "ar": "مقارنة الظروف",
+        "es": "Comparación de adverbios",
+        "pt": "Comparação de advérbios"
+      },
+      "rule": {
+        "ru": "Для сравнения действий или состояний используй πιο + наречие либо особую форму: καλύτερα, χειρότερα, περισσότερο, λιγότερο. Не подменяй наречие прилагательным.",
+        "en": "Compare actions or states using πιο + adverb or a special form: καλύτερα, χειρότερα, περισσότερο, λιγότερο. Do not substitute an adjective for the adverb.",
+        "zh": "比较动作或状态时，用 πιο 加副词，或特殊形式 καλύτερα、χειρότερα、περισσότερο、λιγότερο。不要把副词换成形容词。",
+        "ar": "قارن الأفعال أو الحالات باستعمال πιο مع ظرف، أو صيغة خاصة مثل καλύτερα وχειρότερα وπερισσότερο وλιγότερο. لا تستبدل الظرف بصفة.",
+        "es": "Compara acciones o estados con πιο + adverbio o con una forma especial: καλύτερα, χειρότερα, περισσότερο, λιγότερο. No sustituyas el adverbio por un adjetivo.",
+        "pt": "Compara ações ou estados com πιο + advérbio ou com uma forma especial: καλύτερα, χειρότερα, περισσότερο, λιγότερο. Não substituas o advérbio por um adjetivo."
+      }
+    },
+    "real_conditions": {
+      "chapter": 18,
+      "titles": {
+        "ru": "Реальное условие",
+        "en": "Real conditions",
+        "zh": "真实条件句",
+        "ar": "الشرط الممكن",
+        "es": "Condiciones reales",
+        "pt": "Condições reais"
+      },
+      "rule": {
+        "ru": "Возможное условие вводится αν. Для будущего события после αν используется соответствующая форма без θα; результат может быть будущим действием или командой.",
+        "en": "Introduce a possible condition with αν. For a future event, use the appropriate form after αν without θα; the result can be a future action or command.",
+        "zh": "可能发生的条件用 αν 引导。表示未来事件时，αν 后用相应形式，不加 θα；结果可以是将来的动作或命令。",
+        "ar": "يبدأ الشرط الممكن بـ αν. ولحدث مستقبلي، تُستعمل الصيغة المناسبة بعد αν دون θα؛ وقد تكون النتيجة فعلًا مستقبليًا أو أمرًا.",
+        "es": "Una condición posible se introduce con αν. Para un hecho futuro, usa la forma adecuada tras αν sin θα; el resultado puede ser una acción futura o una orden.",
+        "pt": "Uma condição possível começa com αν. Para um acontecimento futuro, usa a forma adequada depois de αν sem θα; o resultado pode ser uma ação futura ou uma ordem."
+      }
+    },
+    "noun_si_xi_psi": {
+      "chapter": 19,
+      "titles": {
+        "ru": "Существительные на -ση / -ξη / -ψη",
+        "en": "Nouns in -ση / -ξη / -ψη",
+        "zh": "以 -ση / -ξη / -ψη 结尾的名词",
+        "ar": "الأسماء المنتهية بـ -ση / -ξη / -ψη",
+        "es": "Sustantivos en -ση / -ξη / -ψη",
+        "pt": "Nomes em -ση / -ξη / -ψη"
+      },
+      "rule": {
+        "ru": "У этой группы женских существительных множественное число имеет -εις, родительный множественного — -εων. Ударение зависит от модели слова: учи форму вместе с ударением.",
+        "en": "These feminine nouns have plural -εις and genitive plural -εων. Stress follows the word’s pattern, so learn the accented form as a whole.",
+        "zh": "这一类阴性名词的复数词尾是 -εις，复数属格词尾是 -εων。重音取决于词的变化模式，应把重音和形式一起记忆。",
+        "ar": "تنتهي هذه الأسماء المؤنثة في الجمع بـ -εις وفي جمع المضاف إليه بـ -εων. يعتمد النبر على نمط الكلمة؛ تعلّم الصيغة مع نبرها.",
+        "es": "Estos sustantivos femeninos forman el plural en -εις y el genitivo plural en -εων. El acento depende del modelo; aprende la forma acentuada completa.",
+        "pt": "Estes nomes femininos têm plural em -εις e genitivo plural em -εων. O acento depende do modelo da palavra; aprende a forma completa com o acento."
+      }
+    },
+    "reporting_clauses": {
+      "chapter": 19,
+      "titles": {
+        "ru": "Придаточные с ότι / πως",
+        "en": "Clauses with ότι / πως",
+        "zh": "ότι / πως 引导的从句",
+        "ar": "الجمل التابعة مع ότι / πως",
+        "es": "Subordinadas con ότι / πως",
+        "pt": "Orações com ότι / πως"
+      },
+      "rule": {
+        "ru": "После «знаю / думаю / говорю» утверждение присоединяется через ότι или πως. Не путай πως без ударения («что») с πώς («как»). Обе формы союза могут быть правильными.",
+        "en": "After “know”, “think” or “say”, attach a statement with ότι or πως. Distinguish unaccented πως (“that”) from πώς (“how”). Both conjunctions can be valid.",
+        "zh": "在“知道、认为、说”等动词后，用 ότι 或 πως 引出陈述内容。无重音 πως 表示“……这件事”，πώς 表示“怎样”；两个连词都可正确。",
+        "ar": "بعد «أعرف» أو «أعتقد» أو «أقول» تُربط الجملة الخبرية بـ ότι أو πως. ميّز πως بلا نبر عن πώς بمعنى «كيف». وقد تكون أداتا الربط صحيحتين.",
+        "es": "Tras «saber», «pensar» o «decir», introduce una afirmación con ότι o πως. Distingue πως sin acento («que») de πώς («cómo»). Ambas conjunciones pueden ser válidas.",
+        "pt": "Depois de «saber», «pensar» ou «dizer», liga uma afirmação com ότι ou πως. Distingue πως sem acento («que») de πώς («como»). Ambas as conjunções podem ser válidas."
+      }
+    }
+  },
+  "cards": [
+    {
+      "id": "cm11_2001",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Τα φύλλα ___ είναι κίτρινα. (το δέντρο)",
+      "correct": "του δέντρου",
+      "wrong": [
+        "το δέντρο",
+        "των δέντρων",
+        "τον δέντρο"
+      ],
+      "typed": false,
+      "accepted": [
+        "του δέντρου"
+      ],
+      "translations": {
+        "ru": "Листья дерева жёлтые.",
+        "en": "The tree’s leaves are yellow.",
+        "zh": "树叶是黄色的。",
+        "ar": "أوراق الشجرة صفراء.",
+        "es": "Las hojas del árbol son amarillas.",
+        "pt": "As folhas da árvore são amarelas."
+      }
+    },
+    {
+      "id": "cm11_2002",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Η τσάντα ___ είναι μπλε. (η δασκάλα)",
+      "correct": "της δασκάλας",
+      "wrong": [
+        "τη δασκάλα",
+        "των δασκάλων",
+        "η δασκάλα"
+      ],
+      "typed": true,
+      "accepted": [
+        "της δασκάλας"
+      ],
+      "translations": {
+        "ru": "Сумка учительницы синяя.",
+        "en": "The teacher’s bag is blue.",
+        "zh": "女老师的包是蓝色的。",
+        "ar": "حقيبة المعلمة زرقاء.",
+        "es": "El bolso de la profesora es azul.",
+        "pt": "A mala da professora é azul."
+      }
+    },
+    {
+      "id": "cm11_2003",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Το παράθυρο ___ είναι ανοιχτό. (το δωμάτιο)",
+      "correct": "του δωματίου",
+      "wrong": [
+        "το δωμάτιο",
+        "του δωμάτια",
+        "των δωματίων"
+      ],
+      "typed": false,
+      "accepted": [
+        "του δωματίου"
+      ],
+      "translations": {
+        "ru": "Окно комнаты открыто.",
+        "en": "The room’s window is open.",
+        "zh": "房间的窗户开着。",
+        "ar": "نافذة الغرفة مفتوحة.",
+        "es": "La ventana de la habitación está abierta.",
+        "pt": "A janela do quarto está aberta."
+      },
+      "tips": {
+        "ru": "Здесь нужен родительный единственного числа: το δωμάτιο → του δωματίου. Ударение сдвигается на ί.",
+        "en": "Use the genitive singular: το δωμάτιο → του δωματίου. The stress moves to ί.",
+        "zh": "这里用单数属格：το δωμάτιο → του δωματίου。重音移到 ί。",
+        "ar": "المطلوب مضاف إليه مفرد: το δωμάτιο → του δωματίου. ينتقل النبر إلى ί.",
+        "es": "Se necesita el genitivo singular: το δωμάτιο → του δωματίου. El acento pasa a ί.",
+        "pt": "É preciso o genitivo singular: το δωμάτιο → του δωματίου. O acento passa para ί."
+      }
+    },
+    {
+      "id": "cm11_2004",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Οι πόρτες ___ είναι πράσινες. (τα σπίτια)",
+      "correct": "των σπιτιών",
+      "wrong": [
+        "τα σπίτια",
+        "των σπίτιων",
+        "του σπιτιού"
+      ],
+      "typed": true,
+      "accepted": [
+        "των σπιτιών"
+      ],
+      "translations": {
+        "ru": "Двери домов зелёные.",
+        "en": "The houses’ doors are green.",
+        "zh": "这些房子的门是绿色的。",
+        "ar": "أبواب البيوت خضراء.",
+        "es": "Las puertas de las casas son verdes.",
+        "pt": "As portas das casas são verdes."
+      },
+      "tips": {
+        "ru": "Речь о дверях нескольких домов: τα σπίτια → των σπιτιών. Родительный множественного здесь имеет ударное -ιών.",
+        "en": "These are the doors of several houses: τα σπίτια → των σπιτιών. This genitive plural has stressed -ιών.",
+        "zh": "说的是多座房子的门：τα σπίτια → των σπιτιών。这里复数属格的 -ιών 带重音。",
+        "ar": "المقصود أبواب عدة بيوت: τα σπίτια → των σπιτιών. تكون النهاية -ιών منبورة في هذه الصيغة.",
+        "es": "Son las puertas de varias casas: τα σπίτια → των σπιτιών. Este genitivo plural lleva el acento en -ιών.",
+        "pt": "São as portas de várias casas: τα σπίτια → των σπιτιών. Este genitivo plural tem o acento em -ιών."
+      }
+    },
+    {
+      "id": "cm11_2005",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Οι τσάντες ___ είναι εδώ. (οι μαθητές)",
+      "correct": "των μαθητών",
+      "wrong": [
+        "τους μαθητές",
+        "των μαθητές",
+        "του μαθητή"
+      ],
+      "typed": false,
+      "accepted": [
+        "των μαθητών"
+      ],
+      "translations": {
+        "ru": "Сумки учеников здесь.",
+        "en": "The students’ bags are here.",
+        "zh": "学生们的包在这里。",
+        "ar": "حقائب الطلاب هنا.",
+        "es": "Las bolsas de los alumnos están aquí.",
+        "pt": "As malas dos alunos estão aqui."
+      }
+    },
+    {
+      "id": "cm11_2006",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Το γραφείο ___ είναι στον δεύτερο όροφο. (ο διευθυντής)",
+      "correct": "του διευθυντή",
+      "wrong": [
+        "τον διευθυντή",
+        "ο διευθυντής",
+        "των διευθυντών"
+      ],
+      "typed": true,
+      "accepted": [
+        "του διευθυντή"
+      ],
+      "translations": {
+        "ru": "Кабинет директора на втором этаже.",
+        "en": "The director’s office is on the second floor.",
+        "zh": "主任的办公室在二楼。",
+        "ar": "مكتب المدير في الطابق الثاني.",
+        "es": "El despacho del director está en la segunda planta.",
+        "pt": "O gabinete do diretor fica no segundo andar."
+      }
+    },
+    {
+      "id": "cm11_2007",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Τα ονόματα ___ είναι στον πίνακα. (οι γυναίκες)",
+      "correct": "των γυναικών",
+      "wrong": [
+        "τις γυναίκες",
+        "της γυναίκας",
+        "των γυναίκων"
+      ],
+      "typed": false,
+      "accepted": [
+        "των γυναικών"
+      ],
+      "translations": {
+        "ru": "Имена женщин на доске.",
+        "en": "The women’s names are on the board.",
+        "zh": "这些女士的名字在黑板上。",
+        "ar": "أسماء النساء على اللوح.",
+        "es": "Los nombres de las mujeres están en la pizarra.",
+        "pt": "Os nomes das mulheres estão no quadro."
+      },
+      "tips": {
+        "ru": "Имена принадлежат нескольким женщинам: οι γυναίκες → των γυναικών. Меняются артикль, окончание и ударение.",
+        "en": "The names belong to several women: οι γυναίκες → των γυναικών. Article, ending and stress all change.",
+        "zh": "这些名字属于多位女性：οι γυναίκες → των γυναικών。冠词、词尾和重音都变化。",
+        "ar": "الأسماء تخص عدة نساء: οι γυναίκες → των γυναικών. تتغير أداة التعريف والنهاية والنبر.",
+        "es": "Los nombres pertenecen a varias mujeres: οι γυναίκες → των γυναικών. Cambian artículo, terminación y acento.",
+        "pt": "Os nomes pertencem a várias mulheres: οι γυναίκες → των γυναικών. Mudam o artigo, a terminação e o acento."
+      }
+    },
+    {
+      "id": "cm11_2008",
+      "chapter": 11,
+      "page": 134,
+      "objective": "noun_genitive",
+      "prompt": "Το φως ___ είναι δυνατό. (ο ήλιος)",
+      "correct": "του ήλιου",
+      "wrong": [
+        "τον ήλιο",
+        "ο ήλιος",
+        "των ήλιων"
+      ],
+      "typed": true,
+      "accepted": [
+        "του ήλιου"
+      ],
+      "translations": {
+        "ru": "Солнечный свет яркий.",
+        "en": "The sunlight is strong.",
+        "zh": "阳光很强。",
+        "ar": "ضوء الشمس قوي.",
+        "es": "La luz del sol es intensa.",
+        "pt": "A luz do sol é forte."
+      }
+    },
+    {
+      "id": "cm11_2009",
+      "chapter": 11,
+      "page": 136,
+      "objective": "amai_present",
+      "prompt": "Εγώ ___ τη διεύθυνσή σου. (θυμάμαι)",
+      "correct": "θυμάμαι",
+      "wrong": [
+        "θυμάσαι",
+        "θυμάται",
+        "θυμόμαστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "θυμάμαι"
+      ],
+      "translations": {
+        "ru": "Я помню твой адрес.",
+        "en": "I remember your address.",
+        "zh": "我记得你的地址。",
+        "ar": "أتذكر عنوانك.",
+        "es": "Recuerdo tu dirección.",
+        "pt": "Lembro-me da tua morada."
+      }
+    },
+    {
+      "id": "cm11_2010",
+      "chapter": 11,
+      "page": 136,
+      "objective": "amai_present",
+      "prompt": "Εσύ ___ τον κωδικό; (θυμάμαι)",
+      "correct": "θυμάσαι",
+      "wrong": [
+        "θυμάμαι",
+        "θυμάται",
+        "θυμούνται"
+      ],
+      "typed": true,
+      "accepted": [
+        "θυμάσαι"
+      ],
+      "translations": {
+        "ru": "Ты помнишь код?",
+        "en": "Do you remember the code?",
+        "zh": "你记得密码吗？",
+        "ar": "هل تتذكر الرمز؟",
+        "es": "¿Recuerdas el código?",
+        "pt": "Lembras-te do código?"
+      }
+    },
+    {
+      "id": "cm11_2011",
+      "chapter": 11,
+      "page": 136,
+      "objective": "amai_present",
+      "prompt": "Το μωρό ___ στο δωμάτιό του. (κοιμάμαι)",
+      "correct": "κοιμάται",
+      "wrong": [
+        "κοιμάμαι",
+        "κοιμάσαι",
+        "κοιμούνται"
+      ],
+      "typed": false,
+      "accepted": [
+        "κοιμάται"
+      ],
+      "translations": {
+        "ru": "Малыш спит в своей комнате.",
+        "en": "The baby is sleeping in its room.",
+        "zh": "宝宝在自己的房间里睡觉。",
+        "ar": "الرضيع ينام في غرفته.",
+        "es": "El bebé duerme en su habitación.",
+        "pt": "O bebé dorme no seu quarto."
+      }
+    },
+    {
+      "id": "cm11_2012",
+      "chapter": 11,
+      "page": 136,
+      "objective": "amai_present",
+      "prompt": "Εμείς ___ το παλιό μας σχολείο. (θυμάμαι)",
+      "correct": "θυμόμαστε",
+      "wrong": [
+        "θυμάμαι",
+        "θυμούνται",
+        "θυμάστε"
+      ],
+      "typed": true,
+      "accepted": [
+        "θυμόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы помним нашу старую школу.",
+        "en": "We remember our old school.",
+        "zh": "我们记得以前的学校。",
+        "ar": "نتذكر مدرستنا القديمة.",
+        "es": "Recordamos nuestro antiguo colegio.",
+        "pt": "Lembramo-nos da nossa antiga escola."
+      }
+    },
+    {
+      "id": "cm11_2013",
+      "chapter": 11,
+      "page": 136,
+      "objective": "amai_present",
+      "prompt": "Εσείς ___ το σκοτάδι; (φοβάμαι)",
+      "correct": "φοβάστε",
+      "wrong": [
+        "φοβάσαι",
+        "φοβόμαστε",
+        "φοβούνται"
+      ],
+      "typed": false,
+      "accepted": [
+        "φοβάστε",
+        "φοβόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы боитесь темноты?",
+        "en": "Are you afraid of the dark?",
+        "zh": "你们怕黑吗？",
+        "ar": "هل تخافون الظلام؟",
+        "es": "¿Tenéis miedo a la oscuridad?",
+        "pt": "Têm medo do escuro?"
+      }
+    },
+    {
+      "id": "cm11_2014",
+      "chapter": 11,
+      "page": 136,
+      "objective": "amai_present",
+      "prompt": "Οι γείτονες ___ νωρίς. (κοιμάμαι)",
+      "correct": "κοιμούνται",
+      "wrong": [
+        "κοιμάται",
+        "κοιμόμαστε",
+        "κοιμάστε"
+      ],
+      "typed": true,
+      "accepted": [
+        "κοιμούνται"
+      ],
+      "translations": {
+        "ru": "Соседи рано ложатся спать.",
+        "en": "The neighbours go to sleep early.",
+        "zh": "邻居们睡得早。",
+        "ar": "الجيران ينامون مبكرًا.",
+        "es": "Los vecinos se acuestan temprano.",
+        "pt": "Os vizinhos deitam-se cedo."
+      }
+    },
+    {
+      "id": "cm11_2015",
+      "chapter": 11,
+      "page": 138,
+      "objective": "age_date_genitive",
+      "prompt": "Ο μικρός μας γιος είναι ___ χρόνου. (1)",
+      "correct": "ενός",
+      "wrong": [
+        "ένας",
+        "έναν",
+        "ένα"
+      ],
+      "typed": false,
+      "accepted": [
+        "ενός"
+      ],
+      "translations": {
+        "ru": "Нашему маленькому сыну один год.",
+        "en": "Our little son is one year old.",
+        "zh": "我们的小儿子一岁了。",
+        "ar": "عمر ابننا الصغير سنة واحدة.",
+        "es": "Nuestro hijo pequeño tiene un año.",
+        "pt": "O nosso filho pequeno tem um ano."
+      }
+    },
+    {
+      "id": "cm11_2016",
+      "chapter": 11,
+      "page": 138,
+      "objective": "age_date_genitive",
+      "prompt": "Η γάτα μας είναι ___ χρονών. (3)",
+      "correct": "τριών",
+      "wrong": [
+        "τρεις",
+        "τρία",
+        "τρίτη"
+      ],
+      "typed": true,
+      "accepted": [
+        "τριών"
+      ],
+      "translations": {
+        "ru": "Нашей кошке три года.",
+        "en": "Our cat is three years old.",
+        "zh": "我们的猫三岁了。",
+        "ar": "عمر قطتنا ثلاث سنوات.",
+        "es": "Nuestra gata tiene tres años.",
+        "pt": "A nossa gata tem três anos."
+      }
+    },
+    {
+      "id": "cm11_2017",
+      "chapter": 11,
+      "page": 138,
+      "objective": "age_date_genitive",
+      "prompt": "Ο ανιψιός μου είναι ___ χρονών. (4)",
+      "correct": "τεσσάρων",
+      "wrong": [
+        "τέσσερις",
+        "τέσσερα",
+        "τέταρτος"
+      ],
+      "typed": false,
+      "accepted": [
+        "τεσσάρων"
+      ],
+      "translations": {
+        "ru": "Моему племяннику четыре года.",
+        "en": "My nephew is four years old.",
+        "zh": "我的侄子四岁了。",
+        "ar": "عمر ابن أخي أربع سنوات.",
+        "es": "Mi sobrino tiene cuatro años.",
+        "pt": "O meu sobrinho tem quatro anos."
+      }
+    },
+    {
+      "id": "cm11_2018",
+      "chapter": 11,
+      "page": 141,
+      "objective": "age_date_genitive",
+      "prompt": "Στις επτά ___ έχουμε μάθημα. (ο Μάρτιος)",
+      "correct": "Μαρτίου",
+      "wrong": [
+        "Μάρτιος",
+        "Μάρτιο",
+        "Μάρτιοι"
+      ],
+      "typed": true,
+      "accepted": [
+        "Μαρτίου"
+      ],
+      "translations": {
+        "ru": "Седьмого марта у нас занятие.",
+        "en": "We have a lesson on 7 March.",
+        "zh": "我们三月七日有课。",
+        "ar": "لدينا درس في السابع من مارس.",
+        "es": "Tenemos clase el siete de marzo.",
+        "pt": "Temos aula no dia sete de março."
+      }
+    },
+    {
+      "id": "cm11_2019",
+      "chapter": 11,
+      "page": 141,
+      "objective": "age_date_genitive",
+      "prompt": "Το ραντεβού είναι στις δώδεκα ___. (ο Μάιος)",
+      "correct": "Μαΐου",
+      "wrong": [
+        "Μάιος",
+        "Μάιο",
+        "Μάιοι"
+      ],
+      "typed": false,
+      "accepted": [
+        "Μαΐου"
+      ],
+      "translations": {
+        "ru": "Встреча двенадцатого мая.",
+        "en": "The appointment is on 12 May.",
+        "zh": "预约在五月十二日。",
+        "ar": "الموعد في الثاني عشر من مايو.",
+        "es": "La cita es el doce de mayo.",
+        "pt": "A marcação é no dia doze de maio."
+      }
+    },
+    {
+      "id": "cm11_2020",
+      "chapter": 11,
+      "page": 141,
+      "objective": "age_date_genitive",
+      "prompt": "Στις έξι ___ αρχίζει το σχολείο. (ο Σεπτέμβριος)",
+      "correct": "Σεπτεμβρίου",
+      "wrong": [
+        "Σεπτέμβριο",
+        "Σεπτέμβριος",
+        "Σεπτέμβριοι"
+      ],
+      "typed": true,
+      "accepted": [
+        "Σεπτεμβρίου"
+      ],
+      "translations": {
+        "ru": "Школа начинается шестого сентября.",
+        "en": "School starts on 6 September.",
+        "zh": "学校九月六日开学。",
+        "ar": "تبدأ المدرسة في السادس من سبتمبر.",
+        "es": "El colegio empieza el seis de septiembre.",
+        "pt": "A escola começa no dia seis de setembro."
+      }
+    },
+    {
+      "id": "cm12_2001",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Μιλάω για εμένα: Η κάμερα ___ δείχνει καθαρά.",
+      "correct": "με",
+      "wrong": [
+        "μου",
+        "μας",
+        "σας"
+      ],
+      "typed": false,
+      "accepted": [
+        "με"
+      ],
+      "translations": {
+        "ru": "Камера отчётливо показывает меня.",
+        "en": "The camera shows me clearly.",
+        "zh": "摄像头清楚地拍到了我。",
+        "ar": "تُظهرني الكاميرا بوضوح.",
+        "es": "La cámara me muestra con claridad.",
+        "pt": "A câmara mostra-me claramente."
+      },
+      "fullSentence": "Η κάμερα με δείχνει καθαρά."
+    },
+    {
+      "id": "cm12_2002",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Μιλάω σε εσένα: Δεν ___ βλέπω στην οθόνη.",
+      "correct": "σε",
+      "wrong": [
+        "σου",
+        "με",
+        "σας"
+      ],
+      "typed": true,
+      "accepted": [
+        "σε"
+      ],
+      "translations": {
+        "ru": "Я не вижу тебя на экране.",
+        "en": "I cannot see you on the screen.",
+        "zh": "我在屏幕上看不见你。",
+        "ar": "لا أراك على الشاشة.",
+        "es": "No te veo en la pantalla.",
+        "pt": "Não te vejo no ecrã."
+      },
+      "fullSentence": "Δεν σε βλέπω στην οθόνη."
+    },
+    {
+      "id": "cm12_2003",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Ο φορτιστής είναι πάνω στο ράφι. Δεν ___ φτάνω.",
+      "correct": "τον",
+      "wrong": [
+        "του",
+        "την",
+        "τους"
+      ],
+      "typed": false,
+      "accepted": [
+        "τον"
+      ],
+      "translations": {
+        "ru": "Я не могу дотянуться до него.",
+        "en": "I cannot reach it.",
+        "zh": "我够不到它。",
+        "ar": "لا أستطيع الوصول إليه.",
+        "es": "No lo alcanzo.",
+        "pt": "Não o alcanço."
+      },
+      "fullSentence": "Δεν τον φτάνω."
+    },
+    {
+      "id": "cm12_2004",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Πού είναι η απόδειξη; Δεν ___ βρίσκω.",
+      "correct": "την",
+      "wrong": [
+        "της",
+        "τον",
+        "τις"
+      ],
+      "typed": true,
+      "accepted": [
+        "την",
+        "τη"
+      ],
+      "translations": {
+        "ru": "Я не могу её найти.",
+        "en": "I cannot find it.",
+        "zh": "我找不到它。",
+        "ar": "لا أستطيع العثور عليها.",
+        "es": "No la encuentro.",
+        "pt": "Não a encontro."
+      },
+      "fullSentence": "Δεν την βρίσκω."
+    },
+    {
+      "id": "cm12_2005",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Αυτό είναι το δώρο σου. ___ ανοίγεις τώρα;",
+      "correct": "Το",
+      "wrong": [
+        "Του",
+        "Τον",
+        "Τα"
+      ],
+      "typed": false,
+      "accepted": [
+        "Το"
+      ],
+      "translations": {
+        "ru": "Ты сейчас его открываешь?",
+        "en": "Are you opening it now?",
+        "zh": "你现在打开它吗？",
+        "ar": "هل تفتحه الآن؟",
+        "es": "¿Lo abres ahora?",
+        "pt": "Vais abri-lo agora?"
+      },
+      "fullSentence": "Το ανοίγεις τώρα;"
+    },
+    {
+      "id": "cm12_2006",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Μιλάμε για εμάς: Ο οδηγός ___ περιμένει έξω.",
+      "correct": "μας",
+      "wrong": [
+        "σας",
+        "με",
+        "τους"
+      ],
+      "typed": true,
+      "accepted": [
+        "μας"
+      ],
+      "translations": {
+        "ru": "Водитель ждёт нас снаружи.",
+        "en": "The driver is waiting for us outside.",
+        "zh": "司机在外面等我们。",
+        "ar": "السائق ينتظرنا في الخارج.",
+        "es": "El conductor nos espera fuera.",
+        "pt": "O motorista espera-nos lá fora."
+      },
+      "fullSentence": "Ο οδηγός μας περιμένει έξω."
+    },
+    {
+      "id": "cm12_2007",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Μιλάω σε δύο φίλους: ___ ακούω, παιδιά!",
+      "correct": "Σας",
+      "wrong": [
+        "Μας",
+        "Σε",
+        "Τους"
+      ],
+      "typed": false,
+      "accepted": [
+        "Σας"
+      ],
+      "translations": {
+        "ru": "Я вас слышу, ребята!",
+        "en": "I can hear you, everyone!",
+        "zh": "我听见你们了，朋友们！",
+        "ar": "أسمعكم يا أصدقاء!",
+        "es": "¡Os oigo, chicos!",
+        "pt": "Estou a ouvir-vos, pessoal!"
+      },
+      "fullSentence": "Σας ακούω, παιδιά!"
+    },
+    {
+      "id": "cm12_2008",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Οι επισκέπτες έφτασαν. ___ βλέπεις από το παράθυρο;",
+      "correct": "Τους",
+      "wrong": [
+        "Τον",
+        "Τις",
+        "Τα"
+      ],
+      "typed": true,
+      "accepted": [
+        "Τους"
+      ],
+      "translations": {
+        "ru": "Ты видишь их из окна?",
+        "en": "Can you see them from the window?",
+        "zh": "你从窗户能看到他们吗？",
+        "ar": "هل تراهم من النافذة؟",
+        "es": "¿Los ves desde la ventana?",
+        "pt": "Consegues vê-los da janela?"
+      },
+      "fullSentence": "Τους βλέπεις από το παράθυρο;"
+    },
+    {
+      "id": "cm12_2009",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Αυτές οι φωτογραφίες είναι ωραίες. ___ κρατάω.",
+      "correct": "Τις",
+      "wrong": [
+        "Τους",
+        "Την",
+        "Τα"
+      ],
+      "typed": false,
+      "accepted": [
+        "Τις"
+      ],
+      "translations": {
+        "ru": "Я их оставляю себе.",
+        "en": "I am keeping them.",
+        "zh": "我把它们留下。",
+        "ar": "سأحتفظ بها.",
+        "es": "Me las quedo.",
+        "pt": "Fico com elas."
+      },
+      "fullSentence": "Τις κρατάω."
+    },
+    {
+      "id": "cm12_2010",
+      "chapter": 12,
+      "page": 161,
+      "objective": "direct_clitics",
+      "prompt": "Τα μολύβια είναι στο συρτάρι. ___ χρειάζεσαι;",
+      "correct": "Τα",
+      "wrong": [
+        "Το",
+        "Τους",
+        "Τις"
+      ],
+      "typed": true,
+      "accepted": [
+        "Τα"
+      ],
+      "translations": {
+        "ru": "Они тебе нужны?",
+        "en": "Do you need them?",
+        "zh": "你需要它们吗？",
+        "ar": "هل تحتاج إليها؟",
+        "es": "¿Los necesitas?",
+        "pt": "Precisas deles?"
+      },
+      "fullSentence": "Τα χρειάζεσαι;"
+    },
+    {
+      "id": "cm12_2011",
+      "chapter": 12,
+      "page": 161,
+      "objective": "object_role_contrast",
+      "prompt": "Ο φίλος μου δίνει σε εμένα έναν χάρτη. Ο φίλος μου ___ δίνει έναν χάρτη.",
+      "correct": "μου",
+      "wrong": [
+        "με",
+        "τον",
+        "σε"
+      ],
+      "typed": false,
+      "accepted": [
+        "μου"
+      ],
+      "translations": {
+        "ru": "Друг даёт мне карту.",
+        "en": "My friend gives me a map.",
+        "zh": "朋友给我一张地图。",
+        "ar": "صديقي يعطيني خريطة.",
+        "es": "Mi amigo me da un mapa.",
+        "pt": "O meu amigo dá-me um mapa."
+      },
+      "fullSentence": "Ο φίλος μου μου δίνει έναν χάρτη.",
+      "tips": {
+        "ru": "В «ο φίλος μου μου δίνει» первое μου относится к φίλος: «мой друг». Второе относится к δίνει: «даёт мне». Одинаковая форма выполняет две разные задачи.",
+        "en": "In ο φίλος μου μου δίνει, the first μου belongs with φίλος: “my friend”. The second belongs with δίνει: “gives to me”. The same form has two different roles.",
+        "zh": "在 ο φίλος μου μου δίνει 中，第一个 μου 修饰 φίλος，表示“我的朋友”；第二个与 δίνει 连用，表示“给我”。相同形式承担两种功能。",
+        "ar": "في ο φίλος μου μου δίνει ترتبط μου الأولى بـ φίλος وتعني «صديقي»، والثانية بـ δίνει وتعني «يعطيني». للصيغة نفسها وظيفتان مختلفتان.",
+        "es": "En ο φίλος μου μου δίνει, el primer μου acompaña a φίλος: «mi amigo». El segundo acompaña a δίνει: «me da». La misma forma tiene dos funciones.",
+        "pt": "Em ο φίλος μου μου δίνει, o primeiro μου acompanha φίλος: «o meu amigo». O segundo acompanha δίνει: «dá-me». A mesma forma tem duas funções."
+      }
+    },
+    {
+      "id": "cm12_2012",
+      "chapter": 12,
+      "page": 161,
+      "objective": "object_role_contrast",
+      "prompt": "Ο φίλος μου βλέπει εμένα στη φωτογραφία. Ο φίλος μου ___ βλέπει στη φωτογραφία.",
+      "correct": "με",
+      "wrong": [
+        "μου",
+        "μας",
+        "σου"
+      ],
+      "typed": true,
+      "accepted": [
+        "με"
+      ],
+      "translations": {
+        "ru": "Друг видит меня на фотографии.",
+        "en": "My friend sees me in the photo.",
+        "zh": "朋友在照片里看到了我。",
+        "ar": "صديقي يراني في الصورة.",
+        "es": "Mi amigo me ve en la foto.",
+        "pt": "O meu amigo vê-me na fotografia."
+      },
+      "fullSentence": "Ο φίλος μου με βλέπει στη φωτογραφία."
+    },
+    {
+      "id": "cm12_2013",
+      "chapter": 12,
+      "page": 152,
+      "objective": "aorist_formation",
+      "prompt": "Χτες εγώ ___ το μικρό ποδήλατο. (φτιάχνω, αόριστος)",
+      "correct": "έφτιαξα",
+      "wrong": [
+        "φτιάχνω",
+        "έφτιαξε",
+        "φτιάξαμε"
+      ],
+      "typed": false,
+      "accepted": [
+        "έφτιαξα"
+      ],
+      "translations": {
+        "ru": "Вчера я починил маленький велосипед.",
+        "en": "Yesterday I repaired the small bicycle.",
+        "zh": "昨天我修好了那辆小自行车。",
+        "ar": "أصلحتُ الدراجة الصغيرة أمس.",
+        "es": "Ayer arreglé la bicicleta pequeña.",
+        "pt": "Ontem arranjei a bicicleta pequena."
+      }
+    },
+    {
+      "id": "cm12_2014",
+      "chapter": 12,
+      "page": 152,
+      "objective": "aorist_formation",
+      "prompt": "Το Σάββατο εμείς ___ μια κόκκινη καρέκλα. (βάφω, αόριστος)",
+      "correct": "βάψαμε",
+      "wrong": [
+        "βάφουμε",
+        "έβαψα",
+        "έβαψαν"
+      ],
+      "typed": true,
+      "accepted": [
+        "βάψαμε"
+      ],
+      "translations": {
+        "ru": "В субботу мы покрасили красный стул.",
+        "en": "On Saturday we painted a red chair.",
+        "zh": "星期六我们刷了一把红色椅子。",
+        "ar": "طلينا كرسيًا أحمر يوم السبت.",
+        "es": "El sábado pintamos una silla roja.",
+        "pt": "No sábado pintámos uma cadeira vermelha."
+      }
+    },
+    {
+      "id": "cm12_2015",
+      "chapter": 12,
+      "page": 158,
+      "objective": "aorist_formation",
+      "prompt": "Προχτές εσύ ___ δύο ώρες. (μιλάω, αόριστος)",
+      "correct": "μίλησες",
+      "wrong": [
+        "μιλάς",
+        "μίλησε",
+        "μιλήσαμε"
+      ],
+      "typed": false,
+      "accepted": [
+        "μίλησες"
+      ],
+      "translations": {
+        "ru": "Позавчера ты проговорил два часа.",
+        "en": "The day before yesterday you talked for two hours.",
+        "zh": "前天你说了两个小时。",
+        "ar": "تحدثتَ ساعتين أول أمس.",
+        "es": "Anteayer hablaste durante dos horas.",
+        "pt": "Anteontem falaste durante duas horas."
+      }
+    },
+    {
+      "id": "cm12_2016",
+      "chapter": 12,
+      "page": 158,
+      "objective": "aorist_formation",
+      "prompt": "Χτες οι φίλοι μας ___ στη γιορτή. (γελάω, αόριστος)",
+      "correct": "γέλασαν",
+      "wrong": [
+        "γελάνε",
+        "γέλασε",
+        "γελάσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "γέλασαν",
+        "γελάσανε"
+      ],
+      "translations": {
+        "ru": "Вчера наши друзья смеялись на празднике.",
+        "en": "Yesterday our friends laughed at the celebration.",
+        "zh": "昨天我们的朋友们在庆祝活动上笑了。",
+        "ar": "ضحك أصدقاؤنا في الحفل أمس.",
+        "es": "Ayer nuestros amigos se rieron en la fiesta.",
+        "pt": "Ontem os nossos amigos riram-se na festa."
+      }
+    },
+    {
+      "id": "cm12_2017",
+      "chapter": 12,
+      "page": 152,
+      "objective": "aorist_formation",
+      "prompt": "Χτες εγώ ___ το παράθυρο πριν το μάθημα. (κλείνω, αόριστος)",
+      "correct": "έκλεισα",
+      "wrong": [
+        "κλείνω",
+        "έκλεισε",
+        "κλείσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "έκλεισα"
+      ],
+      "translations": {
+        "ru": "Вчера я закрыл окно перед занятием.",
+        "en": "Yesterday I closed the window before the lesson.",
+        "zh": "昨天我在上课前关了窗户。",
+        "ar": "أغلقت النافذة قبل الدرس أمس.",
+        "es": "Ayer cerré la ventana antes de clase.",
+        "pt": "Ontem fechei a janela antes da aula."
+      }
+    },
+    {
+      "id": "cm12_2018",
+      "chapter": 12,
+      "page": 152,
+      "objective": "aorist_formation",
+      "prompt": "Προχτές εσείς ___ ένα μικρό ποίημα. (γράφω, αόριστος)",
+      "correct": "γράψατε",
+      "wrong": [
+        "γράφετε",
+        "έγραψες",
+        "έγραψαν"
+      ],
+      "typed": false,
+      "accepted": [
+        "γράψατε"
+      ],
+      "translations": {
+        "ru": "Позавчера вы написали короткое стихотворение.",
+        "en": "The day before yesterday you wrote a short poem.",
+        "zh": "前天你们写了一首小诗。",
+        "ar": "كتبتم قصيدة قصيرة أول أمس.",
+        "es": "Anteayer escribisteis un poema corto.",
+        "pt": "Anteontem escreveram um poema curto."
+      }
+    },
+    {
+      "id": "cm12_2019",
+      "chapter": 12,
+      "page": 158,
+      "objective": "aorist_formation",
+      "prompt": "Χτες εσύ ___ τους γείτονες; (καλώ, αόριστος)",
+      "correct": "κάλεσες",
+      "wrong": [
+        "καλείς",
+        "κάλεσε",
+        "καλέσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "κάλεσες"
+      ],
+      "translations": {
+        "ru": "Ты вчера пригласил соседей?",
+        "en": "Did you invite the neighbours yesterday?",
+        "zh": "你昨天邀请邻居了吗？",
+        "ar": "هل دعوتَ الجيران أمس؟",
+        "es": "¿Invitaste ayer a los vecinos?",
+        "pt": "Convidaste os vizinhos ontem?"
+      }
+    },
+    {
+      "id": "cm12_2020",
+      "chapter": 12,
+      "page": 158,
+      "objective": "aorist_formation",
+      "prompt": "Α: Ήσουν μαζί μας χτες; Β: Όχι, δεν ___. (εγώ, μπορώ, αόριστος)",
+      "correct": "μπόρεσα",
+      "wrong": [
+        "μπορώ",
+        "μπόρεσες",
+        "μπόρεσε"
+      ],
+      "typed": false,
+      "accepted": [
+        "μπόρεσα"
+      ],
+      "translations": {
+        "ru": "Нет, я не смог.",
+        "en": "No, I could not.",
+        "zh": "不，我没能来。",
+        "ar": "لا، لم أستطع.",
+        "es": "No, no pude.",
+        "pt": "Não, não pude."
+      },
+      "fullSentence": "Όχι, δεν μπόρεσα."
+    },
+    {
+      "id": "cm12_2021",
+      "chapter": 12,
+      "page": 158,
+      "objective": "aorist_formation",
+      "prompt": "Χτες η Έλλη ___ στο σχολείο. (τηλεφωνώ, αόριστος)",
+      "correct": "τηλεφώνησε",
+      "wrong": [
+        "τηλεφωνεί",
+        "τηλεφώνησα",
+        "τηλεφωνήσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "τηλεφώνησε"
+      ],
+      "translations": {
+        "ru": "Вчера Элли позвонила в школу.",
+        "en": "Yesterday Elli phoned the school.",
+        "zh": "昨天埃莉给学校打了电话。",
+        "ar": "اتصلت إيلي بالمدرسة أمس.",
+        "es": "Ayer Elli llamó al colegio.",
+        "pt": "Ontem a Elli telefonou para a escola."
+      }
+    },
+    {
+      "id": "cm12_2022",
+      "chapter": 12,
+      "page": 158,
+      "objective": "aorist_formation",
+      "prompt": "Χτες εμείς ___ σε όλες τις ερωτήσεις. (απαντάω, αόριστος)",
+      "correct": "απαντήσαμε",
+      "wrong": [
+        "απαντάμε",
+        "απάντησα",
+        "απάντησαν"
+      ],
+      "typed": false,
+      "accepted": [
+        "απαντήσαμε"
+      ],
+      "translations": {
+        "ru": "Вчера мы ответили на все вопросы.",
+        "en": "Yesterday we answered all the questions.",
+        "zh": "昨天我们回答了所有问题。",
+        "ar": "أجبنا عن جميع الأسئلة أمس.",
+        "es": "Ayer respondimos a todas las preguntas.",
+        "pt": "Ontem respondemos a todas as perguntas."
+      }
+    },
+    {
+      "id": "cm13_2001",
+      "chapter": 13,
+      "page": 168,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Εγώ ___ το πρώτο μου ποδήλατο στα επτά μου. (παίρνω, αόριστος)",
+      "correct": "πήρα",
+      "wrong": [
+        "παίρνω",
+        "πήρε",
+        "πήραμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "πήρα"
+      ],
+      "translations": {
+        "ru": "Первый велосипед я получил в семь лет.",
+        "en": "I got my first bicycle at seven.",
+        "zh": "我七岁时得到了第一辆自行车。",
+        "ar": "حصلت على دراجتي الأولى في السابعة.",
+        "es": "Tuve mi primera bicicleta a los siete años.",
+        "pt": "Recebi a minha primeira bicicleta aos sete anos."
+      }
+    },
+    {
+      "id": "cm13_2002",
+      "chapter": 13,
+      "page": 168,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Η αδελφή μου ___ το 1996. (γεννιέμαι, αόριστος)",
+      "correct": "γεννήθηκε",
+      "wrong": [
+        "γεννιέται",
+        "γεννήθηκα",
+        "γεννηθήκαμε"
+      ],
+      "typed": false,
+      "accepted": [
+        "γεννήθηκε"
+      ],
+      "translations": {
+        "ru": "Моя сестра родилась в 1996 году.",
+        "en": "My sister was born in 1996.",
+        "zh": "我姐姐出生于1996年。",
+        "ar": "وُلدت أختي عام 1996.",
+        "es": "Mi hermana nació en 1996.",
+        "pt": "A minha irmã nasceu em 1996."
+      }
+    },
+    {
+      "id": "cm13_2003",
+      "chapter": 13,
+      "page": 168,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Οι γονείς μου ___ τον Ιούλιο. (παντρεύομαι, αόριστος)",
+      "correct": "παντρεύτηκαν",
+      "wrong": [
+        "παντρεύονται",
+        "παντρεύτηκε",
+        "παντρευτήκαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "παντρεύτηκαν",
+        "παντρευτήκανε"
+      ],
+      "translations": {
+        "ru": "Мои родители поженились в июле.",
+        "en": "My parents got married in July.",
+        "zh": "我的父母在七月结婚了。",
+        "ar": "تزوج والداي في يوليو.",
+        "es": "Mis padres se casaron en julio.",
+        "pt": "Os meus pais casaram-se em julho."
+      }
+    },
+    {
+      "id": "cm13_2004",
+      "chapter": 13,
+      "page": 173,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Πέρσι εμείς ___ ένα μικρό σκυλί στην αυλή. (βρίσκω, αόριστος)",
+      "correct": "βρήκαμε",
+      "wrong": [
+        "βρίσκουμε",
+        "βρήκα",
+        "βρήκαν"
+      ],
+      "typed": false,
+      "accepted": [
+        "βρήκαμε"
+      ],
+      "translations": {
+        "ru": "В прошлом году мы нашли во дворе маленькую собаку.",
+        "en": "Last year we found a small dog in the yard.",
+        "zh": "去年我们在院子里发现了一只小狗。",
+        "ar": "وجدنا كلبًا صغيرًا في الفناء العام الماضي.",
+        "es": "El año pasado encontramos un perro pequeño en el patio.",
+        "pt": "No ano passado encontrámos um cão pequeno no quintal."
+      }
+    },
+    {
+      "id": "cm13_2005",
+      "chapter": 13,
+      "page": 173,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Παιδιά, πότε ___ από το νησί; (φεύγω, αόριστος)",
+      "correct": "φύγατε",
+      "wrong": [
+        "φεύγετε",
+        "έφυγες",
+        "φύγαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "φύγατε"
+      ],
+      "translations": {
+        "ru": "Ребята, когда вы уехали с острова?",
+        "en": "When did you leave the island, everyone?",
+        "zh": "朋友们，你们什么时候离开那座岛的？",
+        "ar": "متى غادرتم الجزيرة يا أصدقاء؟",
+        "es": "Chicos, ¿cuándo os fuisteis de la isla?",
+        "pt": "Pessoal, quando saíram da ilha?"
+      }
+    },
+    {
+      "id": "cm13_2006",
+      "chapter": 13,
+      "page": 168,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Πέρσι εσύ ___ στην ομάδα μας. (έρχομαι, αόριστος)",
+      "correct": "ήρθες",
+      "wrong": [
+        "έρχεσαι",
+        "ήρθε",
+        "ήρθαμε"
+      ],
+      "typed": false,
+      "accepted": [
+        "ήρθες"
+      ],
+      "translations": {
+        "ru": "В прошлом году ты пришёл в нашу команду.",
+        "en": "Last year you joined our team.",
+        "zh": "去年你加入了我们的团队。",
+        "ar": "انضممتَ إلى فريقنا العام الماضي.",
+        "es": "El año pasado te incorporaste a nuestro equipo.",
+        "pt": "No ano passado juntaste-te à nossa equipa."
+      }
+    },
+    {
+      "id": "cm13_2007",
+      "chapter": 13,
+      "page": 176,
+      "objective": "indirect_questions",
+      "prompt": "Άμεση ερώτηση: «Πού μένεις;» Δεν ξέρω ___ μένεις.",
+      "correct": "πού",
+      "wrong": [
+        "ποιος",
+        "πότε",
+        "πόσο"
+      ],
+      "typed": true,
+      "accepted": [
+        "πού"
+      ],
+      "translations": {
+        "ru": "Я не знаю, где ты живёшь.",
+        "en": "I do not know where you live.",
+        "zh": "我不知道你住在哪里。",
+        "ar": "لا أعرف أين تسكن.",
+        "es": "No sé dónde vives.",
+        "pt": "Não sei onde moras."
+      },
+      "fullSentence": "Δεν ξέρω πού μένεις."
+    },
+    {
+      "id": "cm13_2008",
+      "chapter": 13,
+      "page": 176,
+      "objective": "indirect_questions",
+      "prompt": "Άμεση ερώτηση ναι/όχι: «Έχεις χρόνο;» Με ρώτησε ___ έχω χρόνο.",
+      "correct": "αν",
+      "wrong": [
+        "ότι",
+        "πού",
+        "πόσο"
+      ],
+      "typed": false,
+      "accepted": [
+        "αν"
+      ],
+      "translations": {
+        "ru": "Он спросил, есть ли у меня время.",
+        "en": "He asked whether I had time.",
+        "zh": "他问我有没有时间。",
+        "ar": "سألني إن كان لدي وقت.",
+        "es": "Me preguntó si tenía tiempo.",
+        "pt": "Perguntou-me se tinha tempo."
+      },
+      "fullSentence": "Με ρώτησε αν έχω χρόνο."
+    },
+    {
+      "id": "cm13_2009",
+      "chapter": 13,
+      "page": 176,
+      "objective": "indirect_questions",
+      "prompt": "Άμεση ερώτηση: «Πότε αρχίζει η ταινία;» Ρωτάω ___ αρχίζει η ταινία.",
+      "correct": "πότε",
+      "wrong": [
+        "πού",
+        "ποια",
+        "πόσο"
+      ],
+      "typed": true,
+      "accepted": [
+        "πότε"
+      ],
+      "translations": {
+        "ru": "Я спрашиваю, когда начинается фильм.",
+        "en": "I am asking when the film starts.",
+        "zh": "我在问电影什么时候开始。",
+        "ar": "أسأل متى يبدأ الفيلم.",
+        "es": "Pregunto cuándo empieza la película.",
+        "pt": "Pergunto quando começa o filme."
+      },
+      "fullSentence": "Ρωτάω πότε αρχίζει η ταινία."
+    },
+    {
+      "id": "cm13_2010",
+      "chapter": 13,
+      "page": 179,
+      "objective": "social_reactions",
+      "prompt": "Η φίλη μου είναι άρρωστη. Της εύχομαι καλή ανάρρωση: «___!»",
+      "correct": "Περαστικά",
+      "wrong": [
+        "Καλορίζικο",
+        "Συγχαρητήρια",
+        "Συλλυπητήρια"
+      ],
+      "typed": false,
+      "accepted": [
+        "Περαστικά"
+      ],
+      "translations": {
+        "ru": "Скорейшего выздоровления!",
+        "en": "Get well soon!",
+        "zh": "祝你早日康复！",
+        "ar": "أتمنى لك الشفاء العاجل!",
+        "es": "¡Que te mejores!",
+        "pt": "As melhoras!"
+      },
+      "fullSentence": "Περαστικά!"
+    },
+    {
+      "id": "cm13_2011",
+      "chapter": 13,
+      "page": 179,
+      "objective": "social_reactions",
+      "prompt": "Ο φίλος μου πέρασε τις εξετάσεις. Τον συγχαίρω: «___!»",
+      "correct": "Συγχαρητήρια",
+      "wrong": [
+        "Συλλυπητήρια",
+        "Περαστικά",
+        "Καλό ταξίδι"
+      ],
+      "typed": true,
+      "accepted": [
+        "Συγχαρητήρια"
+      ],
+      "translations": {
+        "ru": "Поздравляю!",
+        "en": "Congratulations!",
+        "zh": "恭喜！",
+        "ar": "تهانينا!",
+        "es": "¡Enhorabuena!",
+        "pt": "Parabéns!"
+      },
+      "fullSentence": "Συγχαρητήρια!"
+    },
+    {
+      "id": "cm13_2012",
+      "chapter": 13,
+      "page": 179,
+      "objective": "social_reactions",
+      "prompt": "Μια συνάδελφος έχασε τον πατέρα της. Εκφράζω συμπαράσταση: «___».",
+      "correct": "Συλλυπητήρια",
+      "wrong": [
+        "Καλορίζικο",
+        "Συγχαρητήρια",
+        "Καλή όρεξη"
+      ],
+      "typed": false,
+      "accepted": [
+        "Συλλυπητήρια"
+      ],
+      "translations": {
+        "ru": "Мои соболезнования.",
+        "en": "My condolences.",
+        "zh": "请节哀。",
+        "ar": "أحر التعازي.",
+        "es": "Mi pésame.",
+        "pt": "Os meus sentimentos."
+      },
+      "fullSentence": "Συλλυπητήρια."
+    },
+    {
+      "id": "cm13_2013",
+      "chapter": 13,
+      "page": 179,
+      "objective": "social_reactions",
+      "prompt": "Οι φίλοι μου έχουν καινούριο σπίτι. Τους εύχομαι: «___!»",
+      "correct": "Καλορίζικο",
+      "wrong": [
+        "Περαστικά",
+        "Συλλυπητήρια",
+        "Καλή όρεξη"
+      ],
+      "typed": true,
+      "accepted": [
+        "Καλορίζικο"
+      ],
+      "translations": {
+        "ru": "С новосельем!",
+        "en": "Best wishes for your new home!",
+        "zh": "祝贺乔迁新居！",
+        "ar": "مبارك المنزل الجديد!",
+        "es": "¡Que disfrutéis de vuestra nueva casa!",
+        "pt": "Felicidades na casa nova!"
+      },
+      "fullSentence": "Καλορίζικο!"
+    },
+    {
+      "id": "cm13_2014",
+      "chapter": 13,
+      "page": 178,
+      "objective": "social_reactions",
+      "prompt": "Σήμερα είναι τα γενέθλια της φίλης μου. Της λέω: «___!»",
+      "correct": "Χρόνια πολλά",
+      "wrong": [
+        "Καλό ταξίδι",
+        "Περαστικά",
+        "Καλή όρεξη"
+      ],
+      "typed": false,
+      "accepted": [
+        "Χρόνια πολλά",
+        "Να ζήσεις"
+      ],
+      "translations": {
+        "ru": "С днём рождения!",
+        "en": "Happy birthday!",
+        "zh": "生日快乐！",
+        "ar": "عيد ميلاد سعيد!",
+        "es": "¡Feliz cumpleaños!",
+        "pt": "Feliz aniversário!"
+      },
+      "fullSentence": "Χρόνια πολλά!"
+    },
+    {
+      "id": "cm13_2015",
+      "chapter": 13,
+      "page": 179,
+      "objective": "social_reactions",
+      "prompt": "Ο φίλος μου φοράει καινούριο μπουφάν. Του λέω: «___!»",
+      "correct": "Με γεια",
+      "wrong": [
+        "Συλλυπητήρια",
+        "Περαστικά",
+        "Καλή όρεξη"
+      ],
+      "typed": true,
+      "accepted": [
+        "Με γεια",
+        "Με γειά"
+      ],
+      "translations": {
+        "ru": "С обновкой!",
+        "en": "Enjoy your new jacket!",
+        "zh": "新外套真不错，祝你穿得开心！",
+        "ar": "هنيئًا لك السترة الجديدة!",
+        "es": "¡Que disfrutes de la chaqueta nueva!",
+        "pt": "Que disfrutes do casaco novo!"
+      },
+      "fullSentence": "Με γεια!"
+    },
+    {
+      "id": "cm13_2016",
+      "chapter": 13,
+      "page": 173,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Πέρσι εγώ ___ το παλιό ποδήλατο στον ξάδελφό μου. (δίνω, αόριστος)",
+      "correct": "έδωσα",
+      "wrong": [
+        "δίνω",
+        "έδωσε",
+        "δώσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "έδωσα"
+      ],
+      "translations": {
+        "ru": "В прошлом году я отдал старый велосипед двоюродному брату.",
+        "en": "Last year I gave my old bicycle to my cousin.",
+        "zh": "去年我把旧自行车给了表兄弟。",
+        "ar": "أعطيت دراجتي القديمة لابن عمي العام الماضي.",
+        "es": "El año pasado le di mi bicicleta vieja a mi primo.",
+        "pt": "No ano passado dei a minha bicicleta velha ao meu primo."
+      }
+    },
+    {
+      "id": "cm13_2017",
+      "chapter": 13,
+      "page": 168,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Χτες εσείς ___ την αλήθεια. (λέω, αόριστος)",
+      "correct": "είπατε",
+      "wrong": [
+        "λέτε",
+        "είπες",
+        "είπαν"
+      ],
+      "typed": false,
+      "accepted": [
+        "είπατε"
+      ],
+      "translations": {
+        "ru": "Вчера вы сказали правду.",
+        "en": "Yesterday you told the truth.",
+        "zh": "昨天你们说了实话。",
+        "ar": "قلتم الحقيقة أمس.",
+        "es": "Ayer dijisteis la verdad.",
+        "pt": "Ontem disseram a verdade."
+      }
+    },
+    {
+      "id": "cm13_2018",
+      "chapter": 13,
+      "page": 168,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Η μητέρα μου ___ ισπανικά πέρσι. (μαθαίνω, αόριστος)",
+      "correct": "έμαθε",
+      "wrong": [
+        "μαθαίνει",
+        "έμαθα",
+        "μάθαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "έμαθε"
+      ],
+      "translations": {
+        "ru": "В прошлом году моя мама выучила испанский.",
+        "en": "My mother learned Spanish last year.",
+        "zh": "我妈妈去年学了西班牙语。",
+        "ar": "تعلمت أمي الإسبانية العام الماضي.",
+        "es": "Mi madre aprendió español el año pasado.",
+        "pt": "A minha mãe aprendeu espanhol no ano passado."
+      }
+    },
+    {
+      "id": "cm13_2019",
+      "chapter": 13,
+      "page": 173,
+      "objective": "aorist_irregular_biography",
+      "prompt": "Χτες εμείς ___ από το λεωφορείο στη σωστή στάση. (κατεβαίνω, αόριστος)",
+      "correct": "κατεβήκαμε",
+      "wrong": [
+        "κατεβαίνουμε",
+        "κατέβηκα",
+        "κατέβηκαν"
+      ],
+      "typed": false,
+      "accepted": [
+        "κατεβήκαμε"
+      ],
+      "translations": {
+        "ru": "Вчера мы вышли из автобуса на нужной остановке.",
+        "en": "Yesterday we got off the bus at the right stop.",
+        "zh": "昨天我们在正确的车站下了公交车。",
+        "ar": "نزلنا من الحافلة في المحطة الصحيحة أمس.",
+        "es": "Ayer nos bajamos del autobús en la parada correcta.",
+        "pt": "Ontem saímos do autocarro na paragem certa."
+      }
+    },
+    {
+      "id": "cm14_2001",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Αύριο εγώ ___ το βιβλίο στον αδελφό μου. (δίνω, απλός μέλλοντας)",
+      "correct": "θα δώσω",
+      "wrong": [
+        "θα δώσεις",
+        "έδωσα",
+        "θα δώσουν"
+      ],
+      "typed": true,
+      "accepted": [
+        "θα δώσω"
+      ],
+      "translations": {
+        "ru": "Завтра я отдам книгу брату.",
+        "en": "Tomorrow I will give the book to my brother.",
+        "zh": "明天我会把书给我哥哥。",
+        "ar": "سأعطي الكتاب لأخي غدًا.",
+        "es": "Mañana le daré el libro a mi hermano.",
+        "pt": "Amanhã darei o livro ao meu irmão."
+      }
+    },
+    {
+      "id": "cm14_2002",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Εσύ ___ νωρίς αύριο; (φεύγω, απλός μέλλοντας)",
+      "correct": "θα φύγεις",
+      "wrong": [
+        "θα φύγει",
+        "έφυγες",
+        "θα φύγω"
+      ],
+      "typed": false,
+      "accepted": [
+        "θα φύγεις"
+      ],
+      "translations": {
+        "ru": "Ты завтра рано уйдёшь?",
+        "en": "Will you leave early tomorrow?",
+        "zh": "你明天会早走吗？",
+        "ar": "هل ستغادر مبكرًا غدًا؟",
+        "es": "¿Te irás temprano mañana?",
+        "pt": "Vais sair cedo amanhã?"
+      }
+    },
+    {
+      "id": "cm14_2003",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Οι φίλοι μας ___ μια φωτογραφία. (στέλνω, απλός μέλλοντας)",
+      "correct": "θα στείλουν",
+      "wrong": [
+        "θα στείλει",
+        "έστειλαν",
+        "θα στείλουμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "θα στείλουν",
+        "θα στείλουνε"
+      ],
+      "translations": {
+        "ru": "Друзья пришлют фотографию.",
+        "en": "Our friends will send a photo.",
+        "zh": "我们的朋友们会发一张照片。",
+        "ar": "سيرسل أصدقاؤنا صورة.",
+        "es": "Nuestros amigos enviarán una foto.",
+        "pt": "Os nossos amigos enviarão uma fotografia."
+      }
+    },
+    {
+      "id": "cm14_2004",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Εμείς ___ μαζί την Τρίτη. (δουλεύω, απλός μέλλοντας)",
+      "correct": "θα δουλέψουμε",
+      "wrong": [
+        "θα δουλέψουν",
+        "δουλέψαμε",
+        "θα δουλέψω"
+      ],
+      "typed": false,
+      "accepted": [
+        "θα δουλέψουμε"
+      ],
+      "translations": {
+        "ru": "Во вторник мы будем работать вместе.",
+        "en": "We will work together on Tuesday.",
+        "zh": "星期二我们会一起工作。",
+        "ar": "سنعمل معًا يوم الثلاثاء.",
+        "es": "Trabajaremos juntos el martes.",
+        "pt": "Vamos trabalhar juntos na terça-feira."
+      }
+    },
+    {
+      "id": "cm14_2005",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Αύριο θα δω την Έλλη. Αύριο ___. (αντωνυμία)",
+      "correct": "θα τη δω",
+      "wrong": [
+        "τη θα δω",
+        "θα της δω",
+        "θα τον δω"
+      ],
+      "typed": true,
+      "accepted": [
+        "θα τη δω",
+        "θα την δω"
+      ],
+      "translations": {
+        "ru": "Завтра я её увижу.",
+        "en": "Tomorrow I will see her.",
+        "zh": "明天我会见到她。",
+        "ar": "سأراها غدًا.",
+        "es": "Mañana la veré.",
+        "pt": "Amanhã vou vê-la."
+      },
+      "fullSentence": "Αύριο θα τη δω."
+    },
+    {
+      "id": "cm14_2006",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Δεν θα ανοίξω το κουτί σήμερα. Σήμερα ___. (αντωνυμία)",
+      "correct": "δεν θα το ανοίξω",
+      "wrong": [
+        "δεν το θα ανοίξω",
+        "θα δεν το ανοίξω",
+        "δεν θα του ανοίξω"
+      ],
+      "typed": false,
+      "accepted": [
+        "δεν θα το ανοίξω"
+      ],
+      "translations": {
+        "ru": "Сегодня я его не открою.",
+        "en": "I will not open it today.",
+        "zh": "我今天不会打开它。",
+        "ar": "لن أفتحه اليوم.",
+        "es": "Hoy no lo abriré.",
+        "pt": "Hoje não o vou abrir."
+      },
+      "fullSentence": "Σήμερα δεν θα το ανοίξω."
+    },
+    {
+      "id": "cm14_2007",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Θα γράψουμε σε εσάς την Παρασκευή. Την Παρασκευή ___. (αντωνυμία)",
+      "correct": "θα σας γράψουμε",
+      "wrong": [
+        "σας θα γράψουμε",
+        "θα σε γράψουμε",
+        "θα μας γράψουμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "θα σας γράψουμε"
+      ],
+      "translations": {
+        "ru": "В пятницу мы вам напишем.",
+        "en": "We will write to you on Friday.",
+        "zh": "我们星期五会给你们写信。",
+        "ar": "سنكتب إليكم يوم الجمعة.",
+        "es": "Os escribiremos el viernes.",
+        "pt": "Vamos escrever-vos na sexta-feira."
+      },
+      "fullSentence": "Την Παρασκευή θα σας γράψουμε."
+    },
+    {
+      "id": "cm14_2008",
+      "chapter": 14,
+      "page": 188,
+      "objective": "future_clitic_order",
+      "prompt": "Θα πεις τα νέα στους γείτονες; ___ τα νέα; (αντωνυμία)",
+      "correct": "Θα τους πεις",
+      "wrong": [
+        "Τους θα πεις",
+        "Θα τις πεις",
+        "Θα του πεις"
+      ],
+      "typed": false,
+      "accepted": [
+        "Θα τους πεις"
+      ],
+      "translations": {
+        "ru": "Ты расскажешь им новости?",
+        "en": "Will you tell them the news?",
+        "zh": "你会把消息告诉他们吗？",
+        "ar": "هل ستخبرهم بالأخبار؟",
+        "es": "¿Les contarás las noticias?",
+        "pt": "Vais contar-lhes as novidades?"
+      },
+      "fullSentence": "Θα τους πεις τα νέα;"
+    },
+    {
+      "id": "cm15_2001",
+      "chapter": 15,
+      "page": 201,
+      "objective": "noun_genitive",
+      "prompt": "Τα παράθυρα ___ είναι καθαρά. (τα δωμάτια)",
+      "correct": "των δωματίων",
+      "wrong": [
+        "τα δωμάτια",
+        "του δωματίου",
+        "των δωμάτιων"
+      ],
+      "typed": true,
+      "accepted": [
+        "των δωματίων"
+      ],
+      "translations": {
+        "ru": "Окна комнат чистые.",
+        "en": "The rooms’ windows are clean.",
+        "zh": "这些房间的窗户很干净。",
+        "ar": "نوافذ الغرف نظيفة.",
+        "es": "Las ventanas de las habitaciones están limpias.",
+        "pt": "As janelas dos quartos estão limpas."
+      },
+      "tips": {
+        "ru": "После «окна комнат» нужен родительный множественного: τα δωμάτια → των δωματίων. Сохрани ударение на ί.",
+        "en": "“The windows of the rooms” needs genitive plural: τα δωμάτια → των δωματίων. Keep the accent on ί.",
+        "zh": "“房间的窗户”中房间用复数属格：τα δωμάτια → των δωματίων。重音在 ί。",
+        "ar": "تتطلب «نوافذ الغرف» المضاف إليه الجمع: τα δωμάτια → των δωματίων. ضع النبر على ί.",
+        "es": "«Las ventanas de las habitaciones» requiere genitivo plural: τα δωμάτια → των δωματίων. El acento va en ί.",
+        "pt": "«As janelas dos quartos» pede genitivo plural: τα δωμάτια → των δωματίων. O acento fica em ί."
+      }
+    },
+    {
+      "id": "cm15_2002",
+      "chapter": 15,
+      "page": 203,
+      "objective": "age_date_genitive",
+      "prompt": "Η κόρη μου είναι είκοσι ___ χρονών. (21)",
+      "correct": "ενός",
+      "wrong": [
+        "ένας",
+        "έναν",
+        "μία"
+      ],
+      "typed": false,
+      "accepted": [
+        "ενός"
+      ],
+      "translations": {
+        "ru": "Моей дочери двадцать один год.",
+        "en": "My daughter is twenty-one years old.",
+        "zh": "我女儿二十一岁。",
+        "ar": "عمر ابنتي واحد وعشرون عامًا.",
+        "es": "Mi hija tiene veintiún años.",
+        "pt": "A minha filha tem vinte e um anos."
+      }
+    },
+    {
+      "id": "cm15_2003",
+      "chapter": 15,
+      "page": 202,
+      "objective": "tense_transfer",
+      "prompt": "Σήμερα διαβάζω στο σπίτι. Χτες ___ στη βιβλιοθήκη. (εγώ, διαβάζω, αόριστος)",
+      "correct": "διάβασα",
+      "wrong": [
+        "διαβάζω",
+        "διάβασε",
+        "διαβάσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "διάβασα"
+      ],
+      "translations": {
+        "ru": "Вчера я читал в библиотеке.",
+        "en": "Yesterday I read in the library.",
+        "zh": "昨天我在图书馆看书了。",
+        "ar": "قرأتُ في المكتبة أمس.",
+        "es": "Ayer leí en la biblioteca.",
+        "pt": "Ontem li na biblioteca."
+      },
+      "fullSentence": "Χτες διάβασα στη βιβλιοθήκη."
+    },
+    {
+      "id": "cm15_2004",
+      "chapter": 15,
+      "page": 200,
+      "objective": "tense_transfer",
+      "prompt": "Χτες φύγαμε αργά. Αύριο ___ νωρίς. (εμείς, φεύγω, απλός μέλλοντας)",
+      "correct": "θα φύγουμε",
+      "wrong": [
+        "φύγαμε",
+        "θα φύγω",
+        "θα φύγουν"
+      ],
+      "typed": false,
+      "accepted": [
+        "θα φύγουμε"
+      ],
+      "translations": {
+        "ru": "Завтра мы уйдём рано.",
+        "en": "Tomorrow we will leave early.",
+        "zh": "明天我们会早走。",
+        "ar": "سنغادر مبكرًا غدًا.",
+        "es": "Mañana nos iremos temprano.",
+        "pt": "Amanhã vamos sair cedo."
+      },
+      "fullSentence": "Αύριο θα φύγουμε νωρίς."
+    },
+    {
+      "id": "cm15_2005",
+      "chapter": 15,
+      "page": 204,
+      "objective": "object_role_contrast",
+      "prompt": "Χτες τηλεφώνησα στις θείες μου. Χτες ___ τηλεφώνησα. (αντωνυμία)",
+      "correct": "τους",
+      "wrong": [
+        "τις",
+        "της",
+        "τα"
+      ],
+      "typed": true,
+      "accepted": [
+        "τους"
+      ],
+      "translations": {
+        "ru": "Вчера я им позвонил.",
+        "en": "I phoned them yesterday.",
+        "zh": "我昨天给她们打电话了。",
+        "ar": "اتصلت بهن أمس.",
+        "es": "Ayer las llamé por teléfono.",
+        "pt": "Ontem telefonei-lhes."
+      },
+      "fullSentence": "Χτες τους τηλεφώνησα."
+    },
+    {
+      "id": "cm15_2006",
+      "chapter": 15,
+      "page": 201,
+      "objective": "amai_present",
+      "prompt": "Εγώ και η αδελφή μου ___ για το λάθος. (λυπάμαι)",
+      "correct": "λυπόμαστε",
+      "wrong": [
+        "λυπάμαι",
+        "λυπούνται",
+        "λυπάστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "λυπόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы с сестрой сожалеем об ошибке.",
+        "en": "My sister and I are sorry about the mistake.",
+        "zh": "我和姐姐为这个错误感到抱歉。",
+        "ar": "أنا وأختي نأسف على الخطأ.",
+        "es": "Mi hermana y yo lamentamos el error.",
+        "pt": "A minha irmã e eu lamentamos o erro."
+      }
+    },
+    {
+      "id": "cm16_2001",
+      "chapter": 16,
+      "page": 215,
+      "objective": "subjunctive_subjects",
+      "prompt": "Εγώ θέλω ___ την πόρτα εσύ. (ανοίγω, απλή υποτακτική)",
+      "correct": "να ανοίξεις",
+      "wrong": [
+        "να ανοίξω",
+        "να ανοίξει",
+        "να ανοίξουμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "να ανοίξεις"
+      ],
+      "translations": {
+        "ru": "Я хочу, чтобы ты открыл дверь.",
+        "en": "I want you to open the door.",
+        "zh": "我想让你开门。",
+        "ar": "أريدك أن تفتح الباب.",
+        "es": "Quiero que abras la puerta.",
+        "pt": "Quero que abras a porta."
+      }
+    },
+    {
+      "id": "cm16_2002",
+      "chapter": 16,
+      "page": 215,
+      "objective": "subjunctive_subjects",
+      "prompt": "Εσύ θέλεις ___ το φαγητό εγώ; (φέρνω, απλή υποτακτική)",
+      "correct": "να φέρω",
+      "wrong": [
+        "να φέρεις",
+        "να φέρει",
+        "να φέρουμε"
+      ],
+      "typed": false,
+      "accepted": [
+        "να φέρω"
+      ],
+      "translations": {
+        "ru": "Ты хочешь, чтобы я принёс еду?",
+        "en": "Do you want me to bring the food?",
+        "zh": "你想让我把食物带来吗？",
+        "ar": "هل تريدني أن أحضر الطعام؟",
+        "es": "¿Quieres que traiga yo la comida?",
+        "pt": "Queres que eu traga a comida?"
+      }
+    },
+    {
+      "id": "cm16_2003",
+      "chapter": 16,
+      "page": 215,
+      "objective": "subjunctive_subjects",
+      "prompt": "Θέλουμε ___ κι οι φίλοι μας. (έρχομαι, απλή υποτακτική)",
+      "correct": "να έρθουν",
+      "wrong": [
+        "να έρθουμε",
+        "να έρθει",
+        "να έρθεις"
+      ],
+      "typed": true,
+      "accepted": [
+        "να έρθουν",
+        "να έρθουνε"
+      ],
+      "translations": {
+        "ru": "Мы хотим, чтобы наши друзья тоже пришли.",
+        "en": "We want our friends to come too.",
+        "zh": "我们想让朋友们也来。",
+        "ar": "نريد أن يأتي أصدقاؤنا أيضًا.",
+        "es": "Queremos que vengan también nuestros amigos.",
+        "pt": "Queremos que os nossos amigos também venham."
+      }
+    },
+    {
+      "id": "cm16_2004",
+      "chapter": 16,
+      "page": 215,
+      "objective": "subjunctive_subjects",
+      "prompt": "Εσείς πρέπει ___ την αίτηση σήμερα. (στέλνω, απλή υποτακτική)",
+      "correct": "να στείλετε",
+      "wrong": [
+        "να στείλεις",
+        "να στείλουμε",
+        "να στείλουν"
+      ],
+      "typed": false,
+      "accepted": [
+        "να στείλετε"
+      ],
+      "translations": {
+        "ru": "Вам нужно отправить заявление сегодня.",
+        "en": "You need to send the application today.",
+        "zh": "你们今天需要提交申请。",
+        "ar": "عليكم إرسال الطلب اليوم.",
+        "es": "Tenéis que enviar la solicitud hoy.",
+        "pt": "Têm de enviar o requerimento hoje."
+      }
+    },
+    {
+      "id": "cm16_2005",
+      "chapter": 16,
+      "page": 220,
+      "objective": "subjunctive_subjects",
+      "prompt": "Η Άννα μπορεί ___ τα κλειδιά από το γραφείο. (παίρνω, απλή υποτακτική)",
+      "correct": "να πάρει",
+      "wrong": [
+        "να πάρω",
+        "να πάρεις",
+        "να πάρουν"
+      ],
+      "typed": true,
+      "accepted": [
+        "να πάρει"
+      ],
+      "translations": {
+        "ru": "Анна может забрать ключи из офиса.",
+        "en": "Anna can collect the keys from the office.",
+        "zh": "安娜可以从办公室取走钥匙。",
+        "ar": "تستطيع آنا أخذ المفاتيح من المكتب.",
+        "es": "Ana puede recoger las llaves de la oficina.",
+        "pt": "A Ana pode ir buscar as chaves ao escritório."
+      }
+    },
+    {
+      "id": "cm16_2006",
+      "chapter": 16,
+      "page": 221,
+      "objective": "subjunctive_subjects",
+      "prompt": "Προτιμάμε ___ απόψε. (δεν βγαίνουμε έξω, απλή υποτακτική)",
+      "correct": "να μην βγούμε",
+      "wrong": [
+        "να δεν βγούμε",
+        "δεν να βγούμε",
+        "να μην βγείτε"
+      ],
+      "typed": false,
+      "accepted": [
+        "να μην βγούμε",
+        "να μη βγούμε"
+      ],
+      "translations": {
+        "ru": "Сегодня вечером мы предпочитаем не выходить.",
+        "en": "We prefer not to go out tonight.",
+        "zh": "我们今晚更愿意不出门。",
+        "ar": "نفضّل ألا نخرج الليلة.",
+        "es": "Preferimos no salir esta noche.",
+        "pt": "Preferimos não sair esta noite."
+      }
+    },
+    {
+      "id": "cm16_2007",
+      "chapter": 16,
+      "page": 221,
+      "objective": "subjunctive_subjects",
+      "prompt": "Θέλω ___ τον υπολογιστή εσύ. (δεν κλείνεις, απλή υποτακτική)",
+      "correct": "να μην κλείσεις",
+      "wrong": [
+        "να δεν κλείσεις",
+        "να μην κλείσω",
+        "μην να κλείσεις"
+      ],
+      "typed": true,
+      "accepted": [
+        "να μην κλείσεις"
+      ],
+      "translations": {
+        "ru": "Я хочу, чтобы ты не выключал компьютер.",
+        "en": "I want you not to turn off the computer.",
+        "zh": "我希望你不要关电脑。",
+        "ar": "أريدك ألا تطفئ الحاسوب.",
+        "es": "Quiero que no apagues el ordenador.",
+        "pt": "Quero que não desligues o computador."
+      }
+    },
+    {
+      "id": "cm16_2008",
+      "chapter": 16,
+      "page": 223,
+      "objective": "subjunctive_subjects",
+      "prompt": "Μπορείς ___ το σημείωμα; (σε εμένα, διαβάζω, απλή υποτακτική)",
+      "correct": "να μου διαβάσεις",
+      "wrong": [
+        "μου να διαβάσεις",
+        "να με διαβάσεις",
+        "να σου διαβάσεις"
+      ],
+      "typed": false,
+      "accepted": [
+        "να μου διαβάσεις"
+      ],
+      "translations": {
+        "ru": "Ты можешь прочитать мне записку?",
+        "en": "Can you read the note to me?",
+        "zh": "你能给我读一下便条吗？",
+        "ar": "هل يمكنك أن تقرأ لي الملاحظة؟",
+        "es": "¿Puedes leerme la nota?",
+        "pt": "Podes ler-me o bilhete?"
+      }
+    },
+    {
+      "id": "cm16_2009",
+      "chapter": 16,
+      "page": 220,
+      "objective": "subjunctive_subjects",
+      "prompt": "Μετά το μάθημα πρέπει ___ μαζί. (εμείς, φεύγω, απλή υποτακτική)",
+      "correct": "να φύγουμε",
+      "wrong": [
+        "να φεύγουμε",
+        "να φύγετε",
+        "να φύγουν"
+      ],
+      "typed": true,
+      "accepted": [
+        "να φύγουμε"
+      ],
+      "translations": {
+        "ru": "После занятия нам нужно уйти вместе.",
+        "en": "After the lesson we need to leave together.",
+        "zh": "下课后我们需要一起离开。",
+        "ar": "بعد الدرس علينا أن نغادر معًا.",
+        "es": "Después de clase tenemos que irnos juntos.",
+        "pt": "Depois da aula temos de sair juntos."
+      }
+    },
+    {
+      "id": "cm16_2010",
+      "chapter": 16,
+      "page": 223,
+      "objective": "subjunctive_subjects",
+      "prompt": "Θέλετε ___ το καινούριο μουσείο μαζί μας; (βλέπω, απλή υποτακτική)",
+      "correct": "να δείτε",
+      "wrong": [
+        "να βλέπετε",
+        "να δούμε",
+        "να δουν"
+      ],
+      "typed": false,
+      "accepted": [
+        "να δείτε"
+      ],
+      "translations": {
+        "ru": "Вы хотите посмотреть новый музей вместе с нами?",
+        "en": "Would you like to see the new museum with us?",
+        "zh": "你们想和我们一起参观新博物馆吗？",
+        "ar": "هل ترغبون في زيارة المتحف الجديد معنا؟",
+        "es": "¿Queréis visitar el museo nuevo con nosotros?",
+        "pt": "Querem visitar o museu novo connosco?"
+      }
+    },
+    {
+      "id": "cm17_2001",
+      "chapter": 17,
+      "page": 235,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε έναν φίλο: ___ το αρχείο τώρα. (ανοίγω, απλή προστακτική)",
+      "correct": "Άνοιξε",
+      "wrong": [
+        "Ανοίγεις",
+        "Ανοίξτε",
+        "Άνοιξες"
+      ],
+      "typed": true,
+      "accepted": [
+        "Άνοιξε"
+      ],
+      "translations": {
+        "ru": "Открой файл сейчас.",
+        "en": "Open the file now.",
+        "zh": "现在打开文件。",
+        "ar": "افتح الملف الآن.",
+        "es": "Abre el archivo ahora.",
+        "pt": "Abre o ficheiro agora."
+      },
+      "fullSentence": "Άνοιξε το αρχείο τώρα."
+    },
+    {
+      "id": "cm17_2002",
+      "chapter": 17,
+      "page": 235,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε δύο συναδέλφους: ___ το αρχείο τώρα. (ανοίγω, απλή προστακτική)",
+      "correct": "Ανοίξτε",
+      "wrong": [
+        "Άνοιξε",
+        "Ανοίγετε",
+        "Ανοίξατε"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ανοίξτε"
+      ],
+      "translations": {
+        "ru": "Откройте файл сейчас.",
+        "en": "Open the file now, both of you.",
+        "zh": "你们现在打开文件。",
+        "ar": "افتحوا الملف الآن.",
+        "es": "Abrid el archivo ahora.",
+        "pt": "Abram o ficheiro agora."
+      },
+      "fullSentence": "Ανοίξτε το αρχείο τώρα."
+    },
+    {
+      "id": "cm17_2003",
+      "chapter": 17,
+      "page": 236,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε έναν φίλο: ___ λίγο νερό. (πίνω, απλή προστακτική)",
+      "correct": "Πιες",
+      "wrong": [
+        "Πίνεις",
+        "Πιείτε",
+        "Ήπιες"
+      ],
+      "typed": true,
+      "accepted": [
+        "Πιες"
+      ],
+      "translations": {
+        "ru": "Выпей немного воды.",
+        "en": "Drink some water.",
+        "zh": "喝一点水。",
+        "ar": "اشرب قليلًا من الماء.",
+        "es": "Bebe un poco de agua.",
+        "pt": "Bebe um pouco de água."
+      },
+      "fullSentence": "Πιες λίγο νερό."
+    },
+    {
+      "id": "cm17_2004",
+      "chapter": 17,
+      "page": 236,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε πολλούς φίλους: ___ λίγο νερό. (πίνω, απλή προστακτική)",
+      "correct": "Πιείτε",
+      "wrong": [
+        "Πιες",
+        "Πίνετε",
+        "Ήπιατε"
+      ],
+      "typed": false,
+      "accepted": [
+        "Πιείτε"
+      ],
+      "translations": {
+        "ru": "Выпейте немного воды.",
+        "en": "Drink some water, everyone.",
+        "zh": "大家喝一点水。",
+        "ar": "اشربوا قليلًا من الماء.",
+        "es": "Bebed un poco de agua.",
+        "pt": "Bebam um pouco de água."
+      },
+      "fullSentence": "Πιείτε λίγο νερό."
+    },
+    {
+      "id": "cm17_2005",
+      "chapter": 17,
+      "page": 236,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε έναν φίλο: ___ λίγο πιο κοντά. (έρχομαι, προστακτική)",
+      "correct": "Έλα",
+      "wrong": [
+        "Έρχεσαι",
+        "Ελάτε",
+        "Ήρθες"
+      ],
+      "typed": true,
+      "accepted": [
+        "Έλα"
+      ],
+      "translations": {
+        "ru": "Подойди немного ближе.",
+        "en": "Come a little closer.",
+        "zh": "再靠近一点。",
+        "ar": "اقترب قليلًا.",
+        "es": "Acércate un poco más.",
+        "pt": "Chega um pouco mais perto."
+      },
+      "fullSentence": "Έλα λίγο πιο κοντά."
+    },
+    {
+      "id": "cm17_2006",
+      "chapter": 17,
+      "page": 236,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω ευγενικά σε μια πελάτισσα: ___ λίγο πιο κοντά. (έρχομαι, προστακτική)",
+      "correct": "Ελάτε",
+      "wrong": [
+        "Έλα",
+        "Έρχεται",
+        "Ήρθατε"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ελάτε"
+      ],
+      "translations": {
+        "ru": "Подойдите немного ближе.",
+        "en": "Please come a little closer.",
+        "zh": "请再靠近一点。",
+        "ar": "تفضّلي بالاقتراب قليلًا.",
+        "es": "Acérquese un poco más.",
+        "pt": "Aproxime-se um pouco mais."
+      },
+      "fullSentence": "Ελάτε λίγο πιο κοντά."
+    },
+    {
+      "id": "cm17_2007",
+      "chapter": 17,
+      "page": 235,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε έναν συνάδελφο: ___ το έγγραφο πριν το διαβάσεις. (δεν υπογράφεις, απλή αρνητική εντολή)",
+      "correct": "Μην υπογράψεις",
+      "wrong": [
+        "Μην υπόγραψε",
+        "Δεν υπογράψεις",
+        "Μην υπογράψετε"
+      ],
+      "typed": true,
+      "accepted": [
+        "Μην υπογράψεις"
+      ],
+      "translations": {
+        "ru": "Не подписывай документ, пока не прочитаешь.",
+        "en": "Do not sign the document before reading it.",
+        "zh": "没读完文件前不要签名。",
+        "ar": "لا توقّع المستند قبل قراءته.",
+        "es": "No firmes el documento antes de leerlo.",
+        "pt": "Não assines o documento antes de o leres."
+      },
+      "fullSentence": "Μην υπογράψεις το έγγραφο πριν το διαβάσεις."
+    },
+    {
+      "id": "cm17_2008",
+      "chapter": 17,
+      "page": 235,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε δύο συναδέλφους: ___ το έγγραφο ακόμα. (δεν υπογράφετε, απλή αρνητική εντολή)",
+      "correct": "Μην υπογράψετε",
+      "wrong": [
+        "Μην υπογράψεις",
+        "Δεν υπογράψετε",
+        "Μην υπογράψατε"
+      ],
+      "typed": false,
+      "accepted": [
+        "Μην υπογράψετε"
+      ],
+      "translations": {
+        "ru": "Пока не подписывайте документ.",
+        "en": "Do not sign the document yet.",
+        "zh": "你们暂时不要签署文件。",
+        "ar": "لا توقّعوا المستند بعد.",
+        "es": "No firméis el documento todavía.",
+        "pt": "Ainda não assinem o documento."
+      },
+      "fullSentence": "Μην υπογράψετε το έγγραφο ακόμα."
+    },
+    {
+      "id": "cm17_2009",
+      "chapter": 17,
+      "page": 236,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε έναν φίλο: ___ τόσο νωρίς. (δεν φεύγεις, απλή αρνητική εντολή)",
+      "correct": "Μη φύγεις",
+      "wrong": [
+        "Μη φύγε",
+        "Δεν φύγεις",
+        "Μη φύγετε"
+      ],
+      "typed": true,
+      "accepted": [
+        "Μη φύγεις",
+        "Μην φύγεις"
+      ],
+      "translations": {
+        "ru": "Не уходи так рано.",
+        "en": "Do not leave so early.",
+        "zh": "别这么早走。",
+        "ar": "لا تغادر مبكرًا هكذا.",
+        "es": "No te vayas tan temprano.",
+        "pt": "Não saias tão cedo."
+      },
+      "fullSentence": "Μη φύγεις τόσο νωρίς."
+    },
+    {
+      "id": "cm17_2010",
+      "chapter": 17,
+      "page": 236,
+      "objective": "imperative_forms",
+      "prompt": "Μιλάω σε πολλούς φίλους: ___ τη μουσική. (ακούω, απλή προστακτική)",
+      "correct": "Ακούστε",
+      "wrong": [
+        "Άκουσε",
+        "Ακούτε",
+        "Ακούσατε"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ακούστε"
+      ],
+      "translations": {
+        "ru": "Послушайте музыку.",
+        "en": "Listen to the music, everyone.",
+        "zh": "大家听听音乐。",
+        "ar": "استمعوا إلى الموسيقى.",
+        "es": "Escuchad la música.",
+        "pt": "Ouçam a música."
+      },
+      "fullSentence": "Ακούστε τη μουσική."
+    },
+    {
+      "id": "cm17_2011",
+      "chapter": 17,
+      "page": 241,
+      "objective": "imperative_clitics",
+      "prompt": "Θέλω να ακούσεις εμένα. ___ προσεκτικά. (εσύ, άκουσε + αντωνυμία)",
+      "correct": "Άκουσέ με",
+      "wrong": [
+        "Με άκουσε",
+        "Άκουσε με",
+        "Άκουσέ μου"
+      ],
+      "typed": true,
+      "accepted": [
+        "Άκουσέ με",
+        "Άκου με"
+      ],
+      "translations": {
+        "ru": "Выслушай меня внимательно.",
+        "en": "Listen to me carefully.",
+        "zh": "仔细听我说。",
+        "ar": "استمع إليّ جيدًا.",
+        "es": "Escúchame atentamente.",
+        "pt": "Ouve-me com atenção."
+      },
+      "fullSentence": "Άκουσέ με προσεκτικά.",
+      "tips": {
+        "ru": "У «άκουσε» ударение на третьем слоге от конца. С кратким местоимением после глагола добавляется второе ударение: «άκουσέ με».",
+        "en": "“άκουσε” is stressed on the third-last syllable. Before the following short pronoun, it gains a second accent: “άκουσέ με”.",
+        "zh": "“άκουσε”的重音在倒数第三音节；后接弱读代词时，要加第二个重音：“άκουσέ με”。",
+        "ar": "يقع نبر «άκουσε» على المقطع الثالث من النهاية. قبل الضمير القصير التالي تضاف علامة نبر ثانية: «άκουσέ με».",
+        "es": "«άκουσε» es esdrújula. Ante el pronombre átono posterior recibe un segundo acento: «άκουσέ με».",
+        "pt": "«άκουσε» tem o acento na antepenúltima sílaba. Antes do pronome átono seguinte recebe um segundo acento: «άκουσέ με»."
+      }
+    },
+    {
+      "id": "cm17_2012",
+      "chapter": 17,
+      "page": 241,
+      "objective": "imperative_clitics",
+      "prompt": "Θέλω να φωνάξεις τη Μαρία. ___ από το παράθυρο. (εσύ, φώναξε + αντωνυμία)",
+      "correct": "Φώναξέ την",
+      "wrong": [
+        "Την φώναξε",
+        "Φώναξε την",
+        "Φώναξέ της"
+      ],
+      "typed": false,
+      "accepted": [
+        "Φώναξέ την"
+      ],
+      "translations": {
+        "ru": "Позови её из окна.",
+        "en": "Call her from the window.",
+        "zh": "从窗户喊她。",
+        "ar": "نادِها من النافذة.",
+        "es": "Llámala desde la ventana.",
+        "pt": "Chama-a da janela."
+      },
+      "fullSentence": "Φώναξέ την από το παράθυρο.",
+      "tips": {
+        "ru": "У «φώναξε» ударение на третьем слоге от конца. С кратким местоимением после глагола добавляется второе ударение: «φώναξέ την».",
+        "en": "“φώναξε” is stressed on the third-last syllable. Before the following short pronoun, it gains a second accent: “φώναξέ την”.",
+        "zh": "“φώναξε”的重音在倒数第三音节；后接弱读代词时，要加第二个重音：“φώναξέ την”。",
+        "ar": "يقع نبر «φώναξε» على المقطع الثالث من النهاية. قبل الضمير القصير التالي تضاف علامة نبر ثانية: «φώναξέ την».",
+        "es": "«φώναξε» es esdrújula. Ante el pronombre átono posterior recibe un segundo acento: «φώναξέ την».",
+        "pt": "«φώναξε» tem o acento na antepenúltima sílaba. Antes do pronome átono seguinte recebe um segundo acento: «φώναξέ την»."
+      }
+    },
+    {
+      "id": "cm17_2013",
+      "chapter": 17,
+      "page": 241,
+      "objective": "imperative_clitics",
+      "prompt": "Μιλάω σε έναν φίλο: ___ τη διεύθυνση. (σε εμένα, στέλνω, απλή προστακτική)",
+      "correct": "Στείλε μου",
+      "wrong": [
+        "Μου στείλε",
+        "Στείλε με",
+        "Στείλτε μου"
+      ],
+      "typed": true,
+      "accepted": [
+        "Στείλε μου"
+      ],
+      "translations": {
+        "ru": "Пришли мне адрес.",
+        "en": "Send me the address.",
+        "zh": "把地址发给我。",
+        "ar": "أرسل لي العنوان.",
+        "es": "Envíame la dirección.",
+        "pt": "Envia-me a morada."
+      },
+      "fullSentence": "Στείλε μου τη διεύθυνση."
+    },
+    {
+      "id": "cm17_2014",
+      "chapter": 17,
+      "page": 241,
+      "objective": "imperative_clitics",
+      "prompt": "Μιλάω σε δύο συναδέλφους: ___ τη διεύθυνση. (σε εμένα, στέλνω, απλή προστακτική)",
+      "correct": "Στείλτε μου",
+      "wrong": [
+        "Μου στείλτε",
+        "Στείλτε με",
+        "Στείλε μου"
+      ],
+      "typed": false,
+      "accepted": [
+        "Στείλτε μου"
+      ],
+      "translations": {
+        "ru": "Пришлите мне адрес.",
+        "en": "Send me the address, both of you.",
+        "zh": "你们把地址发给我。",
+        "ar": "أرسلوا لي العنوان.",
+        "es": "Enviadme la dirección.",
+        "pt": "Enviem-me a morada."
+      },
+      "fullSentence": "Στείλτε μου τη διεύθυνση."
+    },
+    {
+      "id": "cm17_2015",
+      "chapter": 17,
+      "page": 242,
+      "objective": "imperative_clitics",
+      "prompt": "Δεν θέλω να ανοίξεις το κουτί. ___. (εσύ, απλή αρνητική εντολή + αντωνυμία)",
+      "correct": "Μην το ανοίξεις",
+      "wrong": [
+        "Μην άνοιξέ το",
+        "Μην ανοίξεις το",
+        "Μην του ανοίξεις"
+      ],
+      "typed": true,
+      "accepted": [
+        "Μην το ανοίξεις"
+      ],
+      "translations": {
+        "ru": "Не открывай его.",
+        "en": "Do not open it.",
+        "zh": "不要打开它。",
+        "ar": "لا تفتحه.",
+        "es": "No lo abras.",
+        "pt": "Não o abras."
+      },
+      "fullSentence": "Μην το ανοίξεις."
+    },
+    {
+      "id": "cm17_2016",
+      "chapter": 17,
+      "page": 242,
+      "objective": "imperative_clitics",
+      "prompt": "Δεν θέλω να στείλετε το γράμμα. ___. (εσείς, απλή αρνητική εντολή + αντωνυμία)",
+      "correct": "Μην το στείλετε",
+      "wrong": [
+        "Μην στείλτε το",
+        "Μην στείλετε το",
+        "Μην το στείλεις"
+      ],
+      "typed": false,
+      "accepted": [
+        "Μην το στείλετε"
+      ],
+      "translations": {
+        "ru": "Не отправляйте его.",
+        "en": "Do not send it.",
+        "zh": "你们不要寄出它。",
+        "ar": "لا ترسلوه.",
+        "es": "No lo enviéis.",
+        "pt": "Não o enviem."
+      },
+      "fullSentence": "Μην το στείλετε."
+    },
+    {
+      "id": "cm17_2017",
+      "chapter": 17,
+      "page": 241,
+      "objective": "imperative_clitics",
+      "prompt": "Θέλω να τηλεφωνήσεις σε εμάς. ___ το πρωί. (εσύ, απλή προστακτική)",
+      "correct": "Τηλεφώνησέ μας",
+      "wrong": [
+        "Μας τηλεφώνησε",
+        "Τηλεφώνησε μας",
+        "Τηλεφωνήστε μας"
+      ],
+      "typed": true,
+      "accepted": [
+        "Τηλεφώνησέ μας"
+      ],
+      "translations": {
+        "ru": "Позвони нам утром.",
+        "en": "Phone us in the morning.",
+        "zh": "早上给我们打电话。",
+        "ar": "اتصل بنا صباحًا.",
+        "es": "Llámanos por la mañana.",
+        "pt": "Telefona-nos de manhã."
+      },
+      "fullSentence": "Τηλεφώνησέ μας το πρωί.",
+      "tips": {
+        "ru": "У «τηλεφώνησε» ударение на третьем слоге от конца. С кратким местоимением после глагола добавляется второе ударение: «τηλεφώνησέ μας».",
+        "en": "“τηλεφώνησε” is stressed on the third-last syllable. Before the following short pronoun, it gains a second accent: “τηλεφώνησέ μας”.",
+        "zh": "“τηλεφώνησε”的重音在倒数第三音节；后接弱读代词时，要加第二个重音：“τηλεφώνησέ μας”。",
+        "ar": "يقع نبر «τηλεφώνησε» على المقطع الثالث من النهاية. قبل الضمير القصير التالي تضاف علامة نبر ثانية: «τηλεφώνησέ μας».",
+        "es": "«τηλεφώνησε» es esdrújula. Ante el pronombre átono posterior recibe un segundo acento: «τηλεφώνησέ μας».",
+        "pt": "«τηλεφώνησε» tem o acento na antepenúltima sílaba. Antes do pronome átono seguinte recebe um segundo acento: «τηλεφώνησέ μας»."
+      }
+    },
+    {
+      "id": "cm17_2018",
+      "chapter": 17,
+      "page": 242,
+      "objective": "imperative_clitics",
+      "prompt": "Δεν θέλω να τηλεφωνήσεις σε εμάς απόψε. ___ απόψε. (εσύ, απλή αρνητική εντολή)",
+      "correct": "Μη μας τηλεφωνήσεις",
+      "wrong": [
+        "Μη τηλεφώνησέ μας",
+        "Μη τηλεφωνήσεις μας",
+        "Μη σας τηλεφωνήσεις"
+      ],
+      "typed": false,
+      "accepted": [
+        "Μη μας τηλεφωνήσεις",
+        "Μην μας τηλεφωνήσεις"
+      ],
+      "translations": {
+        "ru": "Не звони нам сегодня вечером.",
+        "en": "Do not phone us tonight.",
+        "zh": "今晚不要给我们打电话。",
+        "ar": "لا تتصل بنا الليلة.",
+        "es": "No nos llames esta noche.",
+        "pt": "Não nos telefones esta noite."
+      },
+      "fullSentence": "Μη μας τηλεφωνήσεις απόψε."
+    },
+    {
+      "id": "cm18_2001",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Στη στάση περιμένει ___ κόσμος.",
+      "correct": "πολύς",
+      "wrong": [
+        "πολλή",
+        "πολλοί",
+        "πολλά"
+      ],
+      "typed": false,
+      "accepted": [
+        "πολύς"
+      ],
+      "translations": {
+        "ru": "На остановке ждёт много людей.",
+        "en": "Many people are waiting at the stop.",
+        "zh": "车站有很多人在等车。",
+        "ar": "ينتظر كثير من الناس في المحطة.",
+        "es": "Hay mucha gente esperando en la parada.",
+        "pt": "Está muita gente à espera na paragem."
+      }
+    },
+    {
+      "id": "cm18_2002",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Η γιατρός έχει ___ υπομονή.",
+      "correct": "πολλή",
+      "wrong": [
+        "πολύ",
+        "πολύς",
+        "πολλές"
+      ],
+      "typed": true,
+      "accepted": [
+        "πολλή"
+      ],
+      "translations": {
+        "ru": "У врача много терпения.",
+        "en": "The doctor has a lot of patience.",
+        "zh": "这位女医生很有耐心。",
+        "ar": "الطبيبة صبورة جدًا.",
+        "es": "La médica tiene mucha paciencia.",
+        "pt": "A médica tem muita paciência."
+      }
+    },
+    {
+      "id": "cm18_2003",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Χρειάζομαι ___ νερό μετά τη δουλειά.",
+      "correct": "πολύ",
+      "wrong": [
+        "πολλή",
+        "πολύς",
+        "πολλά"
+      ],
+      "typed": false,
+      "accepted": [
+        "πολύ"
+      ],
+      "translations": {
+        "ru": "После работы мне нужно много воды.",
+        "en": "I need a lot of water after work.",
+        "zh": "工作后我需要喝很多水。",
+        "ar": "أحتاج إلى كثير من الماء بعد العمل.",
+        "es": "Necesito mucha agua después del trabajo.",
+        "pt": "Preciso de muita água depois do trabalho."
+      }
+    },
+    {
+      "id": "cm18_2004",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Το μωρό είναι ___ ήσυχο σήμερα.",
+      "correct": "πολύ",
+      "wrong": [
+        "πολλή",
+        "πολύς",
+        "πολλοί"
+      ],
+      "typed": true,
+      "accepted": [
+        "πολύ"
+      ],
+      "translations": {
+        "ru": "Сегодня малыш очень спокойный.",
+        "en": "The baby is very quiet today.",
+        "zh": "宝宝今天很安静。",
+        "ar": "الرضيع هادئ جدًا اليوم.",
+        "es": "El bebé está muy tranquilo hoy.",
+        "pt": "O bebé está muito sossegado hoje."
+      }
+    },
+    {
+      "id": "cm18_2005",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Βλέπω ___ ανθρώπους στην πλατεία.",
+      "correct": "πολλούς",
+      "wrong": [
+        "πολλοί",
+        "πολύς",
+        "πολλή"
+      ],
+      "typed": false,
+      "accepted": [
+        "πολλούς"
+      ],
+      "translations": {
+        "ru": "Я вижу много людей на площади.",
+        "en": "I see many people in the square.",
+        "zh": "我看到广场上有很多人。",
+        "ar": "أرى كثيرًا من الناس في الساحة.",
+        "es": "Veo a muchas personas en la plaza.",
+        "pt": "Vejo muitas pessoas na praça."
+      }
+    },
+    {
+      "id": "cm18_2006",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Στο γραφείο υπάρχουν ___ καρέκλες.",
+      "correct": "πολλές",
+      "wrong": [
+        "πολλή",
+        "πολλοί",
+        "πολλά"
+      ],
+      "typed": true,
+      "accepted": [
+        "πολλές"
+      ],
+      "translations": {
+        "ru": "В офисе много стульев.",
+        "en": "There are many chairs in the office.",
+        "zh": "办公室里有很多椅子。",
+        "ar": "توجد كراسٍ كثيرة في المكتب.",
+        "es": "Hay muchas sillas en la oficina.",
+        "pt": "Há muitas cadeiras no escritório."
+      }
+    },
+    {
+      "id": "cm18_2007",
+      "chapter": 18,
+      "page": 253,
+      "objective": "adverb_comparison",
+      "prompt": "Σήμερα ακούω ___ από χτες. (καλά, συγκριτικός)",
+      "correct": "καλύτερα",
+      "wrong": [
+        "καλύτερος",
+        "καλύτερη",
+        "καλύτερο"
+      ],
+      "typed": false,
+      "accepted": [
+        "καλύτερα",
+        "πιο καλά"
+      ],
+      "translations": {
+        "ru": "Сегодня я слышу лучше, чем вчера.",
+        "en": "Today I hear better than yesterday.",
+        "zh": "我今天比昨天听得更清楚。",
+        "ar": "أسمع اليوم أفضل من أمس.",
+        "es": "Hoy oigo mejor que ayer.",
+        "pt": "Hoje ouço melhor do que ontem."
+      }
+    },
+    {
+      "id": "cm18_2008",
+      "chapter": 18,
+      "page": 253,
+      "objective": "adverb_comparison",
+      "prompt": "Με αυτόν τον θόρυβο κοιμάμαι ___. (άσχημα, συγκριτικός)",
+      "correct": "χειρότερα",
+      "wrong": [
+        "χειρότερος",
+        "χειρότερη",
+        "χειρότερο"
+      ],
+      "typed": true,
+      "accepted": [
+        "χειρότερα",
+        "πιο άσχημα"
+      ],
+      "translations": {
+        "ru": "Из-за этого шума я сплю хуже.",
+        "en": "With this noise I sleep worse.",
+        "zh": "有这种噪声，我睡得更差。",
+        "ar": "أنام بصورة أسوأ مع هذا الضجيج.",
+        "es": "Con este ruido duermo peor.",
+        "pt": "Com este barulho durmo pior."
+      }
+    },
+    {
+      "id": "cm18_2009",
+      "chapter": 18,
+      "page": 253,
+      "objective": "adverb_comparison",
+      "prompt": "Φέτος περπατάμε ___ από πέρσι. (πολύ, συγκριτικός)",
+      "correct": "περισσότερο",
+      "wrong": [
+        "περισσότεροι",
+        "περισσότερες",
+        "πολλούς"
+      ],
+      "typed": false,
+      "accepted": [
+        "περισσότερο",
+        "πιο πολύ"
+      ],
+      "translations": {
+        "ru": "В этом году мы ходим пешком больше, чем в прошлом.",
+        "en": "This year we walk more than last year.",
+        "zh": "今年我们比去年步行更多。",
+        "ar": "نمشي هذا العام أكثر من العام الماضي.",
+        "es": "Este año caminamos más que el año pasado.",
+        "pt": "Este ano caminhamos mais do que no ano passado."
+      }
+    },
+    {
+      "id": "cm18_2010",
+      "chapter": 18,
+      "page": 253,
+      "objective": "adverb_comparison",
+      "prompt": "Τώρα δουλεύω ___ από πριν. (λίγο, συγκριτικός)",
+      "correct": "λιγότερο",
+      "wrong": [
+        "λιγότεροι",
+        "λιγότερες",
+        "λίγους"
+      ],
+      "typed": true,
+      "accepted": [
+        "λιγότερο",
+        "πιο λίγο"
+      ],
+      "translations": {
+        "ru": "Теперь я работаю меньше, чем раньше.",
+        "en": "Now I work less than before.",
+        "zh": "我现在比以前工作得少了。",
+        "ar": "أعمل الآن أقل من السابق.",
+        "es": "Ahora trabajo menos que antes.",
+        "pt": "Agora trabalho menos do que antes."
+      }
+    },
+    {
+      "id": "cm18_2011",
+      "chapter": 18,
+      "page": 256,
+      "objective": "real_conditions",
+      "prompt": "Αν ___ αύριο, θα πάρουμε το λεωφορείο. (βρέχω, μελλοντικό γεγονός)",
+      "correct": "βρέξει",
+      "wrong": [
+        "θα βρέξει",
+        "βρέξαμε",
+        "βρέξουν"
+      ],
+      "typed": false,
+      "accepted": [
+        "βρέξει"
+      ],
+      "translations": {
+        "ru": "Если завтра пойдёт дождь, мы поедем на автобусе.",
+        "en": "If it rains tomorrow, we will take the bus.",
+        "zh": "如果明天下雨，我们就坐公交车。",
+        "ar": "إذا أمطرت غدًا فسنستقل الحافلة.",
+        "es": "Si llueve mañana, cogeremos el autobús.",
+        "pt": "Se chover amanhã, vamos apanhar o autocarro."
+      }
+    },
+    {
+      "id": "cm18_2012",
+      "chapter": 18,
+      "page": 256,
+      "objective": "real_conditions",
+      "prompt": "Αν ___ τα κλειδιά, θα σου τηλεφωνήσω. (εγώ, βρίσκω, μελλοντικό γεγονός)",
+      "correct": "βρω",
+      "wrong": [
+        "θα βρω",
+        "βρεις",
+        "βρήκαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "βρω"
+      ],
+      "translations": {
+        "ru": "Если я найду ключи, я тебе позвоню.",
+        "en": "If I find the keys, I will phone you.",
+        "zh": "如果我找到钥匙，就会给你打电话。",
+        "ar": "إذا وجدتُ المفاتيح فسأتصل بك.",
+        "es": "Si encuentro las llaves, te llamaré.",
+        "pt": "Se encontrar as chaves, telefono-te."
+      }
+    },
+    {
+      "id": "cm18_2013",
+      "chapter": 18,
+      "page": 256,
+      "objective": "real_conditions",
+      "prompt": "Αν τελειώσεις νωρίς, ___ το φως. (εσύ, κλείνω, απλή προστακτική)",
+      "correct": "κλείσε",
+      "wrong": [
+        "κλείσεις",
+        "κλείστε",
+        "έκλεισες"
+      ],
+      "typed": false,
+      "accepted": [
+        "κλείσε"
+      ],
+      "translations": {
+        "ru": "Если закончишь рано, выключи свет.",
+        "en": "If you finish early, turn off the light.",
+        "zh": "如果你早完成，就把灯关掉。",
+        "ar": "إذا انتهيت مبكرًا فأطفئ الضوء.",
+        "es": "Si terminas temprano, apaga la luz.",
+        "pt": "Se acabares cedo, apaga a luz."
+      }
+    },
+    {
+      "id": "cm18_2014",
+      "chapter": 18,
+      "page": 257,
+      "objective": "real_conditions",
+      "prompt": "Αν ___ αργά, μη μας περιμένετε. (εμείς, φτάνω, μελλοντικό γεγονός)",
+      "correct": "φτάσουμε",
+      "wrong": [
+        "θα φτάσουμε",
+        "φτάσετε",
+        "φτάσαμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "φτάσουμε"
+      ],
+      "translations": {
+        "ru": "Если мы приедем поздно, не ждите нас.",
+        "en": "If we arrive late, do not wait for us.",
+        "zh": "如果我们到得晚，你们就别等我们。",
+        "ar": "إذا وصلنا متأخرين فلا تنتظرونا.",
+        "es": "Si llegamos tarde, no nos esperéis.",
+        "pt": "Se chegarmos tarde, não esperem por nós."
+      }
+    },
+    {
+      "id": "cm18_2015",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Στο ράφι υπάρχουν ___ κουτιά.",
+      "correct": "πολλά",
+      "wrong": [
+        "πολλοί",
+        "πολλές",
+        "πολλή"
+      ],
+      "typed": true,
+      "accepted": [
+        "πολλά"
+      ],
+      "translations": {
+        "ru": "На полке много коробок.",
+        "en": "There are many boxes on the shelf.",
+        "zh": "架子上有很多盒子。",
+        "ar": "توجد علب كثيرة على الرف.",
+        "es": "Hay muchas cajas en la estantería.",
+        "pt": "Há muitas caixas na prateleira."
+      }
+    },
+    {
+      "id": "cm18_2016",
+      "chapter": 18,
+      "page": 252,
+      "objective": "polys_adverb",
+      "prompt": "Σήμερα ___ φοιτητές είναι στο μουσείο.",
+      "correct": "πολλοί",
+      "wrong": [
+        "πολλούς",
+        "πολλές",
+        "πολλά"
+      ],
+      "typed": false,
+      "accepted": [
+        "πολλοί"
+      ],
+      "translations": {
+        "ru": "Сегодня в музее много студентов.",
+        "en": "Many students are at the museum today.",
+        "zh": "今天博物馆里有很多大学生。",
+        "ar": "يوجد طلاب كثيرون في المتحف اليوم.",
+        "es": "Hoy hay muchos estudiantes en el museo.",
+        "pt": "Hoje estão muitos estudantes no museu."
+      }
+    },
+    {
+      "id": "cm19_2001",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Οι ___ είναι στο κάτω μέρος της σελίδας. (η άσκηση)",
+      "correct": "ασκήσεις",
+      "wrong": [
+        "άσκηση",
+        "ασκήσεων",
+        "ασκήσης"
+      ],
+      "typed": false,
+      "accepted": [
+        "ασκήσεις"
+      ],
+      "translations": {
+        "ru": "Упражнения внизу страницы.",
+        "en": "The exercises are at the bottom of the page.",
+        "zh": "练习在页面底部。",
+        "ar": "التمارين في أسفل الصفحة.",
+        "es": "Los ejercicios están al final de la página.",
+        "pt": "Os exercícios estão no fundo da página."
+      }
+    },
+    {
+      "id": "cm19_2002",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Δεν βλέπω τις ___. (η απόδειξη)",
+      "correct": "αποδείξεις",
+      "wrong": [
+        "απόδειξη",
+        "αποδείξεων",
+        "αποδείξης"
+      ],
+      "typed": true,
+      "accepted": [
+        "αποδείξεις"
+      ],
+      "translations": {
+        "ru": "Я не вижу чеки.",
+        "en": "I cannot see the receipts.",
+        "zh": "我看不到收据。",
+        "ar": "لا أرى الإيصالات.",
+        "es": "No veo los recibos.",
+        "pt": "Não vejo os recibos."
+      }
+    },
+    {
+      "id": "cm19_2003",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Το πρόγραμμα των ___ άλλαξε. (η επίσκεψη)",
+      "correct": "επισκέψεων",
+      "wrong": [
+        "επισκέψεις",
+        "επίσκεψης",
+        "επισκέψης"
+      ],
+      "typed": false,
+      "accepted": [
+        "επισκέψεων"
+      ],
+      "translations": {
+        "ru": "Расписание посещений изменилось.",
+        "en": "The schedule of visits changed.",
+        "zh": "探访时间表变了。",
+        "ar": "تغير جدول الزيارات.",
+        "es": "El horario de visitas cambió.",
+        "pt": "O horário das visitas mudou."
+      }
+    },
+    {
+      "id": "cm19_2004",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Η σειρά των ___ είναι σωστή. (η ερώτηση)",
+      "correct": "ερωτήσεων",
+      "wrong": [
+        "ερωτήσεις",
+        "ερώτησης",
+        "ερώτησεων"
+      ],
+      "typed": true,
+      "accepted": [
+        "ερωτήσεων"
+      ],
+      "translations": {
+        "ru": "Порядок вопросов правильный.",
+        "en": "The order of the questions is correct.",
+        "zh": "问题的顺序是正确的。",
+        "ar": "ترتيب الأسئلة صحيح.",
+        "es": "El orden de las preguntas es correcto.",
+        "pt": "A ordem das perguntas está correta."
+      }
+    },
+    {
+      "id": "cm19_2005",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Περιμένω την απάντηση της ___. (η διεύθυνση)",
+      "correct": "διεύθυνσης",
+      "wrong": [
+        "διευθύνσεις",
+        "διευθύνσεων",
+        "διεύθυνση"
+      ],
+      "typed": false,
+      "accepted": [
+        "διεύθυνσης"
+      ],
+      "translations": {
+        "ru": "Я жду ответа руководства.",
+        "en": "I am waiting for the management’s reply.",
+        "zh": "我在等管理部门的答复。",
+        "ar": "أنتظر رد الإدارة.",
+        "es": "Espero la respuesta de la dirección.",
+        "pt": "Espero a resposta da direção."
+      }
+    },
+    {
+      "id": "cm19_2006",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Ο αριθμός των ___ είναι μεγάλος. (η αίτηση)",
+      "correct": "αιτήσεων",
+      "wrong": [
+        "αιτήσεις",
+        "αίτησης",
+        "αίτησεων"
+      ],
+      "typed": true,
+      "accepted": [
+        "αιτήσεων"
+      ],
+      "translations": {
+        "ru": "Количество заявлений большое.",
+        "en": "The number of applications is large.",
+        "zh": "申请数量很多。",
+        "ar": "عدد الطلبات كبير.",
+        "es": "El número de solicitudes es elevado.",
+        "pt": "O número de requerimentos é elevado."
+      }
+    },
+    {
+      "id": "cm19_2007",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Διαβάζω τις ___ σου. (η σκέψη)",
+      "correct": "σκέψεις",
+      "wrong": [
+        "σκέψης",
+        "σκέψεων",
+        "σκέψη"
+      ],
+      "typed": false,
+      "accepted": [
+        "σκέψεις"
+      ],
+      "translations": {
+        "ru": "Я читаю твои мысли.",
+        "en": "I read your thoughts.",
+        "zh": "我读着你的想法。",
+        "ar": "أقرأ أفكارك.",
+        "es": "Leo tus pensamientos.",
+        "pt": "Leio os teus pensamentos."
+      }
+    },
+    {
+      "id": "cm19_2008",
+      "chapter": 19,
+      "page": 272,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Το νόημα αυτών των ___ είναι απλό. (η λέξη)",
+      "correct": "λέξεων",
+      "wrong": [
+        "λέξεις",
+        "λέξης",
+        "λέξη"
+      ],
+      "typed": true,
+      "accepted": [
+        "λέξεων"
+      ],
+      "translations": {
+        "ru": "Смысл этих слов прост.",
+        "en": "The meaning of these words is simple.",
+        "zh": "这些词的意思很简单。",
+        "ar": "معنى هذه الكلمات بسيط.",
+        "es": "El significado de estas palabras es sencillo.",
+        "pt": "O significado destas palavras é simples."
+      }
+    },
+    {
+      "id": "cm19_2009",
+      "chapter": 19,
+      "page": 269,
+      "objective": "reporting_clauses",
+      "prompt": "Μεταφέρω τη δήλωση «Το γραφείο κλείνει στις δύο». Ξέρω ___ το γραφείο κλείνει στις δύο.",
+      "correct": "ότι",
+      "wrong": [
+        "αν",
+        "πού",
+        "πότε"
+      ],
+      "typed": false,
+      "accepted": [
+        "ότι",
+        "πως"
+      ],
+      "translations": {
+        "ru": "Я знаю, что офис закрывается в два.",
+        "en": "I know that the office closes at two.",
+        "zh": "我知道办公室两点关门。",
+        "ar": "أعرف أن المكتب يغلق في الثانية.",
+        "es": "Sé que la oficina cierra a las dos.",
+        "pt": "Sei que o escritório fecha às duas."
+      },
+      "fullSentence": "Ξέρω ότι το γραφείο κλείνει στις δύο."
+    },
+    {
+      "id": "cm19_2010",
+      "chapter": 19,
+      "page": 269,
+      "objective": "reporting_clauses",
+      "prompt": "Μεταφέρω τη δήλωση «Η αίτηση είναι έτοιμη». Η υπάλληλος είπε ___ η αίτηση είναι έτοιμη.",
+      "correct": "ότι",
+      "wrong": [
+        "αν",
+        "πού",
+        "πότε"
+      ],
+      "typed": true,
+      "accepted": [
+        "ότι",
+        "πως"
+      ],
+      "translations": {
+        "ru": "Сотрудница сказала, что заявление готово.",
+        "en": "The clerk said that the application is ready.",
+        "zh": "女职员说申请已经准备好了。",
+        "ar": "قالت الموظفة إن الطلب جاهز.",
+        "es": "La empleada dijo que la solicitud está lista.",
+        "pt": "A funcionária disse que o requerimento está pronto."
+      },
+      "fullSentence": "Η υπάλληλος είπε ότι η αίτηση είναι έτοιμη."
+    },
+    {
+      "id": "cm19_2011",
+      "chapter": 19,
+      "page": 269,
+      "objective": "reporting_clauses",
+      "prompt": "Μεταφέρω τη δήλωση «Το λεωφορείο έχει καθυστέρηση». Νομίζω ___ το λεωφορείο έχει καθυστέρηση.",
+      "correct": "πως",
+      "wrong": [
+        "πώς",
+        "αν",
+        "πού"
+      ],
+      "typed": false,
+      "accepted": [
+        "πως",
+        "ότι"
+      ],
+      "translations": {
+        "ru": "Думаю, что автобус задерживается.",
+        "en": "I think that the bus is delayed.",
+        "zh": "我觉得公交车晚点了。",
+        "ar": "أظن أن الحافلة متأخرة.",
+        "es": "Creo que el autobús va con retraso.",
+        "pt": "Acho que o autocarro está atrasado."
+      },
+      "fullSentence": "Νομίζω πως το λεωφορείο έχει καθυστέρηση.",
+      "tips": {
+        "ru": "Здесь передаётся утверждение, поэтому πως без ударения означает «что». Можно также написать ότι. πώς с ударением означает «как».",
+        "en": "This reports a statement, so unaccented πως means “that”. Ότι is also valid. Accented πώς means “how”.",
+        "zh": "这里转述的是陈述内容，所以用不带重音的 πως，也可以用 ότι。带重音的 πώς 表示“怎样”。",
+        "ar": "هنا ننقل خبرًا، لذا تعني πως بلا نبر «أنّ». ويصح أيضًا ότι. أما πώς المنبورة فتعني «كيف».",
+        "es": "Se transmite una afirmación: πως sin acento significa «que». También vale ότι. Πώς con acento significa «cómo».",
+        "pt": "Transmite-se uma afirmação: πως sem acento significa «que». Ότι também é válido. Πώς com acento significa «como»."
+      }
+    },
+    {
+      "id": "cm19_2012",
+      "chapter": 19,
+      "page": 269,
+      "objective": "reporting_clauses",
+      "prompt": "Ρωτάω τον τρόπο: Δεν ξέρω ___ λειτουργεί αυτό το μηχάνημα.",
+      "correct": "πώς",
+      "wrong": [
+        "πως",
+        "ότι",
+        "ποιος"
+      ],
+      "typed": true,
+      "accepted": [
+        "πώς"
+      ],
+      "translations": {
+        "ru": "Я не знаю, как работает этот аппарат.",
+        "en": "I do not know how this machine works.",
+        "zh": "我不知道这台机器怎么运作。",
+        "ar": "لا أعرف كيف يعمل هذا الجهاز.",
+        "es": "No sé cómo funciona esta máquina.",
+        "pt": "Não sei como funciona esta máquina."
+      },
+      "fullSentence": "Δεν ξέρω πώς λειτουργεί αυτό το μηχάνημα.",
+      "tips": {
+        "ru": "Речь о способе работы аппарата: «как он работает». Поэтому нужно вопросительное πώς с ударением, а не союз πως.",
+        "en": "The question is about the way the machine works: “how it works”. Use accented interrogative πώς, not the conjunction πως.",
+        "zh": "问的是机器运作的方式，即“它怎样工作”。因此用带重音的疑问词 πώς，不用连词 πως。",
+        "ar": "السؤال عن طريقة عمل الجهاز: «كيف يعمل». لذلك نحتاج πώς الاستفهامية المنبورة، لا أداة الربط πως.",
+        "es": "Se pregunta por el modo de funcionar: «cómo funciona». Usa el interrogativo πώς con acento, no la conjunción πως.",
+        "pt": "Pergunta-se pelo modo de funcionamento: «como funciona». Usa πώς interrogativo com acento, não a conjunção πως."
+      }
+    },
+    {
+      "id": "cm20_2001",
+      "chapter": 20,
+      "page": 281,
+      "objective": "imperative_clitics",
+      "prompt": "Θέλω να εξηγήσεις σε εμένα το πρόβλημα. ___ το πρόβλημα. (εσύ, απλή προστακτική)",
+      "correct": "Εξήγησέ μου",
+      "wrong": [
+        "Εξήγησε μου",
+        "Μου εξήγησε",
+        "Εξηγήστε μου"
+      ],
+      "typed": true,
+      "accepted": [
+        "Εξήγησέ μου"
+      ],
+      "translations": {
+        "ru": "Объясни мне проблему.",
+        "en": "Explain the problem to me.",
+        "zh": "向我解释一下这个问题。",
+        "ar": "اشرح لي المشكلة.",
+        "es": "Explícame el problema.",
+        "pt": "Explica-me o problema."
+      },
+      "fullSentence": "Εξήγησέ μου το πρόβλημα.",
+      "tips": {
+        "ru": "У «εξήγησε» ударение на третьем слоге от конца. С кратким местоимением после глагола добавляется второе ударение: «εξήγησέ μου».",
+        "en": "“εξήγησε” is stressed on the third-last syllable. Before the following short pronoun, it gains a second accent: “εξήγησέ μου”.",
+        "zh": "“εξήγησε”的重音在倒数第三音节；后接弱读代词时，要加第二个重音：“εξήγησέ μου”。",
+        "ar": "يقع نبر «εξήγησε» على المقطع الثالث من النهاية. قبل الضمير القصير التالي تضاف علامة نبر ثانية: «εξήγησέ μου».",
+        "es": "«εξήγησε» es esdrújula. Ante el pronombre átono posterior recibe un segundo acento: «εξήγησέ μου».",
+        "pt": "«εξήγησε» tem o acento na antepenúltima sílaba. Antes do pronome átono seguinte recebe um segundo acento: «εξήγησέ μου»."
+      }
+    },
+    {
+      "id": "cm20_2002",
+      "chapter": 20,
+      "page": 280,
+      "objective": "real_conditions",
+      "prompt": "Αν ___ ελεύθερο τραπέζι, θα καθίσουμε έξω. (εμείς, βρίσκω, μελλοντικό γεγονός)",
+      "correct": "βρούμε",
+      "wrong": [
+        "θα βρούμε",
+        "βρείτε",
+        "βρήκαμε"
+      ],
+      "typed": false,
+      "accepted": [
+        "βρούμε"
+      ],
+      "translations": {
+        "ru": "Если мы найдём свободный столик, мы сядем снаружи.",
+        "en": "If we find a free table, we will sit outside.",
+        "zh": "如果找到空桌，我们就坐外面。",
+        "ar": "إذا وجدنا طاولة خالية فسنجلس في الخارج.",
+        "es": "Si encontramos una mesa libre, nos sentaremos fuera.",
+        "pt": "Se encontrarmos uma mesa livre, sentamo-nos lá fora."
+      }
+    },
+    {
+      "id": "cm20_2003",
+      "chapter": 20,
+      "page": 279,
+      "objective": "noun_si_xi_psi",
+      "prompt": "Οι ημερομηνίες των ___ είναι στον πίνακα. (η εξέταση)",
+      "correct": "εξετάσεων",
+      "wrong": [
+        "εξετάσεις",
+        "εξέτασης",
+        "εξέτασεων"
+      ],
+      "typed": true,
+      "accepted": [
+        "εξετάσεων"
+      ],
+      "translations": {
+        "ru": "Даты экзаменов на доске.",
+        "en": "The exam dates are on the board.",
+        "zh": "考试日期在黑板上。",
+        "ar": "مواعيد الامتحانات على اللوح.",
+        "es": "Las fechas de los exámenes están en la pizarra.",
+        "pt": "As datas dos exames estão no quadro."
+      }
+    },
+    {
+      "id": "cm20_2004",
+      "chapter": 20,
+      "page": 280,
+      "objective": "polys_adverb",
+      "prompt": "Η διαδρομή ήταν ___ πιο εύκολη σήμερα.",
+      "correct": "πολύ",
+      "wrong": [
+        "πολλή",
+        "πολλές",
+        "πολύς"
+      ],
+      "typed": false,
+      "accepted": [
+        "πολύ"
+      ],
+      "translations": {
+        "ru": "Сегодня дорога была намного легче.",
+        "en": "The journey was much easier today.",
+        "zh": "今天的路程轻松多了。",
+        "ar": "كانت الرحلة أسهل بكثير اليوم.",
+        "es": "El trayecto fue mucho más fácil hoy.",
+        "pt": "O percurso foi muito mais fácil hoje."
+      }
+    },
+    {
+      "id": "cm20_2005",
+      "chapter": 20,
+      "page": 281,
+      "objective": "subjunctive_subjects",
+      "prompt": "Ο φίλος μου θέλει ___ εγώ μαζί του. (πηγαίνω, απλή υποτακτική)",
+      "correct": "να πάω",
+      "wrong": [
+        "να πάει",
+        "να πας",
+        "να πάμε"
+      ],
+      "typed": true,
+      "accepted": [
+        "να πάω"
+      ],
+      "translations": {
+        "ru": "Мой друг хочет, чтобы я пошёл с ним.",
+        "en": "My friend wants me to go with him.",
+        "zh": "我的朋友想让我跟他一起去。",
+        "ar": "صديقي يريدني أن أذهب معه.",
+        "es": "Mi amigo quiere que vaya con él.",
+        "pt": "O meu amigo quer que eu vá com ele."
+      }
+    },
+    {
+      "id": "cm20_2006",
+      "chapter": 20,
+      "page": 287,
+      "objective": "reporting_clauses",
+      "prompt": "Μεταφέρω τη δήλωση «Τα χαρτιά είναι έτοιμα». Μας είπαν ___ τα χαρτιά είναι έτοιμα.",
+      "correct": "ότι",
+      "wrong": [
+        "αν",
+        "πού",
+        "πότε"
+      ],
+      "typed": false,
+      "accepted": [
+        "ότι",
+        "πως"
+      ],
+      "translations": {
+        "ru": "Нам сказали, что документы готовы.",
+        "en": "They told us that the papers are ready.",
+        "zh": "他们告诉我们文件已经准备好了。",
+        "ar": "قالوا لنا إن الأوراق جاهزة.",
+        "es": "Nos dijeron que los documentos están listos.",
+        "pt": "Disseram-nos que os documentos estão prontos."
+      },
+      "fullSentence": "Μας είπαν ότι τα χαρτιά είναι έτοιμα."
+    }
+  ]
+}

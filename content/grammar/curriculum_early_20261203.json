@@ -1,0 +1,3549 @@
+{
+  "version": 1,
+  "objectives": {
+    "early_be": {
+      "chapter": 1,
+      "titles": {
+        "ru": "Лицо и форма είμαι",
+        "en": "Subjects and είμαι",
+        "zh": "主语与 είμαι",
+        "ar": "الفاعل وصيغ είμαι",
+        "es": "El sujeto y είμαι",
+        "pt": "O sujeito e είμαι"
+      },
+      "rule": {
+        "ru": "Форма είμαι зависит от того, о ком говорим: εγώ — είμαι, εσύ — είσαι, αυτός/αυτή/αυτό — είναι, εμείς — είμαστε, εσείς — είστε/είσαστε, αυτοί/αυτές/αυτά — είναι. Вежливое обращение к одному человеку использует εσείς.",
+        "en": "Match είμαι to its subject: εγώ — είμαι, εσύ — είσαι, αυτός/αυτή/αυτό — είναι, εμείς — είμαστε, εσείς — είστε/είσαστε, αυτοί/αυτές/αυτά — είναι. Polite address to one person uses εσείς.",
+        "zh": "είμαι 的形式随主语变化：εγώ—είμαι，εσύ—είσαι，αυτός/αυτή/αυτό—είναι，εμείς—είμαστε，εσείς—είστε/είσαστε，αυτοί/αυτές/αυτά—είναι。礼貌地称呼一个人也用 εσείς。",
+        "ar": "تتغير صيغة είμαι بحسب الفاعل: εγώ—είμαι، εσύ—είσαι، αυτός/αυτή/αυτό—είναι، εμείς—είμαστε، εσείς—είστε/είσαστε، αυτοί/αυτές/αυτά—είναι. ويُستعمل εσείς أيضاً لمخاطبة شخص واحد باحترام.",
+        "es": "La forma de είμαι depende del sujeto: εγώ—είμαι, εσύ—είσαι, αυτός/αυτή/αυτό—είναι, εμείς—είμαστε, εσείς—είστε/είσαστε, αυτοί/αυτές/αυτά—είναι. Para dirigirse con respeto a una persona se usa εσείς.",
+        "pt": "A forma de είμαι depende do sujeito: εγώ—είμαι, εσύ—είσαι, αυτός/αυτή/αυτό—είναι, εμείς—είμαστε, εσείς—είστε/είσαστε, αυτοί/αυτές/αυτά—είναι. Para tratar uma pessoa com respeito usa-se εσείς."
+      }
+    },
+    "early_who": {
+      "chapter": 3,
+      "titles": {
+        "ru": "Кто: ποιος, ποια, ποιο",
+        "en": "Who: ποιος, ποια, ποιο",
+        "zh": "谁：ποιος、ποια、ποιο",
+        "ar": "من: ποιος، ποια، ποιο",
+        "es": "Quién: ποιος, ποια, ποιο",
+        "pt": "Quem: ποιος, ποια, ποιο"
+      },
+      "rule": {
+        "ru": "В вопросе о человеке или ребёнке форма ποιος согласуется с грамматическим родом: мужской ποιος, женский ποια, средний ποιο. У слова παιδί средний род независимо от пола ребёнка.",
+        "en": "In a question about a person or child, ποιος agrees with grammatical gender: masculine ποιος, feminine ποια, neuter ποιο. The noun παιδί is neuter regardless of the child’s sex.",
+        "zh": "询问某个人或孩子时，ποιος 按语法性别变化：阳性 ποιος，阴性 ποια，中性 ποιο。παιδί 无论指男孩还是女孩都是中性名词。",
+        "ar": "يتبع اسم الاستفهام الجنس النحوي: ποιος للمذكر، وποια للمؤنث، وποιο للمحايد. كلمة παιδί محايدة نحوياً مهما كان جنس الطفل.",
+        "es": "El interrogativo concuerda con el género gramatical: ποιος en masculino, ποια en femenino y ποιο en neutro. παιδί es neutro, sea niño o niña.",
+        "pt": "O interrogativo concorda com o género gramatical: ποιος no masculino, ποια no feminino e ποιο no neutro. παιδί é neutro, quer se trate de um menino ou de uma menina."
+      }
+    },
+    "early_object_article_pronoun": {
+      "chapter": 4,
+      "titles": {
+        "ru": "Артикль и местоимение перед глаголом",
+        "en": "Articles and object pronouns",
+        "zh": "冠词与宾语代词",
+        "ar": "أدوات التعريف وضمائر المفعول",
+        "es": "Artículos y pronombres de objeto",
+        "pt": "Artigos e pronomes de objeto"
+      },
+      "rule": {
+        "ru": "Артикль сопровождает существительное; краткое местоимение заменяет известное дополнение. Существительное может стоять после глагола, а в этих предложениях в настоящем времени τον/την/το как местоимение ставится перед глаголом, после δεν. Род выбираем по заменяемому существительному.",
+        "en": "An article accompanies a noun; a weak pronoun replaces an already known object. The noun may follow the verb, but in these present-tense statements pronominal τον/την/το comes before the verb and after δεν. Match the pronoun to the replaced noun’s gender.",
+        "zh": "冠词和名词一起使用；弱式代词替代已知的宾语。名词可在动词后，但在这些现在时陈述句中，用作代词的 τον/την/το 放在动词前、δεν 后，并与被替代名词的性一致。",
+        "ar": "ترافق أداة التعريف الاسم، أما الضمير القصير فيحل محل مفعول معروف. قد يأتي الاسم بعد الفعل، لكن في هذه الجمل الخبرية في المضارع تسبق الضمائر τον/την/το الفعل وتأتي بعد δεν. اختَر الجنس وفق الاسم المستبدل.",
+        "es": "El artículo acompaña al sustantivo; el pronombre átono sustituye a un objeto ya conocido. El sustantivo puede ir detrás del verbo, pero en estas oraciones en presente el pronombre τον/την/το va delante del verbo y después de δεν. Concuerda con el género del sustantivo sustituido.",
+        "pt": "O artigo acompanha o nome; o pronome átono substitui um objeto já conhecido. O nome pode vir depois do verbo, mas nestas frases no presente os pronomes τον/την/το vêm antes do verbo e depois de δεν. Concordam com o género do nome substituído."
+      }
+    },
+    "shopping_definiteness": {
+      "chapter": 8,
+      "titles": {
+        "ru": "Определённый и неопределённый артикль",
+        "en": "Definite and indefinite articles",
+        "zh": "定冠词与不定冠词",
+        "ar": "أدوات التعريف والتنكير",
+        "es": "Artículos definidos e indefinidos",
+        "pt": "Artigos definidos e indefinidos"
+      },
+      "rule": {
+        "ru": "Определённый артикль указывает на известный или выделенный предмет; неопределённый — на один предмет без такой идентификации. Согласуй артикль с родом и падежом: ο/τον, η/την, το; ένας/έναν, μία, ένα. В этих заданиях требуемый тип артикля указан явно.",
+        "en": "A definite article identifies a known or singled-out item; an indefinite article introduces one item without that identification. Match gender and case: ο/τον, η/την, το; ένας/έναν, μία, ένα. These tasks explicitly name the required article type.",
+        "zh": "定冠词指已知或特指的事物；不定冠词引入尚未如此确定的一个事物。须考虑性和格：ο/τον、η/την、το；ένας/έναν、μία、ένα。这组题会明确要求哪类冠词。",
+        "ar": "تشير أداة التعريف إلى شيء معروف أو محدد، وأداة التنكير إلى شيء واحد غير محدد بهذه الطريقة. راعِ الجنس والحالة: ο/τον، η/την، το؛ ένας/έναν، μία، ένα. تحدد هذه الأسئلة نوع الأداة المطلوب صراحة.",
+        "es": "El artículo definido señala algo conocido o identificado; el indefinido presenta un elemento sin identificarlo así. Respeta género y caso: ο/τον, η/την, το; ένας/έναν, μία, ένα. Aquí se indica expresamente el tipo de artículo pedido.",
+        "pt": "O artigo definido identifica algo conhecido ou especificado; o indefinido apresenta um elemento sem essa identificação. Respeita o género e o caso: ο/τον, η/την, το; ένας/έναν, μία, ένα. Aqui indica-se expressamente o tipo de artigo pedido."
+      }
+    },
+    "shopping_plural_case": {
+      "chapter": 8,
+      "titles": {
+        "ru": "Множественное число: субъект и объект",
+        "en": "Plural subjects and objects",
+        "zh": "复数主语与宾语",
+        "ar": "الفاعل والمفعول في الجمع",
+        "es": "Sujetos y objetos en plural",
+        "pt": "Sujeitos e objetos no plural"
+      },
+      "rule": {
+        "ru": "Во множественном числе именительный артикль мужского и женского рода — οι. Для прямого дополнения нужны τους в мужском и τις в женском. Средний род сохраняет τα. У мужских существительных на -ος форма -οι меняется на -ους.",
+        "en": "Masculine and feminine plural subjects use οι. Direct objects use masculine τους and feminine τις; neuter keeps τα. Masculine nouns in -ος change plural -οι to -ους in the accusative.",
+        "zh": "阳性、阴性复数主语的冠词是 οι；直接宾语分别用 τους 和 τις，中性仍用 τα。以 -ος 结尾的阳性名词，复数主格 -οι 在宾格变为 -ους。",
+        "ar": "يستعمل الفاعل في جمع المذكر والمؤنث οι. ويستعمل المفعول المباشر τους للمذكر وτις للمؤنث، بينما يبقى المحايد τα. تتحول نهاية جمع الاسم المذكر من -οι إلى -ους في النصب.",
+        "es": "Los sujetos plurales masculinos y femeninos llevan οι. Los objetos directos llevan τους en masculino y τις en femenino; el neutro conserva τα. En los masculinos en -ος, el plural -οι pasa a -ους en acusativo.",
+        "pt": "Os sujeitos plurais masculinos e femininos usam οι. Os objetos diretos usam τους no masculino e τις no feminino; o neutro mantém τα. Nos nomes masculinos em -ος, o plural -οι passa a -ους no acusativo."
+      }
+    },
+    "shopping_numeral_gender": {
+      "chapter": 8,
+      "titles": {
+        "ru": "Род числительных «три» и «четыре»",
+        "en": "Gender of three and four",
+        "zh": "数词三和四的性别变化",
+        "ar": "جنس العددين ثلاثة وأربعة",
+        "es": "Género de tres y cuatro",
+        "pt": "Género de três e quatro"
+      },
+      "rule": {
+        "ru": "С мужскими и женскими существительными употребляются τρεις и τέσσερις, со средними — τρία и τέσσερα. Числительное согласуется с грамматическим родом, а существительное после этих чисел стоит во множественном числе.",
+        "en": "Masculine and feminine nouns take τρεις and τέσσερις; neuter nouns take τρία and τέσσερα. Match grammatical gender and use a plural noun after these numbers.",
+        "zh": "阳性、阴性名词用 τρεις、τέσσερις；中性名词用 τρία、τέσσερα。按语法性别选择，数词后的名词用复数。",
+        "ar": "يُستعمل τρεις وτέσσερις مع المذكر والمؤنث، وτρία وτέσσερα مع المحايد. اتبع الجنس النحوي، واجعل الاسم بعد هذه الأعداد في الجمع.",
+        "es": "Con sustantivos masculinos y femeninos se usan τρεις y τέσσερις; con neutros, τρία y τέσσερα. El numeral concuerda en género y el sustantivo va en plural.",
+        "pt": "Com nomes masculinos e femininos usam-se τρεις e τέσσερις; com neutros, τρία e τέσσερα. O numeral concorda em género e o nome fica no plural."
+      }
+    },
+    "shopping_quantity_question": {
+      "chapter": 8,
+      "titles": {
+        "ru": "Вопрос о количестве: πόσος",
+        "en": "Asking how much or how many",
+        "zh": "询问数量：πόσος",
+        "ar": "السؤال عن الكمية: πόσος",
+        "es": "Preguntar por cantidades: πόσος",
+        "pt": "Perguntar por quantidades: πόσος"
+      },
+      "rule": {
+        "ru": "Форма вопроса о количестве зависит от рода, числа и роли существительного. С прямым дополнением: πόσο(ν)/πόση/πόσο в единственном, πόσους/πόσες/πόσα во множественном. Для мужского подлежащего во множественном используется πόσοι.",
+        "en": "The quantity question agrees with the noun’s gender, number and role. Direct objects use singular πόσο(ν)/πόση/πόσο or plural πόσους/πόσες/πόσα. Masculine plural subjects use πόσοι.",
+        "zh": "数量疑问词随名词的性、数和句法角色变化。直接宾语单数用 πόσο(ν)/πόση/πόσο，复数用 πόσους/πόσες/πόσα；阳性复数主语用 πόσοι。",
+        "ar": "تتبع صيغة السؤال عن الكمية جنس الاسم وعدده ووظيفته. مع المفعول المفرد نستعمل πόσο(ν)/πόση/πόσο، ومع الجمع πόσους/πόσες/πόσα. وللفاعل المذكر الجمع نستعمل πόσοι.",
+        "es": "La pregunta de cantidad concuerda con el género, número y función del sustantivo. El objeto directo usa πόσο(ν)/πόση/πόσο en singular y πόσους/πόσες/πόσα en plural. El sujeto masculino plural usa πόσοι.",
+        "pt": "A pergunta sobre quantidade concorda com o género, número e função do nome. O objeto direto usa πόσο(ν)/πόση/πόσο no singular e πόσους/πόσες/πόσα no plural. O sujeito masculino plural usa πόσοι."
+      }
+    },
+    "clitic_recipient": {
+      "chapter": 9,
+      "titles": {
+        "ru": "Кому: краткие местоимения при глаголе",
+        "en": "Recipient pronouns before verbs",
+        "zh": "动词前表示接受者的代词",
+        "ar": "ضمائر المتلقي قبل الفعل",
+        "es": "Pronombres del destinatario",
+        "pt": "Pronomes do destinatário"
+      },
+      "rule": {
+        "ru": "μου, σου, του, της, μας, σας, τους перед глаголом могут обозначать получателя или адресата действия. После существительного те же формы обычно выражают принадлежность. Для нескольких получателей любого рода используется τους. Род существительного определяет του/της для одного получателя.",
+        "en": "Before a verb, μου, σου, του, της, μας, σας, τους can identify the recipient or addressee. After a noun, the same forms usually express possession. Plural recipients of any gender take τους; a singular recipient’s noun gender determines του/της.",
+        "zh": "动词前的 μου、σου、του、της、μας、σας、τους 可表示接受者或动作的对象；相同形式在名词后通常表示所属。多个接受者不分性别都用 τους；单个接受者按名词的性选择 του/της。",
+        "ar": "قد تدل μου، σου، του، της، μας، σας، τους قبل الفعل على المتلقي أو المخاطَب. وبعد الاسم تدل الأشكال نفسها عادةً على الملكية. لجماعة من المتلقين من أي جنس نستعمل τους، وللمفرد نختار του/της بحسب الجنس النحوي.",
+        "es": "Delante del verbo, μου, σου, του, της, μας, σας, τους pueden indicar el destinatario. Detrás de un sustantivo, las mismas formas suelen expresar posesión. Para varios destinatarios de cualquier género se usa τους; en singular, el género determina του/της.",
+        "pt": "Antes do verbo, μου, σου, του, της, μας, σας, τους podem indicar o destinatário. Depois de um nome, as mesmas formas costumam expressar posse. Para vários destinatários de qualquer género usa-se τους; no singular, o género determina του/της."
+      }
+    },
+    "likes_fit_suit": {
+      "chapter": 9,
+      "titles": {
+        "ru": "Нравится, идёт, подходит по размеру",
+        "en": "Like, suit and fit",
+        "zh": "喜欢、衬人、大小合适",
+        "ar": "الإعجاب والملاءمة والمقاس",
+        "es": "Gustar, favorecer y quedar de talla",
+        "pt": "Gostar, ficar bem e servir"
+      },
+      "rule": {
+        "ru": "αρέσει выражает предпочтение, πάει — что вещь идёт человеку, κάνει — что подходит по размеру. Глагол согласуется с вещью: единственное αρέσει/πάει/κάνει, множественное αρέσουν/πάνε/κάνουν. μου/σου… указывает человека, а не число вещей. В изучаемой норме с αρέσει говорим μου, а не με: вещь является подлежащим, человек обозначен родительным местоимением.",
+        "en": "αρέσει expresses liking, πάει says an item suits someone, and κάνει says it fits in size. The item controls agreement: singular αρέσει/πάει/κάνει, plural αρέσουν/πάνε/κάνουν. μου/σου… identifies the person, not the number of items. In the standard pattern with αρέσει, use μου rather than με: the thing is the subject and the person is represented by a genitive pronoun.",
+        "zh": "αρέσει 表示喜欢，πάει 表示穿戴起来好看，κάνει 表示尺寸合适。动词随物品的数变化：单数 αρέσει/πάει/κάνει，复数 αρέσουν/πάνε/κάνουν。μου/σου… 指人，不决定物品的数。 在标准 αρέσει 结构中用 μου 而不用 με：物品是主语，人用属格代词表示。",
+        "ar": "تعبر αρέσει عن الإعجاب، وπάει عن أن الشيء يليق بالشخص، وκάνει عن ملاءمة المقاس. يتبع الفعل عدد الأشياء: αρέσει/πάει/κάνει للمفرد وαρέσουν/πάνε/κάνουν للجمع. وتحدد μου/σου… الشخص، لا عدد الأشياء. في الاستعمال المعياري مع αρέσει نستعمل μου لا με: الشيء هو الفاعل، ويُشار إلى الشخص بضمير في حالة المضاف إليه.",
+        "es": "αρέσει expresa gusto, πάει indica que algo favorece y κάνει que queda bien de talla. El verbo concuerda con la prenda: αρέσει/πάει/κάνει en singular y αρέσουν/πάνε/κάνουν en plural. μου/σου… señala a la persona, no el número de prendas. En la construcción estándar con αρέσει se usa μου, no με: la cosa es el sujeto y la persona se expresa mediante un pronombre en genitivo.",
+        "pt": "αρέσει expressa agrado, πάει indica que algo fica bem à pessoa e κάνει que serve no tamanho. O verbo concorda com a peça: αρέσει/πάει/κάνει no singular e αρέσουν/πάνε/κάνουν no plural. μου/σου… identifica a pessoa, não o número de peças. Na construção padrão com αρέσει usa-se μου e não με: a coisa é o sujeito e a pessoa é indicada por um pronome no genitivo."
+      }
+    },
+    "present_omai": {
+      "chapter": 9,
+      "titles": {
+        "ru": "Настоящее время: έρχομαι, χρειάζομαι, βρίσκομαι",
+        "en": "Present forms in -ομαι",
+        "zh": "-ομαι 类动词的现在时",
+        "ar": "المضارع للأفعال المنتهية بـ -ομαι",
+        "es": "El presente de los verbos en -ομαι",
+        "pt": "O presente dos verbos em -ομαι"
+      },
+      "rule": {
+        "ru": "У этой модели окончания настоящего времени: -ομαι, -εσαι, -εται, -όμαστε, -εστε/-όσαστε, -ονται. В первом лице множественного ударение переходит на -όμαστε. Для έρχομαι основа настоящего — ερχ-, для χρειάζομαι — χρειάζ-, для βρίσκομαι — βρίσκ-. Окончание -ομαι само по себе не означает пассивный смысл.",
+        "en": "This pattern uses -ομαι, -εσαι, -εται, -όμαστε, -εστε/-όσαστε, -ονται in the present. First-person plural stresses -όμαστε. The present stems are ερχ-, χρειάζ- and βρίσκ-. An ending in -ομαι does not by itself imply passive meaning.",
+        "zh": "这类现在时词尾为 -ομαι、-εσαι、-εται、-όμαστε、-εστε/-όσαστε、-ονται。第一人称复数的重音在 -όμαστε。三个现在时词干分别是 ερχ-、χρειάζ-、βρίσκ-。-ομαι 结尾本身并不表示被动意义。",
+        "ar": "نهايات هذا النمط في المضارع هي -ομαι، -εσαι، -εται، -όμαστε، -εστε/-όσαστε، -ονται. يقع نبر المتكلم الجمع على -όμαστε. الجذور هي ερχ- وχρειάζ- وβρίσκ-. ولا تعني النهاية -ομαι وحدها أن المعنى مبني للمجهول.",
+        "es": "Este patrón usa -ομαι, -εσαι, -εται, -όμαστε, -εστε/-όσαστε, -ονται en presente. La primera persona plural lleva el acento en -όμαστε. Las raíces son ερχ-, χρειάζ- y βρίσκ-. La terminación -ομαι no implica por sí sola un significado pasivo.",
+        "pt": "Este padrão usa -ομαι, -εσαι, -εται, -όμαστε, -εστε/-όσαστε, -ονται no presente. A primeira pessoa do plural leva o acento em -όμαστε. As raízes são ερχ-, χρειάζ- e βρίσκ-. A terminação -ομαι não implica, por si só, sentido passivo."
+      }
+    },
+    "shopping_demonstratives": {
+      "chapter": 9,
+      "titles": {
+        "ru": "Этот и тот: местоимение с существительным",
+        "en": "This and that with nouns",
+        "zh": "与名词一起使用的这个、那个",
+        "ar": "هذا وذاك مع الأسماء",
+        "es": "Este y aquel con sustantivos",
+        "pt": "Este e aquele com nomes"
+      },
+      "rule": {
+        "ru": "αυτός указывает на близкий предмет, εκείνος — на более далёкий. Указательное согласуется с существительным по роду, числу и падежу. При существительном сохраняется определённый артикль: указательное + артикль + существительное.",
+        "en": "αυτός points to something near, εκείνος to something farther away. The demonstrative agrees with the noun in gender, number and case. With a noun, keep the definite article: demonstrative + article + noun.",
+        "zh": "αυτός 指近处，εκείνος 指较远处。指示词与名词的性、数、格一致。后接名词时保留定冠词，顺序为指示词＋定冠词＋名词。",
+        "ar": "يشير αυτός إلى القريب وεκείνος إلى الأبعد. يطابق اسم الإشارة الاسم في الجنس والعدد والحالة. تبقى أداة التعريف مع الاسم: اسم الإشارة ثم الأداة ثم الاسم.",
+        "es": "αυτός señala algo cercano y εκείνος algo más lejano. El demostrativo concuerda en género, número y caso. Con sustantivo se mantiene el artículo definido: demostrativo + artículo + sustantivo.",
+        "pt": "αυτός indica algo próximo e εκείνος algo mais distante. O demonstrativo concorda em género, número e caso. Com um nome, mantém-se o artigo definido: demonstrativo + artigo + nome."
+      }
+    },
+    "shopping_indefinite_pronouns": {
+      "chapter": 9,
+      "titles": {
+        "ru": "Какой-нибудь и ни один: κανένας",
+        "en": "Any or none: κανένας",
+        "zh": "任何一个与一个也没有：κανένας",
+        "ar": "أيّ أو لا أحد: κανένας",
+        "es": "Alguno o ninguno: κανένας",
+        "pt": "Algum ou nenhum: κανένας"
+      },
+      "rule": {
+        "ru": "В вопросе κανένας/καμία/κανένα может означать «какой-нибудь»; вместе с δεν в ответе — «ни один». Форма согласуется с существительным: мужской, женский или средний род. В вопросе отсутствие отрицания δεν само по себе нормально.",
+        "en": "In questions κανένας/καμία/κανένα can mean “any”; with δεν in a reply it means “none”. Match the noun’s gender. A question with this pronoun does not need δεν merely because the pronoun can also be negative.",
+        "zh": "问句中的 κανένας/καμία/κανένα 可表示“有没有任何一个”；回答中与 δεν 连用表示“一个也没有”。须与名词的性一致。这类问句本身不必加 δεν。",
+        "ar": "قد تعني κανένας/καμία/κανένα في السؤال «أيّ»، ومع δεν في الجواب تعني النفي التام. اختَر الصيغة وفق جنس الاسم. ولا يحتاج السؤال إلى δεν لمجرد أن هذا الضمير قد يُستعمل للنفي أيضاً.",
+        "es": "En preguntas, κανένας/καμία/κανένα puede significar «alguno»; con δεν en una respuesta significa «ninguno». Concuerda con el género del sustantivo. La pregunta no necesita δεν solo porque el pronombre también pueda ser negativo.",
+        "pt": "Nas perguntas, κανένας/καμία/κανένα pode significar «algum»; com δεν numa resposta significa «nenhum». Concorda com o género do nome. A pergunta não precisa de δεν apenas porque o pronome também pode ser negativo."
+      }
+    },
+    "adjective_case_number": {
+      "chapter": 9,
+      "titles": {
+        "ru": "Прилагательное: род, число и падеж",
+        "en": "Adjective gender, number and case",
+        "zh": "形容词的性、数和格",
+        "ar": "جنس الصفة وعددها وحالتها",
+        "es": "Género, número y caso del adjetivo",
+        "pt": "Género, número e caso do adjetivo"
+      },
+      "rule": {
+        "ru": "Прилагательное согласуется с существительным по роду, числу и падежу. Мужской именительный множественного на -οι отличается от винительного на -ους. Женская форма бывает на -η или -α в зависимости от слова; женское множественное обычно на -ες, среднее множественное на -α.",
+        "en": "An adjective agrees with its noun in gender, number and case. Masculine plural nominative -οι differs from accusative -ους. Feminine singular takes -η or -α depending on the word; feminine plural usually takes -ες and neuter plural -α.",
+        "zh": "形容词与名词在性、数、格上保持一致。阳性复数主格 -οι 不同于宾格 -ους。阴性单数按词分为 -η 或 -α；阴性复数通常为 -ες，中性复数为 -α。",
+        "ar": "تطابق الصفة الاسم في الجنس والعدد والحالة. تختلف نهاية جمع المذكر في الرفع -οι عن النصب -ους. وينتهي المؤنث المفرد بـ -η أو -α بحسب الكلمة، والمؤنث الجمع غالباً بـ -ες والمحايد الجمع بـ -α.",
+        "es": "El adjetivo concuerda en género, número y caso. El nominativo masculino plural -οι se distingue del acusativo -ους. El femenino singular termina en -η o -α según la palabra; el plural femenino suele acabar en -ες y el neutro en -α.",
+        "pt": "O adjetivo concorda em género, número e caso. O nominativo masculino plural -οι distingue-se do acusativo -ους. O feminino singular termina em -η ou -α conforme a palavra; o plural feminino costuma terminar em -ες e o neutro em -α."
+      }
+    }
+  },
+  "cards": [
+    {
+      "id": "cm01_1001",
+      "chapter": 1,
+      "page": 20,
+      "objective": "early_be",
+      "prompt": "Εγώ ___ από τη Ρόδο.",
+      "correct": "είμαι",
+      "wrong": [
+        "είσαι",
+        "είναι",
+        "είμαστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "είμαι"
+      ],
+      "fullSentence": "Εγώ είμαι από τη Ρόδο.",
+      "translations": {
+        "ru": "Я с Родоса.",
+        "en": "I am from Rhodes.",
+        "zh": "我来自罗得岛。",
+        "ar": "أنا من رودس.",
+        "es": "Soy de Rodas.",
+        "pt": "Sou de Rodes."
+      }
+    },
+    {
+      "id": "cm01_1002",
+      "chapter": 1,
+      "page": 20,
+      "objective": "early_be",
+      "prompt": "Εσύ ___ εδώ;",
+      "correct": "είσαι",
+      "wrong": [
+        "είμαι",
+        "είμαστε",
+        "είστε"
+      ],
+      "typed": true,
+      "accepted": [
+        "είσαι"
+      ],
+      "fullSentence": "Εσύ είσαι εδώ;",
+      "translations": {
+        "ru": "Ты здесь?",
+        "en": "Are you here?",
+        "zh": "你在这里吗？",
+        "ar": "هل أنت هنا؟",
+        "es": "¿Estás aquí?",
+        "pt": "Estás aqui?"
+      }
+    },
+    {
+      "id": "cm01_1003",
+      "chapter": 1,
+      "page": 20,
+      "objective": "early_be",
+      "prompt": "Αυτός ___ ο Μάνος;",
+      "correct": "είναι",
+      "wrong": [
+        "είμαι",
+        "είσαι",
+        "είστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "είναι"
+      ],
+      "fullSentence": "Αυτός είναι ο Μάνος;",
+      "translations": {
+        "ru": "Это Манос?",
+        "en": "Is he Manos?",
+        "zh": "他是马诺斯吗？",
+        "ar": "هل هذا مانوس؟",
+        "es": "¿Él es Manos?",
+        "pt": "Ele é o Manos?"
+      }
+    },
+    {
+      "id": "cm01_1004",
+      "chapter": 1,
+      "page": 20,
+      "objective": "early_be",
+      "prompt": "Εγώ και εσύ ___ από την Κύπρο.",
+      "correct": "είμαστε",
+      "wrong": [
+        "είμαι",
+        "είσαι",
+        "είναι"
+      ],
+      "typed": true,
+      "accepted": [
+        "είμαστε"
+      ],
+      "fullSentence": "Εγώ και εσύ είμαστε από την Κύπρο.",
+      "translations": {
+        "ru": "Мы с тобой с Кипра.",
+        "en": "You and I are from Cyprus.",
+        "zh": "你和我都来自塞浦路斯。",
+        "ar": "أنا وأنت من قبرص.",
+        "es": "Tú y yo somos de Chipre.",
+        "pt": "Tu e eu somos de Chipre."
+      }
+    },
+    {
+      "id": "cm01_1005",
+      "chapter": 1,
+      "page": 20,
+      "objective": "early_be",
+      "prompt": "Κυρία Ρέα, εσείς ___ από την Κρήτη;",
+      "correct": "είστε",
+      "wrong": [
+        "είμαι",
+        "είσαι",
+        "είμαστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "είστε",
+        "είσαστε"
+      ],
+      "fullSentence": "Κυρία Ρέα, εσείς είστε από την Κρήτη;",
+      "translations": {
+        "ru": "Госпожа Рея, Вы с Крита?",
+        "en": "Ms Rea, are you from Crete?",
+        "zh": "雷娅女士，您来自克里特岛吗？",
+        "ar": "سيدتي ريا، هل أنتِ من كريت؟",
+        "es": "Señora Rea, ¿es usted de Creta?",
+        "pt": "Senhora Rea, é de Creta?"
+      }
+    },
+    {
+      "id": "cm01_1006",
+      "chapter": 1,
+      "page": 20,
+      "objective": "early_be",
+      "prompt": "Αυτοί ___ εδώ.",
+      "correct": "είναι",
+      "wrong": [
+        "είμαι",
+        "είσαι",
+        "είμαστε"
+      ],
+      "typed": true,
+      "accepted": [
+        "είναι"
+      ],
+      "fullSentence": "Αυτοί είναι εδώ.",
+      "translations": {
+        "ru": "Они здесь.",
+        "en": "They are here.",
+        "zh": "他们在这里。",
+        "ar": "هم هنا.",
+        "es": "Ellos están aquí.",
+        "pt": "Eles estão aqui."
+      }
+    },
+    {
+      "id": "cm01_1007",
+      "chapter": 1,
+      "page": 21,
+      "objective": "early_be",
+      "prompt": "Η Λένα:\n«___ είμαι η Λένα.»",
+      "correct": "Εγώ",
+      "wrong": [
+        "Εσύ",
+        "Εμείς",
+        "Εσείς"
+      ],
+      "typed": false,
+      "accepted": [
+        "Εγώ"
+      ],
+      "fullSentence": "«Εγώ είμαι η Λένα.»",
+      "translations": {
+        "ru": "«Я Лена».",
+        "en": "“I am Lena.”",
+        "zh": "“我是莱娜。”",
+        "ar": "«أنا لينا».",
+        "es": "«Yo soy Lena».",
+        "pt": "«Eu sou a Lena»."
+      }
+    },
+    {
+      "id": "cm01_1008",
+      "chapter": 1,
+      "page": 21,
+      "objective": "early_be",
+      "prompt": "Ο Άρης και η Εύα:\n«___ είμαστε από τη Ρόδο.»",
+      "correct": "Εμείς",
+      "wrong": [
+        "Εγώ",
+        "Εσύ",
+        "Εσείς"
+      ],
+      "typed": true,
+      "accepted": [
+        "Εμείς"
+      ],
+      "fullSentence": "«Εμείς είμαστε από τη Ρόδο.»",
+      "translations": {
+        "ru": "«Мы с Родоса».",
+        "en": "“We are from Rhodes.”",
+        "zh": "“我们来自罗得岛。”",
+        "ar": "«نحن من رودس».",
+        "es": "«Somos de Rodas».",
+        "pt": "«Somos de Rodes»."
+      }
+    },
+    {
+      "id": "cm03_1001",
+      "chapter": 3,
+      "page": 40,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΕρώτηση για έναν άντρα:\n___ είναι ο οδηγός;",
+      "correct": "Ποιος",
+      "wrong": [
+        "Ποια",
+        "Ποιο",
+        "Πού"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ποιος"
+      ],
+      "fullSentence": "Ποιος είναι ο οδηγός;",
+      "translations": {
+        "ru": "Кто водитель?",
+        "en": "Who is the driver?",
+        "zh": "谁是司机？",
+        "ar": "من هو السائق؟",
+        "es": "¿Quién es el conductor?",
+        "pt": "Quem é o motorista?"
+      }
+    },
+    {
+      "id": "cm03_1002",
+      "chapter": 3,
+      "page": 40,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΕρώτηση για μια γυναίκα:\n___ είναι η γιατρός;",
+      "correct": "Ποια",
+      "wrong": [
+        "Ποιος",
+        "Ποιο",
+        "Πού"
+      ],
+      "typed": true,
+      "accepted": [
+        "Ποια"
+      ],
+      "fullSentence": "Ποια είναι η γιατρός;",
+      "translations": {
+        "ru": "Кто врач?",
+        "en": "Who is the doctor?",
+        "zh": "谁是那位女医生？",
+        "ar": "من هي الطبيبة؟",
+        "es": "¿Quién es la médica?",
+        "pt": "Quem é a médica?"
+      }
+    },
+    {
+      "id": "cm03_1003",
+      "chapter": 3,
+      "page": 40,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΕρώτηση για το παιδί:\n___ είναι το παιδί σου;",
+      "correct": "Ποιο",
+      "wrong": [
+        "Ποιος",
+        "Ποια",
+        "Πού"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ποιο"
+      ],
+      "fullSentence": "Ποιο είναι το παιδί σου;",
+      "translations": {
+        "ru": "Кто из детей твой ребёнок?",
+        "en": "Which one is your child?",
+        "zh": "哪个是你的孩子？",
+        "ar": "أيّهم طفلك؟",
+        "es": "¿Cuál es tu hijo o hija?",
+        "pt": "Qual deles é o teu filho ou a tua filha?"
+      }
+    },
+    {
+      "id": "cm03_1004",
+      "chapter": 3,
+      "page": 41,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΗ Άννα είναι η αδελφή σου.\n___ είναι η αδελφή σου;",
+      "correct": "Ποια",
+      "wrong": [
+        "Ποιος",
+        "Ποιο",
+        "Πότε"
+      ],
+      "typed": true,
+      "accepted": [
+        "Ποια"
+      ],
+      "fullSentence": "Ποια είναι η αδελφή σου;",
+      "translations": {
+        "ru": "Кто твоя сестра?",
+        "en": "Who is your sister?",
+        "zh": "谁是你姐姐或妹妹？",
+        "ar": "من هي أختك؟",
+        "es": "¿Quién es tu hermana?",
+        "pt": "Quem é a tua irmã?"
+      }
+    },
+    {
+      "id": "cm03_1005",
+      "chapter": 3,
+      "page": 41,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΟ άντρας εκεί είναι ο πατέρας μου.\n___ είναι ο πατέρας σου;",
+      "correct": "Ποιος",
+      "wrong": [
+        "Ποια",
+        "Ποιο",
+        "Πότε"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ποιος"
+      ],
+      "fullSentence": "Ποιος είναι ο πατέρας σου;",
+      "translations": {
+        "ru": "Кто твой отец?",
+        "en": "Who is your father?",
+        "zh": "谁是你父亲？",
+        "ar": "من هو أبوك؟",
+        "es": "¿Quién es tu padre?",
+        "pt": "Quem é o teu pai?"
+      }
+    },
+    {
+      "id": "cm03_1006",
+      "chapter": 3,
+      "page": 41,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΕρώτηση για το κορίτσι:\n___ είναι το κορίτσι από την Ισπανία;",
+      "correct": "Ποιο",
+      "wrong": [
+        "Ποιος",
+        "Ποια",
+        "Πού"
+      ],
+      "typed": true,
+      "accepted": [
+        "Ποιο"
+      ],
+      "fullSentence": "Ποιο είναι το κορίτσι από την Ισπανία;",
+      "translations": {
+        "ru": "Какая девочка из Испании?",
+        "en": "Which girl is from Spain?",
+        "zh": "哪个女孩来自西班牙？",
+        "ar": "أيّ فتاة من إسبانيا؟",
+        "es": "¿Qué niña es de España?",
+        "pt": "Qual é a menina de Espanha?"
+      }
+    },
+    {
+      "id": "cm04_1001",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Βλέπω τον Άρη. Χωρίς το όνομα:\n___ βλέπω.",
+      "correct": "Τον",
+      "wrong": [
+        "Του",
+        "Το",
+        "Την"
+      ],
+      "typed": false,
+      "accepted": [
+        "Τον"
+      ],
+      "fullSentence": "Τον βλέπω.",
+      "translations": {
+        "ru": "Я его вижу.",
+        "en": "I see him.",
+        "zh": "我看见他。",
+        "ar": "أراه.",
+        "es": "Lo veo.",
+        "pt": "Vejo-o."
+      }
+    },
+    {
+      "id": "cm04_1002",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Ξέρω την Εύα. Χωρίς το όνομα:\n___ ξέρω.",
+      "correct": "Την",
+      "wrong": [
+        "Της",
+        "Τον",
+        "Το"
+      ],
+      "typed": true,
+      "accepted": [
+        "Την"
+      ],
+      "fullSentence": "Την ξέρω.",
+      "translations": {
+        "ru": "Я её знаю.",
+        "en": "I know her.",
+        "zh": "我认识她。",
+        "ar": "أعرفها.",
+        "es": "La conozco.",
+        "pt": "Conheço-a."
+      }
+    },
+    {
+      "id": "cm04_1003",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Βλέπω το σχολείο. Με αντωνυμία:\n___ βλέπω.",
+      "correct": "Το",
+      "wrong": [
+        "Του",
+        "Τον",
+        "Την"
+      ],
+      "typed": false,
+      "accepted": [
+        "Το"
+      ],
+      "fullSentence": "Το βλέπω.",
+      "translations": {
+        "ru": "Я её вижу (школу).",
+        "en": "I see it.",
+        "zh": "我看见它。",
+        "ar": "أراه.",
+        "es": "Lo veo.",
+        "pt": "Vejo-o."
+      }
+    },
+    {
+      "id": "cm04_1004",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Δεν ξέρω τον οδηγό. Με αντωνυμία:\nΔεν ___.",
+      "correct": "τον ξέρω",
+      "wrong": [
+        "ξέρω τον",
+        "του ξέρω",
+        "το ξέρω"
+      ],
+      "typed": true,
+      "accepted": [
+        "τον ξέρω"
+      ],
+      "fullSentence": "Δεν τον ξέρω.",
+      "translations": {
+        "ru": "Я его не знаю.",
+        "en": "I do not know him.",
+        "zh": "我不认识他。",
+        "ar": "لا أعرفه.",
+        "es": "No lo conozco.",
+        "pt": "Não o conheço."
+      }
+    },
+    {
+      "id": "cm04_1005",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Βλέπω τη δασκάλα. Με αντωνυμία:\n___ βλέπω.",
+      "correct": "Τη",
+      "wrong": [
+        "Της",
+        "Τον",
+        "Το"
+      ],
+      "typed": false,
+      "accepted": [
+        "Τη",
+        "Την"
+      ],
+      "fullSentence": "Τη βλέπω.",
+      "translations": {
+        "ru": "Я её вижу.",
+        "en": "I see her.",
+        "zh": "我看见她。",
+        "ar": "أراها.",
+        "es": "La veo.",
+        "pt": "Vejo-a."
+      }
+    },
+    {
+      "id": "cm04_1006",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Δεν καταλαβαίνω το μάθημα. Με αντωνυμία:\nΔεν ___.",
+      "correct": "το καταλαβαίνω",
+      "wrong": [
+        "καταλαβαίνω το",
+        "τον καταλαβαίνω",
+        "του καταλαβαίνω"
+      ],
+      "typed": true,
+      "accepted": [
+        "το καταλαβαίνω"
+      ],
+      "fullSentence": "Δεν το καταλαβαίνω.",
+      "translations": {
+        "ru": "Я его не понимаю.",
+        "en": "I do not understand it.",
+        "zh": "我不理解它。",
+        "ar": "لا أفهمه.",
+        "es": "No lo entiendo.",
+        "pt": "Não o compreendo."
+      }
+    },
+    {
+      "id": "cm04_1007",
+      "chapter": 4,
+      "page": 55,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Ο Γιώργος είναι ο οδηγός.\nΒλέπω ___ οδηγό.",
+      "correct": "τον",
+      "wrong": [
+        "την",
+        "το",
+        "του"
+      ],
+      "typed": false,
+      "accepted": [
+        "τον"
+      ],
+      "fullSentence": "Βλέπω τον οδηγό.",
+      "translations": {
+        "ru": "Я вижу водителя.",
+        "en": "I see the driver.",
+        "zh": "我看见那位司机。",
+        "ar": "أرى السائق.",
+        "es": "Veo al conductor.",
+        "pt": "Vejo o motorista."
+      }
+    },
+    {
+      "id": "cm04_1008",
+      "chapter": 4,
+      "page": 55,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Η δασκάλα είναι εδώ.\nΨάχνω ___ δασκάλα.",
+      "correct": "τη",
+      "wrong": [
+        "τον",
+        "το",
+        "της"
+      ],
+      "typed": true,
+      "accepted": [
+        "τη",
+        "την"
+      ],
+      "fullSentence": "Ψάχνω τη δασκάλα.",
+      "translations": {
+        "ru": "Я ищу учительницу.",
+        "en": "I am looking for the teacher.",
+        "zh": "我在找那位女老师。",
+        "ar": "أبحث عن المعلمة.",
+        "es": "Busco a la profesora.",
+        "pt": "Procuro a professora."
+      }
+    },
+    {
+      "id": "cm04_1009",
+      "chapter": 4,
+      "page": 55,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Το ξενοδοχείο είναι κοντά.\nΞέρω ___ ξενοδοχείο.",
+      "correct": "το",
+      "wrong": [
+        "τον",
+        "την",
+        "του"
+      ],
+      "typed": false,
+      "accepted": [
+        "το"
+      ],
+      "fullSentence": "Ξέρω το ξενοδοχείο.",
+      "translations": {
+        "ru": "Я знаю этот отель.",
+        "en": "I know the hotel.",
+        "zh": "我知道这家酒店。",
+        "ar": "أعرف الفندق.",
+        "es": "Conozco el hotel.",
+        "pt": "Conheço o hotel."
+      }
+    },
+    {
+      "id": "cm04_1010",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Βλέπω τον φίλο μου. Με αντωνυμία αντί για «τον φίλο μου»:\n___.",
+      "correct": "Τον βλέπω",
+      "wrong": [
+        "Βλέπω τον",
+        "Του βλέπω",
+        "Το βλέπω"
+      ],
+      "typed": true,
+      "accepted": [
+        "Τον βλέπω"
+      ],
+      "fullSentence": "Τον βλέπω.",
+      "translations": {
+        "ru": "Я его вижу.",
+        "en": "I see him.",
+        "zh": "我看见他。",
+        "ar": "أراه.",
+        "es": "Lo veo.",
+        "pt": "Vejo-o."
+      }
+    },
+    {
+      "id": "cm04_1011",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Ψάχνω τη στάση. Με αντωνυμία αντί για «τη στάση»:\n___.",
+      "correct": "Την ψάχνω",
+      "wrong": [
+        "Ψάχνω την",
+        "Της ψάχνω",
+        "Τον ψάχνω"
+      ],
+      "typed": false,
+      "accepted": [
+        "Την ψάχνω"
+      ],
+      "fullSentence": "Την ψάχνω.",
+      "translations": {
+        "ru": "Я её ищу.",
+        "en": "I am looking for it.",
+        "zh": "我在找它。",
+        "ar": "أبحث عنها.",
+        "es": "La busco.",
+        "pt": "Procuro-a."
+      }
+    },
+    {
+      "id": "cm04_1012",
+      "chapter": 4,
+      "page": 54,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Έχω το βιβλίο εδώ. Με αντωνυμία αντί για «το βιβλίο»:\n___ έχω εδώ.",
+      "correct": "Το",
+      "wrong": [
+        "Τον",
+        "Την",
+        "Του"
+      ],
+      "typed": true,
+      "accepted": [
+        "Το"
+      ],
+      "fullSentence": "Το έχω εδώ.",
+      "translations": {
+        "ru": "Она у меня здесь (книга).",
+        "en": "I have it here.",
+        "zh": "它在我这里。",
+        "ar": "هو عندي هنا.",
+        "es": "Lo tengo aquí.",
+        "pt": "Tenho-o aqui."
+      }
+    },
+    {
+      "id": "cm05_1001",
+      "chapter": 5,
+      "page": 60,
+      "objective": "early_be",
+      "prompt": "Εγώ και η Ρέα είμαστε από τη Ρόδο.\nΕμείς ___ εδώ.",
+      "correct": "είμαστε",
+      "wrong": [
+        "είμαι",
+        "είστε",
+        "είναι"
+      ],
+      "typed": true,
+      "accepted": [
+        "είμαστε"
+      ],
+      "fullSentence": "Εμείς είμαστε εδώ.",
+      "translations": {
+        "ru": "Мы здесь.",
+        "en": "We are here.",
+        "zh": "我们在这里。",
+        "ar": "نحن هنا.",
+        "es": "Estamos aquí.",
+        "pt": "Estamos aqui."
+      }
+    },
+    {
+      "id": "cm05_1002",
+      "chapter": 5,
+      "page": 61,
+      "objective": "early_who",
+      "prompt": "Ποιος/ποια/ποιο; Όχι πού/πότε.\nΗ γυναίκα εκεί είναι δασκάλα.\n___ είναι αυτή;",
+      "correct": "Ποια",
+      "wrong": [
+        "Ποιος",
+        "Ποιο",
+        "Πού"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ποια"
+      ],
+      "fullSentence": "Ποια είναι αυτή;",
+      "translations": {
+        "ru": "Кто она?",
+        "en": "Who is she?",
+        "zh": "她是谁？",
+        "ar": "من هي؟",
+        "es": "¿Quién es ella?",
+        "pt": "Quem é ela?"
+      }
+    },
+    {
+      "id": "cm05_1003",
+      "chapter": 5,
+      "page": 60,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Η Ρέα μιλάει ελληνικά. Ξέρω τη Ρέα. Με αντωνυμία:\n___ ξέρω.",
+      "correct": "Την",
+      "wrong": [
+        "Της",
+        "Τον",
+        "Το"
+      ],
+      "typed": true,
+      "accepted": [
+        "Την"
+      ],
+      "fullSentence": "Την ξέρω.",
+      "translations": {
+        "ru": "Я её знаю.",
+        "en": "I know her.",
+        "zh": "我认识她。",
+        "ar": "أعرفها.",
+        "es": "La conozco.",
+        "pt": "Conheço-a."
+      }
+    },
+    {
+      "id": "cm05_1004",
+      "chapter": 5,
+      "page": 61,
+      "objective": "early_object_article_pronoun",
+      "prompt": "Ο δάσκαλος μιλάει. Δεν καταλαβαίνω τον δάσκαλο. Με αντωνυμία:\nΔεν ___.",
+      "correct": "τον καταλαβαίνω",
+      "wrong": [
+        "καταλαβαίνω τον",
+        "του καταλαβαίνω",
+        "το καταλαβαίνω"
+      ],
+      "typed": false,
+      "accepted": [
+        "τον καταλαβαίνω"
+      ],
+      "fullSentence": "Δεν τον καταλαβαίνω.",
+      "translations": {
+        "ru": "Я его не понимаю.",
+        "en": "I do not understand him.",
+        "zh": "我听不懂他说的话。",
+        "ar": "لا أفهمه.",
+        "es": "No lo entiendo.",
+        "pt": "Não o compreendo."
+      }
+    },
+    {
+      "id": "cm08_1001",
+      "chapter": 8,
+      "page": 96,
+      "objective": "shopping_definiteness",
+      "prompt": "Οριστικό άρθρο · μιλάμε για τον γνωστό φούρνο:\n___ φούρνος είναι ανοιχτός.",
+      "correct": "Ο",
+      "wrong": [
+        "Ένας",
+        "Η",
+        "Το"
+      ],
+      "typed": false,
+      "accepted": [
+        "Ο"
+      ],
+      "fullSentence": "Ο φούρνος είναι ανοιχτός.",
+      "translations": {
+        "ru": "Пекарня открыта.",
+        "en": "The bakery is open.",
+        "zh": "那家面包店开门了。",
+        "ar": "المخبز مفتوح.",
+        "es": "La panadería está abierta.",
+        "pt": "A padaria está aberta."
+      }
+    },
+    {
+      "id": "cm08_1002",
+      "chapter": 8,
+      "page": 96,
+      "objective": "shopping_definiteness",
+      "prompt": "Οριστικό άρθρο · μιλάμε για τη γνωστή απόδειξη:\nΠού είναι ___ απόδειξη;",
+      "correct": "η",
+      "wrong": [
+        "μία",
+        "ο",
+        "το"
+      ],
+      "typed": true,
+      "accepted": [
+        "η"
+      ],
+      "fullSentence": "Πού είναι η απόδειξη;",
+      "translations": {
+        "ru": "Где чек?",
+        "en": "Where is the receipt?",
+        "zh": "小票在哪里？",
+        "ar": "أين الإيصال؟",
+        "es": "¿Dónde está el recibo?",
+        "pt": "Onde está o recibo?"
+      }
+    },
+    {
+      "id": "cm08_1003",
+      "chapter": 8,
+      "page": 96,
+      "objective": "shopping_definiteness",
+      "prompt": "Οριστικό άρθρο · μιλάμε για το γνωστό πακέτο:\nΑγοράζω ___ πακέτο στο ράφι.",
+      "correct": "το",
+      "wrong": [
+        "ένα",
+        "την",
+        "τον"
+      ],
+      "typed": false,
+      "accepted": [
+        "το"
+      ],
+      "fullSentence": "Αγοράζω το πακέτο στο ράφι.",
+      "translations": {
+        "ru": "Я покупаю пакет на полке.",
+        "en": "I am buying the package on the shelf.",
+        "zh": "我买架子上的那个包裹。",
+        "ar": "أشتري الطرد الموجود على الرف.",
+        "es": "Compro el paquete que está en el estante.",
+        "pt": "Compro o pacote que está na prateleira."
+      }
+    },
+    {
+      "id": "cm08_1004",
+      "chapter": 8,
+      "page": 97,
+      "objective": "shopping_definiteness",
+      "prompt": "Αόριστο άρθρο · ένας πελάτης χωρίς συγκεκριμένο όνομα:\nΠεριμένω ___ πελάτη.",
+      "correct": "έναν",
+      "wrong": [
+        "τον",
+        "ένας",
+        "μία"
+      ],
+      "typed": true,
+      "accepted": [
+        "έναν"
+      ],
+      "fullSentence": "Περιμένω έναν πελάτη.",
+      "translations": {
+        "ru": "Я жду одного покупателя.",
+        "en": "I am waiting for a customer.",
+        "zh": "我在等一位顾客。",
+        "ar": "أنتظر زبوناً.",
+        "es": "Espero a un cliente.",
+        "pt": "Espero um cliente."
+      }
+    },
+    {
+      "id": "cm08_1005",
+      "chapter": 8,
+      "page": 97,
+      "objective": "shopping_definiteness",
+      "prompt": "Αόριστο άρθρο · μια σακούλα χωρίς συγκεκριμένη επιλογή:\nΘέλω ___ σακούλα.",
+      "correct": "μία",
+      "wrong": [
+        "τη",
+        "έναν",
+        "ένα"
+      ],
+      "typed": false,
+      "accepted": [
+        "μία",
+        "μια"
+      ],
+      "fullSentence": "Θέλω μία σακούλα.",
+      "translations": {
+        "ru": "Мне нужен пакет.",
+        "en": "I would like a bag.",
+        "zh": "我想要一个袋子。",
+        "ar": "أريد كيساً.",
+        "es": "Quiero una bolsa.",
+        "pt": "Quero um saco."
+      }
+    },
+    {
+      "id": "cm08_1006",
+      "chapter": 8,
+      "page": 97,
+      "objective": "shopping_definiteness",
+      "prompt": "Αόριστο άρθρο · ένα λεξικό χωρίς συγκεκριμένη επιλογή:\nΑγοράζω ___ λεξικό.",
+      "correct": "ένα",
+      "wrong": [
+        "το",
+        "έναν",
+        "μία"
+      ],
+      "typed": true,
+      "accepted": [
+        "ένα"
+      ],
+      "fullSentence": "Αγοράζω ένα λεξικό.",
+      "translations": {
+        "ru": "Я покупаю словарь.",
+        "en": "I am buying a dictionary.",
+        "zh": "我买一本词典。",
+        "ar": "أشتري قاموساً.",
+        "es": "Compro un diccionario.",
+        "pt": "Compro um dicionário."
+      }
+    },
+    {
+      "id": "cm08_1007",
+      "chapter": 8,
+      "page": 99,
+      "objective": "shopping_plural_case",
+      "prompt": "Οριστικό άρθρο · άμεσο αντικείμενο:\nΟ υπάλληλος πουλάει ___ χυμούς.",
+      "correct": "τους",
+      "wrong": [
+        "οι",
+        "τον",
+        "τα"
+      ],
+      "typed": false,
+      "accepted": [
+        "τους"
+      ],
+      "fullSentence": "Ο υπάλληλος πουλάει τους χυμούς.",
+      "translations": {
+        "ru": "Продавец продаёт соки.",
+        "en": "The shop assistant sells the juices.",
+        "zh": "店员出售那些果汁。",
+        "ar": "يبيع الموظف العصائر.",
+        "es": "El dependiente vende los zumos.",
+        "pt": "O funcionário vende os sumos."
+      }
+    },
+    {
+      "id": "cm08_1008",
+      "chapter": 8,
+      "page": 99,
+      "objective": "shopping_plural_case",
+      "prompt": "Οριστικό άρθρο · άμεσο αντικείμενο:\nΗ πελάτισσα παίρνει ___ σακούλες.",
+      "correct": "τις",
+      "wrong": [
+        "οι",
+        "τη",
+        "τους"
+      ],
+      "typed": true,
+      "accepted": [
+        "τις"
+      ],
+      "fullSentence": "Η πελάτισσα παίρνει τις σακούλες.",
+      "translations": {
+        "ru": "Покупательница берёт пакеты.",
+        "en": "The customer takes the bags.",
+        "zh": "那位女顾客拿走袋子。",
+        "ar": "تأخذ الزبونة الأكياس.",
+        "es": "La clienta toma las bolsas.",
+        "pt": "A cliente leva os sacos."
+      }
+    },
+    {
+      "id": "cm08_1009",
+      "chapter": 8,
+      "page": 99,
+      "objective": "shopping_plural_case",
+      "prompt": "Οριστικό άρθρο · άμεσο αντικείμενο:\nΠλένω ___ μήλα.",
+      "correct": "τα",
+      "wrong": [
+        "το",
+        "τις",
+        "τους"
+      ],
+      "typed": false,
+      "accepted": [
+        "τα"
+      ],
+      "fullSentence": "Πλένω τα μήλα.",
+      "translations": {
+        "ru": "Я мою яблоки.",
+        "en": "I wash the apples.",
+        "zh": "我洗那些苹果。",
+        "ar": "أغسل التفاح.",
+        "es": "Lavo las manzanas.",
+        "pt": "Lavo as maçãs."
+      }
+    },
+    {
+      "id": "cm08_1010",
+      "chapter": 8,
+      "page": 99,
+      "objective": "shopping_plural_case",
+      "prompt": "Οριστικό άρθρο · υποκείμενο:\n___ πωλητές είναι στο ταμείο.",
+      "correct": "Οι",
+      "wrong": [
+        "Τους",
+        "Τον",
+        "Τα"
+      ],
+      "typed": true,
+      "accepted": [
+        "Οι"
+      ],
+      "fullSentence": "Οι πωλητές είναι στο ταμείο.",
+      "translations": {
+        "ru": "Продавцы у кассы.",
+        "en": "The shop assistants are at the till.",
+        "zh": "店员们在收银台。",
+        "ar": "البائعون عند الصندوق.",
+        "es": "Los dependientes están en la caja.",
+        "pt": "Os vendedores estão na caixa."
+      }
+    },
+    {
+      "id": "cm08_1011",
+      "chapter": 8,
+      "page": 99,
+      "objective": "shopping_plural_case",
+      "prompt": "Οριστικό άρθρο · υποκείμενο:\n___ τιμές είναι καλές.",
+      "correct": "Οι",
+      "wrong": [
+        "Τις",
+        "Τη",
+        "Τους"
+      ],
+      "typed": false,
+      "accepted": [
+        "Οι"
+      ],
+      "fullSentence": "Οι τιμές είναι καλές.",
+      "translations": {
+        "ru": "Цены хорошие.",
+        "en": "The prices are good.",
+        "zh": "价格不错。",
+        "ar": "الأسعار جيدة.",
+        "es": "Los precios son buenos.",
+        "pt": "Os preços são bons."
+      }
+    },
+    {
+      "id": "cm08_1012",
+      "chapter": 8,
+      "page": 99,
+      "objective": "shopping_plural_case",
+      "prompt": "Οριστικό άρθρο · υποκείμενο:\n___ μπουκάλια είναι στο ράφι.",
+      "correct": "Τα",
+      "wrong": [
+        "Το",
+        "Τις",
+        "Τους"
+      ],
+      "typed": true,
+      "accepted": [
+        "Τα"
+      ],
+      "fullSentence": "Τα μπουκάλια είναι στο ράφι.",
+      "translations": {
+        "ru": "Бутылки на полке.",
+        "en": "The bottles are on the shelf.",
+        "zh": "瓶子在架子上。",
+        "ar": "الزجاجات على الرف.",
+        "es": "Las botellas están en el estante.",
+        "pt": "As garrafas estão na prateleira."
+      }
+    },
+    {
+      "id": "cm08_1013",
+      "chapter": 8,
+      "page": 100,
+      "objective": "shopping_numeral_gender",
+      "prompt": "3 χυμοί:\nΣτο τραπέζι είναι ___ χυμοί.",
+      "correct": "τρεις",
+      "wrong": [
+        "τρία",
+        "δύο",
+        "τέσσερα"
+      ],
+      "typed": false,
+      "accepted": [
+        "τρεις"
+      ],
+      "fullSentence": "Στο τραπέζι είναι τρεις χυμοί.",
+      "translations": {
+        "ru": "На столе три сока.",
+        "en": "There are three juices on the table.",
+        "zh": "桌上有三份果汁。",
+        "ar": "على الطاولة ثلاثة عصائر.",
+        "es": "En la mesa hay tres zumos.",
+        "pt": "Na mesa estão três sumos."
+      }
+    },
+    {
+      "id": "cm08_1014",
+      "chapter": 8,
+      "page": 100,
+      "objective": "shopping_numeral_gender",
+      "prompt": "3 εφημερίδες:\nΗ πελάτισσα αγοράζει ___ εφημερίδες.",
+      "correct": "τρεις",
+      "wrong": [
+        "τρία",
+        "δύο",
+        "τέσσερα"
+      ],
+      "typed": true,
+      "accepted": [
+        "τρεις"
+      ],
+      "fullSentence": "Η πελάτισσα αγοράζει τρεις εφημερίδες.",
+      "translations": {
+        "ru": "Покупательница покупает три газеты.",
+        "en": "The customer buys three newspapers.",
+        "zh": "那位女顾客买三份报纸。",
+        "ar": "تشتري الزبونة ثلاث صحف.",
+        "es": "La clienta compra tres periódicos.",
+        "pt": "A cliente compra três jornais."
+      }
+    },
+    {
+      "id": "cm08_1015",
+      "chapter": 8,
+      "page": 100,
+      "objective": "shopping_numeral_gender",
+      "prompt": "3 αυγά:\nΈχω ___ αυγά για το πρωινό.",
+      "correct": "τρία",
+      "wrong": [
+        "τρεις",
+        "δύο",
+        "τέσσερα"
+      ],
+      "typed": false,
+      "accepted": [
+        "τρία"
+      ],
+      "fullSentence": "Έχω τρία αυγά για το πρωινό.",
+      "translations": {
+        "ru": "У меня три яйца на завтрак.",
+        "en": "I have three eggs for breakfast.",
+        "zh": "我早餐有三个鸡蛋。",
+        "ar": "لدي ثلاث بيضات للفطور.",
+        "es": "Tengo tres huevos para el desayuno.",
+        "pt": "Tenho três ovos para o pequeno-almoço."
+      }
+    },
+    {
+      "id": "cm08_1016",
+      "chapter": 8,
+      "page": 100,
+      "objective": "shopping_numeral_gender",
+      "prompt": "4 καφέδες:\nΠαραγγέλνουμε ___ καφέδες.",
+      "correct": "τέσσερις",
+      "wrong": [
+        "τέσσερα",
+        "τρία",
+        "πέντε"
+      ],
+      "typed": true,
+      "accepted": [
+        "τέσσερις"
+      ],
+      "fullSentence": "Παραγγέλνουμε τέσσερις καφέδες.",
+      "translations": {
+        "ru": "Мы заказываем четыре кофе.",
+        "en": "We order four coffees.",
+        "zh": "我们点四杯咖啡。",
+        "ar": "نطلب أربع قهوات.",
+        "es": "Pedimos cuatro cafés.",
+        "pt": "Pedimos quatro cafés."
+      }
+    },
+    {
+      "id": "cm08_1017",
+      "chapter": 8,
+      "page": 100,
+      "objective": "shopping_numeral_gender",
+      "prompt": "4 σοκολάτες:\nΤο παιδί έχει ___ σοκολάτες.",
+      "correct": "τέσσερις",
+      "wrong": [
+        "τέσσερα",
+        "τρία",
+        "πέντε"
+      ],
+      "typed": false,
+      "accepted": [
+        "τέσσερις"
+      ],
+      "fullSentence": "Το παιδί έχει τέσσερις σοκολάτες.",
+      "translations": {
+        "ru": "У ребёнка четыре шоколадки.",
+        "en": "The child has four chocolate bars.",
+        "zh": "孩子有四块巧克力。",
+        "ar": "لدى الطفل أربعة ألواح شوكولاتة.",
+        "es": "El niño tiene cuatro tabletas de chocolate.",
+        "pt": "A criança tem quatro tabletes de chocolate."
+      }
+    },
+    {
+      "id": "cm08_1018",
+      "chapter": 8,
+      "page": 100,
+      "objective": "shopping_numeral_gender",
+      "prompt": "4 μήλα:\nΗ σακούλα έχει ___ μήλα.",
+      "correct": "τέσσερα",
+      "wrong": [
+        "τέσσερις",
+        "τρία",
+        "πέντε"
+      ],
+      "typed": true,
+      "accepted": [
+        "τέσσερα"
+      ],
+      "fullSentence": "Η σακούλα έχει τέσσερα μήλα.",
+      "translations": {
+        "ru": "В пакете четыре яблока.",
+        "en": "The bag contains four apples.",
+        "zh": "袋子里有四个苹果。",
+        "ar": "في الكيس أربع تفاحات.",
+        "es": "La bolsa contiene cuatro manzanas.",
+        "pt": "O saco tem quatro maçãs."
+      }
+    },
+    {
+      "id": "cm08_1019",
+      "chapter": 8,
+      "page": 104,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «διακόσια γραμμάρια καφέ».\n___ καφέ αγοράζεις;",
+      "correct": "Πόσο",
+      "wrong": [
+        "Πόση",
+        "Πόσα",
+        "Πόσους"
+      ],
+      "typed": false,
+      "accepted": [
+        "Πόσο",
+        "Πόσον"
+      ],
+      "fullSentence": "Πόσο καφέ αγοράζεις;",
+      "translations": {
+        "ru": "Сколько кофе ты покупаешь?",
+        "en": "How much coffee are you buying?",
+        "zh": "你买多少咖啡？",
+        "ar": "كم من القهوة تشتري؟",
+        "es": "¿Cuánto café compras?",
+        "pt": "Quanto café compras?"
+      }
+    },
+    {
+      "id": "cm08_1020",
+      "chapter": 8,
+      "page": 104,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «ένα κιλό ζάχαρη».\n___ ζάχαρη θέλεις;",
+      "correct": "Πόση",
+      "wrong": [
+        "Πόσο",
+        "Πόσες",
+        "Πόσα"
+      ],
+      "typed": true,
+      "accepted": [
+        "Πόση"
+      ],
+      "fullSentence": "Πόση ζάχαρη θέλεις;",
+      "translations": {
+        "ru": "Сколько сахара тебе нужно?",
+        "en": "How much sugar do you want?",
+        "zh": "你想要多少糖？",
+        "ar": "كم من السكر تريد؟",
+        "es": "¿Cuánto azúcar quieres?",
+        "pt": "Quanto açúcar queres?"
+      }
+    },
+    {
+      "id": "cm08_1021",
+      "chapter": 8,
+      "page": 104,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «δύο λίτρα γάλα».\n___ γάλα πίνετε;",
+      "correct": "Πόσο",
+      "wrong": [
+        "Πόση",
+        "Πόσοι",
+        "Πόσα"
+      ],
+      "typed": false,
+      "accepted": [
+        "Πόσο"
+      ],
+      "fullSentence": "Πόσο γάλα πίνετε;",
+      "translations": {
+        "ru": "Сколько молока вы пьёте?",
+        "en": "How much milk do you drink?",
+        "zh": "你们喝多少牛奶？",
+        "ar": "كم من الحليب تشربون؟",
+        "es": "¿Cuánta leche bebéis?",
+        "pt": "Quanto leite bebem?"
+      }
+    },
+    {
+      "id": "cm08_1022",
+      "chapter": 8,
+      "page": 105,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «τρεις χυμούς».\n___ χυμούς παίρνεις;",
+      "correct": "Πόσους",
+      "wrong": [
+        "Πόσοι",
+        "Πόσες",
+        "Πόσα"
+      ],
+      "typed": true,
+      "accepted": [
+        "Πόσους"
+      ],
+      "fullSentence": "Πόσους χυμούς παίρνεις;",
+      "translations": {
+        "ru": "Сколько соков ты берёшь?",
+        "en": "How many juices are you taking?",
+        "zh": "你拿几份果汁？",
+        "ar": "كم عصيراً تأخذ؟",
+        "es": "¿Cuántos zumos te llevas?",
+        "pt": "Quantos sumos levas?"
+      }
+    },
+    {
+      "id": "cm08_1023",
+      "chapter": 8,
+      "page": 105,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «τέσσερις μπανάνες».\n___ μπανάνες αγοράζει η Άννα;",
+      "correct": "Πόσες",
+      "wrong": [
+        "Πόσους",
+        "Πόσα",
+        "Πόση"
+      ],
+      "typed": false,
+      "accepted": [
+        "Πόσες"
+      ],
+      "fullSentence": "Πόσες μπανάνες αγοράζει η Άννα;",
+      "translations": {
+        "ru": "Сколько бананов покупает Анна?",
+        "en": "How many bananas is Anna buying?",
+        "zh": "安娜买几根香蕉？",
+        "ar": "كم موزة تشتري آنا؟",
+        "es": "¿Cuántos plátanos compra Ana?",
+        "pt": "Quantas bananas compra a Ana?"
+      }
+    },
+    {
+      "id": "cm08_1024",
+      "chapter": 8,
+      "page": 105,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «πέντε πορτοκάλια».\n___ πορτοκάλια έχεις;",
+      "correct": "Πόσα",
+      "wrong": [
+        "Πόσους",
+        "Πόσες",
+        "Πόσο"
+      ],
+      "typed": true,
+      "accepted": [
+        "Πόσα"
+      ],
+      "fullSentence": "Πόσα πορτοκάλια έχεις;",
+      "translations": {
+        "ru": "Сколько у тебя апельсинов?",
+        "en": "How many oranges do you have?",
+        "zh": "你有几个橙子？",
+        "ar": "كم برتقالة لديك؟",
+        "es": "¿Cuántas naranjas tienes?",
+        "pt": "Quantas laranjas tens?"
+      }
+    },
+    {
+      "id": "cm08_1025",
+      "chapter": 8,
+      "page": 105,
+      "objective": "shopping_quantity_question",
+      "prompt": "Η απάντηση είναι «δύο πωλητές».\n___ πωλητές δουλεύουν εδώ;",
+      "correct": "Πόσοι",
+      "wrong": [
+        "Πόσους",
+        "Πόσες",
+        "Πόσα"
+      ],
+      "typed": false,
+      "accepted": [
+        "Πόσοι"
+      ],
+      "fullSentence": "Πόσοι πωλητές δουλεύουν εδώ;",
+      "translations": {
+        "ru": "Сколько продавцов здесь работает?",
+        "en": "How many shop assistants work here?",
+        "zh": "这里有几位店员工作？",
+        "ar": "كم بائعاً يعمل هنا؟",
+        "es": "¿Cuántos dependientes trabajan aquí?",
+        "pt": "Quantos vendedores trabalham aqui?"
+      }
+    },
+    {
+      "id": "cm09_1001",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Η αδελφή μου λέει: «Σου δίνω τη διεύθυνση.»\nΗ αδελφή μου ___ δίνει τη διεύθυνση.",
+      "correct": "μου",
+      "wrong": [
+        "με",
+        "σου",
+        "της"
+      ],
+      "typed": false,
+      "accepted": [
+        "μου"
+      ],
+      "fullSentence": "Η αδελφή μου μου δίνει τη διεύθυνση.",
+      "translations": {
+        "ru": "Моя сестра даёт мне адрес.",
+        "en": "My sister gives me the address.",
+        "zh": "我姐姐给我地址。",
+        "ar": "أختي تعطيني العنوان.",
+        "es": "Mi hermana me da la dirección.",
+        "pt": "A minha irmã dá-me a morada."
+      }
+    },
+    {
+      "id": "cm09_1002",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Εγώ: «Μου στέλνεις το μήνυμα;» Εσύ απαντάς:\n«Ναι, ___ στέλνω το μήνυμα.»",
+      "correct": "σου",
+      "wrong": [
+        "σε",
+        "μου",
+        "τους"
+      ],
+      "typed": true,
+      "accepted": [
+        "σου"
+      ],
+      "fullSentence": "«Ναι, σου στέλνω το μήνυμα.»",
+      "translations": {
+        "ru": "«Да, я отправляю тебе сообщение».",
+        "en": "“Yes, I am sending you the message.”",
+        "zh": "“是的，我把消息发给你。”",
+        "ar": "«نعم، أرسل لك الرسالة».",
+        "es": "«Sí, te envío el mensaje».",
+        "pt": "«Sim, envio-te a mensagem»."
+      }
+    },
+    {
+      "id": "cm09_1003",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Το μήνυμα είναι για τον Άρη.\n___ γράφω την ώρα.",
+      "correct": "Του",
+      "wrong": [
+        "Τον",
+        "Της",
+        "Τους"
+      ],
+      "typed": false,
+      "accepted": [
+        "Του"
+      ],
+      "fullSentence": "Του γράφω την ώρα.",
+      "translations": {
+        "ru": "Я пишу ему время.",
+        "en": "I am writing the time to him.",
+        "zh": "我写信告诉他时间。",
+        "ar": "أكتب له الوقت.",
+        "es": "Le escribo la hora a él.",
+        "pt": "Escrevo-lhe a hora."
+      }
+    },
+    {
+      "id": "cm09_1004",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Η πληροφορία είναι για τη Μαρίνα.\n___ λέω την τιμή.",
+      "correct": "Της",
+      "wrong": [
+        "Την",
+        "Του",
+        "Τον"
+      ],
+      "typed": true,
+      "accepted": [
+        "Της"
+      ],
+      "fullSentence": "Της λέω την τιμή.",
+      "translations": {
+        "ru": "Я называю ей цену.",
+        "en": "I tell her the price.",
+        "zh": "我告诉她价格。",
+        "ar": "أخبرها بالسعر.",
+        "es": "Le digo el precio a ella.",
+        "pt": "Digo-lhe o preço."
+      }
+    },
+    {
+      "id": "cm09_1005",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Ο λογαριασμός είναι για εμάς.\nΗ υπάλληλος ___ δίνει τον λογαριασμό.",
+      "correct": "μας",
+      "wrong": [
+        "σας",
+        "τους",
+        "μου"
+      ],
+      "typed": false,
+      "accepted": [
+        "μας"
+      ],
+      "fullSentence": "Η υπάλληλος μας δίνει τον λογαριασμό.",
+      "translations": {
+        "ru": "Сотрудница даёт нам счёт.",
+        "en": "The employee gives us the bill.",
+        "zh": "女店员把账单给我们。",
+        "ar": "تعطينا الموظفة الفاتورة.",
+        "es": "La empleada nos da la cuenta.",
+        "pt": "A funcionária dá-nos a conta."
+      }
+    },
+    {
+      "id": "cm09_1006",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Η διεύθυνση είναι για εσάς.\n___ στέλνω τη διεύθυνση.",
+      "correct": "Σας",
+      "wrong": [
+        "Μας",
+        "Σου",
+        "Τους"
+      ],
+      "typed": true,
+      "accepted": [
+        "Σας"
+      ],
+      "fullSentence": "Σας στέλνω τη διεύθυνση.",
+      "translations": {
+        "ru": "Я отправляю вам адрес.",
+        "en": "I am sending you the address.",
+        "zh": "我把地址发给你们。",
+        "ar": "أرسل لكم العنوان.",
+        "es": "Os envío la dirección.",
+        "pt": "Envio-vos a morada."
+      }
+    },
+    {
+      "id": "cm09_1007",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Οι φίλοι μου περιμένουν νέα από μένα.\n___ γράφω ένα μήνυμα.",
+      "correct": "Τους",
+      "wrong": [
+        "Τις",
+        "Του",
+        "Μας"
+      ],
+      "typed": false,
+      "accepted": [
+        "Τους"
+      ],
+      "fullSentence": "Τους γράφω ένα μήνυμα.",
+      "translations": {
+        "ru": "Я пишу им сообщение.",
+        "en": "I write them a message.",
+        "zh": "我给他们写一条消息。",
+        "ar": "أكتب لهم رسالة.",
+        "es": "Les escribo un mensaje.",
+        "pt": "Escrevo-lhes uma mensagem."
+      }
+    },
+    {
+      "id": "cm09_1008",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Μιλάω για τις πελάτισσες, όχι στις ίδιες.\nΣτις πελάτισσες:\n___ δίνω τις αποδείξεις.",
+      "correct": "Τους",
+      "wrong": [
+        "Τις",
+        "Της",
+        "Σας"
+      ],
+      "typed": true,
+      "accepted": [
+        "Τους"
+      ],
+      "fullSentence": "Τους δίνω τις αποδείξεις.",
+      "translations": {
+        "ru": "Я даю им чеки.",
+        "en": "I give them the receipts.",
+        "zh": "我把小票给她们。",
+        "ar": "أعطيهن الإيصالات.",
+        "es": "Les doy los recibos a ellas.",
+        "pt": "Dou-lhes os recibos."
+      }
+    },
+    {
+      "id": "cm09_1009",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Το δώρο είναι για το παιδί.\n___ αγοράζω ένα βιβλίο.",
+      "correct": "Του",
+      "wrong": [
+        "Το",
+        "Τον",
+        "Τους"
+      ],
+      "typed": false,
+      "accepted": [
+        "Του"
+      ],
+      "fullSentence": "Του αγοράζω ένα βιβλίο.",
+      "translations": {
+        "ru": "Я покупаю ему книгу.",
+        "en": "I buy the child a book.",
+        "zh": "我给那个孩子买一本书。",
+        "ar": "أشتري للطفل كتاباً.",
+        "es": "Le compro un libro al niño.",
+        "pt": "Compro um livro à criança."
+      }
+    },
+    {
+      "id": "cm09_1010",
+      "chapter": 9,
+      "page": 110,
+      "objective": "clitic_recipient",
+      "prompt": "Η μητέρα της Ρέας τηλεφωνεί στη Ρέα. Με αντωνυμία:\nΗ μητέρα της ___ τηλεφωνεί.",
+      "correct": "της",
+      "wrong": [
+        "την",
+        "του",
+        "σου"
+      ],
+      "typed": true,
+      "accepted": [
+        "της"
+      ],
+      "fullSentence": "Η μητέρα της της τηλεφωνεί.",
+      "translations": {
+        "ru": "Её мама ей звонит.",
+        "en": "Her mother calls her.",
+        "zh": "她妈妈给她打电话。",
+        "ar": "تتصل بها أمها.",
+        "es": "Su madre la llama.",
+        "pt": "A mãe dela telefona-lhe."
+      }
+    },
+    {
+      "id": "cm09_1011",
+      "chapter": 9,
+      "page": 118,
+      "objective": "likes_fit_suit",
+      "prompt": "Προτίμηση · μιλάω για ένα χρώμα:\nΤο κίτρινο μου ___.",
+      "correct": "αρέσει",
+      "wrong": [
+        "αρέσουν",
+        "πάει",
+        "κάνει"
+      ],
+      "typed": false,
+      "accepted": [
+        "αρέσει"
+      ],
+      "fullSentence": "Το κίτρινο μου αρέσει.",
+      "translations": {
+        "ru": "Мне нравится жёлтый цвет.",
+        "en": "I like yellow.",
+        "zh": "我喜欢黄色。",
+        "ar": "يعجبني اللون الأصفر.",
+        "es": "Me gusta el amarillo.",
+        "pt": "Gosto de amarelo."
+      }
+    },
+    {
+      "id": "cm09_1012",
+      "chapter": 9,
+      "page": 118,
+      "objective": "likes_fit_suit",
+      "prompt": "Προτίμηση · μιλάω για δύο φούστες:\nΟι φούστες της Άννας μου ___.",
+      "correct": "αρέσουν",
+      "wrong": [
+        "αρέσει",
+        "πάνε",
+        "κάνουν"
+      ],
+      "typed": true,
+      "accepted": [
+        "αρέσουν"
+      ],
+      "fullSentence": "Οι φούστες της Άννας μου αρέσουν.",
+      "translations": {
+        "ru": "Мне нравятся юбки Анны.",
+        "en": "I like Anna’s skirts.",
+        "zh": "我喜欢安娜的裙子。",
+        "ar": "تعجبني تنانير آنا.",
+        "es": "Me gustan las faldas de Ana.",
+        "pt": "Gosto das saias da Ana."
+      }
+    },
+    {
+      "id": "cm09_1013",
+      "chapter": 9,
+      "page": 118,
+      "objective": "likes_fit_suit",
+      "prompt": "Εγώ προτιμώ το πράσινο.\n___ αρέσει το πράσινο χρώμα.",
+      "correct": "Μου",
+      "wrong": [
+        "Με",
+        "Σου",
+        "Μας"
+      ],
+      "typed": false,
+      "accepted": [
+        "Μου"
+      ],
+      "fullSentence": "Μου αρέσει το πράσινο χρώμα.",
+      "translations": {
+        "ru": "Мне нравится зелёный цвет.",
+        "en": "I like green.",
+        "zh": "我喜欢绿色。",
+        "ar": "يعجبني اللون الأخضر.",
+        "es": "Me gusta el verde.",
+        "pt": "Gosto de verde."
+      }
+    },
+    {
+      "id": "cm09_1014",
+      "chapter": 9,
+      "page": 119,
+      "objective": "likes_fit_suit",
+      "prompt": "Μέγεθος · το 41 είναι σωστό για μένα:\nΑυτά τα παπούτσια μου ___.",
+      "correct": "κάνουν",
+      "wrong": [
+        "κάνει",
+        "αρέσουν",
+        "πάνε"
+      ],
+      "typed": true,
+      "accepted": [
+        "κάνουν"
+      ],
+      "fullSentence": "Αυτά τα παπούτσια μου κάνουν.",
+      "translations": {
+        "ru": "Эти туфли мне подходят по размеру.",
+        "en": "These shoes fit me.",
+        "zh": "这双鞋我穿着大小合适。",
+        "ar": "هذا الحذاء يناسب مقاسي.",
+        "es": "Estos zapatos me quedan bien de talla.",
+        "pt": "Estes sapatos servem-me."
+      }
+    },
+    {
+      "id": "cm09_1015",
+      "chapter": 9,
+      "page": 119,
+      "objective": "likes_fit_suit",
+      "prompt": "Μέγεθος · η μπλούζα είναι πολύ στενή:\nΗ μπλούζα δεν μου ___.",
+      "correct": "κάνει",
+      "wrong": [
+        "κάνουν",
+        "αρέσει",
+        "πάει"
+      ],
+      "typed": false,
+      "accepted": [
+        "κάνει"
+      ],
+      "fullSentence": "Η μπλούζα δεν μου κάνει.",
+      "translations": {
+        "ru": "Блузка мне не подходит по размеру.",
+        "en": "The blouse does not fit me.",
+        "zh": "这件上衣我穿着大小不合适。",
+        "ar": "هذه البلوزة لا تناسب مقاسي.",
+        "es": "La blusa no me queda bien de talla.",
+        "pt": "A blusa não me serve."
+      }
+    },
+    {
+      "id": "cm09_1016",
+      "chapter": 9,
+      "page": 119,
+      "objective": "likes_fit_suit",
+      "prompt": "Μέγεθος · το ρούχο είναι στο σωστό νούμερο για τον πελάτη:\nΤου ___ αυτό το παντελόνι.",
+      "correct": "κάνει",
+      "wrong": [
+        "κάνουν",
+        "πάει",
+        "αρέσει"
+      ],
+      "typed": true,
+      "accepted": [
+        "κάνει"
+      ],
+      "fullSentence": "Του κάνει αυτό το παντελόνι.",
+      "translations": {
+        "ru": "Эти брюки ему подходят по размеру.",
+        "en": "These trousers fit him.",
+        "zh": "这条裤子他穿着大小合适。",
+        "ar": "هذا البنطال يناسب مقاسه.",
+        "es": "Estos pantalones le quedan bien de talla.",
+        "pt": "Estas calças servem-lhe."
+      }
+    },
+    {
+      "id": "cm09_1017",
+      "chapter": 9,
+      "page": 119,
+      "objective": "likes_fit_suit",
+      "prompt": "Εμφάνιση · το χρώμα είναι ωραίο επάνω μου:\nΜου ___ αυτό το πράσινο πουλόβερ.",
+      "correct": "πάει",
+      "wrong": [
+        "πάνε",
+        "κάνει",
+        "αρέσει"
+      ],
+      "typed": false,
+      "accepted": [
+        "πάει"
+      ],
+      "fullSentence": "Μου πάει αυτό το πράσινο πουλόβερ.",
+      "translations": {
+        "ru": "Мне идёт этот зелёный свитер.",
+        "en": "This green jumper suits me.",
+        "zh": "这件绿色毛衣很衬我。",
+        "ar": "تليق بي هذه السترة الخضراء.",
+        "es": "Este jersey verde me favorece.",
+        "pt": "Esta camisola verde fica-me bem."
+      }
+    },
+    {
+      "id": "cm09_1018",
+      "chapter": 9,
+      "page": 119,
+      "objective": "likes_fit_suit",
+      "prompt": "Εμφάνιση · οι μπότες είναι ωραίες επάνω σου:\nΣου ___ αυτές οι μαύρες μπότες.",
+      "correct": "πάνε",
+      "wrong": [
+        "πάει",
+        "κάνουν",
+        "αρέσουν"
+      ],
+      "typed": true,
+      "accepted": [
+        "πάνε"
+      ],
+      "fullSentence": "Σου πάνε αυτές οι μαύρες μπότες.",
+      "translations": {
+        "ru": "Тебе идут эти чёрные сапоги.",
+        "en": "These black boots suit you.",
+        "zh": "这双黑靴子很衬你。",
+        "ar": "تليق بك هذه الأحذية السوداء الطويلة.",
+        "es": "Estas botas negras te favorecen.",
+        "pt": "Estas botas pretas ficam-te bem."
+      }
+    },
+    {
+      "id": "cm09_1019",
+      "chapter": 9,
+      "page": 119,
+      "objective": "likes_fit_suit",
+      "prompt": "Εμφάνιση · η μπλούζα είναι ωραία επάνω στη Ρέα:\nΤης ___ η μπλε μπλούζα.",
+      "correct": "πάει",
+      "wrong": [
+        "πάνε",
+        "αρέσει",
+        "κάνει"
+      ],
+      "typed": false,
+      "accepted": [
+        "πάει"
+      ],
+      "fullSentence": "Της πάει η μπλε μπλούζα.",
+      "translations": {
+        "ru": "Ей идёт синяя блузка.",
+        "en": "The blue blouse suits her.",
+        "zh": "蓝色上衣很衬她。",
+        "ar": "تليق بها البلوزة الزرقاء.",
+        "es": "La blusa azul la favorece.",
+        "pt": "A blusa azul fica-lhe bem."
+      }
+    },
+    {
+      "id": "cm09_1020",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "έρχομαι · εγώ:\nΕγώ ___ με το τρένο.",
+      "correct": "έρχομαι",
+      "wrong": [
+        "έρχεσαι",
+        "έρχεται",
+        "έρχονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "έρχομαι"
+      ],
+      "fullSentence": "Εγώ έρχομαι με το τρένο.",
+      "translations": {
+        "ru": "Я приезжаю на поезде.",
+        "en": "I come by train.",
+        "zh": "我坐火车来。",
+        "ar": "آتي بالقطار.",
+        "es": "Vengo en tren.",
+        "pt": "Venho de comboio."
+      }
+    },
+    {
+      "id": "cm09_1021",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "έρχομαι · εσύ:\nΕσύ ___ νωρίς στο μάθημα.",
+      "correct": "έρχεσαι",
+      "wrong": [
+        "έρχομαι",
+        "έρχεται",
+        "έρχεστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "έρχεσαι"
+      ],
+      "fullSentence": "Εσύ έρχεσαι νωρίς στο μάθημα.",
+      "translations": {
+        "ru": "Ты приходишь на занятие рано.",
+        "en": "You come to class early.",
+        "zh": "你很早来上课。",
+        "ar": "تأتي إلى الدرس مبكراً.",
+        "es": "Vienes pronto a clase.",
+        "pt": "Vens cedo para a aula."
+      }
+    },
+    {
+      "id": "cm09_1022",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "έρχομαι · ο ταχυδρόμος:\nΟ ταχυδρόμος ___ στις δέκα.",
+      "correct": "έρχεται",
+      "wrong": [
+        "έρχομαι",
+        "έρχεσαι",
+        "έρχονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "έρχεται"
+      ],
+      "fullSentence": "Ο ταχυδρόμος έρχεται στις δέκα.",
+      "translations": {
+        "ru": "Почтальон приходит в десять.",
+        "en": "The postman comes at ten.",
+        "zh": "邮递员十点来。",
+        "ar": "يأتي ساعي البريد في العاشرة.",
+        "es": "El cartero viene a las diez.",
+        "pt": "O carteiro vem às dez."
+      }
+    },
+    {
+      "id": "cm09_1023",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "έρχομαι · εμείς:\nΕμείς ___ μαζί στην αγορά.",
+      "correct": "ερχόμαστε",
+      "wrong": [
+        "έρχομαι",
+        "έρχεστε",
+        "έρχονται"
+      ],
+      "typed": false,
+      "accepted": [
+        "ερχόμαστε"
+      ],
+      "fullSentence": "Εμείς ερχόμαστε μαζί στην αγορά.",
+      "translations": {
+        "ru": "Мы вместе приходим на рынок.",
+        "en": "We come to the market together.",
+        "zh": "我们一起来市场。",
+        "ar": "نأتي إلى السوق معاً.",
+        "es": "Venimos juntos al mercado.",
+        "pt": "Vimos juntos ao mercado."
+      }
+    },
+    {
+      "id": "cm09_1024",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "έρχομαι · εσείς:\nΕσείς ___ από το γραφείο;",
+      "correct": "έρχεστε",
+      "wrong": [
+        "έρχεσαι",
+        "ερχόμαστε",
+        "έρχονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "έρχεστε",
+        "ερχόσαστε"
+      ],
+      "fullSentence": "Εσείς έρχεστε από το γραφείο;",
+      "translations": {
+        "ru": "Вы идёте из офиса?",
+        "en": "Are you coming from the office?",
+        "zh": "你们从办公室来吗？",
+        "ar": "هل تأتون من المكتب؟",
+        "es": "¿Venís de la oficina?",
+        "pt": "Vêm do escritório?"
+      }
+    },
+    {
+      "id": "cm09_1025",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "έρχομαι · οι πελάτες:\nΟι πελάτες ___ κάθε Παρασκευή.",
+      "correct": "έρχονται",
+      "wrong": [
+        "έρχεται",
+        "έρχεστε",
+        "ερχόμαστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "έρχονται"
+      ],
+      "fullSentence": "Οι πελάτες έρχονται κάθε Παρασκευή.",
+      "translations": {
+        "ru": "Покупатели приходят каждую пятницу.",
+        "en": "The customers come every Friday.",
+        "zh": "顾客们每周五都来。",
+        "ar": "يأتي الزبائن كل جمعة.",
+        "es": "Los clientes vienen todos los viernes.",
+        "pt": "Os clientes vêm todas as sextas-feiras."
+      }
+    },
+    {
+      "id": "cm09_1026",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "χρειάζομαι · εγώ:\nΕγώ ___ μια καινούρια τσάντα.",
+      "correct": "χρειάζομαι",
+      "wrong": [
+        "χρειάζεσαι",
+        "χρειάζεται",
+        "χρειάζονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "χρειάζομαι"
+      ],
+      "fullSentence": "Εγώ χρειάζομαι μια καινούρια τσάντα.",
+      "translations": {
+        "ru": "Мне нужна новая сумка.",
+        "en": "I need a new bag.",
+        "zh": "我需要一个新包。",
+        "ar": "أحتاج إلى حقيبة جديدة.",
+        "es": "Necesito un bolso nuevo.",
+        "pt": "Preciso de uma mala nova."
+      }
+    },
+    {
+      "id": "cm09_1027",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "χρειάζομαι · εσύ:\nΕσύ ___ βοήθεια στο κατάστημα;",
+      "correct": "χρειάζεσαι",
+      "wrong": [
+        "χρειάζομαι",
+        "χρειάζεται",
+        "χρειάζεστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "χρειάζεσαι"
+      ],
+      "fullSentence": "Εσύ χρειάζεσαι βοήθεια στο κατάστημα;",
+      "translations": {
+        "ru": "Тебе нужна помощь в магазине?",
+        "en": "Do you need help in the shop?",
+        "zh": "你在商店需要帮助吗？",
+        "ar": "هل تحتاج إلى مساعدة في المتجر؟",
+        "es": "¿Necesitas ayuda en la tienda?",
+        "pt": "Precisas de ajuda na loja?"
+      }
+    },
+    {
+      "id": "cm09_1028",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "χρειάζομαι · ο πελάτης:\nΟ πελάτης ___ την απόδειξη.",
+      "correct": "χρειάζεται",
+      "wrong": [
+        "χρειάζομαι",
+        "χρειάζεσαι",
+        "χρειάζονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "χρειάζεται"
+      ],
+      "fullSentence": "Ο πελάτης χρειάζεται την απόδειξη.",
+      "translations": {
+        "ru": "Покупателю нужен чек.",
+        "en": "The customer needs the receipt.",
+        "zh": "顾客需要小票。",
+        "ar": "يحتاج الزبون إلى الإيصال.",
+        "es": "El cliente necesita el recibo.",
+        "pt": "O cliente precisa do recibo."
+      }
+    },
+    {
+      "id": "cm09_1029",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "χρειάζομαι · εμείς:\nΕμείς ___ τρία εισιτήρια.",
+      "correct": "χρειαζόμαστε",
+      "wrong": [
+        "χρειάζομαι",
+        "χρειάζεστε",
+        "χρειάζονται"
+      ],
+      "typed": false,
+      "accepted": [
+        "χρειαζόμαστε"
+      ],
+      "fullSentence": "Εμείς χρειαζόμαστε τρία εισιτήρια.",
+      "translations": {
+        "ru": "Нам нужны три билета.",
+        "en": "We need three tickets.",
+        "zh": "我们需要三张票。",
+        "ar": "نحتاج إلى ثلاث تذاكر.",
+        "es": "Necesitamos tres billetes.",
+        "pt": "Precisamos de três bilhetes."
+      }
+    },
+    {
+      "id": "cm09_1030",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "χρειάζομαι · εσείς:\nΕσείς ___ καινούρια παπούτσια;",
+      "correct": "χρειάζεστε",
+      "wrong": [
+        "χρειάζεσαι",
+        "χρειαζόμαστε",
+        "χρειάζονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "χρειάζεστε",
+        "χρειαζόσαστε"
+      ],
+      "fullSentence": "Εσείς χρειάζεστε καινούρια παπούτσια;",
+      "translations": {
+        "ru": "Вам нужна новая обувь?",
+        "en": "Do you need new shoes?",
+        "zh": "你们需要新鞋吗？",
+        "ar": "هل تحتاجون إلى أحذية جديدة؟",
+        "es": "¿Necesitáis zapatos nuevos?",
+        "pt": "Precisam de sapatos novos?"
+      }
+    },
+    {
+      "id": "cm09_1031",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "χρειάζομαι · οι μαθητές:\nΟι μαθητές ___ λεξικά.",
+      "correct": "χρειάζονται",
+      "wrong": [
+        "χρειάζεται",
+        "χρειάζεστε",
+        "χρειαζόμαστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "χρειάζονται"
+      ],
+      "fullSentence": "Οι μαθητές χρειάζονται λεξικά.",
+      "translations": {
+        "ru": "Ученикам нужны словари.",
+        "en": "The students need dictionaries.",
+        "zh": "学生们需要词典。",
+        "ar": "يحتاج الطلاب إلى قواميس.",
+        "es": "Los alumnos necesitan diccionarios.",
+        "pt": "Os alunos precisam de dicionários."
+      }
+    },
+    {
+      "id": "cm09_1032",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "βρίσκομαι · εγώ:\nΕγώ ___ στο ταμείο.",
+      "correct": "βρίσκομαι",
+      "wrong": [
+        "βρίσκεσαι",
+        "βρίσκεται",
+        "βρίσκονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "βρίσκομαι"
+      ],
+      "fullSentence": "Εγώ βρίσκομαι στο ταμείο.",
+      "translations": {
+        "ru": "Я у кассы.",
+        "en": "I am at the till.",
+        "zh": "我在收银台。",
+        "ar": "أنا عند الصندوق.",
+        "es": "Estoy en la caja.",
+        "pt": "Estou na caixa."
+      }
+    },
+    {
+      "id": "cm09_1033",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "βρίσκομαι · εσύ:\nΠού ___ τώρα εσύ;",
+      "correct": "βρίσκεσαι",
+      "wrong": [
+        "βρίσκομαι",
+        "βρίσκεται",
+        "βρίσκεστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "βρίσκεσαι"
+      ],
+      "fullSentence": "Πού βρίσκεσαι τώρα εσύ;",
+      "translations": {
+        "ru": "Где ты сейчас?",
+        "en": "Where are you now?",
+        "zh": "你现在在哪里？",
+        "ar": "أين أنت الآن؟",
+        "es": "¿Dónde estás ahora?",
+        "pt": "Onde estás agora?"
+      }
+    },
+    {
+      "id": "cm09_1034",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "βρίσκομαι · η φίλη μου:\nΗ φίλη μου ___ στο κέντρο.",
+      "correct": "βρίσκεται",
+      "wrong": [
+        "βρίσκομαι",
+        "βρίσκεσαι",
+        "βρίσκονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "βρίσκεται"
+      ],
+      "fullSentence": "Η φίλη μου βρίσκεται στο κέντρο.",
+      "translations": {
+        "ru": "Моя подруга в центре.",
+        "en": "My friend is in the city centre.",
+        "zh": "我的一位女性朋友在市中心。",
+        "ar": "صديقتي في وسط المدينة.",
+        "es": "Mi amiga está en el centro.",
+        "pt": "A minha amiga está no centro."
+      }
+    },
+    {
+      "id": "cm09_1035",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "βρίσκομαι · εμείς:\nΕμείς ___ έξω από το κατάστημα.",
+      "correct": "βρισκόμαστε",
+      "wrong": [
+        "βρίσκομαι",
+        "βρίσκεστε",
+        "βρίσκονται"
+      ],
+      "typed": false,
+      "accepted": [
+        "βρισκόμαστε"
+      ],
+      "fullSentence": "Εμείς βρισκόμαστε έξω από το κατάστημα.",
+      "translations": {
+        "ru": "Мы снаружи магазина.",
+        "en": "We are outside the shop.",
+        "zh": "我们在商店外面。",
+        "ar": "نحن خارج المتجر.",
+        "es": "Estamos fuera de la tienda.",
+        "pt": "Estamos fora da loja."
+      }
+    },
+    {
+      "id": "cm09_1036",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "βρίσκομαι · εσείς:\nΕσείς ___ στη σωστή διεύθυνση.",
+      "correct": "βρίσκεστε",
+      "wrong": [
+        "βρίσκεσαι",
+        "βρισκόμαστε",
+        "βρίσκονται"
+      ],
+      "typed": true,
+      "accepted": [
+        "βρίσκεστε",
+        "βρισκόσαστε"
+      ],
+      "fullSentence": "Εσείς βρίσκεστε στη σωστή διεύθυνση.",
+      "translations": {
+        "ru": "Вы по правильному адресу.",
+        "en": "You are at the correct address.",
+        "zh": "你们找对地址了。",
+        "ar": "أنتم في العنوان الصحيح.",
+        "es": "Estáis en la dirección correcta.",
+        "pt": "Estão na morada certa."
+      }
+    },
+    {
+      "id": "cm09_1037",
+      "chapter": 9,
+      "page": 114,
+      "objective": "present_omai",
+      "prompt": "βρίσκομαι · οι φίλοι μας:\nΟι φίλοι μας ___ στην αγορά σήμερα.",
+      "correct": "βρίσκονται",
+      "wrong": [
+        "βρίσκεται",
+        "βρίσκεστε",
+        "βρισκόμαστε"
+      ],
+      "typed": false,
+      "accepted": [
+        "βρίσκονται"
+      ],
+      "fullSentence": "Οι φίλοι μας βρίσκονται στην αγορά σήμερα.",
+      "translations": {
+        "ru": "Наши друзья сегодня на рынке.",
+        "en": "Our friends are at the market today.",
+        "zh": "我们的朋友今天在市场。",
+        "ar": "أصدقاؤنا في السوق اليوم.",
+        "es": "Nuestros amigos están en el mercado hoy.",
+        "pt": "Os nossos amigos estão no mercado hoje."
+      }
+    },
+    {
+      "id": "cm09_1038",
+      "chapter": 9,
+      "page": 111,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εδώ, κοντά μου:\n___ ο σκούφος είναι μαύρος.",
+      "correct": "Αυτός",
+      "wrong": [
+        "Αυτή",
+        "Αυτό",
+        "Εκείνος"
+      ],
+      "typed": false,
+      "accepted": [
+        "Αυτός"
+      ],
+      "fullSentence": "Αυτός ο σκούφος είναι μαύρος.",
+      "translations": {
+        "ru": "Эта шапка чёрная.",
+        "en": "This cap is black.",
+        "zh": "这顶帽子是黑色的。",
+        "ar": "هذه القبعة سوداء.",
+        "es": "Este gorro es negro.",
+        "pt": "Este gorro é preto."
+      }
+    },
+    {
+      "id": "cm09_1039",
+      "chapter": 9,
+      "page": 111,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εδώ, κοντά μου:\n___ η τσάντα είναι ανοιχτή.",
+      "correct": "Αυτή",
+      "wrong": [
+        "Αυτός",
+        "Αυτό",
+        "Εκείνη"
+      ],
+      "typed": true,
+      "accepted": [
+        "Αυτή"
+      ],
+      "fullSentence": "Αυτή η τσάντα είναι ανοιχτή.",
+      "translations": {
+        "ru": "Эта сумка открыта.",
+        "en": "This bag is open.",
+        "zh": "这个包开着。",
+        "ar": "هذه الحقيبة مفتوحة.",
+        "es": "Este bolso está abierto.",
+        "pt": "Esta mala está aberta."
+      }
+    },
+    {
+      "id": "cm09_1040",
+      "chapter": 9,
+      "page": 111,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εδώ, κοντά μου · αυτός + καπέλο:\n___ είναι μπλε.",
+      "correct": "Αυτό το καπέλο",
+      "wrong": [
+        "Αυτό καπέλο",
+        "Αυτός ο καπέλο",
+        "Αυτή η καπέλο"
+      ],
+      "typed": true,
+      "accepted": [
+        "Αυτό το καπέλο"
+      ],
+      "fullSentence": "Αυτό το καπέλο είναι μπλε.",
+      "translations": {
+        "ru": "Эта шляпа синяя.",
+        "en": "This hat is blue.",
+        "zh": "这顶帽子是蓝色的。",
+        "ar": "هذه القبعة زرقاء.",
+        "es": "Este sombrero es azul.",
+        "pt": "Este chapéu é azul."
+      }
+    },
+    {
+      "id": "cm09_1041",
+      "chapter": 9,
+      "page": 112,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εκεί, μακριά μου:\nΘέλω ___ τον υπολογιστή.",
+      "correct": "εκείνον",
+      "wrong": [
+        "αυτόν",
+        "εκείνο",
+        "εκείνη"
+      ],
+      "typed": false,
+      "accepted": [
+        "εκείνον"
+      ],
+      "fullSentence": "Θέλω εκείνον τον υπολογιστή.",
+      "translations": {
+        "ru": "Я хочу тот компьютер.",
+        "en": "I want that computer.",
+        "zh": "我想要那台电脑。",
+        "ar": "أريد ذلك الحاسوب.",
+        "es": "Quiero aquel ordenador.",
+        "pt": "Quero aquele computador."
+      }
+    },
+    {
+      "id": "cm09_1042",
+      "chapter": 9,
+      "page": 112,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εκεί, μακριά μου:\nΑγοράζω ___ τη ζώνη.",
+      "correct": "εκείνη",
+      "wrong": [
+        "εκείνον",
+        "εκείνο",
+        "αυτή"
+      ],
+      "typed": true,
+      "accepted": [
+        "εκείνη",
+        "εκείνην"
+      ],
+      "fullSentence": "Αγοράζω εκείνη τη ζώνη.",
+      "translations": {
+        "ru": "Я покупаю тот ремень.",
+        "en": "I am buying that belt.",
+        "zh": "我买那条腰带。",
+        "ar": "أشتري ذلك الحزام.",
+        "es": "Compro aquel cinturón.",
+        "pt": "Compro aquele cinto."
+      }
+    },
+    {
+      "id": "cm09_1043",
+      "chapter": 9,
+      "page": 112,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εδώ, κοντά μου:\nΔιαλέγω ___ τους μαύρους σκούφους.",
+      "correct": "αυτούς",
+      "wrong": [
+        "αυτοί",
+        "αυτές",
+        "εκείνους"
+      ],
+      "typed": false,
+      "accepted": [
+        "αυτούς"
+      ],
+      "fullSentence": "Διαλέγω αυτούς τους μαύρους σκούφους.",
+      "translations": {
+        "ru": "Я выбираю эти чёрные шапки.",
+        "en": "I choose these black caps.",
+        "zh": "我选这些黑帽子。",
+        "ar": "أختار هذه القبعات السوداء.",
+        "es": "Elijo estos gorros negros.",
+        "pt": "Escolho estes gorros pretos."
+      }
+    },
+    {
+      "id": "cm09_1044",
+      "chapter": 9,
+      "page": 112,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εκεί, μακριά μου:\n___ οι μπλούζες είναι καινούριες.",
+      "correct": "Εκείνες",
+      "wrong": [
+        "Εκείνοι",
+        "Εκείνα",
+        "Αυτές"
+      ],
+      "typed": true,
+      "accepted": [
+        "Εκείνες"
+      ],
+      "fullSentence": "Εκείνες οι μπλούζες είναι καινούριες.",
+      "translations": {
+        "ru": "Те блузки новые.",
+        "en": "Those blouses are new.",
+        "zh": "那些上衣是新的。",
+        "ar": "تلك البلوزات جديدة.",
+        "es": "Aquellas blusas son nuevas.",
+        "pt": "Aquelas blusas são novas."
+      }
+    },
+    {
+      "id": "cm09_1045",
+      "chapter": 9,
+      "page": 112,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εδώ, κοντά μου · αυτά + γυαλιά:\nΧρειάζομαι ___.",
+      "correct": "αυτά τα γυαλιά",
+      "wrong": [
+        "αυτά γυαλιά",
+        "αυτούς τους γυαλιά",
+        "εκείνα τα γυαλιά"
+      ],
+      "typed": false,
+      "accepted": [
+        "αυτά τα γυαλιά"
+      ],
+      "fullSentence": "Χρειάζομαι αυτά τα γυαλιά.",
+      "translations": {
+        "ru": "Мне нужны эти очки.",
+        "en": "I need these glasses.",
+        "zh": "我需要这副眼镜。",
+        "ar": "أحتاج إلى هذه النظارة.",
+        "es": "Necesito estas gafas.",
+        "pt": "Preciso destes óculos."
+      }
+    },
+    {
+      "id": "cm09_1046",
+      "chapter": 9,
+      "page": 118,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Ερώτηση · ένας πωλητής, οποιοσδήποτε:\nΥπάρχει ___ πωλητής εδώ;",
+      "correct": "κανένας",
+      "wrong": [
+        "καμία",
+        "κανένα",
+        "κανέναν"
+      ],
+      "typed": false,
+      "accepted": [
+        "κανένας",
+        "κανείς"
+      ],
+      "fullSentence": "Υπάρχει κανένας πωλητής εδώ;",
+      "translations": {
+        "ru": "Здесь есть какой-нибудь продавец?",
+        "en": "Is there any shop assistant here?",
+        "zh": "这里有店员吗？",
+        "ar": "هل يوجد أي بائع هنا؟",
+        "es": "¿Hay algún dependiente aquí?",
+        "pt": "Há algum vendedor aqui?"
+      }
+    },
+    {
+      "id": "cm09_1047",
+      "chapter": 9,
+      "page": 118,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Το δωμάτιο δεν έχει καθρέφτη.\nΔεν υπάρχει ___ καθρέφτης στο δωμάτιο.",
+      "correct": "κανένας",
+      "wrong": [
+        "καμία",
+        "κανένα",
+        "κανέναν"
+      ],
+      "typed": true,
+      "accepted": [
+        "κανένας",
+        "κανείς"
+      ],
+      "fullSentence": "Δεν υπάρχει κανένας καθρέφτης στο δωμάτιο.",
+      "translations": {
+        "ru": "В комнате нет ни одного зеркала.",
+        "en": "There is no mirror in the room.",
+        "zh": "房间里一面镜子也没有。",
+        "ar": "لا توجد أي مرآة في الغرفة.",
+        "es": "No hay ningún espejo en la habitación.",
+        "pt": "Não há nenhum espelho no quarto."
+      }
+    },
+    {
+      "id": "cm09_1048",
+      "chapter": 9,
+      "page": 118,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Ερώτηση · μια μικρή ζώνη, οποιαδήποτε:\nΈχετε ___ μικρή ζώνη;",
+      "correct": "καμία",
+      "wrong": [
+        "κανένας",
+        "κανένα",
+        "κανέναν"
+      ],
+      "typed": false,
+      "accepted": [
+        "καμία",
+        "καμιά"
+      ],
+      "fullSentence": "Έχετε καμία μικρή ζώνη;",
+      "translations": {
+        "ru": "У вас есть какой-нибудь маленький ремень?",
+        "en": "Do you have any small belt?",
+        "zh": "你们有小号腰带吗？",
+        "ar": "هل لديكم أي حزام صغير؟",
+        "es": "¿Tienen algún cinturón pequeño?",
+        "pt": "Têm algum cinto pequeno?"
+      }
+    },
+    {
+      "id": "cm09_1049",
+      "chapter": 9,
+      "page": 118,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Το ταμείο δεν έχει σακούλες.\nΔεν υπάρχει ___ σακούλα στο ταμείο.",
+      "correct": "καμία",
+      "wrong": [
+        "κανένας",
+        "κανένα",
+        "κανέναν"
+      ],
+      "typed": true,
+      "accepted": [
+        "καμία",
+        "καμιά"
+      ],
+      "fullSentence": "Δεν υπάρχει καμία σακούλα στο ταμείο.",
+      "translations": {
+        "ru": "У кассы нет ни одного пакета.",
+        "en": "There is no bag at the till.",
+        "zh": "收银台一个袋子也没有。",
+        "ar": "لا يوجد أي كيس عند الصندوق.",
+        "es": "No hay ninguna bolsa en la caja.",
+        "pt": "Não há nenhum saco na caixa."
+      }
+    },
+    {
+      "id": "cm09_1050",
+      "chapter": 9,
+      "page": 118,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Ερώτηση · ένα φαρμακείο, οποιοδήποτε:\nΥπάρχει ___ φαρμακείο εδώ;",
+      "correct": "κανένα",
+      "wrong": [
+        "κανένας",
+        "καμία",
+        "κανέναν"
+      ],
+      "typed": false,
+      "accepted": [
+        "κανένα"
+      ],
+      "fullSentence": "Υπάρχει κανένα φαρμακείο εδώ;",
+      "translations": {
+        "ru": "Здесь есть какая-нибудь аптека?",
+        "en": "Is there any pharmacy here?",
+        "zh": "这里有药店吗？",
+        "ar": "هل توجد أي صيدلية هنا؟",
+        "es": "¿Hay alguna farmacia aquí?",
+        "pt": "Há alguma farmácia aqui?"
+      }
+    },
+    {
+      "id": "cm09_1051",
+      "chapter": 9,
+      "page": 118,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Όλα τα πουκάμισά μου είναι μαύρα.\nΔεν έχω ___ λευκό πουκάμισο.",
+      "correct": "κανένα",
+      "wrong": [
+        "κανένας",
+        "καμία",
+        "κανέναν"
+      ],
+      "typed": true,
+      "accepted": [
+        "κανένα"
+      ],
+      "fullSentence": "Δεν έχω κανένα λευκό πουκάμισο.",
+      "translations": {
+        "ru": "У меня нет ни одной белой рубашки.",
+        "en": "I do not have any white shirt.",
+        "zh": "我一件白衬衫也没有。",
+        "ar": "ليس لدي أي قميص أبيض.",
+        "es": "No tengo ninguna camisa blanca.",
+        "pt": "Não tenho nenhuma camisa branca."
+      }
+    },
+    {
+      "id": "cm09_1052",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "καινούριος · αρσενικό, πληθυντικός, αιτιατική:\nΞέρω τους ___ πωλητές.",
+      "correct": "καινούριους",
+      "wrong": [
+        "καινούριοι",
+        "καινούριες",
+        "καινούρια"
+      ],
+      "typed": false,
+      "accepted": [
+        "καινούριους",
+        "καινούργιους"
+      ],
+      "fullSentence": "Ξέρω τους καινούριους πωλητές.",
+      "translations": {
+        "ru": "Я знаю новых продавцов.",
+        "en": "I know the new shop assistants.",
+        "zh": "我认识那些新店员。",
+        "ar": "أعرف البائعين الجدد.",
+        "es": "Conozco a los nuevos dependientes.",
+        "pt": "Conheço os novos vendedores."
+      }
+    },
+    {
+      "id": "cm09_1053",
+      "chapter": 9,
+      "page": 117,
+      "objective": "adjective_case_number",
+      "prompt": "μαύρος · αρσενικό, πληθυντικός, αιτιατική:\nΑγοράζω τους ___ σκούφους.",
+      "correct": "μαύρους",
+      "wrong": [
+        "μαύροι",
+        "μαύρες",
+        "μαύρα"
+      ],
+      "typed": true,
+      "accepted": [
+        "μαύρους"
+      ],
+      "fullSentence": "Αγοράζω τους μαύρους σκούφους.",
+      "translations": {
+        "ru": "Я покупаю чёрные шапки.",
+        "en": "I am buying the black caps.",
+        "zh": "我买那些黑帽子。",
+        "ar": "أشتري القبعات السوداء.",
+        "es": "Compro los gorros negros.",
+        "pt": "Compro os gorros pretos."
+      }
+    },
+    {
+      "id": "cm09_1054",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "ακριβός · αρσενικό, πληθυντικός, ονομαστική:\nΟι υπολογιστές είναι ___.",
+      "correct": "ακριβοί",
+      "wrong": [
+        "ακριβούς",
+        "ακριβές",
+        "ακριβά"
+      ],
+      "typed": false,
+      "accepted": [
+        "ακριβοί"
+      ],
+      "fullSentence": "Οι υπολογιστές είναι ακριβοί.",
+      "translations": {
+        "ru": "Компьютеры дорогие.",
+        "en": "The computers are expensive.",
+        "zh": "电脑很贵。",
+        "ar": "الحواسيب غالية.",
+        "es": "Los ordenadores son caros.",
+        "pt": "Os computadores são caros."
+      }
+    },
+    {
+      "id": "cm09_1055",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "παλιός · θηλυκό, ενικός:\nΗ τηλεόραση είναι ___.",
+      "correct": "παλιά",
+      "wrong": [
+        "παλιός",
+        "παλιό",
+        "παλιές"
+      ],
+      "typed": true,
+      "accepted": [
+        "παλιά"
+      ],
+      "fullSentence": "Η τηλεόραση είναι παλιά.",
+      "translations": {
+        "ru": "Телевизор старый.",
+        "en": "The television is old.",
+        "zh": "电视机很旧。",
+        "ar": "التلفاز قديم.",
+        "es": "El televisor es viejo.",
+        "pt": "A televisão é velha."
+      }
+    },
+    {
+      "id": "cm09_1056",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "κρύος · θηλυκό, ενικός:\nΗ λεμονάδα είναι ___.",
+      "correct": "κρύα",
+      "wrong": [
+        "κρύος",
+        "κρύο",
+        "κρύες"
+      ],
+      "typed": false,
+      "accepted": [
+        "κρύα"
+      ],
+      "fullSentence": "Η λεμονάδα είναι κρύα.",
+      "translations": {
+        "ru": "Лимонад холодный.",
+        "en": "The lemonade is cold.",
+        "zh": "柠檬水是凉的。",
+        "ar": "عصير الليمون بارد.",
+        "es": "La limonada está fría.",
+        "pt": "A limonada está fria."
+      }
+    },
+    {
+      "id": "cm09_1057",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "καινούριος · θηλυκό, ενικός:\nΘέλω μία ___ ζώνη.",
+      "correct": "καινούρια",
+      "wrong": [
+        "καινούριος",
+        "καινούριο",
+        "καινούριες"
+      ],
+      "typed": true,
+      "accepted": [
+        "καινούρια",
+        "καινούργια"
+      ],
+      "fullSentence": "Θέλω μία καινούρια ζώνη.",
+      "translations": {
+        "ru": "Я хочу новый ремень.",
+        "en": "I want a new belt.",
+        "zh": "我想要一条新腰带。",
+        "ar": "أريد حزاماً جديداً.",
+        "es": "Quiero un cinturón nuevo.",
+        "pt": "Quero um cinto novo."
+      }
+    },
+    {
+      "id": "cm09_1058",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "μοντέρνος · θηλυκό, ενικός:\nΗ Ρέα φοράει μια ___ μπλούζα.",
+      "correct": "μοντέρνα",
+      "wrong": [
+        "μοντέρνος",
+        "μοντέρνο",
+        "μοντέρνες"
+      ],
+      "typed": false,
+      "accepted": [
+        "μοντέρνα"
+      ],
+      "fullSentence": "Η Ρέα φοράει μια μοντέρνα μπλούζα.",
+      "translations": {
+        "ru": "Рея носит современную блузку.",
+        "en": "Rea wears a modern blouse.",
+        "zh": "雷娅穿着一件时尚上衣。",
+        "ar": "ترتدي ريا بلوزة عصرية.",
+        "es": "Rea lleva una blusa moderna.",
+        "pt": "A Rea usa uma blusa moderna."
+      }
+    },
+    {
+      "id": "cm09_1059",
+      "chapter": 9,
+      "page": 117,
+      "objective": "adjective_case_number",
+      "prompt": "κίτρινος · θηλυκό, πληθυντικός:\nΟι ___ τσάντες είναι εκεί.",
+      "correct": "κίτρινες",
+      "wrong": [
+        "κίτρινοι",
+        "κίτρινους",
+        "κίτρινα"
+      ],
+      "typed": true,
+      "accepted": [
+        "κίτρινες"
+      ],
+      "fullSentence": "Οι κίτρινες τσάντες είναι εκεί.",
+      "translations": {
+        "ru": "Жёлтые сумки там.",
+        "en": "The yellow bags are over there.",
+        "zh": "黄色的包在那边。",
+        "ar": "الحقائب الصفراء هناك.",
+        "es": "Los bolsos amarillos están allí.",
+        "pt": "As malas amarelas estão ali."
+      }
+    },
+    {
+      "id": "cm09_1060",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "καινούριος · ουδέτερο, ενικός:\nΤο πουκάμισο είναι ___.",
+      "correct": "καινούριο",
+      "wrong": [
+        "καινούριος",
+        "καινούρια",
+        "καινούριοι"
+      ],
+      "typed": false,
+      "accepted": [
+        "καινούριο",
+        "καινούργιο"
+      ],
+      "fullSentence": "Το πουκάμισο είναι καινούριο.",
+      "translations": {
+        "ru": "Рубашка новая.",
+        "en": "The shirt is new.",
+        "zh": "衬衫是新的。",
+        "ar": "القميص جديد.",
+        "es": "La camisa es nueva.",
+        "pt": "A camisa é nova."
+      }
+    },
+    {
+      "id": "cm09_1061",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "καινούριος · ουδέτερο, πληθυντικός:\nΤα ___ γυαλιά είναι στη θήκη.",
+      "correct": "καινούρια",
+      "wrong": [
+        "καινούριοι",
+        "καινούριους",
+        "καινούριες"
+      ],
+      "typed": true,
+      "accepted": [
+        "καινούρια",
+        "καινούργια"
+      ],
+      "fullSentence": "Τα καινούρια γυαλιά είναι στη θήκη.",
+      "translations": {
+        "ru": "Новые очки в футляре.",
+        "en": "The new glasses are in the case.",
+        "zh": "新眼镜在眼镜盒里。",
+        "ar": "النظارة الجديدة في علبتها.",
+        "es": "Las gafas nuevas están en el estuche.",
+        "pt": "Os óculos novos estão no estojo."
+      }
+    },
+    {
+      "id": "cm09_1062",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "μεγάλος · ουδέτερο, πληθυντικός:\nΟ πελάτης χρειάζεται ___ παπούτσια.",
+      "correct": "μεγάλα",
+      "wrong": [
+        "μεγάλοι",
+        "μεγάλους",
+        "μεγάλες"
+      ],
+      "typed": false,
+      "accepted": [
+        "μεγάλα"
+      ],
+      "fullSentence": "Ο πελάτης χρειάζεται μεγάλα παπούτσια.",
+      "translations": {
+        "ru": "Покупателю нужна обувь большого размера.",
+        "en": "The customer needs large shoes.",
+        "zh": "顾客需要大号鞋。",
+        "ar": "يحتاج الزبون إلى حذاء كبير المقاس.",
+        "es": "El cliente necesita zapatos grandes.",
+        "pt": "O cliente precisa de sapatos grandes."
+      }
+    },
+    {
+      "id": "cm09_1063",
+      "chapter": 9,
+      "page": 112,
+      "objective": "adjective_case_number",
+      "prompt": "παλιός · αρσενικό, ενικός, αιτιατική:\nΨάχνω τον ___ κατάλογο.",
+      "correct": "παλιό",
+      "wrong": [
+        "παλιός",
+        "παλιά",
+        "παλιοί"
+      ],
+      "typed": true,
+      "accepted": [
+        "παλιό"
+      ],
+      "fullSentence": "Ψάχνω τον παλιό κατάλογο.",
+      "translations": {
+        "ru": "Я ищу старый каталог.",
+        "en": "I am looking for the old catalogue.",
+        "zh": "我在找旧目录。",
+        "ar": "أبحث عن الدليل القديم.",
+        "es": "Busco el catálogo viejo.",
+        "pt": "Procuro o catálogo antigo."
+      }
+    },
+    {
+      "id": "cm10_1001",
+      "chapter": 10,
+      "page": 124,
+      "objective": "clitic_recipient",
+      "prompt": "Η Έλλη γράφει νέα. Το μήνυμα είναι για εμάς.\nΗ Έλλη ___ στέλνει ένα μήνυμα.",
+      "correct": "μας",
+      "wrong": [
+        "σας",
+        "τους",
+        "μου"
+      ],
+      "typed": true,
+      "accepted": [
+        "μας"
+      ],
+      "fullSentence": "Η Έλλη μας στέλνει ένα μήνυμα.",
+      "translations": {
+        "ru": "Элли отправляет нам сообщение.",
+        "en": "Elli sends us a message.",
+        "zh": "埃莉给我们发消息。",
+        "ar": "ترسل إيلي لنا رسالة.",
+        "es": "Eli nos envía un mensaje.",
+        "pt": "A Elli envia-nos uma mensagem."
+      }
+    },
+    {
+      "id": "cm10_1002",
+      "chapter": 10,
+      "page": 124,
+      "objective": "shopping_plural_case",
+      "prompt": "Οι πελάτες μιλάνε στο κατάστημα.\nΟ πωλητής ακούει ___ πελάτες.",
+      "correct": "τους",
+      "wrong": [
+        "οι",
+        "τον",
+        "τις"
+      ],
+      "typed": false,
+      "accepted": [
+        "τους"
+      ],
+      "fullSentence": "Ο πωλητής ακούει τους πελάτες.",
+      "translations": {
+        "ru": "Продавец слушает покупателей.",
+        "en": "The shop assistant listens to the customers.",
+        "zh": "店员听顾客说话。",
+        "ar": "يستمع البائع إلى الزبائن.",
+        "es": "El dependiente escucha a los clientes.",
+        "pt": "O vendedor ouve os clientes."
+      }
+    },
+    {
+      "id": "cm10_1003",
+      "chapter": 10,
+      "page": 126,
+      "objective": "likes_fit_suit",
+      "prompt": "Μέγεθος · οι μπότες είναι πολύ μικρές για μένα.\nΟι μπότες δεν μου ___.",
+      "correct": "κάνουν",
+      "wrong": [
+        "κάνει",
+        "αρέσουν",
+        "πάνε"
+      ],
+      "typed": true,
+      "accepted": [
+        "κάνουν"
+      ],
+      "fullSentence": "Οι μπότες δεν μου κάνουν.",
+      "translations": {
+        "ru": "Сапоги мне не подходят по размеру.",
+        "en": "The boots do not fit me.",
+        "zh": "这双靴子我穿着大小不合适。",
+        "ar": "هذه الأحذية الطويلة لا تناسب مقاسي.",
+        "es": "Las botas no me quedan bien de talla.",
+        "pt": "As botas não me servem."
+      }
+    },
+    {
+      "id": "cm10_1004",
+      "chapter": 10,
+      "page": 126,
+      "objective": "present_omai",
+      "prompt": "Αγοράζουμε πολλά πράγματα. χρειάζομαι · εμείς:\nΕσύ κι εγώ ___ δύο σακούλες.",
+      "correct": "χρειαζόμαστε",
+      "wrong": [
+        "χρειάζομαι",
+        "χρειάζεστε",
+        "χρειάζονται"
+      ],
+      "typed": false,
+      "accepted": [
+        "χρειαζόμαστε"
+      ],
+      "fullSentence": "Εσύ κι εγώ χρειαζόμαστε δύο σακούλες.",
+      "translations": {
+        "ru": "Нам с тобой нужны два пакета.",
+        "en": "You and I need two bags.",
+        "zh": "你和我需要两个袋子。",
+        "ar": "أنا وأنت نحتاج إلى كيسين.",
+        "es": "Tú y yo necesitamos dos bolsas.",
+        "pt": "Tu e eu precisamos de dois sacos."
+      }
+    },
+    {
+      "id": "cm10_1005",
+      "chapter": 10,
+      "page": 124,
+      "objective": "shopping_numeral_gender",
+      "prompt": "Για το πρωινό · 3 κουλούρια:\nΑγοράζω ___ κουλούρια.",
+      "correct": "τρία",
+      "wrong": [
+        "τρεις",
+        "δύο",
+        "τέσσερα"
+      ],
+      "typed": true,
+      "accepted": [
+        "τρία"
+      ],
+      "fullSentence": "Αγοράζω τρία κουλούρια.",
+      "translations": {
+        "ru": "Я покупаю три бублика.",
+        "en": "I buy three bread rings.",
+        "zh": "我买三个面包圈。",
+        "ar": "أشتري ثلاث قطع خبز دائرية.",
+        "es": "Compro tres rosquillas de pan.",
+        "pt": "Compro três argolas de pão."
+      }
+    },
+    {
+      "id": "cm10_1006",
+      "chapter": 10,
+      "page": 124,
+      "objective": "shopping_demonstratives",
+      "prompt": "Εδώ, κοντά μου · αυτή + μπλούζα:\nΔιαλέγω ___.",
+      "correct": "αυτή την μπλούζα",
+      "wrong": [
+        "αυτό την μπλούζα",
+        "αυτή μπλούζα",
+        "εκείνη την μπλούζα"
+      ],
+      "typed": false,
+      "accepted": [
+        "αυτή την μπλούζα",
+        "αυτήν την μπλούζα"
+      ],
+      "fullSentence": "Διαλέγω αυτή την μπλούζα.",
+      "translations": {
+        "ru": "Я выбираю эту блузку.",
+        "en": "I choose this blouse.",
+        "zh": "我选这件上衣。",
+        "ar": "أختار هذه البلوزة.",
+        "es": "Elijo esta blusa.",
+        "pt": "Escolho esta blusa."
+      }
+    },
+    {
+      "id": "cm10_1007",
+      "chapter": 10,
+      "page": 126,
+      "objective": "shopping_indefinite_pronouns",
+      "prompt": "Το ράφι είναι άδειο.\nΔεν υπάρχει ___ μπουκάλι.",
+      "correct": "κανένα",
+      "wrong": [
+        "κανένας",
+        "καμία",
+        "κανέναν"
+      ],
+      "typed": true,
+      "accepted": [
+        "κανένα"
+      ],
+      "fullSentence": "Δεν υπάρχει κανένα μπουκάλι.",
+      "translations": {
+        "ru": "Нет ни одной бутылки.",
+        "en": "There is not a single bottle.",
+        "zh": "一个瓶子也没有。",
+        "ar": "لا توجد أي زجاجة.",
+        "es": "No hay ninguna botella.",
+        "pt": "Não há nenhuma garrafa."
+      }
+    },
+    {
+      "id": "cm10_1008",
+      "chapter": 10,
+      "page": 124,
+      "objective": "adjective_case_number",
+      "prompt": "Τα παλιά γυαλιά είναι στη θήκη. καινούριος · ουδέτερο, πληθυντικός:\nΦοράω τα ___ γυαλιά.",
+      "correct": "καινούρια",
+      "wrong": [
+        "καινούριοι",
+        "καινούριους",
+        "καινούριες"
+      ],
+      "typed": false,
+      "accepted": [
+        "καινούρια",
+        "καινούργια"
+      ],
+      "fullSentence": "Φοράω τα καινούρια γυαλιά.",
+      "translations": {
+        "ru": "Я ношу новые очки.",
+        "en": "I wear the new glasses.",
+        "zh": "我戴着新眼镜。",
+        "ar": "أرتدي النظارة الجديدة.",
+        "es": "Llevo las gafas nuevas.",
+        "pt": "Uso os óculos novos."
+      }
+    }
+  ]
+}

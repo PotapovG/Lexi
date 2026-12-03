@@ -229,6 +229,12 @@ def validate():
     return sum(len(cards) for cards in KINDS.values())
 
 def translation(card,lang):
+    if card["kind"]=="grammar" and card.get("group")=="curriculum":
+        return card["fullTranslations"][lang],lang
+    if card["kind"]=="grammar":
+        import grammar_explanations
+        translated=grammar_explanations.translation(card,lang)
+        if translated is not None:return translated,lang
     if card["kind"]=="grammar" and card.get("group")=="review_scenario":
         return card["fullTranslations"][lang],lang
     if card["kind"]=="grammar" and card.get("group")=="consonant":
@@ -565,6 +571,12 @@ def _core_present_explanation(card,lang):
     )
 
 def explanation(card,lang):
+    if card["kind"]=="grammar" and card.get("group")=="curriculum":
+        return card["fullTips"][lang]
+    if card["kind"]=="grammar":
+        import grammar_explanations
+        detailed=grammar_explanations.explanation(card,lang)
+        if detailed is not None:return detailed
     if card["kind"]=="grammar" and card.get("group")=="review_scenario":
         return card["fullTips"][lang]
     if card["kind"]=="grammar" and card.get("group")=="consonant":

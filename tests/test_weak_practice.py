@@ -53,10 +53,14 @@ class WeakPractice(IsolatedDatabase):
         lesson = self.read()["lesson"]
         q = lesson["question"]
         if q["type"] == "reading":
-            paper = weak.exam_content.get_paper(q["paperId"])
-            task = paper["reading"][0]
-            fact = next(f for f in task["facts"] if f["id"] == q["itemId"])
-            answer = next(p["name"] for p in task["people"] if p["id"] == fact["answer"])
+            if q.get("readingSource") == "chapter":
+                _, fact = weak.scoped_reading._item(q["passageId"], q["itemId"])
+                answer = fact["correct"]
+            else:
+                paper = weak.exam_content.get_paper(q["paperId"])
+                task = paper["reading"][0]
+                fact = next(f for f in task["facts"] if f["id"] == q["itemId"])
+                answer = next(p["name"] for p in task["people"] if p["id"] == fact["answer"])
         elif q["type"] == "life": answer = server._life.BY_ID[q["id"]]["accepted"][0]
         elif q["kind"] == "accent": answer = str(server.book_or_audio_card(q["id"])["accent_index"])
         else: answer = server.shape(server.book_or_audio_card(q["id"]), q["direction"], q["lang"])[1]
@@ -153,7 +157,9 @@ class WeakPractice(IsolatedDatabase):
         self.assertNotIn("speech",self.read()["skills"])
         with self.assertRaisesRegex(ValueError,"ai_feature_disabled"):self.action("skill",skill="speech")
         self.action("skill",skill="reading");self.action("scope",chapters=[1,3,6])
-        self.assertEqual(self.action("lesson_start")["poolSize"],0)
+        reading=self.action("lesson_start")
+        self.assertGreater(reading["poolSize"],0)
+        self.assertEqual(reading["lesson"]["question"]["readingSource"],"chapter")
         with patch.object(server,"LISTENING_ENABLED",False):
             self.action("skill",skill="listening")
             self.assertEqual(self.action("lesson_start")["poolSize"],0)
@@ -300,11 +306,13 @@ class WeakPractice(IsolatedDatabase):
             self.action("skills",skills=["reading","words","listening"])
             self.action("scope",chapters=[3])
             view=self.action("lesson_start")
-            self.assertEqual(view["unavailableSkills"],["reading","listening"])
+            self.assertEqual(view["unavailableSkills"],["listening"])
             self.assertEqual(view["selectedSkills"],["reading","words","listening"])
             with server.conn() as db:
                 state,_=weak._load(db,self.uid)
-                self.assertTrue(all(q["practiceSkill"]=="words" and q["chapter"]==3 for q in weak.active(state)["items"]))
+                items=weak.active(state)["items"]
+                self.assertEqual({q["practiceSkill"] for q in items},{"reading","words"})
+                self.assertTrue(all(q["chapter"]==3 for q in items))
 
     def test_mixed_cycle_remains_finite_and_requires_explicit_restart(self):
         self.action("skills",skills=["words","grammar"]);self.action("scope",chapters=[3])

@@ -13,6 +13,7 @@ import copy
 import uuid
 import mixed_review_selection
 import chapter_scope
+import curriculum_objectives
 from learning_locales import text as _text, scene_text, TEXT
 
 import greek_life
@@ -140,6 +141,7 @@ def _book_base(chapter,cards,ready):
 
 
 def _candidates(family,chapter,cards,ready,listening_on):
+    cards=curriculum_objectives.views(cards)
     base=_book_base(chapter,cards,ready)
     if family=="book":
         return base
@@ -148,13 +150,13 @@ def _candidates(family,chapter,cards,ready,listening_on):
     if family=="verb":
         if chapter<2:
             return [c for c in base if c["kind"] in ("word","number")]
-        return [c for c in cards if c["kind"]=="verb"
+        return [c for c in cards if curriculum_objectives.verb_exercise(c)
                 and 1<=c.get("chapter",0)<=chapter
-                and c.get("introducedUnit",99)<=chapter
-                and c.get("level")=="A1" and ready(c)<=chapter]
+                and (c["kind"]!="verb" or c.get("introducedUnit",99)<=chapter)
+                and ready(c)<=chapter]
     if family=="grammar":
         return [c for c in cards if c["kind"] in
-                ("grammar","article","accent","syllable","enclitic","order")
+                ("grammar","article","plural","accent","syllable","enclitic","order")
                 and 1<=c.get("chapter",0)<=chapter and ready(c)<=chapter]
     if family=="listening":
         if not listening_on:
@@ -223,6 +225,7 @@ def _direction(card,rng):
     if kind=="listening":return "listen"
     if kind=="clock":return "read"
     if kind=="verb":return "conjugate"
+    if kind=="plural":return rng.choice(("sg-pl","pl-sg"))
     if kind=="grammar":return "grammar_fill"
     if kind=="article":return "fill"
     if kind=="accent":return "accent"
@@ -305,8 +308,11 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
     meta=_meta(s,pos,lang)
     chapter=meta["chapter"];family=meta["family"];target=meta["target"]
     scope_chapters=chapter_scope.selected(s) if "selectedChapters" in s else None
-    if scope_chapters is not None:
-        cards=[c for c in cards if c.get("chapter") in scope_chapters]
+    if chapter in curriculum_objectives.REVIEW_BLOCKS:
+        review_scope=set(curriculum_objectives.REVIEW_BLOCKS[chapter])|{chapter}
+        scope_chapters=sorted(review_scope if scope_chapters is None
+                              else review_scope.intersection(scope_chapters))
+    cards=curriculum_objectives.chapter_cards(cards,chapter,scope_chapters)
     base=_book_base(chapter,cards,ready)
     pool=_candidates(family,chapter,cards,ready,listening_on)
     name_key=meta["nameKey"]
@@ -373,17 +379,39 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
                 items.append(q);used.add(q["id"])
             return items
         available=[c for c in pool if c["id"] not in used]
+        plurals=([c for c in available if c.get("chapter")==chapter and c["kind"]=="plural"]
+                 if family=="grammar" else [])
+        plural_slots=min(2,len(plurals),max(0,limit-curriculum_objectives.objective_count(available,chapter)))
+        # A chapter's explicit objectives take precedence over generic stress
+        # drills and older scenarios. Every objective gets an example before
+        # the remaining places are balanced across additional examples.
+        objectives=(curriculum_objectives.objective_cards(
+            available,chapter,limit-plural_slots,_rng(uid,pos,0,"objectives"))
+            if family in ("grammar","verb") else [])
+        for card in objectives:
+            q=question(card,len(items))
+            q.update(family=family,review=False,cardIndex=len(items))
+            items.append(q);used.add(card["id"])
+        _rng(uid,pos,0,"plural_forms").shuffle(plurals)
+        for card in plurals[:plural_slots]:
+            q=question(card,len(items))
+            q.update(family=family,review=False,cardIndex=len(items))
+            items.append(q);used.add(card["id"])
+        available=[c for c in available if c["id"] not in used]
         # Reuse the existing complete-block selector. A filtered/partial
         # scenario never reappears in the ordinary random pool.
+        scenario_chapters=curriculum_objectives.scenario_chapters(chapter)
+        available=[c for c in available if not c.get("scenarioId")
+                   or c.get("chapter") in scenario_chapters]
         linked,ordinary=mixed_review_selection.select_block(
             [(c,None,100 if c.get("chapter")==chapter else c.get("chapter",0))
-             for c in available],limit,_rng(uid,pos,0,"scenario"))
+             for c in available],limit-len(items),_rng(uid,pos,0,"scenario"))
         if linked:
             block=[]
             try:
                 for card,_,_ in linked:
-                    q=question(card,len(block))
-                    q.update(family=family,review=False,cardIndex=len(block))
+                    q=question(card,len(items)+len(block))
+                    q.update(family=family,review=False,cardIndex=len(items)+len(block))
                     block.append(q)
             except (ValueError,KeyError,IndexError):block=[]
             if len(block)==5:
@@ -414,7 +442,9 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
             card_index+=1
         return items
 
-    review_count=min(2,len(reviews),target//5)
+    objective_count=(curriculum_objectives.objective_count(pool,chapter)
+                     if family in ("grammar","verb") else 0)
+    review_count=min(2,len(reviews),target//5,max(0,target-objective_count))
     while True:
         selected=reviews[:review_count]
         items=normal_questions(target-review_count,{q["id"] for q in selected})
@@ -430,7 +460,7 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
     stamp=_stamp()
     return dict(index=pos,chapter=chapter,family=family,nameKey=name_key,
                 name=_text(lang,name_key),goal=_text(lang,_goal_key(family,chapter)),
-                generatorVersion=4,runId=uuid.uuid4().hex,lang=lang,
+                generatorVersion=5,runId=uuid.uuid4().hex,lang=lang,
                 items=items,at=0,startedAt=stamp,lastAt=stamp,activeSeconds=0,
                 attempts=0,errors=0,correct=0,skips=0,paused=False)
 

@@ -15,6 +15,8 @@ import exam_content
 import greek_life
 import study_tracks as tracks
 import ai_insights_rules
+import curriculum_objectives
+import scoped_reading
 from learning_locales import scene_text
 
 SKILLS = ("reading", "words", "listening", "grammar", "writing", "dialogue")
@@ -66,7 +68,8 @@ def _pool(state, materials):
     cards, _, _, ready, listening_on, _ = materials
     selected = state["selectedChapters"]
     maximum = max(selected, default=0)
-    scoped = [c for c in cards if c.get("chapter") in selected and ready(c) <= maximum]
+    scoped = [c for c in curriculum_objectives.views(cards)
+              if c.get("chapter") in selected and ready(c) <= maximum]
     pool = []
     for skill in selected_skills(state):
         pool.extend(_skill_pool(skill, scoped, selected, maximum, listening_on))
@@ -91,6 +94,7 @@ def _skill_pool(skill, scoped, selected, maximum, listening_on):
         pool += [{"id": s["id"], "type": "life", "card": s, "chapter": s["chapter"]}
                  for s in greek_life.SCENES if s["chapter"] in selected]
     if skill == "reading":
+        pool += scoped_reading.pool(selected)
         # These independently authored connected texts declare ALL 1–10 as
         # their scope. Do not invent a narrower chapter assignment.
         for n in range(1, 21):
@@ -160,6 +164,10 @@ def _questions(item, scoped, uid, index, slot, lang, materials):
                      family="life", prompt=scene_text(scene, "prompt", lang),
                      promptLang=lang, lang=lang, typedAnswer=True)]
     if item["type"] == "reading":
+        if item.get("readingSource") == "chapter":
+            q=scoped_reading.question(item, lang)
+            board._rng(uid,index,slot,"reading_options").shuffle(q["choices"])
+            return [q]
         paper = exam_content.get_paper(item["paper"])
         task = paper["reading"][0]
         fact = next(f for f in task["facts"] if f["id"] == item["fact"])
@@ -183,6 +191,8 @@ def _questions(item, scoped, uid, index, slot, lang, materials):
 
 
 def reading_score(q, selected):
+    if q.get("readingSource") == "chapter":
+        return scoped_reading.score(q, selected)
     paper = exam_content.get_paper(q["paperId"])
     people = paper["reading"][0]["people"]
     choice = next((p["id"] for p in people if p["name"] == selected), None)

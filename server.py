@@ -97,10 +97,15 @@ FULL_DIALOGUE_TRANSLATION_COUNT=_full_dialogues.validate(ALL)
 GRAMMAR2_ALL=_grammar2.CARDS
 CLOZE_TRANSLATION_COUNT=_cloze_meanings.validate()
 GRAMMAR2_BY_ID=_grammar2.BY_ID
-PRACTICE_ALL=ALL+EXTRA_ALL+SYLLABLE_ALL+ENCLITIC_ALL+GRAMMAR2_ALL+ORDER2_ALL+CLOCK_ALL
+import curriculum_cards as _curriculum_cards
+import grammar_explanations as _grammar_explanations
+CURRICULUM_ALL=_curriculum_cards.CARDS
+CURRICULUM_BY_ID=_curriculum_cards.BY_ID
+PRACTICE_ALL=ALL+EXTRA_ALL+SYLLABLE_ALL+ENCLITIC_ALL+GRAMMAR2_ALL+ORDER2_ALL+CLOCK_ALL+CURRICULUM_ALL
+assert len({c['id'] for c in PRACTICE_ALL})==len(PRACTICE_ALL)
 _ORDER_VARIANT_COUNT=_order_variants.validate({**BY_ID,**ORDER2_BY_ID})
 def book_or_audio_card(cid):
-    return BY_ID.get(cid) or EXTRA_BY_ID.get(cid) or SYLLABLE_BY_ID.get(cid) or ENCLITIC_BY_ID.get(cid) or GRAMMAR2_BY_ID.get(cid) or ORDER2_BY_ID.get(cid) or CLOCK_BY_ID.get(cid) or LISTEN_BY_ID.get(cid) or CULTURE_BY_ID.get(cid)
+    return BY_ID.get(cid) or EXTRA_BY_ID.get(cid) or SYLLABLE_BY_ID.get(cid) or ENCLITIC_BY_ID.get(cid) or GRAMMAR2_BY_ID.get(cid) or CURRICULUM_BY_ID.get(cid) or ORDER2_BY_ID.get(cid) or CLOCK_BY_ID.get(cid) or LISTEN_BY_ID.get(cid) or CULTURE_BY_ID.get(cid)
 
 ROOT = Path(__file__).parent
 CULTURE_CONFIG,CULTURE_BY_ID=_culture.load(ROOT)
@@ -406,6 +411,17 @@ def format_question(card,direction,lang,weak=False,variant_index=None):
     item['greekVariants']=greek_variants.variants(canonical_greek)
     if card['kind']=='grammar':
         item['grammarGroup']=card['group']
+        if card.get('grammarObjective'):
+            item['grammarObjective']=card['grammarObjective']
+        guide=card.get('grammarGuide')
+        if guide:
+            item['grammarGuide']=guide[lang]
+            item['grammarGuideTitle']=card['grammarGuideTitle'][lang]
+        else:
+            legacy_guide=_grammar_explanations.guide(card,lang)
+            if legacy_guide:
+                item['grammarGuide']=legacy_guide
+                item['grammarGuideTitle']=_grammar_explanations.title(card,lang)
         if card.get('group')=='review_scenario':
             # Only scene identity, sequence and skill go to the client.
             item['scenarioId']=card['scenarioId']
@@ -896,7 +912,10 @@ def mark(user_id,body,injected_db=None):
         # the server has scored the submitted answer.
         chosen_form=(selected.strip() if correct and card.get("typedAnswer")
                      else selected if correct else correct_answer)
-        result['clozeGreek']=card['prompt'].replace('___',chosen_form)
+        canonical_form=(unicodedata.normalize('NFC',chosen_form).casefold()==
+                        unicodedata.normalize('NFC',card['correct']).casefold())
+        result['clozeGreek']=(card['fullSentence'] if card.get('fullSentence') and canonical_form
+                              else card['prompt'].replace('___',chosen_form))
         if card.get("typedAnswer") and card.get("acceptedForms"):
             result['acceptedAnswers']=list(card["acceptedForms"])
             result['acceptedVariant']=bool(correct and
