@@ -262,8 +262,22 @@ function createLessonController(namespace="board") {
     if(String(q.prompt).includes("\n"))title.classList.add("lesson-long-prompt");wrap.append(title);
     if(q.lang&&q.lang!==lang())wrap.append(node("p",t("contentLanguage"),"lesson-muted"));
     if(q.note&&q.kind!=="life"&&q.type!=="life"){const note=node("p",q.note,"lesson-muted lesson-question-note");note.lang=q.lang||lang();note.dir=note.lang==="ar"?"rtl":"ltr";wrap.append(note);}
+    if(q.grammarGuide){
+      const guide=node("details",undefined,"lesson-stat-details lesson-grammar-guide");
+      guide.lang=q.lang||lang();guide.dir=guide.lang==="ar"?"rtl":"ltr";
+      guide.append(node("summary",q.grammarGuideTitle||t("details")),node("p",q.grammarGuide));
+      wrap.append(guide);
+    }
     if(q.scenarioTitle)wrap.append(node("p",q.scenarioTitle+" · "+q.scenarioStep+"/"+q.scenarioTotal,"lesson-scenario"));
-    if(q.passages){const texts=node("section",undefined,"weak-reading-texts");texts.lang="el";texts.dir="ltr";for(const passage of q.passages){const block=node("article");block.append(node("h3",passage.name),node("p",passage.text));texts.append(block);}wrap.append(texts);}
+    if(q.passages){
+      const texts=node("section",undefined,"weak-reading-texts");texts.lang="el";texts.dir="ltr";
+      for(const passage of q.passages){
+        const block=node("article"),heading=node("h3",passage.name);
+        heading.lang=q.readingSource==="chapter"?(q.lang||lang()):"el";heading.dir=heading.lang==="ar"?"rtl":"ltr";
+        block.append(heading,node("p",passage.text));texts.append(block);
+      }
+      wrap.append(texts);
+    }
     dialogue(wrap,q);clock(wrap,q);sound(wrap,q);
     const form=node("form",undefined,"lesson-answer-form");form.setAttribute("aria-labelledby",domId("lesson-question-heading"));
     const answers=node("div",undefined,"lesson-choices"),feedback=node("section",undefined,"lesson-feedback");
@@ -332,7 +346,9 @@ function createLessonController(namespace="board") {
     title.id=domId("lesson-feedback-title");panel.append(title);
     if(!result.correct&&selected!=null)detailText(panel,t("yourAnswer"),Array.isArray(selected)?selected.map(i=>currentQuestion?.tokens?.[i]||i).join(" "):selected,true);
     detailText(panel,t("correction"),result.closestAnswer||result.answer,true);
-    detailText(panel,t("explanation"),result.explanation);
+    detailText(panel,t("completedSentence"),result.clozeGreek,true);
+    const explanation=result.explanation||result.grammarTip||result.clozeFormHint;
+    detailText(panel,t("explanation"),explanation);
     if(result.orthographyNote)panel.append(node("p",result.orthographyNote,"lesson-orthography"));
     const translation=result.translation||result.clozeTranslation||result.meaning;
     if(translation)detailText(panel,t("meaning"),translation);
@@ -344,7 +360,7 @@ function createLessonController(namespace="board") {
       table.lang="el";table.dir="ltr";details.append(table);panel.append(details);
     }
     for(const key of["rule","note","syllableExplanation","articleExplanation","encliticExplanation","wordMeaning","phraseTranslation"])
-      if(result[key]&&result[key]!==result.explanation)detailText(panel,t("details"),result[key]);
+      if(result[key]&&result[key]!==explanation)detailText(panel,t("details"),result[key]);
     if(result.dialogueFullTemplate&&result.dialogueFullGlosses){
       const details=node("details");details.append(node("summary",t("meaning")));
       for(const line of result.dialogueFullTemplate)details.append(node("p",String(line).replace(/\[\[(\d+)\]\]/g,(_,n)=>result.dialogueFullGlosses[currentQuestion?.filledGaps?.[n]||result.answer]||"…")));

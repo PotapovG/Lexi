@@ -8,6 +8,7 @@ curated instead of rejected by a generic exact-string comparison.
 import json
 import re
 import difflib
+from pathlib import Path
 import study_tracks as tracks
 import life_answer_check as _checker
 from catalog_v2 import ALL as _BOOK_CATALOG
@@ -83,6 +84,31 @@ SCENES=(
          hint="Μου αρέσει να ...",tokens=("μου","αρεσει","να","περπαταω")),
 )
 
+def _chapter_writing():
+    """Append independent controlled-writing scenes to the existing scorer."""
+    path=Path(__file__).parent/"content/writing/chapter_writing_20261203.json"
+    if not path.exists():return ()
+    data=json.loads(path.read_text(encoding="utf-8"))
+    assert data["version"]==1
+    result=[]
+    known={scene["id"] for scene in SCENES}
+    for row in data["scenes"]:
+        assert row["id"] not in known,row["id"]
+        known.add(row["id"])
+        assert 1<=row["chapter"]<=MAX_CHAPTER
+        assert row["accepted"] and all(isinstance(x,str) and x.strip() for x in row["accepted"])
+        assert all(row[field].get(lang) for field in ("name","prompt","translation") for lang in LANGS)
+        localizations={field:dict(row[field]) for field in ("name","prompt","translation")}
+        scene=dict(row,accepted=tuple(row["accepted"]),localizations=localizations,
+                   name=row["name"]["ru"],en=row["name"]["en"],
+                   prompt=row["prompt"]["ru"],promptEN=row["prompt"]["en"],
+                   translation=row["translation"]["ru"],translationEN=row["translation"]["en"],
+                   tokens=tuple(row.get("tokens") or tracks._normalized(row["accepted"][0]).split()))
+        result.append(scene)
+    return tuple(result)
+
+
+SCENES+=_chapter_writing()
 BY_ID={x["id"]:x for x in SCENES}
 assert len(BY_ID)==len(SCENES)
 

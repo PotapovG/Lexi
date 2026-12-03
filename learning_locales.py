@@ -110,6 +110,7 @@ SCENE_LOCALES={
 def scene_text(scene,field,lang):
     if lang not in LANGUAGES:raise ValueError("invalid_language")
     if field not in ("name","prompt","translation"):raise ValueError("invalid_scene_field")
+    if scene.get("localizations"):return scene["localizations"][field][lang]
     if lang=="ru":return scene[field]
     if lang=="en":return scene[{"name":"en","prompt":"promptEN","translation":"translationEN"}[field]]
     return SCENE_LOCALES[scene["id"]][lang][("name","prompt","translation").index(field)]

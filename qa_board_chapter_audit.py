@@ -27,8 +27,8 @@ for chapter in range(1,8):
         assert len(lesson["items"])<=board.TARGETS[family_index]
         assert all(q.get("family")==lesson["family"] for q in lesson["items"])
         assert sum(q.get("review",False) for q in lesson["items"])*5<=len(lesson["items"])
-        primary={"Глаголы в действии":{"verb"},
-                 "Грамматика":{"grammar","article","accent","syllable","enclitic","order"},
+        primary={"Глаголы в действии":{"verb","grammar"},
+                 "Грамматика":{"grammar","article","plural","accent","syllable","enclitic","order"},
                  "Слушаем греческий":{"listening"},
                  "Разговоры":{"dialogue"},
                  "Часы и расписание":{"clock"},
@@ -39,6 +39,9 @@ for chapter in range(1,8):
         if lesson["name"] in primary:
             assert all(q["kind"] in primary[lesson["name"]] for q in lesson["items"]),(
                 chapter,family,lesson["name"],[q["kind"] for q in lesson["items"]])
+        if lesson["name"]=="Глаголы в действии":
+            assert all(board.curriculum_objectives.verb_exercise(server.book_or_audio_card(q["id"]))
+                       for q in lesson["items"]),(chapter,"non-verb exercise in verb slot")
         base=board._book_base(chapter,cards,server._grammar_guard.milestone)
         for q in lesson["items"]:
             if q["kind"] not in ("word","number","phrase","sentence","listening"):

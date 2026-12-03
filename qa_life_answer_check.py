@@ -8,7 +8,7 @@ import life_answer_check as check
 import greek_life as life
 import server
 
-assert life.validate()==11
+assert life.validate()==21
 home=life.BY_ID["home_city"]["accepted"]
 for form in home:
     for lang in ("ru","en","zh","ar","es","pt"):

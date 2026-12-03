@@ -7,7 +7,7 @@ import greek_life as life
 import study_tracks
 import practice_games
 
-assert life.validate()==11
+assert life.validate()==21
 assert all(any(x["chapter"]==n for x in life.SCENES) for n in (1,2,3,4,6,7,8,9,11,14,16))
 
 with tempfile.TemporaryDirectory() as directory:

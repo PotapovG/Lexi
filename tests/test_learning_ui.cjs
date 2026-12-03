@@ -423,7 +423,8 @@ async function testAccountSwitch(browser){
           "assert dbpath.is_relative_to('/tmp'), 'fixtures require temporary DB'",
           "kind,nickname=sys.argv[1:]; assert nickname.startswith('UI check ')",
           "cards=server.PRACTICE_ALL+server.LISTEN_CARDS",
-          "if kind=='agenda': chosen=next(c for c in cards if c['id']=='g2261021_281'); chapter=20",
+          // Keep the real chapter: review chapters deliberately exclude earlier blocks.
+          "if kind=='agenda': chosen=next(c for c in cards if c['id']=='g2261021_281'); chapter=chosen['chapter']",
           "else: chosen=next(c for c in board._candidates('grammar',1,cards,server._grammar_guard.milestone,False) if c['kind']==kind); chapter=1",
           "materials=(cards,server.vocab.VOCAB,server.format_question,server._grammar_guard.milestone,server.LISTENING_ENABLED,lambda text:None)",
           "value=copy.deepcopy(board.DEFAULT); value.update(position=(chapter-1)*8+board.FAMILIES.index('grammar'),chapterLimit=20)",

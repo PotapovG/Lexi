@@ -64,11 +64,32 @@ def matrix(listening=False):
 
 INTRO="""# Existing-material learning path
 
-This document describes guided lesson composition version 4. It maps the existing
+This document describes guided lesson composition version 5. It maps the existing
 authored catalog to a reproducible representative lesson in each chapter and
 family. It does not certify correspondence to an exact commercial-book page or
 independent linguistic review. IDs, canonical Greek text and historical grades
 are unchanged.
+
+## Optional skill practice
+
+Weak Points uses the same first-response engine and question renderer as guided
+lessons, with `learning_tracks(name='weak', lang='shared')` and its own receipt
+namespace. Each skill and exact chapter set has a saved active run and finite
+cycle; results never grant course completion. Batches contain up to twelve
+existing cards (all gaps of each dialogue remain ordered). Prior errors and
+unseen vocabulary determine order; the learner explicitly requests another
+batch, error repeat or new cycle. A scope with no eligible material is empty.
+
+Reading includes independently authored passages for each printed chapter 1–20,
+with localized questions and server-side objective answers. It uses the existing
+reading renderer and feedback path, without creating exam attempts. The older
+exam-derived passages and their IDs remain available when all chapters 1–10
+are selected. Listening requires existing ready Pocket files and never
+substitutes text tasks. Writing includes ordered phrases and 21 controlled
+Greek Life scenes, including two each for chapters 12, 13, 17, 18 and 19.
+Unknown writing alternatives remain unverified, not automatically wrong.
+The optional speech entry reuses the existing gated AI completion experience,
+owned recent evidence and selected chapter scope. No content/answer IDs change.
 
 ## Learning and progress contract
 
@@ -76,8 +97,30 @@ Eight existing lesson slots remain in each chapter. A lesson draws only from
 eligible chapter/readiness material. Short lessons are intentional when the
 current catalog cannot fill a target. Audio-disabled listening slots become
 phrase practice; other unavailable families use chapter practice with an honest
-title. Early grammar slots now use eligible existing phonetics, sentence order
-and complete authored scenarios.
+title. New grammar lessons first cover every explicit objective authored for the
+current chapter, then balance additional examples across those objectives.
+When space remains after covering every objective, up to two current-chapter
+noun-number drills are retained. Generic phonetics and complete scenarios fill
+only remaining places. A scenario
+from an earlier chapter is eligible in its corresponding review block, not in
+every later chapter. Chapters 5, 10, 15 and 20 revisit their preceding four
+teaching chapters, limited to the learner's exact selection; their own authored
+review cards take priority. No new lesson exceeds its existing response target.
+
+The 102 existing present-tense conjugation cards use introducedUnit as their
+printed chapter in a copied selection view. Both A1/A2 editorial labels remain
+on their source records; printed introduction and selected chapters govern this
+course. The verb slot also includes existing verb-focused grammar exercises
+and the new present, past, future, subjunctive and imperative objectives;
+article and general pronoun exercises remain in grammar. The 63 existing
+noun-number exercises are eligible for grammar lessons,
+with both singular-to-plural and plural-to-singular directions. Legacy source
+cards, IDs, answers and progress keys are unchanged.
+
+New selection views defer noun-genitive questions and the linked family scenario
+to chapter 11, plural case questions to chapter 8, and basic likes/dislikes to
+chapter 9; likes with later constructions retain chapter 16. The whole family
+scenario moves together. These are selection corrections, not history edits.
 
 A new ordinary dialogue contains every gap, in order. The lesson.at/count fields
 count response slots; cardAt/cardCount count logical cards. The public question
@@ -114,12 +157,39 @@ Active time is approximate server event time, capped at 120 seconds per event.
 Paused intervals are excluded. The browser lifecycle should pause on leaving
 the lesson and stop its audio; a lost final request cannot prove exact time.
 
+## Selecting chapters
+
+The visible shared chapter picker accepts one chapter, an inclusive range or an
+arbitrary set. Its available IDs come from the existing catalog. An empty set
+can be saved but cannot start a lesson. Selection itself grants no completion.
+New lessons use only selected chapters at or before their current chapter;
+review, Life scenes and vocabulary/distractor pools follow the same filter.
+The course visits unfinished selected chapters in ascending order.
+
+Existing `chapterLimit` snapshots retain their original cursor and in-flight
+questions; the API exposes their equivalent selection. On explicit selection,
+an included active lesson continues unchanged. An excluded lesson is paused and
+parked by stable index, preserving its run ID, items, language, grades, timing
+and unread answer feedback. Returning restores it. Completed lessons, ordinary
+attempts and SRS are untouched, and guided totals include parked answers.
+
+A narrowly selected chapter may lack material for an existing lesson slot.
+Such slots are recorded as unavailable, without completion credit or borrowed
+material from unselected chapters. The learner sees an explanatory notice and
+can proceed to available work. Changing scope recomputes availability. This
+particularly matters for review chapters that normally draw on earlier chapters.
+
+The new scope and renderer contracts are covered by `test_chapter_scope.py`
+and `test_chapter_picker.cjs`, including real catalog completion, sparse scopes,
+park/resume, six interface locales and phone widths. Localized UI labels are
+not a claim of independent native-speaker review.
+
 ## Compatibility and review
 
 New lesson runs have a stable random runId; legacy started runs receive a
 deterministic identity. Saved partially answered lessons retain their existing
-items and grades. An unanswered older generated lesson may rebuild under version
-4. Completion records preserve the run ID, content language and logical count.
+items and grades. Existing version-4 active runs stay frozen, including unanswered runs.
+The previous compatibility rule for unanswered pre-version-4 runs is unchanged. Completion records preserve the run ID, content language and logical count.
 
 The six course locales have explicit backend titles, goals, scene prompts,
 translations and deterministic correction messages. Lesson content language is
@@ -147,6 +217,7 @@ All named IDs already exist. A suffix after / is the existing scoring direction.
 Repeated dialogue IDs are intentional: each direction is assessed separately.
 
 ## Family goals
+
 
 """
 

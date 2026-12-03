@@ -1,0 +1,411 @@
+{
+  "version": 1,
+  "scenes": [
+    {
+      "id": "cm12_write_01",
+      "chapter": 12,
+      "name": {
+        "ru": "Вчерашняя прогулка",
+        "en": "Yesterday’s outing",
+        "zh": "昨天的出行",
+        "ar": "نزهة الأمس",
+        "es": "La salida de ayer",
+        "pt": "O passeio de ontem"
+      },
+      "prompt": {
+        "ru": "Напиши одну фразу: «Вчера мы пошли в парк». Используй πάω в аористе и χτες или χθες.",
+        "en": "Write one sentence: “Yesterday we went to the park.” Use the aorist of πάω and χτες or χθες.",
+        "zh": "写一句话：“昨天我们去了公园。”使用 πάω 的简单过去时以及 χτες 或 χθες。",
+        "ar": "اكتب جملة واحدة: «ذهبنا إلى الحديقة أمس». استعمل الماضي البسيط من πάω وχτες أو χθες.",
+        "es": "Escribe una frase: «Ayer fuimos al parque». Usa el aoristo de πάω y χτες o χθες.",
+        "pt": "Escreve uma frase: «Ontem fomos ao parque». Usa o aoristo de πάω e χτες ou χθες."
+      },
+      "translation": {
+        "ru": "Вчера мы пошли в парк.",
+        "en": "Yesterday we went to the park.",
+        "zh": "昨天我们去了公园。",
+        "ar": "ذهبنا إلى الحديقة أمس.",
+        "es": "Ayer fuimos al parque.",
+        "pt": "Ontem fomos ao parque."
+      },
+      "accepted": [
+        "Χτες πήγαμε στο πάρκο.",
+        "Χθες πήγαμε στο πάρκο.",
+        "Πήγαμε στο πάρκο χτες.",
+        "Πήγαμε στο πάρκο χθες.",
+        "Εμείς πήγαμε στο πάρκο χτες.",
+        "Εμείς πήγαμε στο πάρκο χθες."
+      ],
+      "hint": "χτες • εμείς • πάω → αόριστος • στο πάρκο",
+      "tokens": [
+        "χτεσ",
+        "πηγαμε",
+        "στο",
+        "παρκο"
+      ]
+    },
+    {
+      "id": "cm12_write_02",
+      "chapter": 12,
+      "name": {
+        "ru": "Ответ о ключах",
+        "en": "A reply about the keys",
+        "zh": "关于钥匙的回答",
+        "ar": "رد عن المفاتيح",
+        "es": "Respuesta sobre las llaves",
+        "pt": "Resposta sobre as chaves"
+      },
+      "prompt": {
+        "ru": "Скажи «Я нашёл их здесь» о ключах (τα κλειδιά). Замени ключи кратким местоимением и используй βρήκα.",
+        "en": "Say “I found them here” about the keys (τα κλειδιά). Replace the keys with a short pronoun and use βρήκα.",
+        "zh": "说“我在这里找到它们了”，指钥匙（τα κλειδιά）。用弱读代词替代钥匙，并使用 βρήκα。",
+        "ar": "قل «وجدتها هنا» عن المفاتيح (τα κλειδιά). استبدل المفاتيح بضمير قصير واستعمل βρήκα.",
+        "es": "Di «Las encontré aquí» refiriéndote a las llaves (τα κλειδιά). Sustituye las llaves por un pronombre átono y usa βρήκα.",
+        "pt": "Diz «Encontrei-as aqui», referindo-te às chaves (τα κλειδιά). Substitui as chaves por um pronome átono e usa βρήκα."
+      },
+      "translation": {
+        "ru": "Я нашёл их здесь.",
+        "en": "I found them here.",
+        "zh": "我在这里找到它们了。",
+        "ar": "وجدتها هنا.",
+        "es": "Las encontré aquí.",
+        "pt": "Encontrei-as aqui."
+      },
+      "accepted": [
+        "Τα βρήκα εδώ.",
+        "Εδώ τα βρήκα.",
+        "Εγώ τα βρήκα εδώ."
+      ],
+      "hint": "τα κλειδιά → αντωνυμία • βρήκα • εδώ",
+      "tokens": [
+        "τα",
+        "βρηκα",
+        "εδω"
+      ]
+    },
+    {
+      "id": "cm13_write_01",
+      "chapter": 13,
+      "name": {
+        "ru": "Одна строка биографии",
+        "en": "One line of a biography",
+        "zh": "一句生平介绍",
+        "ar": "سطر من السيرة",
+        "es": "Una línea biográfica",
+        "pt": "Uma linha biográfica"
+      },
+      "prompt": {
+        "ru": "Напиши от первого лица: «Я родился в 1994 году». Используй γεννήθηκα и цифры 1994.",
+        "en": "Write in the first person: “I was born in 1994.” Use γεννήθηκα and the digits 1994.",
+        "zh": "用第一人称写“我出生于1994年”。使用 γεννήθηκα 和数字 1994。",
+        "ar": "اكتب بصيغة المتكلم: «وُلدت عام 1994». استعمل γεννήθηκα والأرقام 1994.",
+        "es": "Escribe en primera persona: «Nací en 1994». Usa γεννήθηκα y las cifras 1994.",
+        "pt": "Escreve na primeira pessoa: «Nasci em 1994». Usa γεννήθηκα e os algarismos 1994."
+      },
+      "translation": {
+        "ru": "Я родился в 1994 году.",
+        "en": "I was born in 1994.",
+        "zh": "我出生于1994年。",
+        "ar": "وُلدت عام 1994.",
+        "es": "Nací en 1994.",
+        "pt": "Nasci em 1994."
+      },
+      "accepted": [
+        "Γεννήθηκα το 1994.",
+        "Εγώ γεννήθηκα το 1994.",
+        "Το 1994 γεννήθηκα."
+      ],
+      "hint": "εγώ • γεννιέμαι → γεννήθηκα • το 1994",
+      "tokens": [
+        "γεννηθηκα",
+        "το",
+        "1994"
+      ]
+    },
+    {
+      "id": "cm13_write_02",
+      "chapter": 13,
+      "name": {
+        "ru": "Поздравление с работой",
+        "en": "Congratulations on a new job",
+        "zh": "祝贺找到新工作",
+        "ar": "تهنئة بالعمل الجديد",
+        "es": "Felicitar por un trabajo",
+        "pt": "Felicitar pelo emprego"
+      },
+      "prompt": {
+        "ru": "Поздравь друга: «Поздравляю с новой работой!» Используй Συγχαρητήρια и για τη νέα δουλειά.",
+        "en": "Congratulate a friend: “Congratulations on the new job!” Use Συγχαρητήρια and για τη νέα δουλειά.",
+        "zh": "祝贺朋友：“祝贺你找到新工作！”使用 Συγχαρητήρια 和 για τη νέα δουλειά。",
+        "ar": "هنّئ صديقًا: «تهانينا على العمل الجديد!» استعمل Συγχαρητήρια وγια τη νέα δουλειά.",
+        "es": "Felicita a un amigo: «¡Enhorabuena por el trabajo nuevo!» Usa Συγχαρητήρια y για τη νέα δουλειά.",
+        "pt": "Felicita um amigo: «Parabéns pelo novo emprego!» Usa Συγχαρητήρια e για τη νέα δουλειά."
+      },
+      "translation": {
+        "ru": "Поздравляю с новой работой!",
+        "en": "Congratulations on the new job!",
+        "zh": "祝贺你找到新工作！",
+        "ar": "تهانينا على العمل الجديد!",
+        "es": "¡Enhorabuena por el trabajo nuevo!",
+        "pt": "Parabéns pelo novo emprego!"
+      },
+      "accepted": [
+        "Συγχαρητήρια για τη νέα δουλειά!",
+        "Συγχαρητήρια για την νέα δουλειά!",
+        "Συγχαρητήρια για τη νέα σου δουλειά!",
+        "Συγχαρητήρια για την νέα σου δουλειά!"
+      ],
+      "hint": "Συγχαρητήρια • για • νέα δουλειά",
+      "tokens": [
+        "συγχαρητηρια",
+        "για",
+        "τη",
+        "νεα",
+        "δουλεια"
+      ]
+    },
+    {
+      "id": "cm17_write_01",
+      "chapter": 17,
+      "name": {
+        "ru": "Просьба коллегам",
+        "en": "A request to colleagues",
+        "zh": "请同事帮忙",
+        "ar": "طلب إلى الزملاء",
+        "es": "Una petición a compañeros",
+        "pt": "Um pedido aos colegas"
+      },
+      "prompt": {
+        "ru": "Попроси двух коллег: «Пришлите нам файл». Используй утвердительное повеление στέλνω, местоимение «нам» и το αρχείο.",
+        "en": "Ask two colleagues: “Send us the file.” Use the affirmative imperative of στέλνω, the pronoun for “us” and το αρχείο.",
+        "zh": "对两位同事说：“把文件发给我们。”使用 στέλνω 的肯定命令式、表示“给我们”的代词和 το αρχείο。",
+        "ar": "اطلب من زميلين: «أرسلوا لنا الملف». استعمل أمر στέλνω المثبت وضمير «لنا» وτο αρχείο.",
+        "es": "Pide a dos compañeros: «Enviadnos el archivo». Usa el imperativo afirmativo de στέλνω, el pronombre «nos» y το αρχείο.",
+        "pt": "Pede a dois colegas: «Enviem-nos o ficheiro». Usa o imperativo afirmativo de στέλνω, o pronome «nos» e το αρχείο."
+      },
+      "translation": {
+        "ru": "Пришлите нам файл.",
+        "en": "Send us the file.",
+        "zh": "把文件发给我们。",
+        "ar": "أرسلوا لنا الملف.",
+        "es": "Enviadnos el archivo.",
+        "pt": "Enviem-nos o ficheiro."
+      },
+      "accepted": [
+        "Στείλτε μας το αρχείο.",
+        "Στείλτε μας το αρχείο, παρακαλώ.",
+        "Παρακαλώ, στείλτε μας το αρχείο."
+      ],
+      "hint": "εσείς • στέλνω → προστακτική • σε εμάς → μας • το αρχείο",
+      "tokens": [
+        "στειλτε",
+        "μασ",
+        "το",
+        "αρχειο"
+      ]
+    },
+    {
+      "id": "cm17_write_02",
+      "chapter": 17,
+      "name": {
+        "ru": "Не удаляй фотографию",
+        "en": "Do not delete the photo",
+        "zh": "不要删除照片",
+        "ar": "لا تحذف الصورة",
+        "es": "No borres la foto",
+        "pt": "Não apagues a fotografia"
+      },
+      "prompt": {
+        "ru": "Скажи другу: «Не удаляй её» о фотографии (η φωτογραφία). Используй отрицательную команду с σβήνω и краткое местоимение.",
+        "en": "Tell a friend “Do not delete it”, referring to the photo (η φωτογραφία). Use a negative command with σβήνω and a short pronoun.",
+        "zh": "对朋友说“不要删掉它”，指照片（η φωτογραφία）。使用 σβήνω 的否定命令和弱读代词。",
+        "ar": "قل لصديق «لا تحذفها» عن الصورة (η φωτογραφία). استعمل نهيًا مع σβήνω وضميرًا قصيرًا.",
+        "es": "Dile a un amigo «No la borres», refiriéndote a la foto (η φωτογραφία). Usa una orden negativa con σβήνω y un pronombre átono.",
+        "pt": "Diz a um amigo «Não a apagues», referindo-te à fotografia (η φωτογραφία). Usa uma ordem negativa com σβήνω e um pronome átono."
+      },
+      "translation": {
+        "ru": "Не удаляй её.",
+        "en": "Do not delete it.",
+        "zh": "不要删掉它。",
+        "ar": "لا تحذفها.",
+        "es": "No la borres.",
+        "pt": "Não a apagues."
+      },
+      "accepted": [
+        "Μην τη σβήσεις.",
+        "Μην την σβήσεις.",
+        "Μη τη σβήσεις.",
+        "Μη την σβήσεις."
+      ],
+      "hint": "μη(ν) • η φωτογραφία → αντωνυμία • σβήνω → σβήσεις",
+      "tokens": [
+        "μην",
+        "τη",
+        "σβησεισ"
+      ]
+    },
+    {
+      "id": "cm18_write_01",
+      "chapter": 18,
+      "name": {
+        "ru": "План на случай дождя",
+        "en": "A plan in case of rain",
+        "zh": "下雨时的计划",
+        "ar": "خطة في حال المطر",
+        "es": "Un plan por si llueve",
+        "pt": "Um plano se chover"
+      },
+      "prompt": {
+        "ru": "Соедини условие и результат: «Если пойдёт дождь, мы останемся внутри». Используй αν, βρέξει, θα μείνουμε и μέσα.",
+        "en": "Join condition and result: “If it rains, we will stay inside.” Use αν, βρέξει, θα μείνουμε and μέσα.",
+        "zh": "把条件与结果连起来：“如果下雨，我们就待在室内。”使用 αν、βρέξει、θα μείνουμε 和 μέσα。",
+        "ar": "اربط الشرط بالنتيجة: «إذا أمطرت فسنبقى في الداخل». استعمل αν وβρέξει وθα μείνουμε وμέσα.",
+        "es": "Une condición y resultado: «Si llueve, nos quedaremos dentro». Usa αν, βρέξει, θα μείνουμε y μέσα.",
+        "pt": "Liga a condição ao resultado: «Se chover, ficamos cá dentro». Usa αν, βρέξει, θα μείνουμε e μέσα."
+      },
+      "translation": {
+        "ru": "Если пойдёт дождь, мы останемся внутри.",
+        "en": "If it rains, we will stay inside.",
+        "zh": "如果下雨，我们就待在室内。",
+        "ar": "إذا أمطرت فسنبقى في الداخل.",
+        "es": "Si llueve, nos quedaremos dentro.",
+        "pt": "Se chover, ficamos cá dentro."
+      },
+      "accepted": [
+        "Αν βρέξει, θα μείνουμε μέσα.",
+        "Θα μείνουμε μέσα αν βρέξει.",
+        "Εμείς θα μείνουμε μέσα αν βρέξει."
+      ],
+      "hint": "αν + βρέξει • θα + μείνουμε • μέσα",
+      "tokens": [
+        "αν",
+        "βρεξει",
+        "θα",
+        "μεινουμε",
+        "μεσα"
+      ]
+    },
+    {
+      "id": "cm18_write_02",
+      "chapter": 18,
+      "name": {
+        "ru": "Очень устала",
+        "en": "Very tired",
+        "zh": "非常累",
+        "ar": "متعبة جدًا",
+        "es": "Muy cansada",
+        "pt": "Muito cansada"
+      },
+      "prompt": {
+        "ru": "Напиши: «Анна очень устала». Используй Η Άννα είναι, наречие πολύ и κουρασμένη.",
+        "en": "Write “Anna is very tired.” Use Η Άννα είναι, the adverb πολύ and κουρασμένη.",
+        "zh": "写“安娜非常累”。使用 Η Άννα είναι、副词 πολύ 和 κουρασμένη。",
+        "ar": "اكتب «آنا متعبة جدًا». استعمل Η Άννα είναι والظرف πολύ وκουρασμένη.",
+        "es": "Escribe «Ana está muy cansada». Usa Η Άννα είναι, el adverbio πολύ y κουρασμένη.",
+        "pt": "Escreve «A Ana está muito cansada». Usa Η Άννα είναι, o advérbio πολύ e κουρασμένη."
+      },
+      "translation": {
+        "ru": "Анна очень устала.",
+        "en": "Anna is very tired.",
+        "zh": "安娜非常累。",
+        "ar": "آنا متعبة جدًا.",
+        "es": "Ana está muy cansada.",
+        "pt": "A Ana está muito cansada."
+      },
+      "accepted": [
+        "Η Άννα είναι πολύ κουρασμένη.",
+        "Είναι πολύ κουρασμένη η Άννα."
+      ],
+      "hint": "Η Άννα • είναι • πολύ • κουρασμένη",
+      "tokens": [
+        "η",
+        "αννα",
+        "ειναι",
+        "πολυ",
+        "κουρασμενη"
+      ]
+    },
+    {
+      "id": "cm19_write_01",
+      "chapter": 19,
+      "name": {
+        "ru": "Заявления готовы",
+        "en": "The applications are ready",
+        "zh": "申请已准备好",
+        "ar": "الطلبات جاهزة",
+        "es": "Las solicitudes están listas",
+        "pt": "Os requerimentos estão prontos"
+      },
+      "prompt": {
+        "ru": "Поставь всё предложение во множественное число: «Η αίτηση είναι έτοιμη». Сохрани настоящее время.",
+        "en": "Put the whole sentence in the plural: “Η αίτηση είναι έτοιμη.” Keep the present tense.",
+        "zh": "把整个句子改成复数：“Η αίτηση είναι έτοιμη”。保留现在时。",
+        "ar": "حوّل الجملة كاملة إلى الجمع: «Η αίτηση είναι έτοιμη». حافظ على زمن المضارع.",
+        "es": "Pon toda la frase en plural: «Η αίτηση είναι έτοιμη». Mantén el presente.",
+        "pt": "Passa toda a frase para o plural: «Η αίτηση είναι έτοιμη». Mantém o presente."
+      },
+      "translation": {
+        "ru": "Заявления готовы.",
+        "en": "The applications are ready.",
+        "zh": "申请已准备好。",
+        "ar": "الطلبات جاهزة.",
+        "es": "Las solicitudes están listas.",
+        "pt": "Os requerimentos estão prontos."
+      },
+      "accepted": [
+        "Οι αιτήσεις είναι έτοιμες.",
+        "Είναι έτοιμες οι αιτήσεις."
+      ],
+      "hint": "η → οι • αίτηση → -εις • έτοιμη → -ες",
+      "tokens": [
+        "οι",
+        "αιτησεισ",
+        "ειναι",
+        "ετοιμεσ"
+      ]
+    },
+    {
+      "id": "cm19_write_02",
+      "chapter": 19,
+      "name": {
+        "ru": "Я знаю, что закрыто",
+        "en": "I know it is closed",
+        "zh": "我知道它关着",
+        "ar": "أعرف أنه مغلق",
+        "es": "Sé que está cerrado",
+        "pt": "Sei que está fechado"
+      },
+      "prompt": {
+        "ru": "Соедини «Ξέρω» и «Το γραφείο είναι κλειστό» в одно предложение с ότι или πως.",
+        "en": "Join “Ξέρω” and “Το γραφείο είναι κλειστό” into one sentence with ότι or πως.",
+        "zh": "用 ότι 或 πως 把“Ξέρω”和“Το γραφείο είναι κλειστό”连成一句话。",
+        "ar": "اربط «Ξέρω» و«Το γραφείο είναι κλειστό» في جملة واحدة باستعمال ότι أو πως.",
+        "es": "Une «Ξέρω» y «Το γραφείο είναι κλειστό» en una frase con ότι o πως.",
+        "pt": "Liga «Ξέρω» e «Το γραφείο είναι κλειστό» numa frase com ότι ou πως."
+      },
+      "translation": {
+        "ru": "Я знаю, что офис закрыт.",
+        "en": "I know that the office is closed.",
+        "zh": "我知道办公室关着。",
+        "ar": "أعرف أن المكتب مغلق.",
+        "es": "Sé que la oficina está cerrada.",
+        "pt": "Sei que o escritório está fechado."
+      },
+      "accepted": [
+        "Ξέρω ότι το γραφείο είναι κλειστό.",
+        "Ξέρω πως το γραφείο είναι κλειστό.",
+        "Εγώ ξέρω ότι το γραφείο είναι κλειστό.",
+        "Εγώ ξέρω πως το γραφείο είναι κλειστό."
+      ],
+      "hint": "ξέρω • ότι / πως • το γραφείο είναι κλειστό",
+      "tokens": [
+        "ξερω",
+        "οτι",
+        "το",
+        "γραφειο",
+        "ειναι",
+        "κλειστο"
+      ]
+    }
+  ]
+}

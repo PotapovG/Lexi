@@ -207,9 +207,17 @@ class LearningAudit(unittest.TestCase):
         self.assertEqual(row["errors"],2)
 
     def test_existing_scenarios_stay_complete_and_ordered(self):
-        for chapter in range(1,8):
+        # Explicit chapter objectives now take priority. Exercise the legacy
+        # scenario path with room for a block, at its corrected introduction
+        # and corresponding review chapter; never require it in every lesson.
+        cards=[c for c in CARDS if not c.get("grammarObjective")]
+        stages={c["chapter"] for c in board.curriculum_objectives.views(cards)
+                if c.get("scenarioId")}
+        chapters=stages|{chapter for chapter,block in board.curriculum_objectives.REVIEW_BLOCKS.items()
+                         if stages.intersection(block)}
+        for chapter in sorted(chapters):
             with self.subTest(chapter=chapter):
-                lesson=build(state(chapter,"grammar"),uid="scenario")
+                lesson=build(state(chapter,"grammar"),uid="scenario",cards=cards)
                 linked=[(i,q) for i,q in enumerate(lesson["items"]) if q.get("scenarioId")]
                 self.assertEqual(len(linked),5)
                 self.assertEqual([q["scenarioStep"] for _,q in linked],[1,2,3,4,5])
