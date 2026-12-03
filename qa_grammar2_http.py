@@ -3,6 +3,8 @@
 import json,os,socket,subprocess,sys,tempfile,time,urllib.error,urllib.request,uuid
 from pathlib import Path
 import server
+grammar_bank=server.GRAMMAR2_ALL+server.CURRICULUM_ALL
+grammar_by_id={c['id']:c for c in grammar_bank}
 with tempfile.TemporaryDirectory(prefix='lexi-grammar2-http-') as tmp:
  s=socket.socket();s.bind(('127.0.0.1',0));port=s.getsockname()[1];s.close()
  proc=subprocess.Popen([sys.executable,'server.py'],cwd=str(Path(__file__).parent),
@@ -35,9 +37,11 @@ with tempfile.TemporaryDirectory(prefix='lexi-grammar2-http-') as tmp:
   assert status==200,acc
   cookie=header['Set-Cookie'].split(';',1)[0]
   status,quiz,_=req('/api/quiz?scope=chapters&chapters=4&types=grammar&count=60&lang=ru',cookie=cookie)
-  assert status==200 and quiz['count']==sum(c['chapter']==4 for c in server.GRAMMAR2_ALL),quiz
+  expected={c['id'] for c in grammar_bank if c['chapter']==4 and c['curriculum_ready_unit']<=4}
+  assert status==200 and quiz['count']==len(expected),quiz
+  assert {q['id'] for q in quiz['questions']}==expected
   assert all(q['kind']=='grammar' and q['direction']=='grammar_fill' for q in quiz['questions'])
-  first=quiz['questions'][0];card=server.GRAMMAR2_BY_ID[first['id']]
+  first=quiz['questions'][0];card=grammar_by_id[first['id']]
   body={'id':card['id'],'direction':'grammar_fill','lang':'ru','selected':card['correct'],
         'requestId':str(uuid.uuid4()),'srsOptIn':True}
   status,result,_=req('/api/answer',body,cookie)
@@ -51,7 +55,7 @@ with tempfile.TemporaryDirectory(prefix='lexi-grammar2-http-') as tmp:
   assert any(q.get('grammarGroup')=='verb_B1' for q in late['questions'])
   assert any(q.get('grammarGroup')=='verb_B2' for q in late['questions'])
   assert all(q['chapter']==16 for q in late['questions'])
-  print('PASS GRAMMAR2 HTTP: 543 grammar clozes including linked reviews and consonant clusters and vowel phonetics and special verbs, weather and duration, schedule, likes and A/B1/B2 forms, registration, chapter gates, answer idempotency, stats/SRS')
+  print(f'PASS GRAMMAR2 HTTP: {len(grammar_bank)} combined grammar cards, 543 preserved legacy clozes, registration, exact chapter 4 bank, chapter gates, answer idempotency, stats/SRS')
  finally:
   proc.terminate()
   try:proc.communicate(timeout=4)
