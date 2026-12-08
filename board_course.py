@@ -16,6 +16,7 @@ import distractor_quality
 import accepted_glosses
 import lexical_guidance
 import chapter_scope
+import adaptive_practice
 from learning_locales import text as _text, scene_text, TEXT
 
 import greek_life
@@ -335,7 +336,7 @@ def _review_candidates(s,chapter,cards,vocab,lang,fmt,audio):
     choices.sort(key=lambda x:(-x[1]["errors"],x[1]["lastWrong"],x[0]))
     return choices
 
-def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
+def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio,adaptive_profile=None):
     pos=s["position"]
     meta=_meta(s,pos,lang)
     chapter=meta["chapter"];family=meta["family"];target=meta["target"]
@@ -363,8 +364,45 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
     # Reserve due responses before normal material is chosen. Only the same
     # named skill and verified chapter scope can take up to 20% of the lesson.
     reviews=[]
+    if adaptive_profile:
+        # Keep the scheduled subject and chapter. One failed item plus one
+        # different example of its rule is useful transfer without replacing
+        # the ordinary lesson or breaking a five-step linked scenario.
+        adaptive_pool=([dict(scene,kind="life") for scene in greek_life.SCENES
+                        if scene["chapter"]<=chapter and
+                        (scope_chapters is None or scene["chapter"] in scope_chapters)]
+                       if family=="life" else
+                       [c for c in pool if c.get("kind")!="dialogue" and
+                        c.get("group")!="review_scenario"])
+        ranked=[c for c in adaptive_pool
+                if adaptive_practice.card_priority(adaptive_profile,c)>0]
+        _rng(uid,pos,0,"adaptive").shuffle(ranked)
+        debt=adaptive_profile.get("cardScores",{})
+        ranked.sort(key=lambda c:(-adaptive_practice.card_priority(adaptive_profile,c),
+                                   -debt.get(c["id"],0)))
+        chosen=[]
+        if ranked:
+            chosen.append(ranked[0])
+            others=[c for c in ranked if c["id"]!=chosen[0]["id"]]
+            others.sort(key=lambda c:(c["id"] in debt,
+                                      -adaptive_practice.card_priority(adaptive_profile,c)))
+            if others:chosen.append(others[0])
+        for card in chosen:
+            try:
+                if card["kind"]=="life":
+                    q=dict(type="life",id=card["id"],kind="life",chapter=card["chapter"],
+                           prompt=scene_text(card,"prompt",lang),promptLang=lang,
+                           lang=lang,typedAnswer=True)
+                else:q=question(card,len(reviews))
+                q.update(family=family,review=True,adaptive=True)
+                reviews.append(q)
+            except (ValueError,KeyError,IndexError):
+                continue
     for rid,info in _review_candidates(s,chapter,cards,scoped_vocab,lang,fmt,audio):
-        if info.get("family")!=family:continue
+        if len(reviews)>=2:break
+        if info.get("family")!=family or any(q["id"]==rid for q in reviews):continue
+        if (adaptive_profile and rid in adaptive_profile.get("cardScores",{}) and
+                adaptive_profile["cardScores"][rid]<=0):continue
         try:
             if info["kind"]=="lexicon":
                 if rid not in by_vocab:continue
@@ -467,7 +505,8 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
                 name=_text(lang,name_key),goal=_text(lang,_goal_key(family,chapter)),
                 generatorVersion=5,runId=uuid.uuid4().hex,lang=lang,
                 items=items,at=0,startedAt=stamp,lastAt=stamp,activeSeconds=0,
-                attempts=0,errors=0,correct=0,skips=0,paused=False)
+                attempts=0,errors=0,correct=0,skips=0,paused=False,
+                adaptiveCount=sum(bool(q.get("adaptive")) for q in items))
 
 
 def _backlog_view(s):
@@ -582,7 +621,8 @@ def _view(s,rev,lang):
                        "chapter":active["chapter"],"at":active["at"],"count":len(active["items"]),
                        "activeSeconds":active["activeSeconds"],"attempts":active["attempts"],
                        "errors":active["errors"],"correct":active["correct"],
-                       "paused":active["paused"],"question":task}
+                       "paused":active["paused"],"question":task,
+                       "adaptiveCount":active.get("adaptiveCount",0)}
                       if active and not finished else None),
             "roundStats":_summary(s,lang),"backlog":_backlog_view(s),
             "lastCompletedLesson":copy.deepcopy(s["lessons"][-1]) if s["lessons"] else None,
@@ -780,7 +820,10 @@ def board_action(db,uid,lang,body,scorer,materials=None):
             if not materials:raise ValueError("missing_materials")
             while s["position"]<_cap(s)*PER_CHAPTER:
                 try:
-                    s["active"]=_build_lesson(s,uid,lang,*materials)
+                    chapter=_meta(s,s["position"],lang)["chapter"]
+                    adaptive=adaptive_practice.profile(db,uid,materials,
+                        [c for c in chapter_scope.selected(s) if c<=chapter],lang)
+                    s["active"]=_build_lesson(s,uid,lang,*materials,adaptive_profile=adaptive)
                     s["active"]["selectedChapters"]=chapter_scope.selected(s)
                     s["hasStarted"]=True
                     break
@@ -820,7 +863,7 @@ def board_action(db,uid,lang,body,scorer,materials=None):
                           activeSeconds=active["activeSeconds"],startedAt=active["startedAt"],
                           finishedAt=_stamp(),total=len(active["items"]),
                           cardCount=len({q.get("cardIndex",i) for i,q in enumerate(active["items"])}),
-                          progressUnit="responses")
+                          progressUnit="responses",adaptiveCount=active.get("adaptiveCount",0))
             s["lessons"].append(complete)
             s["position"]+=1
             s["active"]=None;s["canSkip"]=False

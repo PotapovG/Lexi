@@ -14,6 +14,7 @@ import vocab_lessons as vocab
 import topics_verbs
 import lexical_overlap
 import lexical_guidance
+import adaptive_practice
 import word_audio as _word_audio
 import listening_catalog as _listening
 
@@ -196,6 +197,9 @@ def anki_action(db,uid,lang,body):
             raise ValueError("invalid_choice")
         accepted=[card[lang]]+lexical_overlap.alternatives(card,"gr-target",lang)
         correct=_normalized(selected) in {_normalized(x) for x in accepted}
+        adaptive_practice.record_aux(db,uid,f"anki:{lang}:{rev}",card,correct,"flashcards",
+            direction="gr-ru",
+            context_key=f"anki:{lang}:{s['batch']}:{s['phase']}:{s.get('reviewRound',0)}")
         feedback={"correct":correct,"greek":card["gr"],"translation":card[lang]}
         lexical_guidance.after_score(feedback,card,"gr-target",lang,selected,card[lang])
         s["queue"].pop(0)

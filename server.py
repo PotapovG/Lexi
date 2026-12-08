@@ -27,6 +27,7 @@ import practice_games as _games
 import greek_life as _life
 import board_course as _board
 import weak_practice as _weak
+import adaptive_practice as _adaptive
 import verb_phrase
 import personalized
 import accepted_glosses
@@ -168,6 +169,7 @@ def init_db():
         answer_idempotency.schema(db)
         _receipts.schema(db)
         _evidence.schema(db)
+        _adaptive.schema(db)
         _lesson_sync.schema(db)
         _culture_exam.schema(db)
         auth.schema(db)
@@ -1048,6 +1050,8 @@ def board_read(db,uid,lang,namespace="board"):
         db.execute("""UPDATE learning_feedback_pending SET scope_id=''
             WHERE user_id=? AND namespace=? AND scope_id=?""",(uid,namespace,"run:"+run_id))
         result["lastReceipt"]=_receipts.pending(db,uid,namespace)
+    result["recommendations"]=_adaptive.recommendations(db,uid,_board_materials(),
+        result["selectedChapters"],lang)
     return result
 
 
@@ -1074,7 +1078,7 @@ def board_write(db,uid,body,namespace="board"):
                    _board._view(state,revision,lang)).get("lesson") if active else None)
         result=(_weak.action(db,uid,lang,body,mark,_board_materials()) if practice else
                 _board.board_action(db,uid,lang,body,mark,_board_materials()))
-        if body.get("action") in ("scope","skill","skills","plan","clear_focus"):
+        if body.get("action") in ("scope","skill","skills","plan","clear_focus","recommendation_start"):
             # Park unread feedback with its lesson, alongside the frozen run.
             # An answer in another selected chapter must not overwrite it.
             updated,_,next_active=load_state()
@@ -1118,6 +1122,9 @@ def board_write(db,uid,body,namespace="board"):
         fresh=board_read(db,uid,lang,namespace)
         fresh.update({k:result[k] for k in ("feedback","lastReceipt","requestId","replayed") if k in result})
         result=fresh
+    if not practice:
+        result["recommendations"]=_adaptive.recommendations(db,uid,_board_materials(),
+            result["selectedChapters"],lang)
     return result
 
 
@@ -1138,6 +1145,10 @@ def life_scene_write(db,uid,body):
     def perform(token):
         original=_life.scene_get(db,uid,lang,sid)
         result=_life.scene_answer(db,uid,lang,body)
+        if not result.get("unverified") and not result.get("skipped"):
+            _adaptive.record_aux(db,uid,"life:"+token,
+                dict(_life.BY_ID[sid],kind="life"),result.get("correct"),"life",
+                response_type="typed",context_key="life:"+sid)
         receipt={"questionId":sid,"selected":body.get("answer"),
                  "question":original,"feedback":dict(result),"revision":result["revision"]}
         return result,receipt
@@ -1162,8 +1173,14 @@ def vocabulary_write(db,uid,body):
     if body.get("scope")=="culture" or str(body.get("id","")).startswith("cyv_"):
         if not db.in_transaction:db.execute("BEGIN IMMEDIATE")
         culture_study_access(db,uid)  # Also before an old receipt can disclose its answer.
-    return _receipts.commit(db,uid,"vocabulary",body,
-                           lambda token:(vocab.answer(db,uid,body),None))
+    def perform(token):
+        result=vocab.answer(db,uid,body)
+        if body.get("scope","greek")=="greek" and body.get("id") in vocab.VOCAB_BY_ID:
+            _adaptive.record_aux(db,uid,"vocabulary:"+token,
+                vocab.VOCAB_BY_ID[body["id"]],result["correct"],"vocabulary",
+                direction=body.get("direction",""),context_key="vocabulary")
+        return result,None
+    return _receipts.commit(db,uid,"vocabulary",body,perform)
 
 
 def culture_study_access(db,uid):

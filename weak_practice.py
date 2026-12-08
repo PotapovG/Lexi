@@ -15,6 +15,7 @@ import exam_content
 import greek_life
 import study_tracks as tracks
 import ai_insights_rules
+import adaptive_practice
 from learning_locales import scene_text
 
 SKILLS = ("reading", "words", "listening", "grammar", "writing", "dialogue")
@@ -62,7 +63,8 @@ def _migrate_unanswered(state):
 
 def _key(state):
     key=("+".join(selected_skills(state)) or "None") + ":" + ",".join(map(str, state["selectedChapters"]))
-    return key+(":"+state["focus"] if state.get("focus") else "")
+    key += ":"+state["focus"] if state.get("focus") else ""
+    return key+(":"+state["focusResponse"] if state.get("focusResponse") else "")
 
 
 def _context(state):
@@ -85,8 +87,12 @@ def _pool(state, materials):
         if state["focus"]=="meaning_context" and "reading" in selected_skills(state):
             pool += [dict(id=c["id"],type="quiz",card=c,chapter=c["chapter"],skill="reading")
                      for c in scoped if c["kind"] in ("phrase","sentence")]
-        pool=[p for p in pool if p.get("card") and
-              (ai_insights_rules.classify(dict(p["card"],kind="life") if p["type"]=="life" else p["card"]) or (None,))[0]==state["focus"]]
+        pool=[p for p in pool if
+              (p["type"]=="reading" and state["focus"]=="reading") or
+              (p.get("card") and
+               (ai_insights_rules.classify(dict(p["card"],kind="life") if p["type"]=="life" else p["card"]) or (None,))[0]==state["focus"])]
+    if state.get("focusResponse"):
+        pool=[p for p in pool if _response(p)==state["focusResponse"]]
     return pool, scoped
 
 
@@ -114,13 +120,30 @@ def _skill_pool(skill, scoped, selected, maximum, listening_on):
     return [dict(item, skill=skill) for item in pool]
 
 
-def _balanced_batch(eligible, skills, seen, debts):
+def _response(item):
+    if item["type"]=="reading":return "choice"
+    return adaptive_practice.response_type(dict(item["card"],kind="life")
+        if item["type"]=="life" else item["card"])
+
+
+def _topic_priority(profile, item):
+    card=(dict(item["card"],kind="life") if item["type"]=="life" else
+          item.get("card") or dict(id=item["id"],kind="reading",chapter=item["chapter"]))
+    return adaptive_practice.card_priority(profile,card,_response(item))
+
+
+def _balanced_batch(eligible, skills, seen, debts, profile=None):
     """Prioritize within each skill, then rotate so small pools are represented."""
     queues = []
     for skill in skills:
         items = [p for p in eligible if p["skill"] == skill]
-        items.sort(key=lambda p: ((p["id"] in seen, -debts.get(p["id"], 0)) if skill == "words"
-                   else (-debts.get(p["id"], 0), p["id"] in seen)) + (p["chapter"], p["id"]))
+        def rank(item):
+            priority=_topic_priority(profile,item) if profile else 0
+            debt=debts.get(item["id"],0)
+            ordinary=((item["id"] in seen,-debt) if skill=="words" and not priority
+                      else (-debt,item["id"] in seen))
+            return (-priority,)+ordinary+(item["chapter"],item["id"])
+        items.sort(key=rank)
         queues.append(deque(items))
     result = []
     while len(result) < BATCH and any(queues):
@@ -219,13 +242,13 @@ def _view(state, revision, lang, materials):
         lesson.update(count=len(current["items"]), question=task,
                       selectedSkills=current.get("selectedSkills", [current["family"]]),
                       cardAt=task.get("cardIndex", current["at"]) if task else 0,
-                      cardCount=len({q["cardIndex"] for q in current["items"]}))
+                      cardCount=len({q["cardIndex"] for q in current["items"]}),
+                      adaptiveCount=current.get("adaptiveCount",0))
     relevant = [r for r in state["results"] if r["context"] == _key(state)]
     ids = {item["id"] for item in pool}
     due = sum(bool(x.get("due")) and x["id"] in ids for x in state["backlog"].values())
-    focus=next((ai_insights_rules.classify(dict(p["card"],kind="life") if p["type"]=="life" else p["card"]) for p in pool if p.get("card")),None) if state.get("focus") else None
     return {"revision": revision, "skill": state["skill"], "skills": list(SKILLS),
-            "focus":state.get("focus"),"focusTitle":ai_insights_rules.guidance(focus[1],lang)["title"] if focus else None,
+            "focus":state.get("focus"),"focusTitle":adaptive_practice.focus_title(state["focus"],lang,materials) if state.get("focus") else None,
             "selectedSkills": selected_skills(state),
             "unavailableSkills": [s for s in selected_skills(state) if s in SKILLS
                                   and not any(p["skill"] == s for p in pool)],
@@ -271,6 +294,28 @@ def action(db, uid, lang, body, scorer, materials):
     context = _context(state)
     current = context["active"]
     feedback = None
+    if command=="recommendation_start":
+        chapters=chapter_scope.validate(body.get("chapters"))
+        report=adaptive_practice.recommendations(db,uid,materials,chapters,lang)
+        recommended=next((item for item in report["items"]
+                          if item["id"]==body.get("recommendationId")),None)
+        if not recommended:raise ValueError("recommendation_unavailable")
+        if current:
+            board._update_time(current)
+            current["paused"]=True
+        state.update(selectedChapters=recommended["chapters"][:],
+            selectedSkills=[recommended["skill"]],skill=recommended["skill"],
+            focus=recommended["focus"],focusResponse=recommended["responseType"])
+        if not _pool(state,materials)[0]:raise ValueError("recommendation_unavailable")
+        context=_context(state)
+        current=context["active"]
+        # A fresh finite pass is available only through an explicitly chosen
+        # recommendation; ordinary practice keeps its existing cycle boundary.
+        pool,_=_pool(state,materials)
+        if not current and pool and all(p["id"] in context["seen"] for p in pool):
+            context["seen"]=[]
+            context["cycle"]+=1
+        command="lesson_start"
     if command in ("scope", "skill", "skills", "plan", "clear_focus"):
         if current:
             board._update_time(current)
@@ -281,6 +326,7 @@ def action(db, uid, lang, body, scorer, materials):
             focus=body.get("focus")
             if not isinstance(focus,str) or not 1<=len(focus)<=80:raise ValueError("invalid_focus")
             state.update(selectedChapters=chapter_scope.validate(body.get("chapters")),selectedSkills=skills,skill=skills[0],focus=focus)
+            state.pop("focusResponse",None)
             if not _pool(state,materials)[0]:raise ValueError("focus_unavailable")
         elif command=="clear_focus":state.pop("focus",None)
         elif command == "scope": state["selectedChapters"] = chapter_scope.validate(body.get("chapters"))
@@ -293,6 +339,7 @@ def action(db, uid, lang, body, scorer, materials):
             state["selectedSkills"] = values
             state["skill"] = values[0] if len(values) == 1 else "mixed" if values else None
         if command in ("scope","skill","skills"):state.pop("focus",None)
+        state.pop("focusResponse",None)
     elif command in ("lesson_start", "repeat_errors", "new_cycle"):
         skills = selected_skills(state)
         if not skills or any(s not in SKILLS for s in skills): raise ValueError("invalid_skill")
@@ -307,16 +354,21 @@ def action(db, uid, lang, body, scorer, materials):
             current.update(paused=False, lastAt=board._stamp())
         else:
             seen, debts = _priority(db, uid, state, materials)
+            profile=adaptive_practice.profile(db,uid,materials,state["selectedChapters"],lang)
+            # Recent first responses supersede stale, mode-local sort debt.
+            # This changes selection only; historic grades/backlogs/SRS remain authoritative.
+            debts.update(profile.get("cardScores",{}))
             if command == "repeat_errors":
                 due = {e["id"] for e in state["backlog"].values() if e.get("due")}
                 eligible = [p for p in pool if p["id"] in due]
             else: eligible = [p for p in pool if p["id"] not in context["seen"]]
             if eligible:
                 items = []
-                for slot, item in enumerate(_balanced_batch(eligible, skills, seen, debts)):
+                for slot, item in enumerate(_balanced_batch(eligible, skills, seen, debts, profile)):
                     questions = _questions(item, scoped, uid, len(state["results"]), slot, lang, materials)
                     for q in questions:
-                        q.update(cardIndex=slot, practiceSkill=item["skill"], review=bool(debts.get(item["id"])))
+                        q.update(cardIndex=slot, practiceSkill=item["skill"], review=bool(debts.get(item["id"])),
+                                 adaptive=bool(_topic_priority(profile,item)))
                     items.extend(questions)
                     if item["id"] not in context["seen"]: context["seen"].append(item["id"])
                 stamp = board._stamp()
@@ -325,7 +377,8 @@ def action(db, uid, lang, body, scorer, materials):
                     selectedSkills=skills[:],
                     selectedChapters=state["selectedChapters"][:], lang=lang, items=items, at=0,
                     attempts=0, errors=0, correct=0, skips=0, activeSeconds=0, startedAt=stamp,
-                    lastAt=stamp, paused=False, generatorVersion=3, repeat=command == "repeat_errors")
+                    lastAt=stamp, paused=False, generatorVersion=3, repeat=command == "repeat_errors",
+                    adaptiveCount=len({q["cardIndex"] for q in items if q.get("adaptive")}))
     elif command == "pause":
         if not current: raise ValueError("no_active_lesson")
         board._update_time(current)
