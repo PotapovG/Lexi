@@ -1097,6 +1097,7 @@ body.lesson-active .site-header{height:70px;border-bottom:0}
 .lesson-feedback .lesson-uncertain{color:var(--warn)}
 .lesson-feedback .lesson-correct-answer{color:var(--text);font-size:21px}
 .lesson-feedback-detail,.lesson-orthography{font-size:14px;color:var(--text)}
+.lesson-feedback-detail p{white-space:pre-line;overflow-wrap:anywhere}
 .lesson-feedback details{margin:14px 0}
 .lesson-feedback summary{cursor:pointer;color:var(--accent);font-size:14px;min-height:44px;display:flex;align-items:center}
 .lesson-feedback .primary{margin-top:20px;min-width:140px}

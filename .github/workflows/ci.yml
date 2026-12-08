@@ -85,6 +85,7 @@ jobs:
           python3 qa_phonetics_foundations.py
           python3 qa_consonant_patterns.py
           python3 qa_mixed_review.py
+          python3 tests/test_scenario_feedback.py
           python3 qa_epic_coverage.py
           node --check app.js
       - name: A1 dialogue expansion and legacy dialogue integrity
@@ -176,7 +177,7 @@ jobs:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           mkdir -p "$LEXI_ARTIFACT_DIR"
-          for test_file in tests/test_navigation_ui.cjs tests/test_chapter_picker.cjs tests/test_weak_practice.cjs tests/test_gamma_ui.cjs tests/test_culture_beta.cjs; do
+          for test_file in tests/test_navigation_ui.cjs tests/test_chapter_picker.cjs tests/test_weak_practice.cjs tests/test_gamma_ui.cjs tests/test_scenario_feedback_ui.cjs tests/test_culture_beta.cjs; do
             case_name="${test_file##*/}"
             case_name="${case_name%.cjs}"
             export GREEK_DB="$RUNNER_TEMP/lexi-${GITHUB_RUN_ID}-${case_name}.sqlite3"
