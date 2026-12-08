@@ -1,9 +1,11 @@
 """Shared, catalog-backed chapter selection for guided and focused practice."""
 from catalog_v2 import CHAPTERS
+from chapter_metadata import CHAPTER_METADATA
 
 
 def catalog():
-    return [{"id": c["id"], "title": c["title"], "en": c["en"]}
+    return [dict(id=c["id"], **CHAPTER_METADATA[c["id"]],
+                 en=CHAPTER_METADATA[c["id"]]["names"]["en"])
             for c in CHAPTERS if 1 <= c["id"] <= 20]
 
 

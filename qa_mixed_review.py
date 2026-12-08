@@ -138,10 +138,10 @@ with tempfile.TemporaryDirectory(prefix="lexi-mixed-a1-") as folder:
                 assert wrong["explanation"]==card["fullTips"][lang]
                 assert wrong["missDebt"]==2
 
-        # Each normal chapter-selected quiz starts with an intact five-step
-        # scenario, never arbitrary disconnected fragments. Other cards are
-        # still available after the first block, bounded by count=60.
-        for chapter in (1,2,3,4,6,7):
+        # Chapters with a ready scenario start with its intact five-step block.
+        # The former chapter-3 family scene needs noun genitive and now belongs
+        # to chapter 11; chapter 3 must keep ordinary questions without fragments.
+        for chapter in (1,2,3,4,6,7,11):
             random.seed(17+chapter)
             batch=server.make_quiz("fresh",{
                 "scope":["chapters"],"chapters":[str(chapter)],
@@ -150,7 +150,10 @@ with tempfile.TemporaryDirectory(prefix="lexi-mixed-a1-") as folder:
             })
             q=batch["questions"]
             assert q and batch["count"]<=60
-            if batch["count"]>=5:
+            if chapter==3:
+                assert not any(x.get("grammarGroup")=="review_scenario" for x in q)
+            else:
+                assert batch["count"]>=5,chapter
                 first=q[:5]
                 assert all(x.get("grammarGroup")=="review_scenario" for x in first),chapter
                 assert len({x["scenarioId"] for x in first})==1,chapter
@@ -203,5 +206,5 @@ with tempfile.TemporaryDirectory(prefix="lexi-mixed-a1-") as folder:
         server.auth.SECRET_FILE=old_secret
 
 print(f"PASS #17: 10 original connected scenes ×5 steps, all 6 locales, {variants} authorial accepted alternatives")
-print("PASS normal 60-count/10–60min Quick uses ordered 5-step scene, 1–7 gates, old cards remain available")
+print("PASS normal 60-count/10–60min Quick uses ready ordered 5-step scenes, chapter gates, old cards remain available")
 print("PASS weak/SRS only failed cards, in-place per-skill result, no new modes/routes/DB, 493 old grammar IDs")

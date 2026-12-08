@@ -21,6 +21,7 @@ GRAMMAR_FIRST_UNIT = {
     'enclitic_stress': 3,
     'plural_nouns': 8,
     'clothing_adjective_agreement': 9,
+    'noun_genitive': 11,
     'home_comparatives': 11,
     'aorist_narrative': 12,
     'future_tense': 14,

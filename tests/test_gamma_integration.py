@@ -31,7 +31,7 @@ class GammaIntegration(IsolatedDatabase):
 
     def test_exact_scope_in_existing_weak_points(self):
         materials = server._board_materials()
-        for chapters, expected in (([8], 0), ([9], 54), ([10], 18), ([9, 10], 72)):
+        for chapters, expected in (([8], 0), ([9], 50), ([10], 18), ([9, 10], 68), ([11], 4)):
             state = weak._initial()
             state.update(skill="grammar", selectedSkills=["grammar"],
                          selectedChapters=chapters)

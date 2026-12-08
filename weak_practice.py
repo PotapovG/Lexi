@@ -49,6 +49,17 @@ def _load(db, uid):
     return state, revision
 
 
+def _migrate_unanswered(state):
+    """Discard obsolete prebuilt questions; keep every answered run frozen."""
+    changed = False
+    for context in state["contexts"].values():
+        current = context.get("active")
+        if current and current.get("generatorVersion", 1) < 3 and current.get("at", 0) == 0:
+            context["active"] = None
+            changed = True
+    return changed
+
+
 def _key(state):
     key=("+".join(selected_skills(state)) or "None") + ":" + ",".join(map(str, state["selectedChapters"]))
     return key+(":"+state["focus"] if state.get("focus") else "")
@@ -241,7 +252,11 @@ def speech_runs(db, uid, chapters):
 
 def get(db, uid, lang, materials):
     if lang not in tracks.LANGUAGES: raise ValueError("invalid_language")
+    if not db.in_transaction: db.execute("BEGIN IMMEDIATE")
     state, revision = _load(db, uid)
+    if _migrate_unanswered(state):
+        tracks._save(db, uid, "weak", "shared", state, revision)
+        revision += 1
     return _view(state, revision, lang, materials)
 
 
@@ -250,6 +265,8 @@ def action(db, uid, lang, body, scorer, materials):
     if not db.in_transaction: db.execute("BEGIN IMMEDIATE")
     state, revision = _load(db, uid)
     if body.get("revision") != revision: raise ValueError("stale_track")
+    # Fold migration into this action's single revision/receipt transaction.
+    _migrate_unanswered(state)
     command = body.get("action")
     context = _context(state)
     current = context["active"]
@@ -308,7 +325,7 @@ def action(db, uid, lang, body, scorer, materials):
                     selectedSkills=skills[:],
                     selectedChapters=state["selectedChapters"][:], lang=lang, items=items, at=0,
                     attempts=0, errors=0, correct=0, skips=0, activeSeconds=0, startedAt=stamp,
-                    lastAt=stamp, paused=False, generatorVersion=2, repeat=command == "repeat_errors")
+                    lastAt=stamp, paused=False, generatorVersion=3, repeat=command == "repeat_errors")
     elif command == "pause":
         if not current: raise ValueError("no_active_lesson")
         board._update_time(current)

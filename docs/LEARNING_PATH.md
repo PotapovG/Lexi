@@ -1,6 +1,6 @@
 # Existing-material learning path
 
-This document describes guided lesson composition version 4. It maps the existing
+This document describes guided lesson composition version 5. It maps the existing
 authored catalog to a reproducible representative lesson in each chapter and
 family. It does not certify correspondence to an exact commercial-book page or
 independent linguistic review. IDs, canonical Greek text and historical grades
@@ -75,7 +75,18 @@ arbitrary set. Its available IDs come from the existing catalog. An empty set
 can be saved but cannot start a lesson. Selection itself grants no completion.
 New lessons use only selected chapters at or before their current chapter;
 review, Life scenes and vocabulary/distractor pools follow the same filter.
-The course visits unfinished selected chapters in ascending order.
+For an explicit selection of several chapters, the course alternates chapters
+between lessons: complete the first available slot in each selected chapter,
+then the next slot in each. Stable chapter/slot indices and all existing results
+remain unchanged. A single selected chapter keeps its eight sequential slots.
+
+The picker shows localized chapter names, Greek book titles and concise study
+topics. The course view previews the actual upcoming chapters and shows the
+current chapter and lesson goal. Noun/proper-name genitive questions are routed
+to chapter 11, while earlier possessive and personal clitics remain available.
+Linked scenarios move together; IDs, canonical answers and stored grades do not
+change. Unanswered pre-version-5 guided lessons rebuild; answered saved runs
+continue unchanged. See `docs/CHAPTER_SCOPE_20261208.md` for validation.
 
 Existing `chapterLimit` snapshots retain their original cursor and in-flight
 questions; the API exposes their equivalent selection. On explicit selection,
