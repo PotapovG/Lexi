@@ -1,4 +1,118 @@
 "use strict";
+const LEXI_RECOMMENDATION_TEXT={
+  "title": [
+    "Рекомендуем потренировать",
+    "Recommended for you",
+    "推荐练习",
+    "تدريبات مقترحة لك",
+    "Práctica recomendada",
+    "Prática recomendada"
+  ],
+  "intro": [
+    "По вашим ошибкам в выбранных главах. Практика включает повторение и другие задания на ту же тему.",
+    "Based on your mistakes in the selected chapters. Practice combines review with other tasks on the same topic.",
+    "根据你在所选章节中的错误，安排复习和同一主题的其他练习。",
+    "بناءً على أخطائك في الفصول المحددة. يجمع التدريب بين المراجعة وأسئلة أخرى في الموضوع نفسه.",
+    "Según tus errores en los capítulos seleccionados. La práctica combina repaso y otros ejercicios del mismo tema.",
+    "Com base nos teus erros nos capítulos selecionados. A prática combina revisão e outros exercícios do mesmo tema."
+  ],
+  "collecting": [
+    "После ответов здесь появится практика по вашим ошибкам. Продолжайте заниматься в выбранных главах.",
+    "After you answer more questions, practice based on your mistakes will appear here. Continue with the selected chapters.",
+    "完成更多题目后，这里会显示针对你的错误的练习。请继续学习所选章节。",
+    "بعد الإجابة عن مزيد من الأسئلة، ستظهر هنا تدريبات مبنية على أخطائك. تابع في الفصول المحددة.",
+    "Después de responder más preguntas, aquí aparecerá práctica basada en tus errores. Continúa con los capítulos seleccionados.",
+    "Depois de responderes a mais perguntas, aparecerão aqui exercícios com base nos teus erros. Continua nos capítulos selecionados."
+  ],
+  "clear": [
+    "Сейчас нет повторяющихся ошибок, для которых доступна отдельная практика в выбранных главах. Продолжайте уроки — рекомендации обновятся по новым ответам.",
+    "There are currently no repeated mistakes with available targeted practice in the selected chapters. Continue your lessons; recommendations will update with new answers.",
+    "目前所选章节中没有可安排专项练习的重复错误。继续学习，推荐会随新答案更新。",
+    "لا توجد حاليًا أخطاء متكررة لها تدريب موجّه متاح في الفصول المحددة. تابع دروسك؛ ستتجدد الاقتراحات مع إجاباتك الجديدة.",
+    "Ahora no hay errores repetidos con práctica específica disponible en los capítulos seleccionados. Continúa las lecciones; las recomendaciones se actualizarán con las nuevas respuestas.",
+    "Neste momento não há erros repetidos com prática específica disponível nos capítulos selecionados. Continua as lições; as recomendações serão atualizadas com novas respostas."
+  ],
+  "counts": [
+    "Ошибок в последних ответах: {errors} из {answers} · разных заданий: {targets}",
+    "Mistakes in recent answers: {errors} of {answers} · distinct tasks: {targets}",
+    "最近作答中的错误：{errors}/{answers} · 不同题目：{targets}",
+    "أخطاء في الإجابات الأخيرة: {errors} من {answers} · أسئلة مختلفة: {targets}",
+    "Errores en respuestas recientes: {errors} de {answers} · ejercicios distintos: {targets}",
+    "Erros nas respostas recentes: {errors} de {answers} · exercícios distintos: {targets}"
+  ],
+  "why": [
+    "Эта тема выбрана по вашим ошибкам. Успешная практика снижает её приоритет.",
+    "Your mistakes made this topic a practice priority. Successful practice lowers its priority.",
+    "根据你的错误，优先练习这个主题。答题表现改善后，它的优先级会降低。",
+    "أخطاؤك جعلت هذا الموضوع أولوية للتدريب. ينخفض ترتيب أولويته مع نجاحك في التدريب.",
+    "Tus errores han dado prioridad a este tema. La práctica correcta reduce su prioridad.",
+    "Os teus erros tornaram este tema prioritário. A prática bem-sucedida reduz a sua prioridade."
+  ],
+  "start": [
+    "Потренировать",
+    "Practise this",
+    "开始练习",
+    "ابدأ التدريب",
+    "Practicar",
+    "Praticar"
+  ],
+  "chapters": [
+    "Главы: {chapters}",
+    "Chapters: {chapters}",
+    "章节：{chapters}",
+    "الفصول: {chapters}",
+    "Capítulos: {chapters}",
+    "Capítulos: {chapters}"
+  ],
+  "choice": [
+    "Выбор ответа",
+    "Choosing an answer",
+    "选择答案",
+    "اختيار الإجابة",
+    "Elegir una respuesta",
+    "Escolher uma resposta"
+  ],
+  "typed": [
+    "Самостоятельный ответ",
+    "Producing an answer",
+    "自主作答",
+    "صياغة الإجابة",
+    "Producir una respuesta",
+    "Produzir uma resposta"
+  ],
+  "self_report": [
+    "Самооценка карточек",
+    "Flashcard self-report",
+    "卡片自评",
+    "التقييم الذاتي للبطاقات",
+    "Autoevaluación de tarjetas",
+    "Autoavaliação de cartões"
+  ],
+  "busy": [
+    "Сначала дождитесь сохранения текущего ответа.",
+    "Wait for the current answer to be saved first.",
+    "请先等待当前答案保存。",
+    "انتظر حفظ الإجابة الحالية أولًا.",
+    "Espera a que se guarde la respuesta actual.",
+    "Espera que a resposta atual seja guardada."
+  ],
+  "changed": [
+    "Рекомендации обновились. Выберите тему из нового списка.",
+    "Recommendations have changed. Choose a topic from the updated list.",
+    "推荐已更新。请从新列表中选择主题。",
+    "تحدّثت الاقتراحات. اختر موضوعًا من القائمة الجديدة.",
+    "Las recomendaciones han cambiado. Elige un tema de la lista actualizada.",
+    "As recomendações mudaram. Escolhe um tema da lista atualizada."
+  ],
+  "adapted": [
+    "Заданий по вашим прошлым ошибкам в этом уроке: {count}.",
+    "Tasks selected from your past mistakes in this lesson: {count}.",
+    "本课根据你过去的错误选择的题目：{count}。",
+    "أسئلة اختيرت بناءً على أخطائك السابقة في هذا الدرس: {count}.",
+    "Ejercicios elegidos por tus errores anteriores en esta lección: {count}.",
+    "Exercícios escolhidos a partir dos teus erros anteriores nesta lição: {count}."
+  ]
+};
 function createLessonController(namespace="board") {
   const practice=namespace==="weak";
   const domId=id=>practice?(id.startsWith("board-")?id.replace("board-","weak-"):"weak-"+id):id;
@@ -18,7 +132,7 @@ function createLessonController(namespace="board") {
     const detail=chapterDetails(id);
     if(detail.topics)parent.append(node("p",window.LexiChapterPicker.pathText("topics",lang())+": "+detail.topics,"lesson-muted lesson-chapter-topics"));
   }
-  let data=null,working=false,clip=null,feedbackVisible=false,view="list",pending=null,pauseAfterPending=false,currentQuestion=null,currentLesson=null,draft=null,currentSummary=null,ownerGeneration=0;
+  let data=null,working=false,clip=null,feedbackVisible=false,view="list",pending=null,pauseAfterPending=false,currentQuestion=null,currentLesson=null,draft=null,currentSummary=null,ownerGeneration=0,recommendedRun=null;
   const visible=()=>!$("board-view").hidden;
   function persistPending(){
     try{if(pending)sessionStorage.setItem(pendingKey,JSON.stringify({owner:window.LexiApp?.accountKey(),...pending}));else sessionStorage.removeItem(pendingKey);}catch{}
@@ -114,6 +228,62 @@ function createLessonController(namespace="board") {
       selected:data.selectedChapters,lang:lang(),disabled:working||Boolean(pending),
       onApply:chapters=>sendAction({action:"scope",revision:data.revision,requestId:uuid(),chapters},false)}));
   }
+
+  function recommendationText(key,values={}){
+    const index=["ru","en","zh","ar","es","pt"].indexOf(lang());
+    return (LEXI_RECOMMENDATION_TEXT[key]?.[index<0?1:index]||"").replace(/\{(\w+)\}/g,(_,name)=>String(values[name]??""));
+  }
+  function recommendations(parent){
+    const summary=data?.recommendations;
+    if(!summary||summary.status==="empty_scope")return;
+    const items=(summary.items||[]).slice(0,3),id=domId("recommendations-"+view);
+    const section=node("section",undefined,"lesson-recommendations");
+    section.lang=lang();section.dir=lang()==="ar"?"rtl":"ltr";section.setAttribute("aria-labelledby",id);
+    const heading=node("h2",recommendationText("title"));heading.id=id;section.append(heading);
+    if(!items.length){
+      section.append(node("p",recommendationText(summary.status==="clear"?"clear":"collecting"),"lesson-muted"));
+      parent.append(section);return;
+    }
+    section.append(node("p",recommendationText("intro"),"lesson-muted"));
+    const list=node("div",undefined,"lesson-recommendation-grid");
+    for(const [index,item] of items.entries()){
+      const card=node("article",undefined,"lesson-recommendation"),title=node("h3",item.title);
+      card.dataset.recommendationId=item.id;
+      const badges=node("div",undefined,"lesson-recommendation-tags");
+      badges.append(node("span",t("weak_"+item.skill)));
+      if(["typed","choice","self_report"].includes(item.responseType))badges.append(node("span",recommendationText(item.responseType)));
+      const counts=node("p",recommendationText("counts",item.counts||{}),"lesson-recommendation-evidence");
+      counts.id=id+"-evidence-"+index;
+      card.append(badges,title,counts,node("p",item.reason||recommendationText("why"),"lesson-muted"),
+        node("p",recommendationText("chapters",{chapters:(item.chapters||[]).join(", ")}),"lesson-small"));
+      const start=button(recommendationText("start"),()=>startRecommendation(item),"secondary lesson-recommendation-start");
+      start.dataset.recommendationStart=item.id;start.setAttribute("aria-label",recommendationText("start")+": "+item.title);
+      start.setAttribute("aria-describedby",counts.id);start.disabled=working||Boolean(pending);
+      card.append(start);list.append(card);
+    }
+    section.append(list);parent.append(section);
+  }
+  async function startRecommendation(item){
+    if(working||pending||!data)return;
+    const chapters=[...(data.selectedChapters||item.chapters||[])];
+    if(practice){
+      await sendAction({action:"recommendation_start",recommendationId:item.id,chapters,revision:data.revision,requestId:uuid()},true);
+      return;
+    }
+    beginWork();const generation=ownerGeneration;status(t("loading"));
+    try{
+      await window.lexiWeak.applyRecommendation({recommendationId:item.id,chapters});
+      if(generation!==ownerGeneration)return;
+      status("");
+      if(visible())window.LexiApp.setPage("weak");
+    }catch(error){
+      if(error.message==="practice_busy")status(recommendationText("busy"),true);
+      else if(error.message==="recommendation_unavailable"){
+        try{data=await request();if(visible()){renderList();status(recommendationText("changed"));}}catch(e){errorStatus(e,open);}
+      }else errorStatus(error,()=>startRecommendation(item));
+    }finally{finishWork(generation);}
+  }
+
   function practiceActions(parent){
     if(data.lesson)parent.append(button(t("resume"),startLesson));
     else if(data.remaining)parent.append(button(t(data.lastCompletedLesson?"weakNext":"weakStart"),startLesson));
@@ -131,6 +301,7 @@ function createLessonController(namespace="board") {
       main.append(node("p",window.LexiInsights.text("focused",{title:data.focusTitle||data.focus}),"notice"));
       main.append(button(window.LexiInsights.text("clearFocus"),()=>sendAction({action:"clear_focus",revision:data.revision,requestId:uuid()},false),"text-button"));
     }
+    recommendations(main);
     const selected=data.selectedSkills||(data.skill?[data.skill]:[]);
     const choices=node("fieldset",undefined,"weak-skills");choices.append(node("legend",t("weakSkill")));
     for(const skill of data.skills.filter(value=>value!=="speech")){
@@ -173,6 +344,7 @@ function createLessonController(namespace="board") {
     if(!speech){statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*lesson.correct/lesson.attempts):null});
       if(data.exhausted)panel.append(node("p",t("weakExhausted")));}
     if(speech)practiceAI(panel,lesson);
+    else recommendations(panel);
     const actions=node("div",undefined,"lesson-summary-actions");if(!speech)practiceActions(actions);
     actions.append(button(t("weakBack"),renderList,"secondary"));panel.append(actions);main.append(panel);focusHeading(heading);
   }
@@ -202,6 +374,7 @@ function createLessonController(namespace="board") {
     scopeControl(main);
     if(data.emptyScope){main.append(node("p",window.LexiChapterPicker.empty(lang()),"lesson-muted"));return;}
     if(data.unavailableLessons?.length)main.append(node("p",window.LexiChapterPicker.unavailable(lang()),"lesson-muted"));
+    recommendations(main);
     const current=data.nodes.find(x=>x.state==="current");
     if(current&&!data.roundReady){
       const resume=node("section",undefined,"lesson-resume");
@@ -266,6 +439,7 @@ function createLessonController(namespace="board") {
     bar.append(node("span",practice?t("weakPoints")+" · "+(lesson.selectedChapters||data.selectedChapters).join(", "):chapterLabel(lesson.chapter)+" · "+t("lesson")+" "+(lesson.index%8+1)+"/8","lesson-play-context"));holder.append(bar);
     const wrap=node("article",undefined,"lesson-question");wrap.append(node("span",practice?familyName(q.practiceSkill||lesson.family):lesson.name||familyName(lesson.family),"lesson-kicker"));
     if(!practice&&lesson.goal)wrap.append(node("p",lesson.goal,"lesson-muted lesson-learning-goal"));
+    if(lesson.adaptiveCount>0)wrap.append(node("p",recommendationText("adapted",{count:lesson.adaptiveCount}),"lesson-muted lesson-adaptive-note"));
     const at=lesson.cardAt??lesson.at,count=lesson.cardCount??lesson.count;
     const counter=node("p",t("question")+" "+(at+1)+" "+t("of")+" "+count,"lesson-progress-label");wrap.append(counter);
     const track=node("div",undefined,"lesson-progress-track");track.setAttribute("role","progressbar");track.setAttribute("aria-label",t("complete"));
@@ -401,6 +575,7 @@ function createLessonController(namespace="board") {
     panel.append(node("span",chapterLabel(lesson.chapter||Math.floor(lesson.index/8)+1),"lesson-kicker"),title,node("p",t("practised")+": "+(practice?familyName(lesson.family):lesson.name||familyName(lesson.family)),"lesson-muted"));
     statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*(lesson.correct??lesson.attempts-lesson.errors)/lesson.attempts):null},t("lessonResult"));
     if(data.backlog?.due)panel.append(node("p",t("backlogNote"),"lesson-muted"));
+    recommendations(panel);
     const actions=node("div",undefined,"lesson-summary-actions");
     if(data.roundReady)actions.append(button(t("continueChapter"),()=>sendAction({action:"continue_round",revision:data.revision},false)));
     else if(data.nodes.some(n=>n.state==="current"))actions.append(button(t("resume"),()=>{renderList();startLesson();}));
@@ -449,6 +624,7 @@ function createLessonController(namespace="board") {
   function syncControls(){
     $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(working||Boolean(pending)));
     if(practice)$("board-map").querySelectorAll('.weak-skills input,.weak-speech-toggle').forEach(el=>el.disabled=working||Boolean(pending));
+    $("board-view").querySelectorAll("[data-recommendation-start]").forEach(el=>el.disabled=working||Boolean(pending));
   }
   function beginWork(){working=true;syncControls();}
   function finishWork(generation){
@@ -474,7 +650,9 @@ function createLessonController(namespace="board") {
       else if(showQuestion&&data.lesson)renderLesson();else renderList();
     }catch(error){
       if(error.message==="stale_track"){try{data=await request();if(visible())renderList();status(t("conflict"),true);}catch(e){errorStatus(e,open);}}
-      else errorStatus(error,()=>sendAction({...body,revision:data.revision},showQuestion));
+      else if(error.message==="recommendation_unavailable"){
+        try{data=await request();if(visible()){renderList();status(recommendationText("changed"));}}catch(e){errorStatus(e,open);}
+      }else errorStatus(error,()=>sendAction({...body,revision:data.revision},showQuestion));
     }finally{finishWork(generation);}
   }
   async function open(skill=null){
@@ -482,7 +660,9 @@ function createLessonController(namespace="board") {
     beginWork();const generation=ownerGeneration;status(t("loading"));restorePending();
     try{data=await request();
       if(practice&&data.skills.includes(skill)&&skill!==data.skill)data=await request({action:"skill",skill,revision:data.revision,requestId:uuid()});
-      status("");if(data.lastReceipt){pending=null;persistPending();renderReceipt(data.lastReceipt);}else renderList();}
+      status("");if(data.lastReceipt){pending=null;persistPending();renderReceipt(data.lastReceipt);}
+      else if(recommendedRun&&data.lesson?.runId===recommendedRun)renderLesson();else renderList();
+      recommendedRun=null;}
     catch(error){errorStatus(error,open);}finally{finishWork(generation);}
   }
   function leave(){
@@ -491,7 +671,7 @@ function createLessonController(namespace="board") {
   }
   document.addEventListener("visibilitychange",()=>{if(document.hidden&&visible())leave();else if(visible()&&view==="lesson"&&!working)open();});
   window.addEventListener("pagehide",leave);
-  document.addEventListener("lexi:logout",()=>{ownerGeneration++;working=false;stopAudio();pending=null;data=null;draft=null;currentQuestion=null;currentLesson=null;view="list";feedbackVisible=false;pauseAfterPending=false;});
+  document.addEventListener("lexi:logout",()=>{ownerGeneration++;working=false;stopAudio();pending=null;data=null;draft=null;currentQuestion=null;currentLesson=null;recommendedRun=null;view="list";feedbackVisible=false;pauseAfterPending=false;});
   async function changeLanguage(){
     captureDraft();if(!visible())return;const previous=view;
     if(previous==="lesson"&&currentQuestion){
@@ -511,6 +691,20 @@ function createLessonController(namespace="board") {
     }catch(error){errorStatus(error,changeLanguage);}finally{finishWork(generation);}
   }
   return {onOpen:open,onLeave:leave,onLanguageChange:changeLanguage,refresh:open,
+    applyRecommendation:async plan=>{
+      if(!practice||working)throw Error("practice_busy");
+      restorePending();if(pending)throw Error("practice_busy");
+      beginWork();const generation=ownerGeneration,owner=window.LexiApp?.accountKey();
+      try{
+        const snapshot=await request();
+        if(generation!==ownerGeneration||owner!==window.LexiApp?.accountKey())throw Error("account_changed");
+        const result=await request({action:"recommendation_start",recommendationId:plan.recommendationId,
+          chapters:plan.chapters,revision:snapshot.revision,requestId:uuid()},false,owner);
+        if(generation!==ownerGeneration)throw Error("account_changed");
+        data=result;recommendedRun=data.lesson?.runId||null;
+        return data;
+      }finally{finishWork(generation);}
+    },
     applyPlan:async plan=>{
       if(!practice||working||pending)throw Error("practice_busy");
       const snapshot=await request();
