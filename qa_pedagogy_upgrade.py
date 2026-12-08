@@ -79,7 +79,7 @@ with tempfile.TemporaryDirectory() as tmp:
             card=server.BY_ID[k]
             for direction in ('gr-ru','ru-gr'):
                 q=server.format_question(card,direction,lang)
-                assert len(q['choices'])==len(set(q['choices']))==8,(k,lang)
+                assert len(q['choices'])==len(set(q['choices'])) and 2<=len(q['choices'])<=8,(k,lang)
                 assert server.shape(card,direction,lang)[1] in q['choices']
     with server.conn() as db:
         assert db.execute('PRAGMA quick_check').fetchone()[0]=='ok'

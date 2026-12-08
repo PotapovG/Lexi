@@ -12,6 +12,7 @@ import sys
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 import server
 import board_course as board
+import distractor_quality
 
 cards=server.PRACTICE_ALL+server.LISTEN_CARDS
 seen_counts=Counter()
@@ -49,6 +50,15 @@ for chapter in range(1,8):
                    for c in base if c["kind"] in scope}
             if q["kind"]=="listening":
                 known={c["ru"] for c in server.LISTEN_CARDS if c["chapter"]<=chapter}
+            # Reviewed contrasts are bound to this exact historical target;
+            # they are not arbitrary new catalogue candidates or future cards.
+            card = server.book_or_audio_card(q["id"])
+            assert card["chapter"] <= chapter
+            answer = server.shape(card, q["direction"], q["lang"])[1]
+            editorial = distractor_quality.contextual_pairs(card, q["direction"], answer, q["lang"])
+            if editorial is not None:
+                assert server.CONTEXTUAL_CHOICE_COUNTS["targets"] >= 37
+                known.update(value for value, _ in editorial)
             assert set(q["choices"])<=known,(
                 chapter,family,q["id"],set(q["choices"])-known)
         seen_counts[(chapter,lesson["family"])]+=len(lesson["items"])

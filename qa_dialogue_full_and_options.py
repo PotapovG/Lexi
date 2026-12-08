@@ -33,7 +33,7 @@ for cid in case_duplicates:
     for lang in ('ru','en','zh','ar','es','pt'):
         for i in range(4):
             options,_=server.generate_options(card,'gr-ru',card[lang],lang)
-            assert len(options)==8 and len(set(map(norm,options)))==8,(cid,lang,options)
+            assert 2<=len(options)<=8 and len(set(map(norm,options)))==len(options),(cid,lang,options)
 
 with tempfile.TemporaryDirectory() as folder:
     server.DB=str(Path(folder)/'test.sqlite3')

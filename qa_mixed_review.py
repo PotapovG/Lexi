@@ -19,7 +19,7 @@ import server
 
 cards=review.CARDS
 assert len(cards)==50 and len(review.SCENARIOS)==10
-assert len(grammar2_cards.CARDS)==543
+assert len(grammar2_cards.CARDS)>=543  # Γ cards append; this 50-card ledger is unchanged
 assert [c["id"] for c in grammar2_cards.CARDS[:493]]==[
     f"g2261021_{i:03d}" for i in range(1,494)
 ]

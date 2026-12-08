@@ -79,6 +79,9 @@ jobs:
           python3 qa_duration.py
           python3 qa_weather.py
           python3 qa_core_verbs.py
+          python3 qa_verb_gamma_present.py
+          python3 tests/test_gamma_integration.py
+          python3 tests/test_contextual_distractors.py
           python3 qa_phonetics_foundations.py
           python3 qa_consonant_patterns.py
           python3 qa_mixed_review.py
@@ -182,6 +185,7 @@ jobs:
           node tests/test_navigation_ui.cjs
           node tests/test_chapter_picker.cjs
           node tests/test_weak_practice.cjs
+          node tests/test_gamma_ui.cjs
           node tests/test_culture_beta.cjs
       - uses: actions/upload-artifact@v4
         if: always()

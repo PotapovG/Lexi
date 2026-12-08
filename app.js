@@ -1587,7 +1587,7 @@
       const labels={
         ru:["Введи греческую форму","Проверить"],
         en:["Type the Greek form","Check answer"],
-        zh:["输入希腊语动词形式","检查答案"],
+        zh:["输入希腊语形式","检查答案"],
         ar:["اكتب الصيغة اليونانية","تحقق من الإجابة"],
         es:["Escribe la forma griega","Comprobar"],
         pt:["Escreve a forma grega","Verificar"]
