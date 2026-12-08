@@ -13,6 +13,15 @@ import likes_dislikes_cards
 import server
 
 cards=likes_dislikes_cards.CARDS
+
+# Preserve raw source metadata above/below; runtime eligibility uses routed copies.
+RUNTIME_CARDS=[server.GRAMMAR2_BY_ID[c["id"]] for c in cards]
+MOVED_IDS={"g2261021_234"}
+assert {c["id"] for c in cards
+        if server.GRAMMAR2_BY_ID[c["id"]]["chapter"]!=c["chapter"]}==MOVED_IDS
+assert all(server.GRAMMAR2_BY_ID[cid]["chapter"]==11 for cid in MOVED_IDS)
+assert all(server.GRAMMAR2_BY_ID[c["id"]]["curriculum_original_chapter"]==c["chapter"]
+           for c in cards if c["id"] in MOVED_IDS)
 langs=likes_dislikes_cards.LANGS
 assert len(cards)==36 and len(grammar2_cards.CARDS)>=259  # new schedule cards append, old IDs stable
 assert [c["id"] for c in grammar2_cards.CARDS[:223]]==[
@@ -102,8 +111,8 @@ with tempfile.TemporaryDirectory(prefix="lexi-likes-") as td:
                         assert variant in v["clozeGreek"]
                         assert v["clozeTranslationLang"]==lang
                         scored+=1
-        for chapter in (7,8,16):
-            expected={c["id"] for c in cards if c["chapter"]==chapter}
+        for chapter in sorted({c["chapter"] for c in RUNTIME_CARDS}):
+            expected={c["id"] for c in RUNTIME_CARDS if c["chapter"]==chapter}
             excluded=",".join(c["id"] for c in server.GRAMMAR2_ALL
                               if c["chapter"]==chapter and c["id"] not in expected)
             quiz=server.make_quiz("fresh",{
@@ -113,6 +122,9 @@ with tempfile.TemporaryDirectory(prefix="lexi-likes-") as td:
             })
             got={c["id"] for c in quiz["questions"]}
             assert expected.issubset(got),(chapter,expected-got)
+            assert all(q["chapter"]==chapter for q in quiz["questions"])
+            if chapter<11:assert not MOVED_IDS & got
+            if chapter==11:assert MOVED_IDS<=got
         # Existing mistakes remain gradeable in their own separate scope:
         poss=next(c for c in grammar2_cards.CARDS if c.get("group")=="possessive")
         assert server.mark("old-user",{

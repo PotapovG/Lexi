@@ -15,6 +15,15 @@ import verb_a_cards
 import verb_b1_cards
 
 CARDS=verb_b1_cards.CARDS
+
+# Preserve raw source metadata above/below; runtime eligibility uses routed copies.
+RUNTIME_CARDS=[server.GRAMMAR2_BY_ID[c["id"]] for c in CARDS]
+MOVED_IDS={"g2261021_160"}
+assert {c["id"] for c in CARDS
+        if server.GRAMMAR2_BY_ID[c["id"]]["chapter"]!=c["chapter"]}==MOVED_IDS
+assert all(server.GRAMMAR2_BY_ID[cid]["chapter"]==11 for cid in MOVED_IDS)
+assert all(server.GRAMMAR2_BY_ID[c["id"]]["curriculum_original_chapter"]==c["chapter"]
+           for c in CARDS if c["id"] in MOVED_IDS)
 LANGS=verb_b1_cards.LANGS
 assert len(verb_b1_cards.PARADIGMS)==9 and len(CARDS)==36
 assert len(grammar2_cards.CARDS)>=183  # later B2 cards append; old IDs stable
@@ -92,8 +101,8 @@ with tempfile.TemporaryDirectory(prefix="lexi-b1-") as folder:
                     "lang":lang,"selected":wrong_a
                 })["correct"]
         assert alt_count>0
-        for chapter in (4,6,8,16):
-            expected={c["id"] for c in CARDS if c["chapter"]==chapter}
+        for chapter in sorted({c["chapter"] for c in RUNTIME_CARDS}):
+            expected={c["id"] for c in RUNTIME_CARDS if c["chapter"]==chapter}
             excluded=",".join(c["id"] for c in server.GRAMMAR2_ALL
                               if c["chapter"]==chapter and c["id"] not in expected)
             options={"scope":["chapters"],"chapters":[str(chapter)],
@@ -102,6 +111,9 @@ with tempfile.TemporaryDirectory(prefix="lexi-b1-") as folder:
             quiz=server.make_quiz("fresh",options)
             got={q["id"] for q in quiz["questions"]}
             assert expected.issubset(got),(chapter,expected-got)
+            assert all(q["chapter"]==chapter for q in quiz["questions"])
+            if chapter<11:assert not MOVED_IDS & got
+            if chapter==11:assert MOVED_IDS<=got
         with server.conn() as db:
             assert db.execute("PRAGMA quick_check").fetchone()[0]=="ok"
             assert db.execute("SELECT COUNT(*) FROM attempts").fetchone()[0]==36*6*3+alt_count

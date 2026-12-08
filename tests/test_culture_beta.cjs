@@ -73,6 +73,8 @@ const bank=fs.readdirSync(path.join(__dirname,"../content/culture/questions")).f
   // The hash can reveal the view before profile bootstrap removes site.inert.
   // A click during that interval is intentionally ignored by the application.
   await page.waitForFunction(()=>!document.querySelector('.site').inert&&window.LexiApp.loggedIn());
+  // Deep-link bootstrap opens Study; finish its load before deliberately reopening it.
+  await page.waitForFunction(()=>document.querySelectorAll('#culture-theory details').length===14);
   assert.equal(await page.locator('[data-direction="culture"]').getAttribute('aria-current'),'page');
   await page.locator('[data-culture-pane="study"]').click();
   await page.waitForFunction(()=>document.querySelectorAll('#culture-theory details').length===14);

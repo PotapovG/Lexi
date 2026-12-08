@@ -15,6 +15,15 @@ import server
 import verb_b2_cards
 
 CARDS=verb_b2_cards.CARDS
+
+# Preserve raw source metadata above/below; runtime eligibility uses routed copies.
+RUNTIME_CARDS=[server.GRAMMAR2_BY_ID[c["id"]] for c in CARDS]
+MOVED_IDS={"g2261021_191"}
+assert {c["id"] for c in CARDS
+        if server.GRAMMAR2_BY_ID[c["id"]]["chapter"]!=c["chapter"]}==MOVED_IDS
+assert all(server.GRAMMAR2_BY_ID[cid]["chapter"]==11 for cid in MOVED_IDS)
+assert all(server.GRAMMAR2_BY_ID[c["id"]]["curriculum_original_chapter"]==c["chapter"]
+           for c in CARDS if c["id"] in MOVED_IDS)
 LANGS=verb_b2_cards.LANGS
 assert len(verb_b2_cards.PARADIGMS)==10 and len(CARDS)==40
 assert len(grammar2_cards.CARDS)>=223  # issue #13 appends likes without altering old IDs
@@ -90,8 +99,8 @@ with tempfile.TemporaryDirectory(prefix="lexi-b2-") as folder:
                 ))
                 assert not wrong["correct"]
         assert variants>0
-        for chapter in (6,7,16,17):
-            expected={c["id"] for c in CARDS if c["chapter"]==chapter}
+        for chapter in sorted({c["chapter"] for c in RUNTIME_CARDS}):
+            expected={c["id"] for c in RUNTIME_CARDS if c["chapter"]==chapter}
             excluded=",".join(c["id"] for c in server.GRAMMAR2_ALL
                               if c["chapter"]==chapter and c["id"] not in expected)
             quiz=server.make_quiz("fresh",{
@@ -99,7 +108,11 @@ with tempfile.TemporaryDirectory(prefix="lexi-b2-") as folder:
                 "types":["grammar"],"count":["60"],"lang":["ru"],
                 "exclude":[excluded]
             })
-            assert expected.issubset({q["id"] for q in quiz["questions"]}),chapter
+            got={q["id"] for q in quiz["questions"]}
+            assert expected.issubset(got),(chapter,expected-got)
+            assert all(q["chapter"]==chapter for q in quiz["questions"])
+            if chapter<11:assert not MOVED_IDS & got
+            if chapter==11:assert MOVED_IDS<=got
         with server.conn() as db:
             assert db.execute("PRAGMA quick_check").fetchone()[0]=="ok"
             assert db.execute("SELECT COUNT(*) FROM attempts").fetchone()[0]==40*6*3+variants

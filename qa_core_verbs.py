@@ -15,6 +15,15 @@ import grammar2_cards
 import server
 
 cards=core.CARDS
+
+# Preserve raw source metadata above/below; runtime eligibility uses routed copies.
+RUNTIME_CARDS=[server.GRAMMAR2_BY_ID[c["id"]] for c in cards]
+MOVED_IDS={"g2261021_394","g2261021_399"}
+assert {c["id"] for c in cards
+        if server.GRAMMAR2_BY_ID[c["id"]]["chapter"]!=c["chapter"]}==MOVED_IDS
+assert all(server.GRAMMAR2_BY_ID[cid]["chapter"]==11 for cid in MOVED_IDS)
+assert all(server.GRAMMAR2_BY_ID[c["id"]]["curriculum_original_chapter"]==c["chapter"]
+           for c in cards if c["id"] in MOVED_IDS)
 assert len(core.PARADIGMS)==6 and len(cards)==48
 assert len(grammar2_cards.CARDS)>=417  # issue #4 appends phonetics; core IDs remain stable
 assert [c["id"] for c in grammar2_cards.CARDS[:369]]==[
@@ -167,14 +176,14 @@ with tempfile.TemporaryDirectory(prefix="lexi-core-verbs-") as folder:
         attempts+=1
         assert not bad["correct"] and bad["missDebt"]==2
         weak=server.make_quiz("weak-user",{
-            "scope":["chapters"],"chapters":[str(missed["chapter"])],
+            "scope":["chapters"],"chapters":[str(server.GRAMMAR2_BY_ID[missed["id"]]["chapter"])],
             "types":["grammar"],"mode":["weak"],"count":["60"],"lang":["ru"]
         })
         assert any(x["id"]==missed["id"] for x in weak["questions"])
         # The chapter 7 pool is >60. Isolate only this batch when asserting
         # its entire coverage, just as older regression suites now do.
-        for ch in (6,7):
-            wanted={c["id"] for c in cards if c["chapter"]==ch}
+        for ch in sorted({c["chapter"] for c in RUNTIME_CARDS}):
+            wanted={c["id"] for c in RUNTIME_CARDS if c["chapter"]==ch}
             exclude=",".join(c["id"] for c in server.GRAMMAR2_ALL
                              if c["chapter"]==ch and c["id"] not in wanted)
             quiz=server.make_quiz("fresh",{
@@ -182,7 +191,11 @@ with tempfile.TemporaryDirectory(prefix="lexi-core-verbs-") as folder:
                 "types":["grammar"],"lang":["ru"],"count":["60"],
                 "exclude":[exclude]
             })
-            assert wanted.issubset({q["id"] for q in quiz["questions"]}),ch
+            got={q["id"] for q in quiz["questions"]}
+            assert wanted.issubset(got),(ch,wanted-got)
+            assert all(q["chapter"]==ch for q in quiz["questions"])
+            if ch<11:assert not MOVED_IDS & got
+            if ch==11:assert MOVED_IDS<=got
         # Existing old-answer card still scores and changes only its own key.
         old=grammar2_cards.CARDS[0]
         assert server.mark("old-user",{
@@ -198,5 +211,5 @@ with tempfile.TemporaryDirectory(prefix="lexi-core-verbs-") as folder:
         server.auth.SECRET_FILE=old_pepper
 
 print(f"PASS core verbs: 6 verified paradigms, 36 typed forms, 12 original mini-dialogues, {approved} curated variant scores")
-print("PASS 6 locales, diagnoses accent/person/spelling/meaning, chapter6/7 gates, SRS and 369 old IDs")
+print("PASS 6 locales, diagnoses accent/person/spelling/meaning, chapter6/7/11 gates, SRS and 369 old IDs")
 print("PASS no new learner mode, no future/aorist/na in early content, 1700 vocab unchanged")

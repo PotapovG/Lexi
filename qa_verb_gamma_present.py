@@ -34,7 +34,23 @@ assert [c["id"] for c in grammar2_cards.CARDS[:543]] == [f"g2261021_{i:03d}" for
 assert [c["id"] for c in gamma.CARDS] == [
     *[f"cm09_{i:04d}" for i in range(1,55)], *[f"cm10_{i:04d}" for i in range(1,19)]
 ]
-assert all(server.book_or_audio_card(c["id"]) is c for c in gamma.CARDS)
+# Unmoved cards retain identity; genitive prerequisites route copies, not source edits.
+MOVED_IDS={"cm09_0034","cm09_0044","cm09_0045","cm09_0048"}
+RUNTIME_CARDS=[server.GRAMMAR2_BY_ID[c["id"]] for c in gamma.CARDS]
+assert {c["id"] for c in gamma.CARDS
+        if server.GRAMMAR2_BY_ID[c["id"]]["chapter"]!=c["chapter"]}==MOVED_IDS
+for original in gamma.CARDS:
+    routed=server.book_or_audio_card(original["id"])
+    assert routed is server.GRAMMAR2_BY_ID[original["id"]]
+    if original["id"] in MOVED_IDS:
+        assert routed is not original
+        assert original["chapter"]==routed["curriculum_original_chapter"]==9
+        assert routed["chapter"]==routed["unit"]==routed["curriculum_ready_unit"]==11
+        for field in ("id","prompt","gr","correct","options","acceptedForms",
+                      "fullTranslations","fullTips",*gamma.LANGS):
+            assert routed.get(field)==original.get(field),(original["id"],field)
+    else:
+        assert routed is original
 assert len({c["id"] for c in server.PRACTICE_ALL}) == len(server.PRACTICE_ALL)
 assert Counter(c["chapter"] for c in gamma.CARDS) == {9:54, 10:18}
 assert Counter(c["reviewSkill"] for c in gamma.REVIEW_CARDS) == {"verb":9,"agreement":6,"vocabulary":3}
@@ -104,6 +120,20 @@ with tempfile.TemporaryDirectory(prefix="lexi-gamma-") as directory:
                 wrong_stress = server.mark(learner,{**body,"selected":unaccented})
                 marks += 1
                 assert not wrong_stress["correct"], (card["id"],unaccented)
+        # The same immutable IDs are available only in their assembled chapter.
+        for chapter in sorted({c["chapter"] for c in RUNTIME_CARDS}):
+            expected={c["id"] for c in RUNTIME_CARDS if c["chapter"]==chapter}
+            excluded=",".join(c["id"] for c in server.GRAMMAR2_ALL
+                              if c["chapter"]==chapter and c["id"] not in expected)
+            quiz=server.make_quiz("fresh",{
+                "scope":["chapters"],"chapters":[str(chapter)],"types":["grammar"],
+                "count":["60"],"lang":["ru"],"exclude":[excluded]
+            })
+            got={q["id"] for q in quiz["questions"]}
+            assert expected.issubset(got),(chapter,expected-got)
+            assert all(q["chapter"]==chapter for q in quiz["questions"])
+            if chapter<11:assert not MOVED_IDS & got
+            if chapter==11:assert MOVED_IDS<=got
         # Reject actual conjugation confusions rather than accepting arbitrary
         # suffix substitutions just because the lemma belongs to a Γ family.
         for cid, wrong in (
