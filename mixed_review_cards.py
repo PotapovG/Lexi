@@ -19,14 +19,19 @@ SOURCE="independent_mixed_a1_review_20261113"
 LANGS=("ru","en","zh","ar","es","pt")
 GROUP="review_scenario"
 SKILLS=("greetings","identity","possessive","verbs","dialogue","phonetics","time","weather","schedule","transport")
-TIP={
- "ru":"Ситуация «{scene}», шаг {step}/5. По смыслу подходит «{correct}». {alternatives} Возвращайся к ошибке через существующий повтор.",
- "en":"Situation “{scene}”, step {step}/5. The fitting answer is “{correct}”. {alternatives} Revisit mistakes through the existing weak review.",
- "zh":"场景“{scene}”，第 {step}/5 步。正确答案是“{correct}”。{alternatives} 错题会进入现有的复习。",
- "ar":"الموقف «{scene}»، الخطوة {step}/5. الإجابة الصحيحة «{correct}». {alternatives} أعد التدريب على الخطأ عبر المراجعة الحالية.",
- "es":"Situación «{scene}», paso {step}/5. La respuesta adecuada es «{correct}». {alternatives} Repite los errores en el repaso habitual.",
- "pt":"Situação «{scene}», passo {step}/5. A resposta certa é «{correct}». {alternatives} Repete os erros na revisão existente."
-}
+# Editorial explanations are attached to a stable card ID, never guessed from
+# a bare answer token. Keep them out of pre-answer question payloads.
+FEEDBACK=json.loads((ROOT/"content/grammar/scenario_feedback_20261208.json").read_text(encoding="utf-8"))
+EXPECTED_IDS={step["id"] for scene in DATA["scenarios"] for step in scene["steps"]}
+if set(FEEDBACK)!=EXPECTED_IDS:
+    raise ValueError("Scenario feedback must cover every stable scenario card exactly once")
+for feedback_id,localized in FEEDBACK.items():
+    if set(localized)!=set(LANGS):
+        raise ValueError(f"Incomplete scenario feedback locales: {feedback_id}")
+    for feedback_lang,explanation in localized.items():
+        if (not isinstance(explanation,str) or not explanation.strip()
+                or unicodedata.normalize("NFC",explanation)!=explanation):
+            raise ValueError(f"Invalid scenario feedback: {feedback_id}/{feedback_lang}")
 ALT_NOTE={
  "ru":("Также принимается: {forms}.",""),
  "en":("Also accepted: {forms}.",""),
@@ -51,6 +56,27 @@ CHOICE_CUE={
  "es":"Continúa el mismo diálogo. Elige la única respuesta adecuada por sentido y gramática.",
  "pt":"Continua o mesmo diálogo. Escolhe a única resposta adequada no sentido e na gramática."
 }
+# These questions admit different grammatical intentions; tell the learner
+# which meaning to express before grading, without exposing the Greek answer.
+MEANING_CUES={
+ "g2261021_495":{
+  "ru":"Спроси собеседника, как у него дела.",
+  "en":"Ask the other person how they are.",
+  "zh":"询问对方近况如何。",
+  "ar":"اسأل الشخص الآخر عن حاله.",
+  "es":"Pregunta a la otra persona cómo está.",
+  "pt":"Pergunta à outra pessoa como está."
+ },
+ "g2261021_508":{
+  "ru":"Спроси, где находится телефон.",
+  "en":"Ask where the phone is.",
+  "zh":"询问电话在哪里。",
+  "ar":"اسأل عن مكان الهاتف.",
+  "es":"Pregunta dónde está el teléfono.",
+  "pt":"Pergunta onde está o telefone."
+ }
+}
+assert all(set(cue)==set(LANGS) for cue in MEANING_CUES.values())
 EXPECTED_CHAPTERS=(1,1,2,3,4,6,6,7,7,7)
 assert DATA["version"]==1 and len(DATA["scenarios"])==10
 assert all(set(s["title"])==set(LANGS) for s in DATA["scenarios"])
@@ -107,8 +133,9 @@ for scene in DATA["scenarios"]:
         for lang in LANGS:
             alternatives=(ALT_NOTE[lang][0].format(forms=" / ".join(accepted[1:]))
                           if len(accepted)>1 else ALT_NOTE[lang][1])
-            hints[lang]=TIP[lang].format(scene=scene["title"][lang],
-                     step=idx+1,correct=answer,alternatives=alternatives)
+            hints[lang]=FEEDBACK[cid][lang]
+            if alternatives:
+                hints[lang]+="\n\n"+alternatives
             texts[lang]=translations[lang]
         card=dict(
             id=cid,kind="grammar",chapter=chapter,unit=chapter,
@@ -120,7 +147,7 @@ for scene in DATA["scenarios"]:
             gr=source,prompt=source,correct=answer,options=options,
             typedAnswer=kind=="typed",fullTranslations=texts,fullTips=hints,
             grammar_tags=[],
-            **{l:(FORM_CUE if kind=="typed" else CHOICE_CUE)[l] for l in LANGS}
+            **{l:MEANING_CUES.get(cid,FORM_CUE if kind=="typed" else CHOICE_CUE)[l] for l in LANGS}
         )
         if kind=="typed":card["acceptedForms"]=accepted
         if skill=="phonetics" and answer=="[av]":
