@@ -22,11 +22,14 @@ GROUP_COUNTS={
     "verb_core":48,"phonetic":40,"consonant":36,"review_scenario":50
 }
 BASE_GROUPS={"case","agreement","comparison","past","future","subjunctive"}
-assert Counter(c["group"] for c in grammar.CARDS)==GROUP_COUNTS
-assert len(grammar.CARDS)==543==len(server.GRAMMAR2_ALL)
+# This historical epic guards its original 543-card ledger. Later batches
+# have separate acceptance checks and must not weaken these assertions.
+legacy=grammar.CARDS[:543]
+assert Counter(c["group"] for c in legacy)==GROUP_COUNTS
+assert len(legacy)==543 and len(grammar.CARDS)==len(server.GRAMMAR2_ALL)
 assert sum(GROUP_COUNTS[g] for g in BASE_GROUPS)==56
 assert sum(v for k,v in GROUP_COUNTS.items() if k not in BASE_GROUPS)==487
-assert [c["id"] for c in grammar.CARDS]==[
+assert [c["id"] for c in legacy]==[
     f"g2261021_{i:03d}" for i in range(1,544)
 ]
 assert len(set(c["id"] for c in server.PRACTICE_ALL))==len(server.PRACTICE_ALL)

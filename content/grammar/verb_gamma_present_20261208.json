@@ -1,0 +1,1859 @@
+{
+  "version": 1,
+  "source": "independent_gamma_present_20261208",
+  "authorship": "Original exercises and translations, independently authored from learning goals. Public references verify morphology only; no publisher exercises are reused.",
+  "review_status": "Greek and all six locale meanings/translations checked by an independent agent against the authored contexts and public morphology sources; no claim of native or human certification.",
+  "sources": [
+    {
+      "url": "https://ebooks.edu.gr/ebooks/v/html/8547/2334/Grammatiki-Neas-Ellinikis-Glossas_A-B-G-Gymnasiou_html-apli/index_C_06.html",
+      "evidence": "Official school grammar, present indicative and morphological variation: -ομαι forms, -εστε/-όσαστε, and θυμάμαι with -ούμαι, -ούμαστε, -όσαστε alternatives; κοιμάμαι and φοβάμαι explicitly follow that paradigm. Present forms only are used here."
+    },
+    {
+      "url": "https://www.pi.ac.cy/pi/files/epimorfosi/entaxi/Basic_Greek_Grammar.pdf",
+      "evidence": "ILSP/Athena and University of Athens Basic Greek Grammar, printed pages 115-116 (PDF pages 125-126): πλένομαι and κοιμάμαι present paradigms."
+    },
+    {
+      "url": "https://deltos.gr/app/uploads/2022/07/deltos-gr-pes-to-ellinika-anakefalaiotiko.pdf",
+      "evidence": "Publisher's public grammar recap, page 17: pedagogic labels Γ1 for -ομαι and Γ2 for -άμαι. No exercise or dialogue text reproduced."
+    },
+    {
+      "url": "https://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/search.html?lq=%CF%87%CF%81%CE%B5%CE%B9%CE%AC%CE%B6%CE%BF%CE%BC%CE%B1%CE%B9",
+      "evidence": "Centre for the Greek Language / Triantafyllidis dictionary: χρειάζομαι is the -ομαι verb for needing something."
+    }
+  ],
+  "verbs": [
+    {
+      "lemma": "έρχομαι",
+      "group": "G1",
+      "forms": [
+        "έρχομαι",
+        "έρχεσαι",
+        "έρχεται",
+        "ερχόμαστε",
+        "έρχεστε",
+        "έρχονται"
+      ],
+      "alternatives": {
+        "4": [
+          "ερχόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "приходить",
+        "en": "to come",
+        "zh": "来",
+        "ar": "المجيء",
+        "es": "venir",
+        "pt": "vir"
+      }
+    },
+    {
+      "lemma": "χρειάζομαι",
+      "group": "G1",
+      "forms": [
+        "χρειάζομαι",
+        "χρειάζεσαι",
+        "χρειάζεται",
+        "χρειαζόμαστε",
+        "χρειάζεστε",
+        "χρειάζονται"
+      ],
+      "alternatives": {
+        "4": [
+          "χρειαζόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "нуждаться",
+        "en": "to need",
+        "zh": "需要",
+        "ar": "الاحتياج",
+        "es": "necesitar",
+        "pt": "precisar"
+      }
+    },
+    {
+      "lemma": "ντύνομαι",
+      "group": "G1",
+      "forms": [
+        "ντύνομαι",
+        "ντύνεσαι",
+        "ντύνεται",
+        "ντυνόμαστε",
+        "ντύνεστε",
+        "ντύνονται"
+      ],
+      "alternatives": {
+        "4": [
+          "ντυνόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "одеваться",
+        "en": "to get dressed",
+        "zh": "穿衣服",
+        "ar": "ارتداء الملابس",
+        "es": "vestirse",
+        "pt": "vestir-se"
+      }
+    },
+    {
+      "lemma": "σηκώνομαι",
+      "group": "G1",
+      "forms": [
+        "σηκώνομαι",
+        "σηκώνεσαι",
+        "σηκώνεται",
+        "σηκωνόμαστε",
+        "σηκώνεστε",
+        "σηκώνονται"
+      ],
+      "alternatives": {
+        "4": [
+          "σηκωνόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "вставать",
+        "en": "to get up",
+        "zh": "起身、起床",
+        "ar": "النهوض",
+        "es": "levantarse",
+        "pt": "levantar-se"
+      }
+    },
+    {
+      "lemma": "πλένομαι",
+      "group": "G1",
+      "forms": [
+        "πλένομαι",
+        "πλένεσαι",
+        "πλένεται",
+        "πλενόμαστε",
+        "πλένεστε",
+        "πλένονται"
+      ],
+      "alternatives": {
+        "4": [
+          "πλενόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "мыться",
+        "en": "to wash oneself",
+        "zh": "洗漱、洗身体",
+        "ar": "الاغتسال",
+        "es": "lavarse",
+        "pt": "lavar-se"
+      }
+    },
+    {
+      "lemma": "κάθομαι",
+      "group": "G1",
+      "forms": [
+        "κάθομαι",
+        "κάθεσαι",
+        "κάθεται",
+        "καθόμαστε",
+        "κάθεστε",
+        "κάθονται"
+      ],
+      "alternatives": {
+        "4": [
+          "καθόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "сидеть",
+        "en": "to sit",
+        "zh": "坐",
+        "ar": "الجلوس",
+        "es": "sentarse",
+        "pt": "sentar-se"
+      }
+    },
+    {
+      "lemma": "κοιμάμαι",
+      "group": "G2",
+      "forms": [
+        "κοιμάμαι",
+        "κοιμάσαι",
+        "κοιμάται",
+        "κοιμόμαστε",
+        "κοιμάστε",
+        "κοιμούνται"
+      ],
+      "alternatives": {
+        "0": [
+          "κοιμούμαι"
+        ],
+        "3": [
+          "κοιμούμαστε"
+        ],
+        "4": [
+          "κοιμόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "спать",
+        "en": "to sleep",
+        "zh": "睡觉",
+        "ar": "النوم",
+        "es": "dormir",
+        "pt": "dormir"
+      }
+    },
+    {
+      "lemma": "θυμάμαι",
+      "group": "G2",
+      "forms": [
+        "θυμάμαι",
+        "θυμάσαι",
+        "θυμάται",
+        "θυμόμαστε",
+        "θυμάστε",
+        "θυμούνται"
+      ],
+      "alternatives": {
+        "0": [
+          "θυμούμαι"
+        ],
+        "3": [
+          "θυμούμαστε"
+        ],
+        "4": [
+          "θυμόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "помнить",
+        "en": "to remember",
+        "zh": "记得",
+        "ar": "التذكّر",
+        "es": "recordar",
+        "pt": "lembrar-se"
+      }
+    },
+    {
+      "lemma": "φοβάμαι",
+      "group": "G2",
+      "forms": [
+        "φοβάμαι",
+        "φοβάσαι",
+        "φοβάται",
+        "φοβόμαστε",
+        "φοβάστε",
+        "φοβούνται"
+      ],
+      "alternatives": {
+        "0": [
+          "φοβούμαι"
+        ],
+        "3": [
+          "φοβούμαστε"
+        ],
+        "4": [
+          "φοβόσαστε"
+        ]
+      },
+      "meanings": {
+        "ru": "бояться",
+        "en": "to be afraid of",
+        "zh": "害怕",
+        "ar": "الخوف من",
+        "es": "tener miedo de",
+        "pt": "ter medo de"
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "cm09_0001",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ στο μάθημα με το λεωφορείο.",
+      "correct": "έρχομαι",
+      "accepted": [
+        "έρχομαι"
+      ],
+      "translations": {
+        "ru": "Я приезжаю на занятие на автобусе.",
+        "en": "I come to class by bus.",
+        "zh": "我坐公交车来上课。",
+        "ar": "أنا آتي إلى الدرس بالحافلة.",
+        "es": "Yo vengo a clase en autobús.",
+        "pt": "Eu venho à aula de autocarro."
+      }
+    },
+    {
+      "id": "cm09_0002",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ στο σπίτι μου κάθε Τρίτη;",
+      "correct": "έρχεσαι",
+      "accepted": [
+        "έρχεσαι"
+      ],
+      "translations": {
+        "ru": "Ты приходишь ко мне домой каждый вторник?",
+        "en": "Do you come to my house every Tuesday?",
+        "zh": "你每个星期二都来我家吗？",
+        "ar": "هل تأتي إلى بيتي كل يوم ثلاثاء؟",
+        "es": "¿Tú vienes a mi casa todos los martes?",
+        "pt": "Tu vens a minha casa todas as terças-feiras?"
+      }
+    },
+    {
+      "id": "cm09_0003",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 2,
+      "prompt": "Η φίλη μου ___ στο μαγαζί μετά τη δουλειά.",
+      "correct": "έρχεται",
+      "accepted": [
+        "έρχεται"
+      ],
+      "translations": {
+        "ru": "Моя подруга приходит в магазин после работы.",
+        "en": "My friend comes to the shop after work.",
+        "zh": "我的朋友下班后来商店。",
+        "ar": "صديقتي تأتي إلى المتجر بعد العمل.",
+        "es": "Mi amiga viene a la tienda después del trabajo.",
+        "pt": "A minha amiga vem à loja depois do trabalho."
+      }
+    },
+    {
+      "id": "cm09_0004",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ στην Αθήνα κάθε καλοκαίρι.",
+      "correct": "ερχόμαστε",
+      "accepted": [
+        "ερχόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы приезжаем в Афины каждое лето.",
+        "en": "We come to Athens every summer.",
+        "zh": "我们每年夏天都来雅典。",
+        "ar": "نحن نأتي إلى أثينا كل صيف.",
+        "es": "Nosotros venimos a Atenas cada verano.",
+        "pt": "Nós vimos a Atenas todos os verões."
+      }
+    },
+    {
+      "id": "cm09_0005",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ στο σχολείο στις οχτώ;",
+      "correct": "έρχεστε",
+      "accepted": [
+        "έρχεστε",
+        "ερχόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы приходите в школу в восемь?",
+        "en": "Do you come to school at eight?",
+        "zh": "你们八点来学校吗？",
+        "ar": "هل تأتون إلى المدرسة في الساعة الثامنة؟",
+        "es": "¿Vosotros venís a la escuela a las ocho?",
+        "pt": "Vocês vêm à escola às oito?"
+      }
+    },
+    {
+      "id": "cm09_0006",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 5,
+      "prompt": "Οι φίλοι μου δεν ___ στο γραφείο την Κυριακή.",
+      "correct": "έρχονται",
+      "accepted": [
+        "έρχονται"
+      ],
+      "translations": {
+        "ru": "Мои друзья не приходят в офис в воскресенье.",
+        "en": "My friends do not come to the office on Sunday.",
+        "zh": "我的朋友们星期天不来办公室。",
+        "ar": "أصدقائي لا يأتون إلى المكتب يوم الأحد.",
+        "es": "Mis amigos no vienen a la oficina el domingo.",
+        "pt": "Os meus amigos não vêm ao escritório ao domingo."
+      }
+    },
+    {
+      "id": "cm09_0007",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ ένα μπλε παντελόνι για τη δουλειά.",
+      "correct": "χρειάζομαι",
+      "accepted": [
+        "χρειάζομαι"
+      ],
+      "translations": {
+        "ru": "Мне нужны синие брюки для работы.",
+        "en": "I need a pair of blue trousers for work.",
+        "zh": "我需要一条上班穿的蓝色长裤。",
+        "ar": "أنا أحتاج إلى سروال أزرق للعمل.",
+        "es": "Yo necesito unos pantalones azules para el trabajo.",
+        "pt": "Eu preciso de umas calças azuis para o trabalho."
+      }
+    },
+    {
+      "id": "cm09_0008",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ ένα άσπρο πουκάμισο ή μια μπλούζα;",
+      "correct": "χρειάζεσαι",
+      "accepted": [
+        "χρειάζεσαι"
+      ],
+      "translations": {
+        "ru": "Тебе нужна белая рубашка или блузка?",
+        "en": "Do you need a white shirt or a blouse?",
+        "zh": "你需要一件白色衬衫，还是一件女式上衣？",
+        "ar": "هل تحتاج إلى قميص أبيض أم بلوزة؟",
+        "es": "¿Tú necesitas una camisa blanca o una blusa?",
+        "pt": "Tu precisas de uma camisa branca ou de uma blusa?"
+      }
+    },
+    {
+      "id": "cm09_0009",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 2,
+      "prompt": "Το παιδί ___ καινούρια παπούτσια.",
+      "correct": "χρειάζεται",
+      "accepted": [
+        "χρειάζεται"
+      ],
+      "translations": {
+        "ru": "Ребёнку нужны новые туфли.",
+        "en": "The child needs new shoes.",
+        "zh": "这个孩子需要新鞋。",
+        "ar": "الطفل يحتاج إلى حذاء جديد.",
+        "es": "El niño necesita zapatos nuevos.",
+        "pt": "A criança precisa de sapatos novos."
+      }
+    },
+    {
+      "id": "cm09_0010",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ δύο καπέλα για το καλοκαίρι.",
+      "correct": "χρειαζόμαστε",
+      "accepted": [
+        "χρειαζόμαστε"
+      ],
+      "translations": {
+        "ru": "Нам нужны две шляпы на лето.",
+        "en": "We need two hats for the summer.",
+        "zh": "我们夏天需要两顶帽子。",
+        "ar": "نحن نحتاج إلى قبعتين للصيف.",
+        "es": "Nosotros necesitamos dos sombreros para el verano.",
+        "pt": "Nós precisamos de dois chapéus para o verão."
+      }
+    },
+    {
+      "id": "cm09_0011",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ μικρό ή μεγάλο μέγεθος;",
+      "correct": "χρειάζεστε",
+      "accepted": [
+        "χρειάζεστε",
+        "χρειαζόσαστε"
+      ],
+      "translations": {
+        "ru": "Вам нужен маленький или большой размер?",
+        "en": "Do you need a small or a large size?",
+        "zh": "你们需要小号还是大号？",
+        "ar": "هل تحتاجون إلى مقاس صغير أم كبير؟",
+        "es": "¿Vosotros necesitáis una talla pequeña o grande?",
+        "pt": "Vocês precisam de um tamanho pequeno ou grande?"
+      }
+    },
+    {
+      "id": "cm09_0012",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 5,
+      "prompt": "Οι μαθήτριες ___ πράσινες φούστες για τη γιορτή.",
+      "correct": "χρειάζονται",
+      "accepted": [
+        "χρειάζονται"
+      ],
+      "translations": {
+        "ru": "Ученицам нужны зелёные юбки для праздника.",
+        "en": "The schoolgirls need green skirts for the celebration.",
+        "zh": "女学生们需要绿色裙子参加庆祝活动。",
+        "ar": "التلميذات يحتجن إلى تنانير خضراء للاحتفال.",
+        "es": "Las alumnas necesitan faldas verdes para la celebración.",
+        "pt": "As alunas precisam de saias verdes para a festa."
+      }
+    },
+    {
+      "id": "cm09_0013",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ γρήγορα κάθε πρωί.",
+      "correct": "ντύνομαι",
+      "accepted": [
+        "ντύνομαι"
+      ],
+      "translations": {
+        "ru": "Я быстро одеваюсь каждое утро.",
+        "en": "I get dressed quickly every morning.",
+        "zh": "我每天早上很快就穿好衣服。",
+        "ar": "أنا أرتدي ملابسي بسرعة كل صباح.",
+        "es": "Yo me visto rápidamente cada mañana.",
+        "pt": "Eu visto-me depressa todas as manhãs."
+      }
+    },
+    {
+      "id": "cm09_0014",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ με ζεστά ρούχα τον χειμώνα;",
+      "correct": "ντύνεσαι",
+      "accepted": [
+        "ντύνεσαι"
+      ],
+      "translations": {
+        "ru": "Ты зимой одеваешься в тёплую одежду?",
+        "en": "Do you dress in warm clothes in winter?",
+        "zh": "你冬天穿暖和的衣服吗？",
+        "ar": "هل ترتدي ملابس دافئة في الشتاء؟",
+        "es": "¿Tú te vistes con ropa abrigada en invierno?",
+        "pt": "Tu vestes roupa quente no inverno?"
+      }
+    },
+    {
+      "id": "cm09_0015",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 2,
+      "prompt": "Ο πατέρας μου ___ και μετά πίνει καφέ.",
+      "correct": "ντύνεται",
+      "accepted": [
+        "ντύνεται"
+      ],
+      "translations": {
+        "ru": "Мой отец одевается, а потом пьёт кофе.",
+        "en": "My father gets dressed and then drinks coffee.",
+        "zh": "我父亲穿好衣服，然后喝咖啡。",
+        "ar": "أبي يرتدي ملابسه ثم يشرب القهوة.",
+        "es": "Mi padre se viste y después toma café.",
+        "pt": "O meu pai veste-se e depois bebe café."
+      }
+    },
+    {
+      "id": "cm09_0016",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ με άσπρα πουκάμισα για τη γιορτή.",
+      "correct": "ντυνόμαστε",
+      "accepted": [
+        "ντυνόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы надеваем белые рубашки на праздник.",
+        "en": "We dress in white shirts for the celebration.",
+        "zh": "我们穿白色衬衫参加庆祝活动。",
+        "ar": "نحن نرتدي قمصاناً بيضاء للاحتفال.",
+        "es": "Nosotros nos vestimos con camisas blancas para la celebración.",
+        "pt": "Nós vestimos camisas brancas para a festa."
+      }
+    },
+    {
+      "id": "cm09_0017",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ πριν από το πρωινό;",
+      "correct": "ντύνεστε",
+      "accepted": [
+        "ντύνεστε",
+        "ντυνόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы одеваетесь перед завтраком?",
+        "en": "Do you get dressed before breakfast?",
+        "zh": "你们在吃早饭之前穿衣服吗？",
+        "ar": "هل ترتدون ملابسكم قبل الإفطار؟",
+        "es": "¿Vosotros os vestís antes del desayuno?",
+        "pt": "Vocês vestem-se antes do pequeno-almoço?"
+      }
+    },
+    {
+      "id": "cm09_0018",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 5,
+      "prompt": "Τα παιδιά ___ μόνα τους για το σχολείο.",
+      "correct": "ντύνονται",
+      "accepted": [
+        "ντύνονται"
+      ],
+      "translations": {
+        "ru": "Дети сами одеваются в школу.",
+        "en": "The children get dressed for school by themselves.",
+        "zh": "孩子们自己穿好衣服去上学。",
+        "ar": "الأطفال يرتدون ملابس المدرسة بأنفسهم.",
+        "es": "Los niños se visten solos para ir a la escuela.",
+        "pt": "As crianças vestem-se sozinhas para a escola."
+      }
+    },
+    {
+      "id": "cm09_0019",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ στις έξι και πίνω έναν καφέ.",
+      "correct": "σηκώνομαι",
+      "accepted": [
+        "σηκώνομαι"
+      ],
+      "translations": {
+        "ru": "Я встаю в шесть и пью кофе.",
+        "en": "I get up at six and have a coffee.",
+        "zh": "我六点起床，喝一杯咖啡。",
+        "ar": "أنا أنهض في الساعة السادسة وأشرب فنجان قهوة.",
+        "es": "Yo me levanto a las seis y tomo un café.",
+        "pt": "Eu levanto-me às seis e bebo um café."
+      }
+    },
+    {
+      "id": "cm09_0020",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ αργά την Κυριακή;",
+      "correct": "σηκώνεσαι",
+      "accepted": [
+        "σηκώνεσαι"
+      ],
+      "translations": {
+        "ru": "Ты поздно встаёшь в воскресенье?",
+        "en": "Do you get up late on Sunday?",
+        "zh": "你星期天起得晚吗？",
+        "ar": "هل تنهض متأخراً يوم الأحد؟",
+        "es": "¿Tú te levantas tarde el domingo?",
+        "pt": "Tu levantas-te tarde ao domingo?"
+      }
+    },
+    {
+      "id": "cm09_0021",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 2,
+      "prompt": "Η γιαγιά μου ___ από την καρέκλα και πηγαίνει στην κουζίνα.",
+      "correct": "σηκώνεται",
+      "accepted": [
+        "σηκώνεται"
+      ],
+      "translations": {
+        "ru": "Моя бабушка встаёт со стула и идёт на кухню.",
+        "en": "My grandmother gets up from the chair and goes to the kitchen.",
+        "zh": "我奶奶从椅子上起身，走进厨房。",
+        "ar": "جدتي تنهض من الكرسي وتذهب إلى المطبخ.",
+        "es": "Mi abuela se levanta de la silla y va a la cocina.",
+        "pt": "A minha avó levanta-se da cadeira e vai para a cozinha."
+      }
+    },
+    {
+      "id": "cm09_0022",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ νωρίς για το μάθημα ελληνικών.",
+      "correct": "σηκωνόμαστε",
+      "accepted": [
+        "σηκωνόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы рано встаём на урок греческого.",
+        "en": "We get up early for the Greek lesson.",
+        "zh": "我们早起去上希腊语课。",
+        "ar": "نحن ننهض مبكراً لحضور درس اللغة اليونانية.",
+        "es": "Nosotros nos levantamos temprano para la clase de griego.",
+        "pt": "Nós levantamo-nos cedo para a aula de grego."
+      }
+    },
+    {
+      "id": "cm09_0023",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ την ίδια ώρα κάθε μέρα;",
+      "correct": "σηκώνεστε",
+      "accepted": [
+        "σηκώνεστε",
+        "σηκωνόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы встаёте в одно и то же время каждый день?",
+        "en": "Do you get up at the same time every day?",
+        "zh": "你们每天都在同一时间起床吗？",
+        "ar": "هل تنهضون في الوقت نفسه كل يوم؟",
+        "es": "¿Vosotros os levantáis a la misma hora todos los días?",
+        "pt": "Vocês levantam-se à mesma hora todos os dias?"
+      }
+    },
+    {
+      "id": "cm09_0024",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 5,
+      "prompt": "Τα παιδιά δεν ___ νωρίς το Σάββατο.",
+      "correct": "σηκώνονται",
+      "accepted": [
+        "σηκώνονται"
+      ],
+      "translations": {
+        "ru": "Дети не встают рано в субботу.",
+        "en": "The children do not get up early on Saturday.",
+        "zh": "孩子们星期六不早起。",
+        "ar": "الأطفال لا ينهضون مبكراً يوم السبت.",
+        "es": "Los niños no se levantan temprano el sábado.",
+        "pt": "As crianças não se levantam cedo ao sábado."
+      }
+    },
+    {
+      "id": "cm09_0025",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ με ζεστό νερό το πρωί.",
+      "correct": "πλένομαι",
+      "accepted": [
+        "πλένομαι"
+      ],
+      "translations": {
+        "ru": "Я моюсь тёплой водой утром.",
+        "en": "I wash myself with warm water in the morning.",
+        "zh": "我早上用温水洗漱。",
+        "ar": "أنا أغتسل بالماء الدافئ صباحاً.",
+        "es": "Yo me lavo con agua tibia por la mañana.",
+        "pt": "Eu lavo-me com água morna de manhã."
+      }
+    },
+    {
+      "id": "cm09_0026",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ πριν από το πρωινό;",
+      "correct": "πλένεσαι",
+      "accepted": [
+        "πλένεσαι"
+      ],
+      "translations": {
+        "ru": "Ты моешься перед завтраком?",
+        "en": "Do you wash yourself before breakfast?",
+        "zh": "你在吃早饭之前洗漱吗？",
+        "ar": "هل تغتسل قبل الإفطار؟",
+        "es": "¿Tú te lavas antes del desayuno?",
+        "pt": "Tu lavas-te antes do pequeno-almoço?"
+      }
+    },
+    {
+      "id": "cm09_0027",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 2,
+      "prompt": "Το παιδί ___ και μετά ντύνεται.",
+      "correct": "πλένεται",
+      "accepted": [
+        "πλένεται"
+      ],
+      "translations": {
+        "ru": "Ребёнок моется, а потом одевается.",
+        "en": "The child washes and then gets dressed.",
+        "zh": "这个孩子先洗漱，然后穿衣服。",
+        "ar": "الطفل يغتسل ثم يرتدي ملابسه.",
+        "es": "El niño se lava y después se viste.",
+        "pt": "A criança lava-se e depois veste-se."
+      }
+    },
+    {
+      "id": "cm09_0028",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ μετά τη δουλειά.",
+      "correct": "πλενόμαστε",
+      "accepted": [
+        "πλενόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы моемся после работы.",
+        "en": "We wash ourselves after work.",
+        "zh": "我们下班后洗漱。",
+        "ar": "نحن نغتسل بعد العمل.",
+        "es": "Nosotros nos lavamos después del trabajo.",
+        "pt": "Nós lavamo-nos depois do trabalho."
+      }
+    },
+    {
+      "id": "cm09_0029",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ το βράδυ ή το πρωί;",
+      "correct": "πλένεστε",
+      "accepted": [
+        "πλένεστε",
+        "πλενόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы моетесь вечером или утром?",
+        "en": "Do you wash yourselves in the evening or in the morning?",
+        "zh": "你们晚上洗漱还是早上洗漱？",
+        "ar": "هل تغتسلون مساءً أم صباحاً؟",
+        "es": "¿Vosotros os laváis por la noche o por la mañana?",
+        "pt": "Vocês lavam-se à noite ou de manhã?"
+      }
+    },
+    {
+      "id": "cm09_0030",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 5,
+      "prompt": "Τα παιδιά ___ πριν από το σχολείο.",
+      "correct": "πλένονται",
+      "accepted": [
+        "πλένονται"
+      ],
+      "translations": {
+        "ru": "Дети моются перед школой.",
+        "en": "The children wash before school.",
+        "zh": "孩子们上学前洗漱。",
+        "ar": "الأطفال يغتسلون قبل الذهاب إلى المدرسة.",
+        "es": "Los niños se lavan antes de ir a la escuela.",
+        "pt": "As crianças lavam-se antes de ir para a escola."
+      }
+    },
+    {
+      "id": "cm09_0031",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ δίπλα στο παράθυρο.",
+      "correct": "κάθομαι",
+      "accepted": [
+        "κάθομαι"
+      ],
+      "translations": {
+        "ru": "Я сижу рядом с окном.",
+        "en": "I sit next to the window.",
+        "zh": "我坐在窗户旁边。",
+        "ar": "أنا أجلس بجانب النافذة.",
+        "es": "Yo me siento junto a la ventana.",
+        "pt": "Eu sento-me ao lado da janela."
+      }
+    },
+    {
+      "id": "cm09_0032",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ στην πράσινη καρέκλα;",
+      "correct": "κάθεσαι",
+      "accepted": [
+        "κάθεσαι"
+      ],
+      "translations": {
+        "ru": "Ты сидишь на зелёном стуле?",
+        "en": "Do you sit on the green chair?",
+        "zh": "你坐在绿色椅子上吗？",
+        "ar": "هل تجلس على الكرسي الأخضر؟",
+        "es": "¿Tú te sientas en la silla verde?",
+        "pt": "Tu sentas-te na cadeira verde?"
+      }
+    },
+    {
+      "id": "cm09_0033",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 2,
+      "prompt": "Η φίλη μου ___ στον κήπο με ένα βιβλίο.",
+      "correct": "κάθεται",
+      "accepted": [
+        "κάθεται"
+      ],
+      "translations": {
+        "ru": "Моя подруга сидит в саду с книгой.",
+        "en": "My friend sits in the garden with a book.",
+        "zh": "我的朋友拿着一本书坐在花园里。",
+        "ar": "صديقتي تجلس في الحديقة ومعها كتاب.",
+        "es": "Mi amiga se sienta en el jardín con un libro.",
+        "pt": "A minha amiga senta-se no jardim com um livro."
+      }
+    },
+    {
+      "id": "cm09_0034",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ στο μικρό τραπέζι της κουζίνας.",
+      "correct": "καθόμαστε",
+      "accepted": [
+        "καθόμαστε"
+      ],
+      "translations": {
+        "ru": "Мы сидим за маленьким кухонным столом.",
+        "en": "We sit at the small kitchen table.",
+        "zh": "我们坐在厨房的小桌子旁。",
+        "ar": "نحن نجلس إلى طاولة المطبخ الصغيرة.",
+        "es": "Nosotros nos sentamos a la mesa pequeña de la cocina.",
+        "pt": "Nós sentamo-nos à mesa pequena da cozinha."
+      }
+    },
+    {
+      "id": "cm09_0035",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ κοντά στην πόρτα;",
+      "correct": "κάθεστε",
+      "accepted": [
+        "κάθεστε",
+        "καθόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы сидите возле двери?",
+        "en": "Do you sit near the door?",
+        "zh": "你们坐在门旁边吗？",
+        "ar": "هل تجلسون بالقرب من الباب؟",
+        "es": "¿Vosotros os sentáis cerca de la puerta?",
+        "pt": "Vocês sentam-se perto da porta?"
+      }
+    },
+    {
+      "id": "cm09_0036",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 5,
+      "prompt": "Οι πελάτες ___ έξω από το μαγαζί.",
+      "correct": "κάθονται",
+      "accepted": [
+        "κάθονται"
+      ],
+      "translations": {
+        "ru": "Покупатели сидят снаружи магазина.",
+        "en": "The customers sit outside the shop.",
+        "zh": "顾客们坐在商店外面。",
+        "ar": "الزبائن يجلسون خارج المتجر.",
+        "es": "Los clientes se sientan fuera de la tienda.",
+        "pt": "Os clientes sentam-se do lado de fora da loja."
+      }
+    },
+    {
+      "id": "cm09_0037",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 0,
+      "prompt": "Εγώ ___ οχτώ ώρες κάθε βράδυ.",
+      "correct": "κοιμάμαι",
+      "accepted": [
+        "κοιμάμαι",
+        "κοιμούμαι"
+      ],
+      "translations": {
+        "ru": "Я сплю восемь часов каждую ночь.",
+        "en": "I sleep for eight hours every night.",
+        "zh": "我每晚睡八个小时。",
+        "ar": "أنا أنام ثماني ساعات كل ليلة.",
+        "es": "Yo duermo ocho horas cada noche.",
+        "pt": "Eu durmo oito horas todas as noites."
+      }
+    },
+    {
+      "id": "cm09_0038",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 1,
+      "prompt": "Εσύ ___ νωρίς την Κυριακή;",
+      "correct": "κοιμάσαι",
+      "accepted": [
+        "κοιμάσαι"
+      ],
+      "translations": {
+        "ru": "Ты рано ложишься спать в воскресенье?",
+        "en": "Do you go to sleep early on Sunday?",
+        "zh": "你星期天很早就睡觉吗？",
+        "ar": "هل تنام مبكراً يوم الأحد؟",
+        "es": "¿Tú te duermes temprano el domingo?",
+        "pt": "Tu adormeces cedo ao domingo?"
+      }
+    },
+    {
+      "id": "cm09_0039",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 2,
+      "prompt": "Το μωρό ___ στο μικρό δωμάτιο.",
+      "correct": "κοιμάται",
+      "accepted": [
+        "κοιμάται"
+      ],
+      "translations": {
+        "ru": "Малыш спит в маленькой комнате.",
+        "en": "The baby sleeps in the small room.",
+        "zh": "宝宝在小房间里睡觉。",
+        "ar": "الرضيع ينام في الغرفة الصغيرة.",
+        "es": "El bebé duerme en la habitación pequeña.",
+        "pt": "O bebé dorme no quarto pequeno."
+      }
+    },
+    {
+      "id": "cm09_0040",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 3,
+      "prompt": "Εμείς δεν ___ το απόγευμα.",
+      "correct": "κοιμόμαστε",
+      "accepted": [
+        "κοιμόμαστε",
+        "κοιμούμαστε"
+      ],
+      "translations": {
+        "ru": "Мы не спим днём после обеда.",
+        "en": "We do not sleep in the afternoon.",
+        "zh": "我们下午不睡觉。",
+        "ar": "نحن لا ننام بعد الظهر.",
+        "es": "Nosotros no dormimos por la tarde.",
+        "pt": "Nós não dormimos à tarde."
+      }
+    },
+    {
+      "id": "cm09_0041",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 4,
+      "prompt": "Εσείς ___ καλά στο καινούριο σπίτι;",
+      "correct": "κοιμάστε",
+      "accepted": [
+        "κοιμάστε",
+        "κοιμόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы хорошо спите в новом доме?",
+        "en": "Do you sleep well in the new house?",
+        "zh": "你们在新房子里睡得好吗？",
+        "ar": "هل تنامون جيداً في البيت الجديد؟",
+        "es": "¿Vosotros dormís bien en la casa nueva?",
+        "pt": "Vocês dormem bem na casa nova?"
+      }
+    },
+    {
+      "id": "cm09_0042",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 5,
+      "prompt": "Τα παιδιά ___ στις εννιά το βράδυ.",
+      "correct": "κοιμούνται",
+      "accepted": [
+        "κοιμούνται"
+      ],
+      "translations": {
+        "ru": "Дети ложатся спать в девять вечера.",
+        "en": "The children go to sleep at nine in the evening.",
+        "zh": "孩子们晚上九点睡觉。",
+        "ar": "الأطفال ينامون في التاسعة مساءً.",
+        "es": "Los niños se duermen a las nueve de la noche.",
+        "pt": "As crianças adormecem às nove da noite."
+      }
+    },
+    {
+      "id": "cm09_0043",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 0,
+      "prompt": "Εγώ ___ το νούμερό σου.",
+      "correct": "θυμάμαι",
+      "accepted": [
+        "θυμάμαι",
+        "θυμούμαι"
+      ],
+      "translations": {
+        "ru": "Я помню твой номер.",
+        "en": "I remember your number.",
+        "zh": "我记得你的号码。",
+        "ar": "أنا أتذكّر رقمك.",
+        "es": "Yo recuerdo tu número.",
+        "pt": "Eu lembro-me do teu número."
+      }
+    },
+    {
+      "id": "cm09_0044",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 1,
+      "prompt": "Εσύ ___ τη διεύθυνση του μαγαζιού;",
+      "correct": "θυμάσαι",
+      "accepted": [
+        "θυμάσαι"
+      ],
+      "translations": {
+        "ru": "Ты помнишь адрес магазина?",
+        "en": "Do you remember the shop's address?",
+        "zh": "你记得商店的地址吗？",
+        "ar": "هل تتذكّر عنوان المتجر؟",
+        "es": "¿Tú recuerdas la dirección de la tienda?",
+        "pt": "Tu lembras-te da morada da loja?"
+      }
+    },
+    {
+      "id": "cm09_0045",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 2,
+      "prompt": "Η μητέρα μου ___ το όνομα του δασκάλου μου.",
+      "correct": "θυμάται",
+      "accepted": [
+        "θυμάται"
+      ],
+      "translations": {
+        "ru": "Моя мама помнит имя моего учителя.",
+        "en": "My mother remembers my teacher's name.",
+        "zh": "我妈妈记得我老师的名字。",
+        "ar": "أمي تتذكّر اسم معلّمي.",
+        "es": "Mi madre recuerda el nombre de mi profesor.",
+        "pt": "A minha mãe lembra-se do nome do meu professor."
+      }
+    },
+    {
+      "id": "cm09_0046",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 3,
+      "prompt": "Εμείς ___ το κόκκινο φόρεμα στο μαγαζί.",
+      "correct": "θυμόμαστε",
+      "accepted": [
+        "θυμόμαστε",
+        "θυμούμαστε"
+      ],
+      "translations": {
+        "ru": "Мы помним красное платье в магазине.",
+        "en": "We remember the red dress in the shop.",
+        "zh": "我们记得商店里的红色连衣裙。",
+        "ar": "نحن نتذكّر الفستان الأحمر في المتجر.",
+        "es": "Nosotros recordamos el vestido rojo de la tienda.",
+        "pt": "Nós lembramo-nos do vestido vermelho na loja."
+      }
+    },
+    {
+      "id": "cm09_0047",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 4,
+      "prompt": "Εσείς ___ τις ελληνικές λέξεις για τα χρώματα;",
+      "correct": "θυμάστε",
+      "accepted": [
+        "θυμάστε",
+        "θυμόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы помните греческие слова для обозначения цветов?",
+        "en": "Do you remember the Greek words for colours?",
+        "zh": "你们记得表示颜色的希腊语单词吗？",
+        "ar": "هل تتذكّرون الكلمات اليونانية للألوان؟",
+        "es": "¿Vosotros recordáis las palabras griegas para los colores?",
+        "pt": "Vocês lembram-se das palavras gregas para as cores?"
+      }
+    },
+    {
+      "id": "cm09_0048",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 5,
+      "prompt": "Οι φίλοι μου δεν ___ την ώρα του μαθήματος.",
+      "correct": "θυμούνται",
+      "accepted": [
+        "θυμούνται"
+      ],
+      "translations": {
+        "ru": "Мои друзья не помнят время занятия.",
+        "en": "My friends do not remember the time of the lesson.",
+        "zh": "我的朋友们不记得上课时间。",
+        "ar": "أصدقائي لا يتذكّرون وقت الدرس.",
+        "es": "Mis amigos no recuerdan la hora de la clase.",
+        "pt": "Os meus amigos não se lembram da hora da aula."
+      }
+    },
+    {
+      "id": "cm09_0049",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 0,
+      "prompt": "Εγώ ___ το σκοτάδι.",
+      "correct": "φοβάμαι",
+      "accepted": [
+        "φοβάμαι",
+        "φοβούμαι"
+      ],
+      "translations": {
+        "ru": "Я боюсь темноты.",
+        "en": "I am afraid of the dark.",
+        "zh": "我怕黑。",
+        "ar": "أنا أخاف من الظلام.",
+        "es": "Yo tengo miedo de la oscuridad.",
+        "pt": "Eu tenho medo do escuro."
+      }
+    },
+    {
+      "id": "cm09_0050",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 1,
+      "prompt": "Εσύ ___ τον μεγάλο σκύλο;",
+      "correct": "φοβάσαι",
+      "accepted": [
+        "φοβάσαι"
+      ],
+      "translations": {
+        "ru": "Ты боишься большой собаки?",
+        "en": "Are you afraid of the big dog?",
+        "zh": "你害怕那只大狗吗？",
+        "ar": "هل تخاف من الكلب الكبير؟",
+        "es": "¿Tú tienes miedo del perro grande?",
+        "pt": "Tu tens medo do cão grande?"
+      }
+    },
+    {
+      "id": "cm09_0051",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 2,
+      "prompt": "Το μικρό παιδί δεν ___ τη γάτα.",
+      "correct": "φοβάται",
+      "accepted": [
+        "φοβάται"
+      ],
+      "translations": {
+        "ru": "Маленький ребёнок не боится кошки.",
+        "en": "The small child is not afraid of the cat.",
+        "zh": "小孩子不怕猫。",
+        "ar": "الطفل الصغير لا يخاف من القطة.",
+        "es": "El niño pequeño no tiene miedo del gato.",
+        "pt": "A criança pequena não tem medo do gato."
+      }
+    },
+    {
+      "id": "cm09_0052",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 3,
+      "prompt": "Εμείς ___ το αεροπλάνο.",
+      "correct": "φοβόμαστε",
+      "accepted": [
+        "φοβόμαστε",
+        "φοβούμαστε"
+      ],
+      "translations": {
+        "ru": "Мы боимся самолёта.",
+        "en": "We are afraid of the aeroplane.",
+        "zh": "我们害怕飞机。",
+        "ar": "نحن نخاف من الطائرة.",
+        "es": "Nosotros tenemos miedo del avión.",
+        "pt": "Nós temos medo do avião."
+      }
+    },
+    {
+      "id": "cm09_0053",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 4,
+      "prompt": "Εσείς ___ τον γιατρό;",
+      "correct": "φοβάστε",
+      "accepted": [
+        "φοβάστε",
+        "φοβόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы боитесь врача?",
+        "en": "Are you afraid of the doctor?",
+        "zh": "你们怕医生吗？",
+        "ar": "هل تخافون من الطبيب؟",
+        "es": "¿Vosotros tenéis miedo del médico?",
+        "pt": "Vocês têm medo do médico?"
+      }
+    },
+    {
+      "id": "cm09_0054",
+      "chapter": 9,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 5,
+      "prompt": "Οι φίλες μου ___ τη θάλασσα.",
+      "correct": "φοβούνται",
+      "accepted": [
+        "φοβούνται"
+      ],
+      "translations": {
+        "ru": "Мои подруги боятся моря.",
+        "en": "My friends are afraid of the sea.",
+        "zh": "我的女性朋友们害怕大海。",
+        "ar": "صديقاتي يخفن من البحر.",
+        "es": "Mis amigas tienen miedo del mar.",
+        "pt": "As minhas amigas têm medo do mar."
+      }
+    }
+  ],
+  "review": [
+    {
+      "id": "cm10_0001",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "έρχομαι",
+      "person": 4,
+      "prompt": "Εσείς ___ στο μαγαζί κάθε Παρασκευή και κοιτάζετε τα καινούρια ρούχα;",
+      "correct": "έρχεστε",
+      "accepted": [
+        "έρχεστε",
+        "ερχόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы приходите в магазин каждую пятницу и смотрите новую одежду?",
+        "en": "Do you come to the shop every Friday and look at the new clothes?",
+        "zh": "你们每个星期五都来商店看新衣服吗？",
+        "ar": "هل تأتون إلى المتجر كل يوم جمعة وتنظرون إلى الملابس الجديدة؟",
+        "es": "¿Vosotros venís a la tienda todos los viernes y miráis la ropa nueva?",
+        "pt": "Vocês vêm à loja todas as sextas-feiras e olham para a roupa nova?"
+      }
+    },
+    {
+      "id": "cm10_0002",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "χρειάζομαι",
+      "person": 3,
+      "prompt": "Εμείς ___ δύο άσπρα πουκάμισα για τη δουλειά.",
+      "correct": "χρειαζόμαστε",
+      "accepted": [
+        "χρειαζόμαστε"
+      ],
+      "translations": {
+        "ru": "Нам нужны две белые рубашки для работы.",
+        "en": "We need two white shirts for work.",
+        "zh": "我们需要两件上班穿的白色衬衫。",
+        "ar": "نحن نحتاج إلى قميصين أبيضين للعمل.",
+        "es": "Nosotros necesitamos dos camisas blancas para el trabajo.",
+        "pt": "Nós precisamos de duas camisas brancas para o trabalho."
+      }
+    },
+    {
+      "id": "cm10_0003",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "ντύνομαι",
+      "person": 5,
+      "prompt": "Τα παιδιά ___ με μπλε παντελόνια για το σχολείο.",
+      "correct": "ντύνονται",
+      "accepted": [
+        "ντύνονται"
+      ],
+      "translations": {
+        "ru": "Дети надевают синие брюки в школу.",
+        "en": "The children dress in blue trousers for school.",
+        "zh": "孩子们穿蓝色长裤去上学。",
+        "ar": "الأطفال يرتدون سراويل زرقاء للذهاب إلى المدرسة.",
+        "es": "Los niños se visten con pantalones azules para ir a la escuela.",
+        "pt": "As crianças vestem calças azuis para a escola."
+      }
+    },
+    {
+      "id": "cm10_0004",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "σηκώνομαι",
+      "person": 1,
+      "prompt": "Εσύ ___ νωρίς και φοράς το πράσινο σακάκι σου;",
+      "correct": "σηκώνεσαι",
+      "accepted": [
+        "σηκώνεσαι"
+      ],
+      "translations": {
+        "ru": "Ты рано встаёшь и надеваешь свой зелёный пиджак?",
+        "en": "Do you get up early and put on your green jacket?",
+        "zh": "你早早起床，穿上自己的绿色外套吗？",
+        "ar": "هل تنهض مبكراً وترتدي سترتك الخضراء؟",
+        "es": "¿Tú te levantas temprano y te pones tu chaqueta verde?",
+        "pt": "Tu levantas-te cedo e vestes o teu casaco verde?"
+      }
+    },
+    {
+      "id": "cm10_0005",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "πλένομαι",
+      "person": 0,
+      "prompt": "Εγώ ___ πρώτα και μετά φοράω καθαρά ρούχα.",
+      "correct": "πλένομαι",
+      "accepted": [
+        "πλένομαι"
+      ],
+      "translations": {
+        "ru": "Я сначала моюсь, а потом надеваю чистую одежду.",
+        "en": "I wash myself first and then put on clean clothes.",
+        "zh": "我先洗漱，然后穿上干净的衣服。",
+        "ar": "أنا أغتسل أولاً ثم أرتدي ملابس نظيفة.",
+        "es": "Yo me lavo primero y después me pongo ropa limpia.",
+        "pt": "Eu lavo-me primeiro e depois visto roupa limpa."
+      }
+    },
+    {
+      "id": "cm10_0006",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "κάθομαι",
+      "person": 2,
+      "prompt": "Η μητέρα μου ___ στο μαγαζί και κοιτάζει τις φούστες.",
+      "correct": "κάθεται",
+      "accepted": [
+        "κάθεται"
+      ],
+      "translations": {
+        "ru": "Моя мама сидит в магазине и смотрит на юбки.",
+        "en": "My mother sits in the shop and looks at the skirts.",
+        "zh": "我妈妈坐在商店里看裙子。",
+        "ar": "أمي تجلس في المتجر وتنظر إلى التنانير.",
+        "es": "Mi madre se sienta en la tienda y mira las faldas.",
+        "pt": "A minha mãe senta-se na loja e olha para as saias."
+      }
+    },
+    {
+      "id": "cm10_0007",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "κοιμάμαι",
+      "person": 3,
+      "prompt": "Εμείς ___ αργά τις Παρασκευές, αλλά τα παιδιά νωρίς.",
+      "correct": "κοιμόμαστε",
+      "accepted": [
+        "κοιμόμαστε",
+        "κοιμούμαστε"
+      ],
+      "translations": {
+        "ru": "Мы поздно ложимся спать по пятницам, а дети рано.",
+        "en": "We go to sleep late on Fridays, but the children go to sleep early.",
+        "zh": "我们星期五很晚才睡，但孩子们睡得早。",
+        "ar": "نحن ننام متأخرين أيام الجمعة، لكن الأطفال ينامون مبكراً.",
+        "es": "Nosotros nos dormimos tarde los viernes, pero los niños se duermen temprano.",
+        "pt": "Nós adormecemos tarde às sextas-feiras, mas as crianças adormecem cedo."
+      }
+    },
+    {
+      "id": "cm10_0008",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "θυμάμαι",
+      "person": 5,
+      "prompt": "Οι φίλες μου ___ το μικρό μαγαζί με τα φτηνά παπούτσια.",
+      "correct": "θυμούνται",
+      "accepted": [
+        "θυμούνται"
+      ],
+      "translations": {
+        "ru": "Мои подруги помнят маленький магазин с дешёвыми туфлями.",
+        "en": "My friends remember the small shop with the cheap shoes.",
+        "zh": "我的女性朋友们记得那家卖便宜鞋子的小店。",
+        "ar": "صديقاتي يتذكّرن المتجر الصغير الذي يبيع أحذية رخيصة.",
+        "es": "Mis amigas recuerdan la tienda pequeña con los zapatos baratos.",
+        "pt": "As minhas amigas lembram-se da loja pequena com os sapatos baratos."
+      }
+    },
+    {
+      "id": "cm10_0009",
+      "chapter": 10,
+      "skill": "verb",
+      "lemma": "φοβάμαι",
+      "person": 4,
+      "prompt": "Εσείς δεν ___ τον μικρό σκύλο έξω από το μαγαζί;",
+      "correct": "φοβάστε",
+      "accepted": [
+        "φοβάστε",
+        "φοβόσαστε"
+      ],
+      "translations": {
+        "ru": "Вы не боитесь маленькой собаки снаружи магазина?",
+        "en": "Are you not afraid of the small dog outside the shop?",
+        "zh": "你们不怕商店外面那只小狗吗？",
+        "ar": "ألا تخافون من الكلب الصغير خارج المتجر؟",
+        "es": "¿Vosotros no tenéis miedo del perro pequeño que está fuera de la tienda?",
+        "pt": "Vocês não têm medo do cão pequeno do lado de fora da loja?"
+      }
+    },
+    {
+      "id": "cm10_0010",
+      "chapter": 10,
+      "prompt": "Χρειάζομαι μια ___ μπλούζα.",
+      "translations": {
+        "ru": "Мне нужна белая блузка.",
+        "en": "I need a white blouse.",
+        "zh": "我需要一件白色女式上衣。",
+        "ar": "أحتاج إلى بلوزة بيضاء.",
+        "es": "Necesito una blusa blanca.",
+        "pt": "Preciso de uma blusa branca."
+      },
+      "skill": "agreement",
+      "lemma": "άσπρος",
+      "correct": "άσπρη",
+      "accepted": [
+        "άσπρη"
+      ],
+      "anchor": "μπλούζα",
+      "feature": "f_acc_sg",
+      "wrong": [
+        "άσπρος",
+        "άσπρο",
+        "άσπρες"
+      ],
+      "meanings": {
+        "ru": "белый",
+        "en": "white",
+        "zh": "白色的",
+        "ar": "أبيض",
+        "es": "blanco",
+        "pt": "branco"
+      }
+    },
+    {
+      "id": "cm10_0011",
+      "chapter": 10,
+      "prompt": "Θυμόμαστε τις ___ φούστες στο μικρό μαγαζί.",
+      "translations": {
+        "ru": "Мы помним зелёные юбки в маленьком магазине.",
+        "en": "We remember the green skirts in the small shop.",
+        "zh": "我们记得小店里的绿色裙子。",
+        "ar": "نتذكّر التنانير الخضراء في المتجر الصغير.",
+        "es": "Recordamos las faldas verdes de la tienda pequeña.",
+        "pt": "Lembramo-nos das saias verdes na loja pequena."
+      },
+      "skill": "agreement",
+      "lemma": "πράσινος",
+      "correct": "πράσινες",
+      "accepted": [
+        "πράσινες"
+      ],
+      "anchor": "φούστες",
+      "feature": "f_acc_pl",
+      "wrong": [
+        "πράσινη",
+        "πράσινους",
+        "πράσινα"
+      ],
+      "meanings": {
+        "ru": "зелёный",
+        "en": "green",
+        "zh": "绿色的",
+        "ar": "أخضر",
+        "es": "verde",
+        "pt": "verde"
+      }
+    },
+    {
+      "id": "cm10_0012",
+      "chapter": 10,
+      "prompt": "Ντύνεσαι με ___ πουκάμισο για τη δουλειά;",
+      "translations": {
+        "ru": "Ты надеваешь красную рубашку на работу?",
+        "en": "Do you dress in a red shirt for work?",
+        "zh": "你穿红色衬衫去上班吗？",
+        "ar": "هل ترتدي قميصاً أحمر للعمل؟",
+        "es": "¿Te vistes con una camisa roja para el trabajo?",
+        "pt": "Vestes uma camisa vermelha para o trabalho?"
+      },
+      "skill": "agreement",
+      "lemma": "κόκκινος",
+      "correct": "κόκκινο",
+      "accepted": [
+        "κόκκινο"
+      ],
+      "anchor": "πουκάμισο",
+      "feature": "n_acc_sg",
+      "wrong": [
+        "κόκκινος",
+        "κόκκινη",
+        "κόκκινα"
+      ],
+      "meanings": {
+        "ru": "красный",
+        "en": "red",
+        "zh": "红色的",
+        "ar": "أحمر",
+        "es": "rojo",
+        "pt": "vermelho"
+      }
+    },
+    {
+      "id": "cm10_0013",
+      "chapter": 10,
+      "prompt": "Κάθομαι και φοράω τα ___ παπούτσια μου.",
+      "translations": {
+        "ru": "Я сижу и надеваю свои новые туфли.",
+        "en": "I sit and put on my new shoes.",
+        "zh": "我坐着穿上自己的新鞋。",
+        "ar": "أجلس وأرتدي حذائي الجديد.",
+        "es": "Me siento y me pongo mis zapatos nuevos.",
+        "pt": "Sento-me e calço os meus sapatos novos."
+      },
+      "skill": "agreement",
+      "lemma": "καινούριος",
+      "correct": "καινούρια",
+      "accepted": [
+        "καινούρια",
+        "καινούργια"
+      ],
+      "anchor": "παπούτσια",
+      "feature": "n_acc_pl",
+      "wrong": [
+        "καινούριο",
+        "καινούριες",
+        "καινούριους"
+      ],
+      "meanings": {
+        "ru": "новый",
+        "en": "new",
+        "zh": "新的",
+        "ar": "جديد",
+        "es": "nuevo",
+        "pt": "novo"
+      }
+    },
+    {
+      "id": "cm10_0014",
+      "chapter": 10,
+      "prompt": "Τα παιδιά φοβούνται τον ___ σκύλο.",
+      "translations": {
+        "ru": "Дети боятся большой собаки.",
+        "en": "The children are afraid of the big dog.",
+        "zh": "孩子们害怕那只大狗。",
+        "ar": "الأطفال يخافون من الكلب الكبير.",
+        "es": "Los niños tienen miedo del perro grande.",
+        "pt": "As crianças têm medo do cão grande."
+      },
+      "skill": "agreement",
+      "lemma": "μεγάλος",
+      "correct": "μεγάλο",
+      "accepted": [
+        "μεγάλο"
+      ],
+      "anchor": "σκύλο",
+      "feature": "m_acc_sg",
+      "wrong": [
+        "μεγάλος",
+        "μεγάλη",
+        "μεγάλους"
+      ],
+      "meanings": {
+        "ru": "большой",
+        "en": "big",
+        "zh": "大的",
+        "ar": "كبير",
+        "es": "grande",
+        "pt": "grande"
+      }
+    },
+    {
+      "id": "cm10_0015",
+      "chapter": 10,
+      "prompt": "Χρειαζόμαστε ___ μπλούζες, όχι ακριβές.",
+      "translations": {
+        "ru": "Нам нужны дешёвые блузки, а не дорогие.",
+        "en": "We need cheap blouses, not expensive ones.",
+        "zh": "我们需要便宜的女式上衣，不要贵的。",
+        "ar": "نحتاج إلى بلوزات رخيصة، لا غالية.",
+        "es": "Necesitamos blusas baratas, no caras.",
+        "pt": "Precisamos de blusas baratas, não caras."
+      },
+      "skill": "agreement",
+      "lemma": "φτηνός",
+      "correct": "φτηνές",
+      "accepted": [
+        "φτηνές",
+        "φθηνές"
+      ],
+      "anchor": "μπλούζες",
+      "feature": "f_acc_pl",
+      "wrong": [
+        "φτηνή",
+        "φτηνά",
+        "φτηνούς"
+      ],
+      "meanings": {
+        "ru": "дешёвый",
+        "en": "cheap",
+        "zh": "便宜的",
+        "ar": "رخيص",
+        "es": "barato",
+        "pt": "barato"
+      }
+    },
+    {
+      "id": "cm10_0016",
+      "chapter": 10,
+      "prompt": "Εγώ ντύνομαι για τη δουλειά. Φοράω ένα άσπρο ___.",
+      "translations": {
+        "ru": "Я одеваюсь на работу. Я надеваю белую рубашку.",
+        "en": "I get dressed for work. I put on a white shirt.",
+        "zh": "我穿衣服准备上班。我穿上一件白色衬衫。",
+        "ar": "أنا أرتدي ملابسي للعمل. أرتدي قميصاً أبيض.",
+        "es": "Me visto para el trabajo. Me pongo una camisa blanca.",
+        "pt": "Visto-me para o trabalho. Visto uma camisa branca."
+      },
+      "skill": "vocabulary",
+      "lemma": "το πουκάμισο",
+      "correct": "πουκάμισο",
+      "accepted": [
+        "πουκάμισο"
+      ],
+      "anchor": "ένα άσπρο",
+      "feature": "n_acc_sg",
+      "wrong": [
+        "φόρεμα",
+        "καπέλο",
+        "σακάκι"
+      ],
+      "meanings": {
+        "ru": "рубашка",
+        "en": "shirt",
+        "zh": "衬衫",
+        "ar": "قميص",
+        "es": "camisa",
+        "pt": "camisa"
+      }
+    },
+    {
+      "id": "cm10_0017",
+      "chapter": 10,
+      "prompt": "Εσύ χρειάζεσαι μια πράσινη ___ για το καλοκαίρι;",
+      "translations": {
+        "ru": "Тебе нужна зелёная юбка на лето?",
+        "en": "Do you need a green skirt for the summer?",
+        "zh": "你夏天需要一条绿色半身裙吗？",
+        "ar": "هل تحتاج إلى تنورة خضراء للصيف؟",
+        "es": "¿Necesitas una falda verde para el verano?",
+        "pt": "Precisas de uma saia verde para o verão?"
+      },
+      "skill": "vocabulary",
+      "lemma": "η φούστα",
+      "correct": "φούστα",
+      "accepted": [
+        "φούστα"
+      ],
+      "anchor": "μια πράσινη",
+      "feature": "f_acc_sg",
+      "wrong": [
+        "μπλούζα",
+        "τσάντα",
+        "ζακέτα"
+      ],
+      "meanings": {
+        "ru": "юбка",
+        "en": "skirt",
+        "zh": "半身裙",
+        "ar": "تنورة",
+        "es": "falda",
+        "pt": "saia"
+      }
+    },
+    {
+      "id": "cm10_0018",
+      "chapter": 10,
+      "prompt": "Θυμάμαι τα κόκκινα ___ σου.",
+      "translations": {
+        "ru": "Я помню твои красные туфли.",
+        "en": "I remember your red shoes.",
+        "zh": "我记得你的红鞋子。",
+        "ar": "أتذكّر حذاءك الأحمر.",
+        "es": "Recuerdo tus zapatos rojos.",
+        "pt": "Lembro-me dos teus sapatos vermelhos."
+      },
+      "skill": "vocabulary",
+      "lemma": "τα παπούτσια",
+      "correct": "παπούτσια",
+      "accepted": [
+        "παπούτσια"
+      ],
+      "anchor": "τα κόκκινα",
+      "feature": "n_acc_pl",
+      "wrong": [
+        "παντελόνια",
+        "πουκάμισα",
+        "καπέλα"
+      ],
+      "meanings": {
+        "ru": "туфли",
+        "en": "shoes",
+        "zh": "鞋子",
+        "ar": "أحذية",
+        "es": "zapatos",
+        "pt": "sapatos"
+      }
+    }
+  ]
+}

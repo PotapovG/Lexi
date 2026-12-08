@@ -79,6 +79,9 @@ jobs:
           python3 qa_duration.py
           python3 qa_weather.py
           python3 qa_core_verbs.py
+          python3 qa_verb_gamma_present.py
+          python3 tests/test_gamma_integration.py
+          python3 tests/test_contextual_distractors.py
           python3 qa_phonetics_foundations.py
           python3 qa_consonant_patterns.py
           python3 qa_mixed_review.py
@@ -160,10 +163,8 @@ jobs:
           node tests/test_exam_ui.cjs
           node tests/test_exam_photo_ui.cjs
       - name: Open navigation contrast, layout and keyboard
-        # Separate disposable state preserves production auth throttles without sharing signup quota.
+        # Each script gets disposable state; production signup throttles remain unchanged.
         env:
-          GREEK_DB: /tmp/lexi-navigation-${{ github.run_id }}.sqlite3
-          GREEK_PEPPER: /tmp/lexi-navigation-${{ github.run_id }}-pepper
           GREEK_HOST: 127.0.0.1
           GREEK_PORT: '18560'
           GREEK_ORIGIN: http://localhost:18560
@@ -175,14 +176,20 @@ jobs:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           mkdir -p "$LEXI_ARTIFACT_DIR"
-          python3 server.py > "$LEXI_ARTIFACT_DIR/server.log" 2>&1 &
-          server_pid=$!
-          trap 'kill "$server_pid" 2>/dev/null || true; wait "$server_pid" 2>/dev/null || true' EXIT
-          python3 -c 'import urllib.request,time; exec("for _ in range(100):\n try:\n  urllib.request.urlopen(\"http://localhost:18560/health\",timeout=1); break\n except OSError: time.sleep(.1)\nelse: raise SystemExit(\"isolated server did not start\")")'
-          node tests/test_navigation_ui.cjs
-          node tests/test_chapter_picker.cjs
-          node tests/test_weak_practice.cjs
-          node tests/test_culture_beta.cjs
+          for test_file in tests/test_navigation_ui.cjs tests/test_chapter_picker.cjs tests/test_weak_practice.cjs tests/test_gamma_ui.cjs tests/test_culture_beta.cjs; do
+            case_name="${test_file##*/}"
+            case_name="${case_name%.cjs}"
+            export GREEK_DB="$RUNNER_TEMP/lexi-${GITHUB_RUN_ID}-${case_name}.sqlite3"
+            export GREEK_PEPPER="$RUNNER_TEMP/lexi-${GITHUB_RUN_ID}-${case_name}-pepper"
+            python3 server.py > "$LEXI_ARTIFACT_DIR/${case_name}-server.log" 2>&1 &
+            server_pid=$!
+            trap 'kill "$server_pid" 2>/dev/null || true; wait "$server_pid" 2>/dev/null || true' EXIT
+            python3 -c 'import urllib.request,time; exec("for _ in range(100):\n try:\n  urllib.request.urlopen(\"http://localhost:18560/health\",timeout=1); break\n except OSError: time.sleep(.1)\nelse: raise SystemExit(\"isolated server did not start\")")'
+            node "$test_file"
+            kill "$server_pid"
+            wait "$server_pid" 2>/dev/null || true
+            trap - EXIT
+          done
       - uses: actions/upload-artifact@v4
         if: always()
         with:

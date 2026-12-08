@@ -332,7 +332,10 @@ function createLessonController(namespace="board") {
     title.id=domId("lesson-feedback-title");panel.append(title);
     if(!result.correct&&selected!=null)detailText(panel,t("yourAnswer"),Array.isArray(selected)?selected.map(i=>currentQuestion?.tokens?.[i]||i).join(" "):selected,true);
     detailText(panel,t("correction"),result.closestAnswer||result.answer,true);
-    detailText(panel,t("explanation"),result.explanation);
+    detailText(panel,t("explanation"),result.explanation||result.clozeFormHint||result.grammarTip);
+    if(result.clozeGreek&&["grammar","article"].includes(currentQuestion?.kind)){
+      const prompt=$("lesson-question-heading");prompt.textContent=result.clozeGreek;prompt.lang="el";prompt.dir="ltr";
+    }
     if(result.orthographyNote)panel.append(node("p",result.orthographyNote,"lesson-orthography"));
     const translation=result.translation||result.clozeTranslation||result.meaning;
     if(translation)detailText(panel,t("meaning"),translation);

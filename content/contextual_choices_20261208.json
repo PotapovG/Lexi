@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "authorship": "Independently authored contrasts; existing target cards and accepted answers are unchanged. No publisher exercises used.",
+  "review": "Agent-reviewed Greek and six-locale draft; no independent human/native-language certification.",
+  "cards": {
+    "x06s002": [
+      {
+        "gr": "Η Μαρία διαβάζει κάθε πρωί και την Κυριακή πηγαίνει στο κέντρο.",
+        "ru": "Мария читает каждое утро и по воскресеньям ходит в центр.",
+        "en": "Maria reads every morning and goes downtown on Sundays.",
+        "zh": "玛丽亚每天早上读书，周日去市中心。",
+        "ar": "تقرأ ماريا كل صباح وتذهب إلى وسط المدينة أيام الأحد.",
+        "es": "María lee todas las mañanas y va al centro los domingos.",
+        "pt": "A Maria lê todas as manhãs e vai ao centro da cidade aos domingos."
+      },
+      {
+        "gr": "Η Μαρία γράφει κάθε βράδυ και το Σάββατο πηγαίνει στο κέντρο.",
+        "ru": "Мария пишет каждый вечер и по субботам ходит в центр.",
+        "en": "Maria writes every evening and goes downtown on Saturdays.",
+        "zh": "玛丽亚每天晚上写东西，周六去市中心。",
+        "ar": "تكتب ماريا كل مساء وتذهب إلى وسط المدينة أيام السبت.",
+        "es": "María escribe todas las noches y va al centro los sábados.",
+        "pt": "A Maria escreve todas as noites e vai ao centro da cidade aos sábados."
+      },
+      {
+        "gr": "Η Μαρία διαβάζει κάθε βράδυ και το Σάββατο μένει στο σπίτι.",
+        "ru": "Мария читает каждый вечер и по субботам остаётся дома.",
+        "en": "Maria reads every evening and stays at home on Saturdays.",
+        "zh": "玛丽亚每天晚上读书，周六待在家里。",
+        "ar": "تقرأ ماريا كل مساء وتبقى في البيت أيام السبت.",
+        "es": "María lee todas las noches y se queda en casa los sábados.",
+        "pt": "A Maria lê todas as noites e fica em casa aos sábados."
+      }
+    ],
+    "patk01_002": [
+      {
+        "gr": "Αυτή είναι η Άννα ή η Μαρία;",
+        "ru": "Она Анна или Мария?",
+        "en": "Is she Anna or Maria?",
+        "zh": "她是安娜还是玛丽亚？",
+        "ar": "هل هي آنا أم ماريا؟",
+        "es": "¿Ella es Ana o María?",
+        "pt": "Ela é a Ana ou a Maria?"
+      },
+      {
+        "gr": "Εσείς είστε η Άννα και η Μαρία;",
+        "ru": "Вы Анна и Мария?",
+        "en": "Are you Anna and Maria?",
+        "zh": "你们是安娜和玛丽亚吗？",
+        "ar": "هل أنتما آنا وماريا؟",
+        "es": "¿Vosotras sois Ana y María?",
+        "pt": "Vocês são a Ana e a Maria?"
+      },
+      {
+        "gr": "Αυτή είναι η Μαρία κι εσύ η Άννα;",
+        "ru": "Она Мария, а ты Анна?",
+        "en": "Is she Maria and are you Anna?",
+        "zh": "她是玛丽亚，而你是安娜吗？",
+        "ar": "هل هي ماريا وأنت آنا؟",
+        "es": "¿Ella es María y tú eres Ana?",
+        "pt": "Ela é a Maria e tu és a Ana?"
+      }
+    ],
+    "patk01_006": [
+      {
+        "gr": "Εσύ είσαι ο Δημήτρης, εγώ είμαι η Μαρία κι αυτός είναι ο Κώστας.",
+        "ru": "Ты Димитрис, я Мария, а это Костас.",
+        "en": "You are Dimitris, I am Maria and he is Kostas.",
+        "zh": "你是迪米特里斯，我是玛丽亚，他是科斯塔斯。",
+        "ar": "أنت ديميتريس وأنا ماريا وهو كوستاس.",
+        "es": "Tú eres Dimitris, yo soy María y él es Kostas.",
+        "pt": "Tu és o Dimitris, eu sou a Maria e ele é o Kostas."
+      },
+      {
+        "gr": "Εγώ είμαι ο Δημήτρης, αυτή είναι η Μαρία κι εσύ είσαι ο Κώστας.",
+        "ru": "Я Димитрис, это Мария, а ты Костас.",
+        "en": "I am Dimitris, she is Maria and you are Kostas.",
+        "zh": "我是迪米特里斯，她是玛丽亚，你是科斯塔斯。",
+        "ar": "أنا ديميتريس وهي ماريا وأنت كوستاس.",
+        "es": "Yo soy Dimitris, ella es María y tú eres Kostas.",
+        "pt": "Eu sou o Dimitris, ela é a Maria e tu és o Kostas."
+      },
+      {
+        "gr": "Εγώ είμαι η Μαρία, εσύ είσαι ο Δημήτρης κι αυτός είναι ο Κώστας.",
+        "ru": "Я Мария, ты Димитрис, а это Костас.",
+        "en": "I am Maria, you are Dimitris and he is Kostas.",
+        "zh": "我是玛丽亚，你是迪米特里斯，他是科斯塔斯。",
+        "ar": "أنا ماريا وأنت ديميتريس وهو كوستاس.",
+        "es": "Yo soy María, tú eres Dimitris y él es Kostas.",
+        "pt": "Eu sou a Maria, tu és o Dimitris e ele é o Kostas."
+      }
+    ],
+    "patk02_001": [
+      {
+        "gr": "Η Μαρία μένει στην οδό Αθηνάς και ο Αντρέας μένει στην οδό Κύπρου.",
+        "ru": "Мария живёт на улице Афинас, а Андреас — на улице Кипру.",
+        "en": "Maria lives on Athinas Street and Andreas lives on Kyprou Street.",
+        "zh": "玛丽亚住在 Athinas 街，安德烈亚斯住在 Kyprou 街。",
+        "ar": "تعيش ماريا في شارع أثيناس ويعيش أندرياس في شارع كيبرو.",
+        "es": "María vive en la calle Athinas y Andreas vive en la calle Kyprou.",
+        "pt": "A Maria mora na rua Athinas e o Andreas mora na rua Kyprou."
+      },
+      {
+        "gr": "Η Μαρία και ο Αντρέας μένουν στην οδό Κύπρου, όχι στην οδό Αθηνάς.",
+        "ru": "Мария и Андреас живут на улице Кипру, а не на улице Афинас.",
+        "en": "Maria and Andreas live on Kyprou Street, not on Athinas Street.",
+        "zh": "玛丽亚和安德烈亚斯住在 Kyprou 街，不住在 Athinas 街。",
+        "ar": "تعيش ماريا وأندرياس في شارع كيبرو، وليس في شارع أثيناس.",
+        "es": "María y Andreas viven en la calle Kyprou, no en la calle Athinas.",
+        "pt": "A Maria e o Andreas moram na rua Kyprou, não na rua Athinas."
+      },
+      {
+        "gr": "Η Μαρία δεν μένει στην οδό Κύπρου, αλλά ο Αντρέας μένει στην οδό Αθηνάς.",
+        "ru": "Мария не живёт на улице Кипру, а Андреас живёт на улице Афинас.",
+        "en": "Maria does not live on Kyprou Street, but Andreas lives on Athinas Street.",
+        "zh": "玛丽亚不住在 Kyprou 街，但安德烈亚斯住在 Athinas 街。",
+        "ar": "لا تعيش ماريا في شارع كيبرو، لكن أندرياس يعيش في شارع أثيناس.",
+        "es": "María no vive en la calle Kyprou, pero Andreas vive en la calle Athinas.",
+        "pt": "A Maria não mora na rua Kyprou, mas o Andreas mora na rua Athinas."
+      }
+    ],
+    "patk03_004": [
+      {
+        "gr": "Η Μαρία είναι φοιτήτρια και καθηγήτρια;",
+        "ru": "Мария студентка и преподавательница?",
+        "en": "Is Maria a student and a teacher?",
+        "zh": "玛丽亚既是学生又是老师吗？",
+        "ar": "هل ماريا طالبة ومعلمة؟",
+        "es": "¿María es estudiante universitaria y profesora?",
+        "pt": "A Maria é estudante universitária e professora?"
+      },
+      {
+        "gr": "Η Μαρία είναι γιατρός ή καθηγήτρια;",
+        "ru": "Мария врач или преподавательница?",
+        "en": "Is Maria a doctor or a teacher?",
+        "zh": "玛丽亚是医生还是老师？",
+        "ar": "هل ماريا طبيبة أم معلمة؟",
+        "es": "¿María es médica o profesora?",
+        "pt": "A Maria é médica ou professora?"
+      },
+      {
+        "gr": "Η Μαρία είναι φοιτήτρια ή δικηγόρος;",
+        "ru": "Мария студентка или адвокат?",
+        "en": "Is Maria a student or a lawyer?",
+        "zh": "玛丽亚是学生还是律师？",
+        "ar": "هل ماريا طالبة أم محامية؟",
+        "es": "¿María es estudiante universitaria o abogada?",
+        "pt": "A Maria é estudante universitária ou advogada?"
+      }
+    ],
+    "patk04_002": [
+      {
+        "gr": "Ξέρεις τη Μαρία; Όχι, δεν την ξέρω.",
+        "ru": "Ты знаешь Марию? Нет, я её не знаю.",
+        "en": "Do you know Maria? No, I do not know her.",
+        "zh": "你认识玛丽亚吗？不，我不认识她。",
+        "ar": "هل تعرف ماريا؟ لا، أنا لا أعرفها.",
+        "es": "¿Conoces a María? No, no la conozco.",
+        "pt": "Conheces a Maria? Não, não a conheço."
+      },
+      {
+        "gr": "Σε ξέρει η Μαρία; Ναι, με ξέρει.",
+        "ru": "Мария тебя знает? Да, она меня знает.",
+        "en": "Does Maria know you? Yes, she knows me.",
+        "zh": "玛丽亚认识你吗？是的，她认识我。",
+        "ar": "هل تعرفك ماريا؟ نعم، هي تعرفني.",
+        "es": "¿María te conoce? Sí, me conoce.",
+        "pt": "A Maria conhece-te? Sim, conhece-me."
+      },
+      {
+        "gr": "Αυτή ξέρει τη Μαρία; Ναι, την ξέρει.",
+        "ru": "Она знает Марию? Да, она её знает.",
+        "en": "Does she know Maria? Yes, she knows her.",
+        "zh": "她认识玛丽亚吗？是的，她认识她。",
+        "ar": "هل هي تعرف ماريا؟ نعم، هي تعرفها.",
+        "es": "¿Ella conoce a María? Sí, la conoce.",
+        "pt": "Ela conhece a Maria? Sim, conhece-a."
+      }
+    ],
+    "cm01_0602": [
+      {
+        "gr": "Ο Νίκος είναι εκεί και η Μαρία είναι εδώ.",
+        "ru": "Никос там, а Мария здесь.",
+        "en": "Nikos is there, and Maria is here.",
+        "zh": "尼科斯在那里，玛丽亚在这里。",
+        "ar": "نيكوس هناك وماريا هنا.",
+        "es": "Nikos está allí y María está aquí.",
+        "pt": "O Nikos está ali e a Maria está aqui."
+      },
+      {
+        "gr": "Ο Νίκος είναι εδώ και η Μαρία είναι εδώ.",
+        "ru": "Никос здесь, и Мария здесь.",
+        "en": "Nikos is here, and Maria is here.",
+        "zh": "尼科斯在这里，玛丽亚也在这里。",
+        "ar": "نيكوس هنا وماريا هنا.",
+        "es": "Nikos está aquí y María está aquí.",
+        "pt": "O Nikos está aqui e a Maria está aqui."
+      },
+      {
+        "gr": "Ο Νίκος είναι εκεί και η Μαρία είναι εκεί.",
+        "ru": "Никос там, и Мария там.",
+        "en": "Nikos is there, and Maria is there.",
+        "zh": "尼科斯在那里，玛丽亚也在那里。",
+        "ar": "نيكوس هناك وماريا هناك.",
+        "es": "Nikos está allí y María está allí.",
+        "pt": "O Nikos está ali e a Maria está ali."
+      }
+    ],
+    "cm02_0604": [
+      {
+        "gr": "Παρακαλώ; Είμαι η Μαρία. Πού είσαι;",
+        "ru": "Алло? Это Мария. Где ты?",
+        "en": "Hello? This is Maria. Where are you?",
+        "zh": "喂？我是玛丽亚。你在哪里？",
+        "ar": "ألو؟ أنا ماريا. أين أنت؟",
+        "es": "¿Diga? Soy María. ¿Dónde estás?",
+        "pt": "Estou? Sou a Maria. Onde estás?"
+      },
+      {
+        "gr": "Παρακαλώ; Είμαι η Μαρία. Ποια είναι η διεύθυνσή σου;",
+        "ru": "Алло? Это Мария. Какой у тебя адрес?",
+        "en": "Hello? This is Maria. What is your address?",
+        "zh": "喂？我是玛丽亚。你的地址是什么？",
+        "ar": "ألو؟ أنا ماريا. ما عنوانك؟",
+        "es": "¿Diga? Soy María. ¿Cuál es tu dirección?",
+        "pt": "Estou? Sou a Maria. Qual é a tua morada?"
+      },
+      {
+        "gr": "Παρακαλώ; Είμαι η Μαρία. Πού μένεις;",
+        "ru": "Алло? Это Мария. Где ты живёшь?",
+        "en": "Hello? This is Maria. Where do you live?",
+        "zh": "喂？我是玛丽亚。你住在哪里？",
+        "ar": "ألو؟ أنا ماريا. أين تعيش؟",
+        "es": "¿Diga? Soy María. ¿Dónde vives?",
+        "pt": "Estou? Sou a Maria. Onde moras?"
+      }
+    ],
+    "cm07_0909": [
+      {
+        "gr": "Η Μαρία ακούει μουσική στο σπίτι και έξω βρέχει.",
+        "ru": "Мария слушает музыку дома, а на улице идёт дождь.",
+        "en": "Maria listens to music at home while it is raining outside.",
+        "zh": "玛丽亚在家听音乐，外面正在下雨。",
+        "ar": "تستمع ماريا إلى الموسيقى في البيت وتهطل الأمطار في الخارج.",
+        "es": "María escucha música en casa y fuera llueve.",
+        "pt": "A Maria ouve música em casa e lá fora está a chover."
+      },
+      {
+        "gr": "Η Μαρία ακούει μουσική στο σπίτι και έξω φυσάει.",
+        "ru": "Мария слушает музыку дома, а на улице ветрено.",
+        "en": "Maria listens to music at home while it is windy outside.",
+        "zh": "玛丽亚在家听音乐，外面正在刮风。",
+        "ar": "تستمع ماريا إلى الموسيقى في البيت وتهب الرياح في الخارج.",
+        "es": "María escucha música en casa y fuera hace viento.",
+        "pt": "A Maria ouve música em casa e lá fora está vento."
+      },
+      {
+        "gr": "Η Μαρία διαβάζει ένα βιβλίο στο σπίτι και έξω χιονίζει.",
+        "ru": "Мария читает книгу дома, а на улице идёт снег.",
+        "en": "Maria reads a book at home while it is snowing outside.",
+        "zh": "玛丽亚在家看书，外面正在下雪。",
+        "ar": "تقرأ ماريا كتابا في البيت وتتساقط الثلوج في الخارج.",
+        "es": "María lee un libro en casa y fuera nieva.",
+        "pt": "A Maria lê um livro em casa e lá fora está a nevar."
+      }
+    ],
+    "p030": [
+      {
+        "gr": "Με λένε Νίκο.",
+        "ru": "Меня зовут Никос.",
+        "en": "My name is Nikos.",
+        "zh": "我的名字叫尼科斯。",
+        "ar": "اسمي نيكوس.",
+        "es": "Me llamo Nikos.",
+        "pt": "O meu nome é Nikos."
+      },
+      {
+        "gr": "Σε λένε Νίκο.",
+        "ru": "Тебя зовут Никос.",
+        "en": "Your name is Nikos.",
+        "zh": "你的名字叫尼科斯。",
+        "ar": "اسمك نيكوس.",
+        "es": "Te llamas Nikos.",
+        "pt": "O teu nome é Nikos."
+      }
+    ],
+    "s002": [
+      {
+        "gr": "Η Άννα έχει δύο παιδιά, έναν γιο και μία κόρη, και δουλεύει στη Λευκωσία.",
+        "ru": "У Анны двое детей, сын и дочь, и она работает в Никосии.",
+        "en": "Anna has two children, a son and a daughter, and works in Nicosia.",
+        "zh": "安娜有两个孩子，一个儿子和一个女儿，在尼科西亚工作。",
+        "ar": "آنا لديها طفلان، ابن وابنة، وتعمل في نيقوسيا.",
+        "es": "Anna tiene dos hijos, un hijo y una hija, y trabaja en Nicosia.",
+        "pt": "Anna tem dois filhos, um rapaz e uma rapariga, e trabalha em Nicósia."
+      },
+      {
+        "gr": "Η Άννα έχει δύο παιδιά, έναν γιο και μία κόρη, αλλά δεν μένει στη Λευκωσία.",
+        "ru": "У Анны двое детей, сын и дочь, но она не живёт в Никосии.",
+        "en": "Anna has two children, a son and a daughter, but does not live in Nicosia.",
+        "zh": "安娜有两个孩子，一个儿子和一个女儿，但不住在尼科西亚。",
+        "ar": "آنا لديها طفلان، ابن وابنة، لكنها لا تعيش في نيقوسيا.",
+        "es": "Anna tiene dos hijos, un hijo y una hija, pero no vive en Nicosia.",
+        "pt": "Anna tem dois filhos, um rapaz e uma rapariga, mas não vive em Nicósia."
+      }
+    ],
+    "s005": [
+      {
+        "gr": "Ο Νίκος έχει έναν αδελφό στην Κύπρο, μία φίλη στην Ελλάδα και έναν φίλο στη Ρωσία.",
+        "ru": "У Никоса есть брат на Кипре, подруга в Греции и друг в России.",
+        "en": "Nikos has a brother in Cyprus, a female friend in Greece, and a male friend in Russia.",
+        "zh": "尼科斯在塞浦路斯有一个兄弟，在希腊有一个女性朋友，在俄罗斯有一个男性朋友。",
+        "ar": "لدى نيكوس أخ في قبرص، وصديقة في اليونان، وصديق ذكر في روسيا.",
+        "es": "Nikos tiene un hermano en Chipre, una amiga en Grecia y un amigo en Rusia.",
+        "pt": "O Nikos tem um irmão no Chipre, uma amiga na Grécia e um amigo na Rússia."
+      },
+      {
+        "gr": "Ο Νίκος έχει έναν φίλο στην Κύπρο, μία φίλη στην Ελλάδα και μία αδελφή στη Ρωσία.",
+        "ru": "У Никоса есть друг на Кипре, подруга в Греции и сестра в России.",
+        "en": "Nikos has a male friend in Cyprus, a female friend in Greece, and a sister in Russia.",
+        "zh": "尼科斯在塞浦路斯有一个男性朋友，在希腊有一个女性朋友，在俄罗斯有一个姐妹。",
+        "ar": "لدى نيكوس صديق ذكر في قبرص، وصديقة في اليونان، وأخت في روسيا.",
+        "es": "Nikos tiene un amigo en Chipre, una amiga en Grecia y una hermana en Rusia.",
+        "pt": "O Nikos tem um amigo no Chipre, uma amiga na Grécia e uma irmã na Rússia."
+      }
+    ],
+    "s019": [
+      {
+        "gr": "Η Άννα καταλαβαίνει γερμανικά, μιλάει λίγο και δεν ξέρει ελληνικά.",
+        "ru": "Анна понимает немецкий, немного говорит и не знает греческого.",
+        "en": "Anna understands German, speaks a little, and does not know Greek.",
+        "zh": "安娜懂德语，会说一点，但不懂希腊语。",
+        "ar": "تفهم آنا الألمانية، وتتحدث قليلاً، ولا تعرف اليونانية.",
+        "es": "Anna entiende alemán, habla un poco y no sabe griego.",
+        "pt": "A Anna percebe alemão, fala um pouco e não sabe grego."
+      },
+      {
+        "gr": "Η Άννα καταλαβαίνει ελληνικά, μιλάει λίγο και ξέρει γερμανικά.",
+        "ru": "Анна понимает греческий, немного говорит и знает немецкий.",
+        "en": "Anna understands Greek, speaks a little, and knows German.",
+        "zh": "安娜懂希腊语，会说一点，也懂德语。",
+        "ar": "تفهم آنا اليونانية، وتتحدث قليلاً، وتعرف الألمانية.",
+        "es": "Anna entiende griego, habla un poco y sabe alemán.",
+        "pt": "A Anna percebe grego, fala um pouco e sabe alemão."
+      }
+    ],
+    "x05s001": [
+      {
+        "gr": "Η Άννα πηγαίνει στο πανεπιστήμιο με το μετρό και ο Νίκος πάει με το λεωφορείο.",
+        "ru": "Анна едет в университет на метро, а Никос — на автобусе.",
+        "en": "Anna goes to university by metro and Nikos takes the bus.",
+        "zh": "安娜乘地铁去大学，尼科斯乘公共汽车。",
+        "ar": "تذهب آنا إلى الجامعة بالمترو ويستقل نيكوس الحافلة.",
+        "es": "Anna va a la universidad en metro y Nikos toma el autobús.",
+        "pt": "Anna vai para a universidade de metro e Nikos apanha o autocarro."
+      },
+      {
+        "gr": "Η Άννα και ο Νίκος πηγαίνουν στο πανεπιστήμιο με το λεωφορείο, όχι με το μετρό.",
+        "ru": "Анна и Никос едут в университет на автобусе, а не на метро.",
+        "en": "Anna and Nikos go to university by bus, not by metro.",
+        "zh": "安娜和尼科斯乘公共汽车去大学，不乘地铁。",
+        "ar": "تذهب آنا ونيكوس إلى الجامعة بالحافلة، وليس بالمترو.",
+        "es": "Anna y Nikos van a la universidad en autobús, no en metro.",
+        "pt": "Anna e Nikos vão para a universidade de autocarro, não de metro."
+      }
+    ],
+    "patk01_001": [
+      {
+        "gr": "Γεια σου, είμαι η Λένα και αυτός είναι ο Μάριος.",
+        "ru": "Привет, я Лена, а это Мариос.",
+        "en": "Hello, I am Lena and this is Marios.",
+        "zh": "大家好，我是莉娜，这是马里奥斯。",
+        "ar": "مرحبًا، أنا لينا وهذا ماريوس.",
+        "es": "Hola, soy Lena y él es Marios.",
+        "pt": "Olá, eu sou a Lena e este é o Marios."
+      },
+      {
+        "gr": "Γεια σου, εσύ είσαι ο Μάριος κι εγώ είμαι η Λένα.",
+        "ru": "Привет, ты Мариос, а я Лена.",
+        "en": "Hello, you are Marios and I am Lena.",
+        "zh": "大家好，你是马里奥斯，我是莉娜。",
+        "ar": "مرحبًا، أنت ماريوس وأنا لينا.",
+        "es": "Hola, tú eres Marios y yo soy Lena.",
+        "pt": "Olá, tu és o Marios e eu sou a Lena."
+      }
+    ],
+    "patk01_003": [
+      {
+        "gr": "Η κυρία Ελένη είναι από την Κύπρο και ο Νίκος είναι από την Ελλάδα.",
+        "ru": "Госпожа Элени с Кипра, а Никос из Греции.",
+        "en": "Mrs Eleni is from Cyprus and Nikos is from Greece.",
+        "zh": "埃莱妮女士来自塞浦路斯，尼科斯来自希腊。",
+        "ar": "السيدة إيليني من قبرص ونيكوس من اليونان.",
+        "es": "La señora Eleni es de Chipre y Nikos es de Grecia.",
+        "pt": "A senhora Eleni é do Chipre e o Nikos é da Grécia."
+      },
+      {
+        "gr": "Η κυρία Ελένη δεν είναι από την Ελλάδα, αλλά ο Νίκος είναι από την Κύπρο.",
+        "ru": "Госпожа Элени не из Греции, а Никос с Кипра.",
+        "en": "Mrs Eleni is not from Greece, but Nikos is from Cyprus.",
+        "zh": "埃莱妮女士不是来自希腊，但尼科斯来自塞浦路斯。",
+        "ar": "السيدة إيليني ليست من اليونان، لكن نيكوس من قبرص.",
+        "es": "La señora Eleni no es de Grecia, pero Nikos es de Chipre.",
+        "pt": "A senhora Eleni não é da Grécia, mas o Nikos é do Chipre."
+      }
+    ],
+    "patk01_004": [
+      {
+        "gr": "Αυτός είναι ο κύριος Πέτρος;",
+        "ru": "Он господин Петрос?",
+        "en": "Is he Mr Petros?",
+        "zh": "他是彼得罗斯先生吗？",
+        "ar": "هل هو السيد بيتروس؟",
+        "es": "¿Él es el señor Petros?",
+        "pt": "Ele é o Sr. Petros?"
+      },
+      {
+        "gr": "Ο κύριος Πέτρος είναι εδώ;",
+        "ru": "Господин Петрос здесь?",
+        "en": "Is Mr Petros here?",
+        "zh": "彼得罗斯先生在这里吗？",
+        "ar": "هل السيد بيتروس هنا؟",
+        "es": "¿Está aquí el señor Petros?",
+        "pt": "O Sr. Petros está aqui?"
+      }
+    ],
+    "patk01_005": [
+      {
+        "gr": "Από εδώ η φίλη σου, η Σοφία.",
+        "ru": "Это твоя подруга София.",
+        "en": "This is your friend Sofia.",
+        "zh": "这是你的朋友索菲亚。",
+        "ar": "هذه صديقتك صوفيا.",
+        "es": "Esta es tu amiga Sofía.",
+        "pt": "Esta é a tua amiga Sofia."
+      },
+      {
+        "gr": "Αυτή δεν είναι η φίλη μου, η Σοφία.",
+        "ru": "Это не моя подруга София.",
+        "en": "This is not my friend Sofia.",
+        "zh": "这不是我的朋友索菲亚。",
+        "ar": "هذه ليست صديقتي صوفيا.",
+        "es": "Esta no es mi amiga Sofía.",
+        "pt": "Esta não é a minha amiga Sofia."
+      }
+    ],
+    "patk02_002": [
+      {
+        "gr": "Πού είναι ο κύριος Παύλου;",
+        "ru": "Где господин Павлу?",
+        "en": "Where is Mr Pavlou?",
+        "zh": "帕夫卢先生在哪里？",
+        "ar": "أين السيد بافلو؟",
+        "es": "¿Dónde está el señor Pavlou?",
+        "pt": "Onde está o Sr. Pavlou?"
+      },
+      {
+        "gr": "Πού είστε, κύριε Παύλου;",
+        "ru": "Где вы, господин Павлу?",
+        "en": "Where are you, Mr Pavlou?",
+        "zh": "帕夫卢先生，您在哪里？",
+        "ar": "أين أنت يا سيد بافلو؟",
+        "es": "¿Dónde está usted, señor Pavlou?",
+        "pt": "Onde está, Sr. Pavlou?"
+      }
+    ],
+    "patk02_005": [
+      {
+        "gr": "Η Άννα και ο Νίκος μένουν στην Αθήνα και έχουν σταθερά τηλέφωνα.",
+        "ru": "Анна и Никос живут в Афинах, и у них есть домашние телефоны.",
+        "en": "Anna and Nikos live in Athens and have landline phones.",
+        "zh": "安娜和尼科斯住在雅典并拥有固定电话。",
+        "ar": "تعيش آنا ونيكوس في أثينا ولديهما هواتف ثابتة.",
+        "es": "Anna y Nikos viven en Atenas y tienen teléfonos fijos.",
+        "pt": "Anna e Nikos vivem em Atenas e possuem telefones fixos."
+      },
+      {
+        "gr": "Η Άννα και ο Νίκος είναι από την Αθήνα και έχουν κινητά.",
+        "ru": "Анна и Никос из Афин, и у них есть мобильные телефоны.",
+        "en": "Anna and Nikos are from Athens and have mobile phones.",
+        "zh": "安娜和尼科斯来自雅典并拥有手机。",
+        "ar": "آنا ونيكوس من أثينا ولديهما هواتف محمولة.",
+        "es": "Anna y Nikos son de Atenas y tienen teléfonos móviles.",
+        "pt": "Anna e Nikos são de Atenas e possuem telemóveis."
+      }
+    ],
+    "patk02_006": [
+      {
+        "gr": "Εγώ έχω τηλέφωνο, αλλά η Άννα δεν έχει.",
+        "ru": "У меня есть телефон, а у Анны нет.",
+        "en": "I have a phone, but Anna does not.",
+        "zh": "我有电话，但安娜没有。",
+        "ar": "لدي هاتف، أما آنا فلا.",
+        "es": "Yo tengo teléfono, pero Anna no.",
+        "pt": "Eu tenho telefone, mas a Anna não."
+      },
+      {
+        "gr": "Η Άννα έχει τηλέφωνο κι εγώ έχω.",
+        "ru": "У Анны есть телефон, и у меня тоже есть.",
+        "en": "Anna has a phone, and I have one too.",
+        "zh": "安娜有电话，我也有。",
+        "ar": "آنا لديها هاتف، ولدي هاتف أيضا.",
+        "es": "Anna tiene teléfono y yo también.",
+        "pt": "A Anna tem telefone e eu também."
+      }
+    ],
+    "patk03_003": [
+      {
+        "gr": "Ο Γιώργος είναι δάσκαλος και η γυναίκα του είναι οδηγός.",
+        "ru": "Георгиос — учитель, а его жена — водитель.",
+        "en": "Giorgos is a teacher and his wife is a driver.",
+        "zh": "乔治是一名教师，他的妻子是一名司机。",
+        "ar": "جيورجوس معلم وزوجته سائقة.",
+        "es": "Giorgos es profesor y su esposa es conductora.",
+        "pt": "Giorgos é professor e a sua mulher é motorista."
+      },
+      {
+        "gr": "Ο Γιώργος είναι οδηγός και η αδελφή του είναι δασκάλα.",
+        "ru": "Георгиос — водитель, а его сестра — учительница.",
+        "en": "Giorgos is a driver and his sister is a teacher.",
+        "zh": "乔治是一名司机，他的姐姐是一名教师。",
+        "ar": "جيورجوس سائق وأخته معلمة.",
+        "es": "Giorgos es conductor y su hermana es profesora.",
+        "pt": "Giorgos é motorista e a sua irmã é professora."
+      }
+    ],
+    "patk04_003": [
+      {
+        "gr": "Η Άννα μιλάει ελληνικά και ρωσικά, αλλά δεν μιλάει γαλλικά.",
+        "ru": "Анна говорит по-гречески и по-русски, но не по-французски.",
+        "en": "Anna speaks Greek and Russian, but she does not speak French.",
+        "zh": "安娜会说希腊语和俄语，但不会说法语。",
+        "ar": "تتحدث آنا اليونانية والروسية، لكنها لا تتحدث الفرنسية.",
+        "es": "Anna habla griego y ruso, pero no habla francés.",
+        "pt": "A Anna fala grego e russo, mas não fala francês."
+      },
+      {
+        "gr": "Η Άννα δεν μιλάει ελληνικά ή γαλλικά, αλλά μιλάει ρωσικά.",
+        "ru": "Анна не говорит ни по-гречески, ни по-французски, но говорит по-русски.",
+        "en": "Anna speaks neither Greek nor French, but she speaks Russian.",
+        "zh": "安娜既不会说希腊语，也不会说法语，但会说俄语。",
+        "ar": "لا تتحدث آنا اليونانية ولا الفرنسية، لكنها تتحدث الروسية.",
+        "es": "Anna no habla ni griego ni francés, pero habla ruso.",
+        "pt": "A Anna não fala grego nem francês, mas fala russo."
+      }
+    ],
+    "cm01_0601": [
+      {
+        "gr": "Εγώ είμαι η Ελένη και εσύ είσαι η Άννα.",
+        "ru": "Я Элени, а ты Анна.",
+        "en": "I am Eleni, and you are Anna.",
+        "zh": "我是埃莱妮，你是安娜。",
+        "ar": "أنا إليني وأنتِ آنا.",
+        "es": "Yo soy Eleni y tú eres Ana.",
+        "pt": "Eu sou a Eleni e tu és a Ana."
+      },
+      {
+        "gr": "Αυτή είναι η Άννα και εσύ είσαι η Ελένη.",
+        "ru": "Она Анна, а ты Элени.",
+        "en": "She is Anna, and you are Eleni.",
+        "zh": "她是安娜，你是埃莱妮。",
+        "ar": "هي آنا وأنتِ إليني.",
+        "es": "Ella es Ana y tú eres Eleni.",
+        "pt": "Ela é a Ana e tu és a Eleni."
+      }
+    ],
+    "cm01_0604": [
+      {
+        "gr": "Αυτή είναι η κυρία Παπαδοπούλου;",
+        "ru": "Она госпожа Пападопулу?",
+        "en": "Is she Ms Papadopoulou?",
+        "zh": "她是帕帕多普卢女士吗？",
+        "ar": "هل هي السيدة بابادوبولو؟",
+        "es": "¿Ella es la señora Papadopoulou?",
+        "pt": "Ela é a D. Papadopoulou?"
+      },
+      {
+        "gr": "Η κυρία Παπαδοπούλου είναι εδώ;",
+        "ru": "Госпожа Пападопулу здесь?",
+        "en": "Is Ms Papadopoulou here?",
+        "zh": "帕帕多普卢女士在这里吗？",
+        "ar": "هل السيدة بابادوبولو هنا؟",
+        "es": "¿Está aquí la señora Papadopoulou?",
+        "pt": "A D. Papadopoulou está aqui?"
+      }
+    ],
+    "cm01_0605": [
+      {
+        "gr": "Δεν είμαι ο Ανδρέας. Είμαι ο Πέτρος.",
+        "ru": "Я не Андреас. Я Петрос.",
+        "en": "I am not Andreas. I am Petros.",
+        "zh": "我不是安德烈亚斯，我是彼得罗斯。",
+        "ar": "لست أندرياس، أنا بيتروس.",
+        "es": "No soy Andreas. Soy Petros.",
+        "pt": "Não sou o Andreas. Sou o Petros."
+      },
+      {
+        "gr": "Δεν είσαι ο Πέτρος. Είσαι ο Ανδρέας.",
+        "ru": "Ты не Петрос. Ты Андреас.",
+        "en": "You are not Petros. You are Andreas.",
+        "zh": "你不是彼得罗斯，你是安德烈亚斯。",
+        "ar": "لست بيتروس، أنت أندرياس.",
+        "es": "No eres Petros. Eres Andreas.",
+        "pt": "Não és o Petros. És o Andreas."
+      }
+    ],
+    "cm01_0606": [
+      {
+        "gr": "Είστε η Λίνα και ο Πάνος.",
+        "ru": "Вы Лина и Панос.",
+        "en": "You are Lina and Panos.",
+        "zh": "你们是莉娜和帕诺斯。",
+        "ar": "أنتما لينا وبانوس.",
+        "es": "Sois Lina y Panos.",
+        "pt": "Vocês são a Lina e o Panos."
+      },
+      {
+        "gr": "Αυτοί είναι η Λίνα και ο Πάνος.",
+        "ru": "Они Лина и Панос.",
+        "en": "They are Lina and Panos.",
+        "zh": "他们是莉娜和帕诺斯。",
+        "ar": "هما لينا وبانوس.",
+        "es": "Ellos son Lina y Panos.",
+        "pt": "Eles são a Lina e o Panos."
+      }
+    ],
+    "cm01_0608": [
+      {
+        "gr": "Ευχαριστώ πολύ, κύριε Κώστα.",
+        "ru": "Большое спасибо, господин Костас.",
+        "en": "Thank you very much, Mr Kostas.",
+        "zh": "非常感谢您，科斯塔斯先生。",
+        "ar": "شكرا جزيلا يا سيد كوستاس.",
+        "es": "Muchas gracias, señor Kostas.",
+        "pt": "Muito obrigado, senhor Kostas."
+      },
+      {
+        "gr": "Καλημέρα σας, κύριε Κώστα.",
+        "ru": "Доброе утро, господин Костас.",
+        "en": "Good morning, Mr Kostas.",
+        "zh": "早上好，科斯塔斯先生。",
+        "ar": "صباح الخير يا سيد كوستاس.",
+        "es": "Buenos días, señor Kostas.",
+        "pt": "Bom dia, senhor Kostas."
+      }
+    ],
+    "cm03_0603": [
+      {
+        "gr": "Είστε ο κύριος Νίκος; Η γυναίκα σας είναι εκεί.",
+        "ru": "Вы господин Никос? Ваша жена там.",
+        "en": "Are you Mr Nikos? Your wife is there.",
+        "zh": "您是尼科斯先生吗？您的妻子在那里。",
+        "ar": "هل أنت السيد نيكوس؟ زوجتك هناك.",
+        "es": "¿Es usted el señor Nikos? Su esposa está allí.",
+        "pt": "O senhor é o Nikos? A sua esposa está ali."
+      },
+      {
+        "gr": "Είστε ο κύριος Νίκος; Η αδελφή σας είναι εδώ.",
+        "ru": "Вы господин Никос? Ваша сестра здесь.",
+        "en": "Are you Mr Nikos? Your sister is here.",
+        "zh": "您是尼科斯先生吗？您的姐妹在这里。",
+        "ar": "هل أنت السيد نيكوس؟ أختك هنا.",
+        "es": "¿Es usted el señor Nikos? Su hermana está aquí.",
+        "pt": "O senhor é o Nikos? A sua irmã está aqui."
+      }
+    ],
+    "cm04_0601": [
+      {
+        "gr": "Μιλάτε ελληνικά και ρωσικά, κυρία Ελένη;",
+        "ru": "Вы говорите по-гречески и по-русски, госпожа Элени?",
+        "en": "Do you speak Greek and Russian, Ms Eleni?",
+        "zh": "埃莱妮女士，您会说希腊语和俄语吗？",
+        "ar": "هل تتحدثين اليونانية والروسية يا سيدة إليني؟",
+        "es": "¿Habla usted griego y ruso, señora Eleni?",
+        "pt": "Fala grego e russo, D. Eleni?"
+      },
+      {
+        "gr": "Καταλαβαίνετε ελληνικά ή ρωσικά, κυρία Ελένη;",
+        "ru": "Вы понимаете греческий или русский, госпожа Элени?",
+        "en": "Do you understand Greek or Russian, Ms Eleni?",
+        "zh": "埃莱妮女士，您懂希腊语还是俄语？",
+        "ar": "هل تفهمين اليونانية أم الروسية يا سيدة إليني؟",
+        "es": "¿Entiende usted griego o ruso, señora Eleni?",
+        "pt": "Compreende grego ou russo, D. Eleni?"
+      }
+    ],
+    "cm04_0602": [
+      {
+        "gr": "Ο κύριος Νίκος μιλάει ελληνικά, αλλά εσείς μιλάτε γερμανικά.",
+        "ru": "Господин Никос говорит по-гречески, а вы говорите по-немецки.",
+        "en": "Mr Nikos speaks Greek, but you speak German.",
+        "zh": "尼科斯先生说希腊语，而您说德语。",
+        "ar": "السيد نيكوس يتحدث اليونانية، لكنك تتحدث الألمانية.",
+        "es": "El señor Nikos habla griego, pero usted habla alemán.",
+        "pt": "O senhor Nikos fala grego, mas o senhor fala alemão."
+      },
+      {
+        "gr": "Ο κύριος Νίκος δεν μιλάει γερμανικά, αλλά εσείς μιλάτε ελληνικά.",
+        "ru": "Господин Никос не говорит по-немецки, а вы говорите по-гречески.",
+        "en": "Mr Nikos does not speak German, but you speak Greek.",
+        "zh": "尼科斯先生不说德语，而您说希腊语。",
+        "ar": "السيد نيكوس لا يتحدث الألمانية، لكنك تتحدث اليونانية.",
+        "es": "El señor Nikos no habla alemán, pero usted habla griego.",
+        "pt": "O senhor Nikos não fala alemão, mas o senhor fala grego."
+      }
+    ],
+    "cm07_0907": [
+      {
+        "gr": "Ο Νίκος ανοίγει το παράθυρο γιατί φυσάει.",
+        "ru": "Никос открывает окно, потому что ветрено.",
+        "en": "Nikos opens the window because it is windy.",
+        "zh": "尼科斯打开窗户，因为刮风了。",
+        "ar": "يفتح نيكوس النافذة لأن الرياح تهب.",
+        "es": "Nikos abre la ventana porque hace viento.",
+        "pt": "O Nikos abre a janela porque faz vento."
+      },
+      {
+        "gr": "Ο Νίκος κλείνει το παράθυρο γιατί κάνει κρύο.",
+        "ru": "Никос закрывает окно, потому что холодно.",
+        "en": "Nikos closes the window because it is cold.",
+        "zh": "尼科斯关上窗户，因为天冷了。",
+        "ar": "يغلق نيكوس النافذة لأن الجو بارد.",
+        "es": "Nikos cierra la ventana porque hace frío.",
+        "pt": "O Nikos fecha a janela porque faz frio."
+      }
+    ],
+    "cm01_0002": [
+      {
+        "gr": "Αυτός είναι ο Μάριος;",
+        "ru": "Он Мариос?",
+        "en": "Is he Marios?",
+        "zh": "他是马里奥斯吗？",
+        "ar": "هل هو ماريوس؟",
+        "es": "¿Él es Marios?",
+        "pt": "Ele é o Marios?"
+      },
+      {
+        "gr": "Ο Μάριος είναι εδώ;",
+        "ru": "Мариос здесь?",
+        "en": "Is Marios here?",
+        "zh": "马里奥斯在这里吗？",
+        "ar": "هل ماريوس هنا؟",
+        "es": "¿Marios está aquí?",
+        "pt": "O Marios está aqui?"
+      }
+    ],
+    "cm02_0001": [
+      {
+        "gr": "Η Άννα είναι από την Αθήνα.",
+        "ru": "Анна из Афин.",
+        "en": "Anna is from Athens.",
+        "zh": "安娜来自雅典。",
+        "ar": "آنا من أثينا.",
+        "es": "Ana es de Atenas.",
+        "pt": "A Ana é de Atenas."
+      },
+      {
+        "gr": "Η Άννα δεν μένει στην Αθήνα.",
+        "ru": "Анна не живёт в Афинах.",
+        "en": "Anna does not live in Athens.",
+        "zh": "安娜不住在雅典。",
+        "ar": "آنا لا تسكن في أثينا.",
+        "es": "Ana no vive en Atenas.",
+        "pt": "A Ana não mora em Atenas."
+      }
+    ],
+    "cm03_0002": [
+      {
+        "gr": "Η Ελένη είναι γιατρός.",
+        "ru": "Элени — врач.",
+        "en": "Eleni is a doctor.",
+        "zh": "埃莱妮是一名医生。",
+        "ar": "إيليني طبيبة.",
+        "es": "Eleni es médica.",
+        "pt": "A Eleni é médica."
+      },
+      {
+        "gr": "Η Ελένη είναι φοιτήτρια.",
+        "ru": "Элени — студентка.",
+        "en": "Eleni is a university student.",
+        "zh": "埃莱妮是一名大学生。",
+        "ar": "إيليني طالبة جامعية.",
+        "es": "Eleni es estudiante universitaria.",
+        "pt": "A Eleni é estudante universitária."
+      }
+    ],
+    "cm04_0001": [
+      {
+        "gr": "Η Σοφία μιλάει ελληνικά.",
+        "ru": "София говорит по-гречески.",
+        "en": "Sofia speaks Greek.",
+        "zh": "索菲娅会说希腊语。",
+        "ar": "صوفيا تتحدث اليونانية.",
+        "es": "Sofía habla griego.",
+        "pt": "A Sofia fala grego."
+      },
+      {
+        "gr": "Η Σοφία μιλάει ρωσικά.",
+        "ru": "София говорит по-русски.",
+        "en": "Sofia speaks Russian.",
+        "zh": "索菲娅会说俄语。",
+        "ar": "صوفيا تتحدث الروسية.",
+        "es": "Sofía habla ruso.",
+        "pt": "A Sofia fala russo."
+      }
+    ],
+    "sx261021_001": [
+      {
+        "gr": "Η Άννα μένει στη Λάρνακα, αλλά δουλεύει στη Λευκωσία.",
+        "ru": "Анна живёт в Ларнаке, но работает в Никосии.",
+        "en": "Anna lives in Larnaca but works in Nicosia.",
+        "zh": "安娜住在拉纳卡，但在尼科西亚工作。",
+        "ar": "تسكن آنا في لارنكا لكنها تعمل في نيقوسيا.",
+        "es": "Ana vive en Lárnaca, pero trabaja en Nicosia.",
+        "pt": "A Ana vive em Lárnaca, mas trabalha em Nicósia."
+      },
+      {
+        "gr": "Η Άννα μένει στη Λευκωσία, αλλά δεν δουλεύει στη Λάρνακα.",
+        "ru": "Анна живёт в Никосии, но не работает в Ларнаке.",
+        "en": "Anna lives in Nicosia but does not work in Larnaca.",
+        "zh": "安娜住在尼科西亚，但不在拉纳卡工作。",
+        "ar": "تسكن آنا في نيقوسيا لكنها لا تعمل في لارنكا.",
+        "es": "Ana vive en Nicosia, pero no trabaja en Lárnaca.",
+        "pt": "A Ana vive em Nicósia, mas não trabalha em Lárnaca."
+      }
+    ],
+    "s011": [
+      {
+        "gr": "Ο φίλος μου δεν είναι παντρεμένος, έχει έναν γιο και μία κόρη και μένει στην Κύπρο.",
+        "ru": "Мой друг не женат, у него есть сын и дочь, и он живёт на Кипре.",
+        "en": "My friend is not married, has a son and a daughter, and lives in Cyprus.",
+        "zh": "我的朋友未婚，有一个儿子和一个女儿，住在塞浦路斯。",
+        "ar": "صديقي غير متزوج وله ولد وبنت ويعيش في قبرص.",
+        "es": "Mi amigo no está casado, tiene un hijo y una hija y vive en Chipre.",
+        "pt": "O meu amigo não é casado, tem um filho e uma filha e vive no Chipre."
+      },
+      {
+        "gr": "Ο φίλος μου είναι παντρεμένος, έχει έναν γιο και μία κόρη και δουλεύει στην Κύπρο.",
+        "ru": "Мой друг женат, у него есть сын и дочь, и он работает на Кипре.",
+        "en": "My friend is married, has a son and a daughter, and works in Cyprus.",
+        "zh": "我的朋友已婚，有一个儿子和一个女儿，在塞浦路斯工作。",
+        "ar": "صديقي متزوج وله ولد وبنت ويعمل في قبرص.",
+        "es": "Mi amigo está casado, tiene un hijo y una hija y trabaja en Chipre.",
+        "pt": "O meu amigo é casado, tem um filho e uma filha e trabalha no Chipre."
+      }
+    ],
+    "cm02_0603": [
+      {
+        "gr": "Το κινητό σας είναι εδώ, αλλά το τηλέφωνό μου είναι εκεί.",
+        "ru": "Ваш мобильный здесь, а мой телефон — там.",
+        "en": "Your mobile is here, but my telephone is there.",
+        "zh": "您的手机在这里，但我的电话在那里。",
+        "ar": "هاتفك المحمول هنا، لكن هاتفي هناك.",
+        "es": "Su móvil está aquí, pero mi teléfono está allí.",
+        "pt": "O seu telemóvel está aqui, mas o meu telefone está ali."
+      },
+      {
+        "gr": "Το κινητό μου είναι εκεί, αλλά το τηλέφωνό σας είναι εδώ.",
+        "ru": "Мой мобильный там, а ваш телефон — здесь.",
+        "en": "My mobile is there, but your telephone is here.",
+        "zh": "我的手机在那里，但您的电话在这里。",
+        "ar": "هاتفي المحمول هناك، لكن هاتفك هنا.",
+        "es": "Mi móvil está allí, pero su teléfono está aquí.",
+        "pt": "O meu telemóvel está ali, mas o seu telefone está aqui."
+      }
+    ],
+    "cm02_0606": [
+      {
+        "gr": "Εμείς είμαστε από την Κύπρο. Εσείς πού μένετε;",
+        "ru": "Мы родом с Кипра. А вы где живёте?",
+        "en": "We are from Cyprus. Where do you live?",
+        "zh": "我们来自塞浦路斯。您住在哪里？",
+        "ar": "نحن من قبرص. أين تسكنون؟",
+        "es": "Somos de Chipre. ¿Dónde viven ustedes?",
+        "pt": "Nós somos de Chipre. Onde vivem vocês?"
+      },
+      {
+        "gr": "Εμείς μένουμε στην Κύπρο. Εσείς πού είστε;",
+        "ru": "Мы живём на Кипре. А вы где?",
+        "en": "We live in Cyprus. Where are you?",
+        "zh": "我们住在塞浦路斯。您在哪里？",
+        "ar": "نحن نسكن في قبرص. أين أنتم؟",
+        "es": "Vivimos en Chipre. ¿Dónde están ustedes?",
+        "pt": "Nós vivemos em Chipre. Onde estão vocês?"
+      }
+    ],
+    "cm02_0501": [
+      {
+        "gr": "Ο φίλος σου μένει στην πόλη και η φίλη σου μένει στο χωριό.",
+        "ru": "Твой друг живёт в городе, а твоя подруга живёт в деревне.",
+        "en": "Your male friend lives in the city, and your female friend lives in the village.",
+        "zh": "你的男性朋友住在城市，你的女性朋友住在村庄。",
+        "ar": "صديقك يسكن في المدينة، وصديقتك تسكن في القرية.",
+        "es": "Tu amigo vive en la ciudad y tu amiga vive en el pueblo.",
+        "pt": "O teu amigo vive na cidade e a tua amiga vive na aldeia."
+      },
+      {
+        "gr": "Ο φίλος μου μένει στο χωριό και η φίλη μου μένει στην πόλη.",
+        "ru": "Мой друг живёт в деревне, а моя подруга живёт в городе.",
+        "en": "My male friend lives in the village, and my female friend lives in the city.",
+        "zh": "我的男性朋友住在村庄，我的女性朋友住在城市。",
+        "ar": "صديقي يسكن في القرية، وصديقتي تسكن في المدينة.",
+        "es": "Mi amigo vive en el pueblo y mi amiga vive en la ciudad.",
+        "pt": "O meu amigo vive na aldeia e a minha amiga vive na cidade."
+      }
+    ],
+    "cm02_0502": [
+      {
+        "gr": "Το κινητό μου είναι εδώ, αλλά το τηλέφωνο είναι στο σπίτι.",
+        "ru": "Мой мобильный телефон здесь, а телефон дома.",
+        "en": "My mobile phone is here, but the telephone is at home.",
+        "zh": "我的手机在这里，但电话在家里。",
+        "ar": "هاتفي المحمول هنا، لكن الهاتف في المنزل.",
+        "es": "Mi móvil está aquí, pero el teléfono está en casa.",
+        "pt": "O meu telemóvel está aqui, mas o telefone está em casa."
+      },
+      {
+        "gr": "Το κινητό σας είναι στο σπίτι, αλλά το τηλέφωνο είναι εδώ.",
+        "ru": "Ваш мобильный телефон дома, а телефон здесь.",
+        "en": "Your mobile phone is at home, but the telephone is here.",
+        "zh": "您的手机在家里，但电话在这里。",
+        "ar": "هاتفك المحمول في المنزل، لكن الهاتف هنا.",
+        "es": "Su móvil está en casa, pero el teléfono está aquí.",
+        "pt": "O seu telemóvel está em casa, mas o telefone está aqui."
+      }
+    ]
+  }
+}

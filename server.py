@@ -98,6 +98,7 @@ GRAMMAR2_ALL=_grammar2.CARDS
 CLOZE_TRANSLATION_COUNT=_cloze_meanings.validate()
 GRAMMAR2_BY_ID=_grammar2.BY_ID
 PRACTICE_ALL=ALL+EXTRA_ALL+SYLLABLE_ALL+ENCLITIC_ALL+GRAMMAR2_ALL+ORDER2_ALL+CLOCK_ALL
+CONTEXTUAL_CHOICE_COUNTS=_distractors.validate_contextual(PRACTICE_ALL)
 _ORDER_VARIANT_COUNT=_order_variants.validate({**BY_ID,**ORDER2_BY_ID})
 def book_or_audio_card(cid):
     return BY_ID.get(cid) or EXTRA_BY_ID.get(cid) or SYLLABLE_BY_ID.get(cid) or ENCLITIC_BY_ID.get(cid) or GRAMMAR2_BY_ID.get(cid) or ORDER2_BY_ID.get(cid) or CLOCK_BY_ID.get(cid) or LISTEN_BY_ID.get(cid) or CULTURE_BY_ID.get(cid)
@@ -247,7 +248,7 @@ def shape(card, direction, lang="ru"):
     return translated,card["gr"],names[lang]+" → Ελληνικά"
 
 def generate_options(card,direction,answer,lang):
-    """Eight distinct choices, favoring *learned* morphologically plausible decoys.
+    """Distinct choices, favoring learned, semantically comparable decoys.
 
     Early A1 cards should not use obvious B1/A2 words simply to reach eight
     options. Source-explainable priorities: same unit, same part of speech,
@@ -256,25 +257,17 @@ def generate_options(card,direction,answer,lang):
     fallback; never score a different synonym as an incorrect distractor.
     """
     kind=card['kind']
-    if kind=='listening':
-        source=BY_ID[card['sourceId']]
-        accepted=set(accepted_glosses.accepted(source,'gr-ru',lang,answer))
-        pool=[c for c in LISTEN_CARDS if c['id']!=card['id'] and c['en'].casefold()!=card['en'].casefold()]
-        random.shuffle(pool)
-        pool.sort(key=lambda c:(c['chapter']!=card['chapter'],
-                                 c['sourceKind']!=card['sourceKind'],
-                                 abs(len(c['gr'])-len(card['gr']))))
-        pairs=[(answer,card['en'])]
-        seen={_distractors.norm(x) for x in accepted}
-        for other in pool:
-            value=other[lang]
-            key=_distractors.norm(value)
-            if not key or key in seen:continue
-            seen.add(key);pairs.append((value,other['en']))
-            if len(pairs)==8:break
-        if len(pairs)!=8:raise ValueError('listening distractors unavailable')
-        random.shuffle(pairs)
-        return [p[0] for p in pairs],[p[1] for p in pairs]
+    if kind in ('word', 'number', 'phrase', 'sentence', 'listening'):
+        source = BY_ID[card['sourceId']] if kind == 'listening' else card
+        accepted = accepted_glosses.accepted(source, 'gr-ru' if kind == 'listening' else direction, lang, answer)
+        allowed_kinds = {'phrase', 'sentence'} if kind in ('phrase', 'sentence') else {kind}
+        candidates = LISTEN_CARDS if kind == 'listening' else PRACTICE_ALL
+        pool = [c for c in candidates if c['kind'] in allowed_kinds and c['id'] != card['id']]
+        stage = max(0, card.get('curriculum_ready_unit', card['chapter']))
+        pairs = _distractors.select_pairs(
+            card, pool, direction, answer, lang, stage, random,
+            lambda other: shape(other, direction, lang)[1], accepted=accepted)
+        return [p[0] for p in pairs], [p[1] for p in pairs]
     allowed={kind}
     if kind=='sentence':allowed.add('phrase')
     if kind=='phrase':allowed.add('sentence')
@@ -491,6 +484,15 @@ def format_question(card,direction,lang,weak=False,variant_index=None):
             item["choicesEn"]=en_choices
         if lang!="en" and direction=="ru-gr":
             item["promptEn"]=card["en"]
+    if card["kind"] in ("word", "number", "letter", "phrase", "sentence", "plural", "listening"):
+        source = _distractors.source_card(card)
+        answer_direction = "gr-ru" if direction == "listen" else direction
+        visible_valid = sum(accepted_glosses.is_accepted(source, answer_direction, lang, choice, correct)
+                            for choice in item.get("choices", ()))
+        if visible_valid > 1:
+            item["multipleValid"] = True
+        else:
+            item.pop("multipleValid", None)
     return item
 
 

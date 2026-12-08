@@ -12,6 +12,8 @@ import time
 import copy
 import uuid
 import mixed_review_selection
+import distractor_quality
+import accepted_glosses
 import chapter_scope
 from learning_locales import text as _text, scene_text, TEXT
 
@@ -148,10 +150,11 @@ def _candidates(family,chapter,cards,ready,listening_on):
     if family=="verb":
         if chapter<2:
             return [c for c in base if c["kind"] in ("word","number")]
-        return [c for c in cards if c["kind"]=="verb"
-                and 1<=c.get("chapter",0)<=chapter
-                and c.get("introducedUnit",99)<=chapter
-                and c.get("level")=="A1" and ready(c)<=chapter]
+        return [c for c in cards
+                if ((c["kind"] == "verb" and c.get("introducedUnit", 99) <= chapter
+                     and c.get("level") == "A1")
+                    or (c["kind"] == "grammar" and c.get("group") in ("verb_G1", "verb_G2")))
+                and 1 <= c.get("chapter", 0) <= chapter and ready(c) <= chapter]
     if family=="grammar":
         return [c for c in cards if c["kind"] in
                 ("grammar","article","accent","syllable","enclitic","order")
@@ -191,29 +194,20 @@ def _scoped_quiz_options(q,card,chapter,cards,uid,pos,slot):
           and c.get("chapter",99)<=chapter and c.get("chapter",0)>0
           and (chapter>7 or c.get("source","original") in
                ("original","original-from-book-syllabus","review-original"))]
-    rng.shuffle(pool)
-    pool.sort(key=lambda c:(c.get("chapter")!=card.get("chapter"),
-                            c["kind"]!=card["kind"],
-                            abs(len(c.get("gr",""))-len(card.get("gr","")))))
-    # Reject duplicate meanings too, not just identical displayed strings.
-    seen={tracks._normalized(answer)}
-    meanings={tracks._normalized(card.get("en",""))}
-    pairs=[(answer,card.get("en",""))]
-    for other in pool:
-        value=other[q["lang"]] if direction in ("gr-ru","listen") else other["gr"]
-        norm=tracks._normalized(value)
-        meaning=tracks._normalized(other.get("en",""))
-        if not norm or norm in seen or (meaning and meaning in meanings):
-            continue
-        seen.add(norm);meanings.add(meaning)
-        pairs.append((value,other.get("en","")))
-        if len(pairs)==8:break
-    if len(pairs)<2:
-        raise ValueError("not_enough_scoped_distractors")
-    rng.shuffle(pairs)
-    q["choices"]=[p[0] for p in pairs]
-    if direction in ("gr-ru","listen") and q["lang"]!="en":
-        q["choicesEn"]=[p[1] for p in pairs]
+    accepted = accepted_glosses.accepted(
+        distractor_quality.source_card(card), "gr-ru" if direction == "listen" else direction,
+        q["lang"], answer)
+    pairs = distractor_quality.select_pairs(
+        card, pool, direction, answer, q["lang"], chapter, rng,
+        lambda other: other[q["lang"]] if direction in ("gr-ru", "listen") else other["gr"],
+        accepted=accepted)
+    q["choices"] = [p[0] for p in pairs]
+    if sum(value in accepted for value in q["choices"]) > 1:
+        q["multipleValid"] = True
+    else:
+        q.pop("multipleValid", None)
+    if direction in ("gr-ru", "listen") and q["lang"] != "en":
+        q["choicesEn"] = [p[1] for p in pairs]
     return q
 
 
@@ -241,16 +235,18 @@ def _lexicon(vocab,uid,pos,slot,lang,audio,seen,allowed_words,fixed_id=None,focu
           next((w for w in words if w["gr"]==focus),None) if focus else None)
     if word is None:word=_pick(words,rng,seen)
     if word is None:return None
-    seen_values={tracks._normalized(word[lang])}
-    distractors=[]
-    for item in sorted(words,key=lambda w:w["id"]):
-        val=item[lang]
-        normalized=tracks._normalized(val)
-        if normalized not in seen_values:
-            distractors.append(val);seen_values.add(normalized)
-    if len(distractors)<1:return None
-    opts=rng.sample(distractors,min(7,len(distractors)))+[word[lang]]
-    rng.shuffle(opts)
+    chapter = pos // PER_CHAPTER + 1
+    target = dict(word, kind="word", chapter=chapter)
+    candidates = [dict(w, kind="word", chapter=chapter) for w in words if w["id"] != word["id"]]
+    try:
+        pairs = distractor_quality.select_pairs(
+            target, candidates, "gr-ru", word[lang], lang, chapter, rng,
+            lambda other: other[lang],
+            accepted=accepted_glosses.accepted(target, "gr-ru", lang, word[lang]),
+            include_accepted_variants=False)
+    except ValueError:
+        return None
+    opts = [p[0] for p in pairs]
     return dict(type="lexicon",id=word["id"],kind="lexicon",chapter=pos//PER_CHAPTER+1,
                 family="lexicon",direction="gr-ru",prompt=word["gr"],choices=opts,
                 lang=lang,note="Ελληνικά → ?",wordAudio=audio(word["gr"]))

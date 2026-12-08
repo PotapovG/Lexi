@@ -115,5 +115,9 @@ assert len(CARDS)==493,len(CARDS)
 from mixed_review_cards import CARDS as REVIEW_CARDS
 CARDS.extend(REVIEW_CARDS)
 assert len(CARDS)==543,len(CARDS)
+# Original chapter 9–10 Γ practice appends immutable community IDs.
+# It uses the existing typed grammar_fill questions, scoring and SRS.
+from verb_gamma_cards import CARDS as VERB_GAMMA_CARDS
+CARDS.extend(VERB_GAMMA_CARDS)
 assert len({x['id'] for x in CARDS})==len(CARDS)
 BY_ID={c['id']:c for c in CARDS}
