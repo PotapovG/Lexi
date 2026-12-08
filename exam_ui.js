@@ -151,6 +151,8 @@
   Object.assign(copy,{"continueProcessing":["Продолжить обработку ответа","Continue processing answer","继续处理回答","متابعة معالجة الإجابة","Continuar procesando la respuesta","Continuar a processar a resposta"]});
   Object.assign(copy,{"recall":["Факты о собеседнике","Facts about your partner","对方的信息","معلومات عن المحاور","Datos del interlocutor","Factos sobre a outra pessoa"]});
   Object.assign(copy,{"speakingCap":["Для зачёта нужны ответы по смыслу, собственные вопросы и верный рассказ о собеседнике. Посмотри, что осталось невыполненным.","A pass needs meaningful answers, your own questions and accurate recall of your partner. Check what is still missing.","通过需要切题回答、主动提问及准确复述对方信息。请查看尚未完成的部分。","للنجاح، يلزم تقديم إجابات مناسبة وطرح أسئلتك وتذكّر معلومات صحيحة عن المحاور. راجع ما ينقص.","Para aprobar hacen falta respuestas pertinentes, preguntas propias y datos correctos del interlocutor. Revisa qué falta.","Para passar são necessárias respostas pertinentes, perguntas próprias e factos corretos sobre a outra pessoa. Revê o que falta."]});
+  Object.assign(copy,{"photoTitle":["Сочинение от руки","Handwritten composition","手写作文","نص بخط اليد","Redacción a mano","Texto escrito à mão"],"photoHelp":["Напиши сочинение на бумаге и сфотографируй страницу целиком при хорошем освещении. Несколько страниц можно добавить по очереди.","Write on paper and photograph the whole page in good light. You can add several pages one at a time.","在纸上写作文，然后在光线充足处拍下完整页面。多页可以依次添加。","اكتب على الورق وصوّر الصفحة كاملة في إضاءة جيدة. يمكنك إضافة الصفحات واحدة تلو الأخرى.","Escribe en papel y fotografía la página completa con buena luz. Puedes añadir varias páginas una por una.","Escreve no papel e fotografa a página inteira com boa luz. Podes adicionar várias páginas, uma de cada vez."],"photoCamera":["Сфотографировать","Take a photo","拍照","التقاط صورة","Hacer una foto","Tirar fotografia"],"photoChoose":["Выбрать фото","Choose a photo","选择照片","اختيار صورة","Elegir una foto","Escolher fotografia"],"photoPreview":["Проверь, что весь текст виден и читается.","Check that all of the text is visible and clear.","请确认全文完整、清晰可见。","تأكد من ظهور النص كله بوضوح.","Comprueba que se vea todo el texto y sea legible.","Confirma que todo o texto está visível e legível."],"photoAlt":["Фотография сочинения","Photo of your composition","作文照片","صورة النص المكتوب","Foto de tu redacción","Fotografia do teu texto"],"photoSend":["Распознать текст","Recognize handwriting","识别手写文字","التعرّف على النص المكتوب","Reconocer el texto","Reconhecer o texto"],"photoRemove":["Убрать фото","Remove photo","移除照片","إزالة الصورة","Quitar la foto","Remover fotografia"],"photoPreparing":["Подготавливаем фото…","Preparing photo…","正在处理照片…","جارٍ تجهيز الصورة…","Preparando la foto…","A preparar a fotografia…"],"photoWorking":["Распознаём рукописный текст…","Reading your handwriting…","正在识别手写文字…","جارٍ قراءة خط اليد…","Reconociendo la escritura…","A reconhecer a escrita…"],"photoConsent":["При отправке фото передаётся OpenAI для распознавания за счёт доступного лимита ИИ. Сочинение будет оценено после завершения экзамена.","Sending shares the photo with OpenAI for recognition using the available AI allowance. Your composition is graded when you submit the exam.","发送后，照片将交给 OpenAI 识别，并使用可用的 AI 额度。提交考试后才会评分。","عند الإرسال تُرسل الصورة إلى OpenAI للتعرّف على النص باستخدام رصيد الذكاء الاصطناعي المتاح. يُقيّم النص عند تسليم الاختبار.","Al enviar, la foto se comparte con OpenAI para reconocer el texto con el cupo de IA disponible. La redacción se evalúa al entregar el examen.","Ao enviar, a fotografia é partilhada com a OpenAI para reconhecer o texto com a quota de IA disponível. O texto é avaliado quando entregas o exame."],"photoReview":["Проверь распознанный текст","Review the recognized text","核对识别结果","راجع النص الذي تم التعرّف عليه","Revisa el texto reconocido","Revê o texto reconhecido"],"photoReviewHelp":["Сверь текст с бумагой. Исправляй только ошибки распознавания: ошибки в самом сочинении, включая ударения, оставь как написано.","Compare it with your paper. Correct recognition errors only; keep your original writing mistakes, including accents.","请与纸上原文核对。只修正识别错误，保留作文原有的错误，包括重音。","قارنه بما على الورقة. صحّح أخطاء التعرّف فقط، وأبقِ أخطاء النص الأصلي، بما فيها علامات النبر، كما كتبتها.","Compáralo con el papel. Corrige solo errores de reconocimiento; conserva los errores de tu redacción, incluidas las tildes.","Compara com o papel. Corrige apenas os erros de reconhecimento; mantém os erros do texto original, incluindo os acentos."],"photoUncertain":["Некоторые места неразборчивы. Проверь их по бумаге или пересними страницу. [?] обозначает неразобранный фрагмент.","Some parts are unclear. Check them against the paper or retake the photo. [?] marks an unreadable passage.","部分内容不清楚。请对照纸上原文核对，或重新拍照。[?] 表示无法辨认的片段。","بعض الأجزاء غير واضحة. راجعها على الورقة أو أعد التصوير. تشير [?] إلى جزء غير مقروء.","Algunas partes no están claras. Compruébalas en el papel o repite la foto. [?] indica un fragmento ilegible.","Algumas partes estão pouco claras. Confere-as no papel ou tira outra fotografia. [?] assinala um trecho ilegível."],"photoUse":["Использовать текст","Use this text","使用此文本","استخدام هذا النص","Usar este texto","Usar este texto"],"photoAppend":["Добавить как следующую страницу","Add as the next page","作为下一页添加","إضافة كصفحة تالية","Añadir como página siguiente","Adicionar como página seguinte"],"photoReplaceConfirm":["Заменить уже сохранённое сочинение этим текстом? Для следующей страницы выбери «Добавить как следующую страницу».","Replace the existing composition with this text? To keep it and add another page, choose “Add as the next page”.","要用此文本替换已有作文吗？如需保留已有内容并添加新页，请选择“作为下一页添加”。","هل تريد استبدال النص الحالي بهذا النص؟ للاحتفاظ به وإضافة صفحة، اختر «إضافة كصفحة تالية».","¿Sustituir la redacción actual por este texto? Para conservarla y añadir otra página, elige «Añadir como página siguiente».","Substituir o texto atual por este texto? Para o manter e acrescentar outra página, escolhe «Adicionar como página seguinte»."],"photoDiscard":["Отменить распознавание","Discard recognition","放弃识别结果","إلغاء التعرّف على النص","Descartar el reconocimiento","Descartar o reconhecimento"],"photoNeedsReview":["Перед завершением проверь и добавь распознанные страницы или убери ненужные фото.","Before submitting, review and add the recognized pages or remove unused photos.","提交前，请核对并添加识别出的页面，或移除不需要的照片。","قبل التسليم، راجع الصفحات التي تم التعرّف عليها وأضفها أو أزل الصور غير المطلوبة.","Antes de entregar, revisa y añade las páginas reconocidas o quita las fotos que no necesites.","Antes de entregar, revê e adiciona as páginas reconhecidas ou remove as fotografias de que não precisas."],"photoUnavailable":["Распознавание фото сейчас недоступно. Можно ввести текст или вернуться позже.","Photo recognition is unavailable right now. You can type the text or return later.","照片识别暂不可用。可以输入文字或稍后再试。","التعرّف على الصور غير متاح الآن. يمكنك كتابة النص أو العودة لاحقًا.","El reconocimiento de fotos no está disponible ahora. Puedes escribir el texto o volver más tarde.","O reconhecimento de fotografias não está disponível agora. Podes escrever o texto ou voltar mais tarde."],"photoUnreadable":["Текст на фото не удалось разобрать. Пересними страницу ближе, ровно и при хорошем освещении.","The handwriting could not be read. Retake the photo closer, straight on and in good light.","无法辨认照片中的文字。请靠近页面、正对拍摄，并确保光线充足。","تعذّرت قراءة النص في الصورة. أعد تصوير الصفحة عن قرب وبشكل مستقيم وفي إضاءة جيدة.","No se pudo leer el texto. Repite la foto más cerca, de frente y con buena luz.","Não foi possível ler o texto. Tira outra fotografia mais perto, de frente e com boa luz."],"photoType":["Не удалось открыть фото. Выбери JPEG, PNG или WebP; если это HEIC, сохрани копию в JPEG.","The photo could not be opened. Choose JPEG, PNG or WebP; for HEIC, save a JPEG copy.","无法打开照片。请选择 JPEG、PNG 或 WebP；如果是 HEIC，请另存为 JPEG。","تعذّر فتح الصورة. اختر JPEG أو PNG أو WebP؛ وإذا كانت HEIC فاحفظ نسخة بصيغة JPEG.","No se pudo abrir la foto. Elige JPEG, PNG o WebP; si es HEIC, guarda una copia en JPEG.","Não foi possível abrir a fotografia. Escolhe JPEG, PNG ou WebP; se for HEIC, guarda uma cópia em JPEG."],"photoSize":["Фото слишком большое. Выбери обычный снимок до 20 МБ и 25 мегапикселей.","The photo is too large. Choose a standard photo up to 20 MB and 25 megapixels.","照片过大。请选择不超过 20 MB、2500 万像素的普通照片。","الصورة كبيرة جدًا. اختر صورة عادية لا تتجاوز ٢٠ ميغابايت و٢٥ ميغابكسل.","La foto es demasiado grande. Elige una foto normal de hasta 20 MB y 25 megapíxeles.","A fotografia é demasiado grande. Escolhe uma fotografia normal até 20 MB e 25 megapíxeis."],"photoLimit":["Достигнут лимит фото для этой попытки. Можно закончить вводом текста.","The photo limit for this attempt has been reached. You can finish by typing the text.","本次作答已达到照片数量上限。可以通过输入文字完成。","بلغت الحد الأقصى للصور في هذه المحاولة. يمكنك الإكمال بكتابة النص.","Se ha alcanzado el límite de fotos de este intento. Puedes terminar escribiendo el texto.","Atingiste o limite de fotografias desta tentativa. Podes terminar escrevendo o texto."],"photoBusy":["Сначала дождись распознавания или отмени текущую страницу.","Wait for recognition or discard the current page first.","请先等待识别完成，或放弃当前页面。","انتظر انتهاء التعرّف أو ألغِ الصفحة الحالية أولًا.","Espera al reconocimiento o descarta primero la página actual.","Aguarda o reconhecimento ou descarta primeiro a página atual."],"typedAlternative":["Или введи текст с клавиатуры","Or type your composition","也可以键入作文","أو اكتب النص بلوحة المفاتيح","O escribe la redacción con el teclado","Ou escreve o texto com o teclado"]});
+  Object.assign(copy,{"essayTooLong":["После добавления получится слишком длинное сочинение. Максимум — 6000 знаков.","The combined composition is too long. The limit is 6,000 characters.","合并后的作文过长，最多可包含 6000 个字符。","سيكون النص المجمّع طويلًا جدًا. الحد الأقصى ٦٠٠٠ حرف.","La redacción completa es demasiado larga. El límite es de 6000 caracteres.","O texto completo é demasiado longo. O limite é de 6000 caracteres."]});
   for(const [key,row] of Object.entries(copy))if(row.length!==6)throw new Error("Exam locale incomplete: "+key);
   const app=()=>window.LexiApp;
   const lang=()=>locales.includes(app()?.currentLang?.())?app().currentLang():"ru";
@@ -187,6 +189,13 @@
     if(error?.status===401||code==="login_required")return "login";
     if(/listen.*limit|listening_exhausted/.test(code))return "listenExhausted";
     if(code==="answer_too_long")return "answerTooLong";
+    if(/photo_(recognition_uncertain|unreadable|empty)|handwriting_uncertain|invalid_photo_result/.test(code))return "photoUnreadable";
+    if(/photo_(size|dimensions|pixels)/.test(code))return "photoSize";
+    if(/photo_(decoder_unavailable|unavailable)/.test(code))return "photoUnavailable";
+    if(/photo_(type|decode|animated|invalid)/.test(code))return "photoType";
+    if(code==="essay_too_long")return "essayTooLong";
+    if(/photo_limit/.test(code))return "photoLimit";
+    if(/photo_(busy|preview|pending|review)/.test(code))return "photoBusy";
     if(/budget|daily_limit/.test(code))return "limited";
     if(/queue|preparation_busy/.test(code))return "busy";
     if(/asr_empty|asr_uncertain|recognition_uncertain|audio_empty|audio_silent|audio_duration/.test(code))return "emptyAudio";
@@ -217,9 +226,9 @@
   }
   function adopt(ctx,run,initial=false){
     if(!run||!alive(ctx))return;
-    if(run.status==="deleted"){pauseListening(ctx);ctx.run=null;ctx.draft={answers:{},essays:{writing1:"",writing2:""}};ctx.dirty=false;sessionStorage.removeItem(storageKey);return;}
+    if(run.status==="deleted"){pauseListening(ctx);stopPhotos(ctx);ctx.run=null;ctx.draft={answers:{},essays:{writing1:"",writing2:""}};ctx.dirty=false;sessionStorage.removeItem(storageKey);return;}
     if(!initial&&ctx.run?.id===run.id&&Number(run.revision)<Number(ctx.run.revision))return;
-    if(initial&&ctx.run?.id!==run.id){pauseListening(ctx);ctx.playbacks?.clear();}
+    if(initial&&ctx.run?.id!==run.id){pauseListening(ctx);stopPhotos(ctx);ctx.playbacks?.clear();}
     ctx.run=run;
     if(initial||!ctx.dirty)ctx.draft={answers:{...run.answers},essays:{writing1:"",writing2:"",...run.essays}};
     if(initial){
@@ -270,7 +279,8 @@
     if(name!=="start"&&!replay&&!await flushSave(ctx))return;
     const body=replay&&ctx.pendingOp?ctx.pendingOp.body:{action:name,requestId:uuid(),...(ctx.run&&name!=="start"?{runId:ctx.run.id,revision:ctx.run.revision}:{}),...extra};
     const audio=raw||(replay?ctx.pendingOp?.raw:null);
-    const path=audio?"exam/audio?"+new URLSearchParams({runId:body.runId,revision:body.revision,requestId:body.requestId}):"exam";
+    const photo=body.action==="photo",previousPhotoJob=ctx.run?.handwriting?.[body.taskId]?.preview?.jobId;
+    const path=audio?"exam/"+(photo?"photo":"audio")+"?"+new URLSearchParams({runId:body.runId,revision:body.revision,requestId:body.requestId,...(photo?{taskId:body.taskId}:{})}):"exam";
     ctx.pendingOp={body,raw:audio};ctx.posting=true;ctx.error=null;render(ctx);
     try{
       const run=await request(ctx,path,body,audio);
@@ -278,7 +288,9 @@
       if(initial){ctx.dirty=false;ctx.step=0;}
       adopt(ctx,run,initial);
       ctx.pendingOp=null;
-      if(audio||name==="continue_turn")stopMedia(ctx);
+      if(audio&&!photo||name==="continue_turn")stopMedia(ctx);
+      if(photo&&ctx.photos?.[body.taskId])ctx.photos[body.taskId].phase="sent";
+      if(name==="accept_photo"||name==="discard_photo"){clearPhoto(ctx,body.taskId);delete ctx.photoReviews[body.jobId||previousPhotoJob];}
       if(name==="erase_run")await loadCatalog(ctx);
     }catch(error){
       if(alive(ctx)){
@@ -296,7 +308,7 @@
       try{
         const previous=ctx.run.revision,status=ctx.run.status;
         adopt(ctx,await request(ctx,"exam?runId="+encodeURIComponent(ctx.run.id)));
-        if(previous!==ctx.run?.revision&&(ctx.step===7||ctx.run?.status!==status)&&!ctx.media)render(ctx);
+        if(previous!==ctx.run?.revision&&(ctx.step===7||ctx.step===5||ctx.step===6||ctx.run?.status!==status)&&!ctx.media)render(ctx);
         else updateSaveStatus(ctx);
         continuePrivateTurn(ctx);
       }catch(error){if(visible(ctx)){ctx.error=errorKey(error);updateError(ctx);}}
@@ -378,7 +390,7 @@
   }
   async function backToCatalog(ctx){
     if(!await flushSave(ctx))return;
-    stopMedia(ctx);clearTimeout(ctx.pollTimer);ctx.run=null;ctx.pendingOp=null;ctx.error=null;await loadCatalog(ctx);
+    stopMedia(ctx);stopPhotos(ctx);clearTimeout(ctx.pollTimer);ctx.run=null;ctx.pendingOp=null;ctx.error=null;await loadCatalog(ctx);
   }
   function titleBlock(parent,kicker,title,description){
     const wrap=node("header",undefined,"exam-heading");
@@ -690,13 +702,168 @@
     }
     updateChoices();body.append(paragraph);
   }
+
+  // Photos stay in memory only. They are never put in browser draft storage.
+  const PHOTO_INPUT_BYTES=20*1024*1024,PHOTO_PIXELS=25000000;
+  function clearPhoto(ctx,taskId){
+    const photo=ctx.photos?.[taskId];
+    if(photo?.url)URL.revokeObjectURL(photo.url);
+    if(ctx.photos)delete ctx.photos[taskId];
+    ctx.photoVersion=(ctx.photoVersion||0)+1;
+  }
+  function stopPhotos(ctx){
+    for(const taskId of Object.keys(ctx.photos||{}))clearPhoto(ctx,taskId);
+    ctx.photos={};ctx.photoReviews={};ctx.photoVersion=(ctx.photoVersion||0)+1;
+  }
+  function photoOutstanding(ctx){
+    return Object.keys(ctx.photos||{}).length>0||Object.values(ctx.run?.handwriting||{}).some(item=>item.pendingJobId||item.preview);
+  }
+  function checkPhotoDimensions(width,height){
+    if(!Number.isInteger(width)||!Number.isInteger(height)||width<1||height<1||width*height>PHOTO_PIXELS||Math.max(width,height)>12000)
+      throw new Error("photo_dimensions");
+  }
+  async function photoHeader(file){
+    // Check common raster headers before asking a browser to decode large photos.
+    const bytes=new Uint8Array(await file.slice(0,512*1024).arrayBuffer()),view=new DataView(bytes.buffer);
+    if(bytes.length>=24&&bytes[0]===137&&bytes[1]===80&&bytes[2]===78&&bytes[3]===71)return [view.getUint32(16),view.getUint32(20)];
+    if(bytes.length>=4&&bytes[0]===255&&bytes[1]===216){
+      let pos=2;
+      while(pos+4<bytes.length){
+        if(bytes[pos++]!==255)break;
+        while(bytes[pos]===255)pos++;
+        const marker=bytes[pos++];
+        if(marker===217||marker===218)break;
+        if(marker===1||marker>=208&&marker<=215)continue;
+        if(pos+2>bytes.length)break;
+        const size=view.getUint16(pos);if(size<2||pos+size>bytes.length)break;
+        if([192,193,194,195,197,198,199,201,202,203,205,206,207].includes(marker)&&size>=7)
+          return [view.getUint16(pos+5),view.getUint16(pos+3)];
+        pos+=size;
+      }
+    }
+    if(bytes.length>=30&&String.fromCharCode(...bytes.slice(0,4))==="RIFF"&&String.fromCharCode(...bytes.slice(8,12))==="WEBP"){
+      const kind=String.fromCharCode(...bytes.slice(12,16));
+      if(kind==="VP8X")return [1+bytes[24]+(bytes[25]<<8)+(bytes[26]<<16),1+bytes[27]+(bytes[28]<<8)+(bytes[29]<<16)];
+      if(kind==="VP8 "&&bytes[23]===157&&bytes[24]===1&&bytes[25]===42)return [view.getUint16(26,true)&16383,view.getUint16(28,true)&16383];
+      if(kind==="VP8L"&&bytes[20]===47)return [1+bytes[21]+((bytes[22]&63)<<8),1+(bytes[22]>>6)+(bytes[23]<<2)+((bytes[24]&15)<<10)];
+    }
+    return null;
+  }
+  async function preparePhoto(file,limit,maxBytes){
+    if(!file||!file.size||file.size>PHOTO_INPUT_BYTES)throw new Error("photo_size");
+    if(!["image/jpeg","image/png","image/webp","image/heic","image/heif"].includes(file.type.toLowerCase()))throw new Error("photo_type");
+    const dimensions=await photoHeader(file);if(dimensions)checkPhotoDimensions(...dimensions);
+    let source=null,sourceURL=null,canvas=null;
+    try{
+      if(typeof createImageBitmap==="function"){
+        try{source=await createImageBitmap(file,{imageOrientation:"from-image"});}catch{}
+      }
+      if(!source){
+        sourceURL=URL.createObjectURL(file);
+        source=await new Promise((resolve,reject)=>{
+          const image=new Image();image.onload=()=>resolve(image);image.onerror=()=>reject(new Error("photo_decode"));image.src=sourceURL;
+        });
+      }
+      const width=source.naturalWidth||source.width,height=source.naturalHeight||source.height;
+      checkPhotoDimensions(width,height);
+      const ratio=Math.min(1,Math.min(2000,limit||2000)/Math.max(width,height));
+      canvas=document.createElement("canvas");canvas.width=Math.max(1,Math.round(width*ratio));canvas.height=Math.max(1,Math.round(height*ratio));
+      const context=canvas.getContext("2d");if(!context)throw new Error("photo_decode");
+      context.fillStyle="#fff";context.fillRect(0,0,canvas.width,canvas.height);context.drawImage(source,0,0,canvas.width,canvas.height);
+      const blob=await new Promise((resolve,reject)=>canvas.toBlob(value=>value?resolve(value):reject(new Error("photo_decode")),"image/jpeg",.9));
+      if(blob.type!=="image/jpeg"||blob.size>Math.min(8*1024*1024,maxBytes||8*1024*1024))throw new Error("photo_size");
+      return blob;
+    }finally{
+      source?.close?.();if(sourceURL)URL.revokeObjectURL(sourceURL);if(canvas){canvas.width=1;canvas.height=1;}
+    }
+  }
+  async function selectPhoto(ctx,taskId,file){
+    if(!alive(ctx)||!ctx.active||ctx.posting||!file||ctx.run?.handwriting?.[taskId]?.pendingJobId||ctx.run?.handwriting?.[taskId]?.preview)return;
+    clearPhoto(ctx,taskId);const generation=ctx.photoVersion,runId=ctx.run.id;
+    ctx.photos[taskId]={phase:"preparing",runId,generation};ctx.error=null;render(ctx);
+    try{
+      const caps=ctx.run.capabilities||ctx.catalog?.capabilities||{};
+      const blob=await preparePhoto(file,caps.maxPhotoSide,caps.maxPhotoBytes);
+      if(!alive(ctx)||!ctx.active||ctx.photos?.[taskId]?.generation!==generation||ctx.run?.id!==runId)return;
+      ctx.photos[taskId]={phase:"preview",runId,generation,blob,url:URL.createObjectURL(blob)};render(ctx);
+    }catch(error){
+      if(alive(ctx)&&ctx.photos?.[taskId]?.generation===generation&&ctx.run?.id===runId){clearPhoto(ctx,taskId);ctx.error=errorKey(error);render(ctx);}
+    }
+  }
+  function photoTask(ctx,body,spec){
+    const panel=node("section",undefined,"exam-photo");panel.setAttribute("aria-label",t("photoTitle"));
+    panel.append(node("h3",t("photoTitle")));
+    const caps=ctx.run.capabilities||ctx.catalog?.capabilities||{};
+    if(!caps.photo){panel.append(node("p",t("photoUnavailable"),"exam-muted"));body.append(panel);return;}
+    panel.append(node("p",t("photoHelp"),"exam-muted"));
+    const state=ctx.run.handwriting?.[spec.id]||{},selected=ctx.photos?.[spec.id],locked=Boolean(state.pendingJobId||state.preview||ctx.pendingOp);
+    const picks=node("div",undefined,"exam-actions exam-photo-actions");
+    for(const [key,capture] of [["photoCamera",true],["photoChoose",false]]){
+      const input=node("input");input.type="file";input.accept="image/jpeg,image/png,image/webp,image/heic,image/heif";
+      input.id="exam-photo-"+(capture?"camera":"library")+"-"+spec.id;input.className="exam-sr-only";input.dataset.examPhotoInput=capture?"camera":"library";
+      input.setAttribute("aria-label",t(key));if(capture)input.setAttribute("capture","environment");input.disabled=locked;input.tabIndex=-1;
+      input.addEventListener("change",()=>{const file=input.files?.[0];input.value="";if(file)selectPhoto(ctx,spec.id,file);});
+      const pick=button(t(key),()=>input.click(),(capture?"photo-camera-":"photo-choose-")+spec.id,capture);pick.disabled=locked;
+      picks.append(input,pick);
+    }
+    panel.append(picks);
+    if(selected?.phase==="preparing"){
+      const status=node("p",t("photoPreparing"),"exam-working");status.setAttribute("role","status");panel.append(status);
+    }
+    if(selected?.url){
+      const figure=node("figure",undefined,"exam-photo-preview"),image=node("img");image.src=selected.url;image.alt=t("photoAlt");image.loading="eager";
+      figure.append(image,node("figcaption",t("photoPreview"),"exam-muted"));panel.append(figure);
+    }
+    if(selected?.phase==="preview"){
+      const actions=node("div",undefined,"exam-actions");
+      actions.append(button(t("photoSend"),()=>action(ctx,"photo",{taskId:spec.id},selected.blob),"photo-send-"+spec.id,true),
+        button(t("photoRemove"),()=>{clearPhoto(ctx,spec.id);ctx.error=null;render(ctx);},"photo-remove-"+spec.id));
+      panel.append(actions,node("p",t("photoConsent"),"exam-fineprint"));
+    }else if(selected?.phase==="preparing"){
+      panel.append(button(t("photoRemove"),()=>{clearPhoto(ctx,spec.id);render(ctx);},"photo-remove-"+spec.id));
+    }
+    if(state.pendingJobId){
+      const status=node("p",t("photoWorking"),"exam-working");status.setAttribute("role","status");panel.append(status);
+      panel.append(button(t("photoDiscard"),()=>action(ctx,"discard_photo",{taskId:spec.id}),"photo-discard-"+spec.id));
+    }else if(state.preview){
+      const preview=state.preview;
+      ctx.photoReviews??={};if(!Object.hasOwn(ctx.photoReviews,preview.jobId))ctx.photoReviews[preview.jobId]=preview.transcript||"";
+      const title=node("label",t("photoReview"));title.htmlFor="exam-photo-review-"+spec.id;
+      const explanation=node("p",t("photoReviewHelp"),"exam-notice");explanation.id="exam-photo-help-"+spec.id;
+      const area=node("textarea");area.id=title.htmlFor;area.dataset.exam="photo-review-"+spec.id;area.lang="el";area.dir="ltr";area.rows=9;
+      area.maxLength=caps.maxEssayChars||6000;area.value=ctx.photoReviews[preview.jobId];area.autocomplete="off";area.spellcheck=false;area.setAttribute("aria-describedby",explanation.id);
+      panel.append(title,explanation);
+      if(preview.uncertain){const notice=node("p",t("photoUncertain"),"exam-notice");notice.setAttribute("role","status");panel.append(notice);}
+      panel.append(area);
+      const accept=append=>{
+        const text=ctx.photoReviews[preview.jobId]||"",existing=ctx.draft.essays[spec.id]||"";
+        if(!append&&existing.trim()&&existing!==text&&!window.confirm(t("photoReplaceConfirm")))return;
+        return action(ctx,"accept_photo",{taskId:spec.id,jobId:preview.jobId,text,append});
+      };
+      const use=button(t("photoUse"),()=>accept(false),"photo-use-"+spec.id,true),append=button(t("photoAppend"),()=>accept(true),"photo-append-"+spec.id);
+      const update=()=>{use.disabled=!area.value.trim();append.disabled=!area.value.trim();};
+      area.addEventListener("input",()=>{ctx.photoReviews[preview.jobId]=area.value;update();});update();
+      const actions=node("div",undefined,"exam-actions");actions.append(use);if(ctx.draft.essays[spec.id]?.trim())actions.append(append);
+      actions.append(button(t("photoDiscard"),()=>action(ctx,"discard_photo",{taskId:spec.id}),"photo-discard-"+spec.id));panel.append(actions);
+    }else{
+      const failure=[...(ctx.run.jobs||[])].reverse().find(job=>job.kind==="ocr"&&job.taskId===spec.id);
+      if(failure&&["failed","unknown"].includes(failure.status)){
+        const notice=node("p",t(errorKey({message:failure.error})),"exam-notice exam-error");notice.setAttribute("role","status");panel.append(notice);
+        if(selected?.phase==="sent")panel.append(button(t("photoRemove"),()=>{clearPhoto(ctx,spec.id);render(ctx);},"photo-remove-"+spec.id));
+      }
+    }
+    body.append(panel);
+  }
+
   function writingTask(ctx,body,index){
     const spec=ctx.run.paper.writing[index];
     body.append(node("p",t("essayHelp"),"exam-instruction"),greek("p",spec.prompt,"exam-prompt"));
     const list=node("ul",undefined,"exam-requirements");list.lang="el";list.dir="ltr";
     for(const requirement of spec.requirements)list.append(node("li",requirement.text));body.append(list);
+    photoTask(ctx,body,spec);
+    if(ctx.run.capabilities?.photo)body.append(node("h3",t("typedAlternative"),"exam-typed-alternative"));
     const label=node("label",t("essayLabel"));label.htmlFor="exam-essay";
-    const area=node("textarea");area.id="exam-essay";area.lang="el";area.dir="ltr";area.rows=10;area.maxLength=6000;area.value=ctx.draft.essays[spec.id]||"";area.autocomplete="off";area.spellcheck=false;area.setAttribute("aria-describedby","exam-word-count exam-word-note");
+    const area=node("textarea");area.id="exam-essay";area.dataset.exam="essay";area.lang="el";area.dir="ltr";area.rows=10;area.maxLength=6000;area.value=ctx.draft.essays[spec.id]||"";area.autocomplete="off";area.spellcheck=false;area.setAttribute("aria-describedby","exam-word-count exam-word-note");
     const counter=node("div",undefined,"exam-word-count");counter.id="exam-word-count";counter.setAttribute("aria-live","polite");
     const note=node("p",undefined,"exam-muted");note.id="exam-word-note";
     const count=()=>{
@@ -709,7 +876,7 @@
     body.append(counter,note);count();
   }
   function jobProblems(ctx,parent){
-    const errors=(ctx.run.jobs||[]).filter(job=>["failed","unknown","cancelled"].includes(job.status));
+    const errors=(ctx.run.jobs||[]).filter(job=>job.kind!=="ocr"&&["failed","unknown","cancelled"].includes(job.status));
     for(const job of errors){
       const notice=node("div",undefined,"exam-notice");
       notice.append(node("p",t(errorKey({message:job.error}))));
@@ -797,8 +964,9 @@
       const unfinishedEssays=paper.writing.filter(spec=>{const words=wordCount(ctx.draft.essays[spec.id]);return words<spec.minWords;}).length;
       const remainingTurns=Math.max(0,speakingTotal(ctx)-(run.speaking?.turn||0));
       const submit=button(t("submit"),()=>{if((missing||unfinishedEssays)&&!window.confirm(t("submitIncompleteConfirm")))return;return action(ctx,"submit");},"submit",true);
-      submit.disabled=busy(ctx)||remainingTurns>0||paper.writing.some(spec=>!ctx.draft.essays[spec.id]?.trim());
+      submit.disabled=busy(ctx)||photoOutstanding(ctx)||remainingTurns>0||paper.writing.some(spec=>!ctx.draft.essays[spec.id]?.trim());
       bottom.append(submit);
+      if(photoOutstanding(ctx)){const notice=node("p",t("photoNeedsReview"),"exam-notice");notice.setAttribute("role","status");bottom.append(notice);}
       const info=node("p",(missing||unfinishedEssays||remainingTurns)?t("incomplete",{n:missing,w:unfinishedEssays,s:remainingTurns}):t("submitHelp"),"exam-fineprint");info.classList.add("exam-submit-note");bottom.append(info);
     }
     body.append(bottom);ctx.host.append(body);
@@ -893,7 +1061,8 @@
   }
   function render(ctx,focus=false){
     if(!alive(ctx)||!ctx.active)return;
-    const oldFocus=ctx.host.contains(document.activeElement)?document.activeElement?.dataset?.exam:null;
+    const activeElement=document.activeElement,oldFocus=ctx.host.contains(activeElement)?activeElement?.dataset?.exam:null;
+    const selection=oldFocus&&activeElement.tagName==="TEXTAREA"?[activeElement.selectionStart,activeElement.selectionEnd]:null;
     ctx.host.querySelectorAll("audio").forEach(audio=>audio.pause());
     ctx.host.replaceChildren();ctx.host.classList.add("lexi-exam");ctx.host.lang=lang();ctx.host.dir=lang()==="ar"?"rtl":"ltr";
     const errors=node("div");errors.dataset.examErrors="";ctx.host.append(errors);
@@ -902,15 +1071,15 @@
     updateError(ctx);
     if(ctx.posting)ctx.host.querySelectorAll("button,input,textarea,select").forEach(el=>el.disabled=true);
     if(focus)ctx.host.querySelector("[data-exam-heading],h1")?.focus({preventScroll:true});
-    else if(oldFocus)ctx.host.querySelector('[data-exam="'+CSS.escape(oldFocus)+'"]')?.focus({preventScroll:true});
+    else if(oldFocus){const target=ctx.host.querySelector('[data-exam="'+CSS.escape(oldFocus)+'"]');target?.focus({preventScroll:true});if(selection&&target?.tagName==="TEXTAREA")target.setSelectionRange(...selection);}
   }
   function suspend(ctx){
     if(!alive(ctx))return;
-    keepDraft(ctx);flushSave(ctx);stopMedia(ctx);clearTimeout(ctx.pollTimer);ctx.active=false;
+    keepDraft(ctx);flushSave(ctx);stopMedia(ctx);stopPhotos(ctx);clearTimeout(ctx.pollTimer);ctx.active=false;
   }
   function destroy(){
     const ctx=current;if(!ctx)return;
-    stopMedia(ctx);clearTimeout(ctx.saveTimer);clearTimeout(ctx.pollTimer);
+    stopMedia(ctx);stopPhotos(ctx);clearTimeout(ctx.saveTimer);clearTimeout(ctx.pollTimer);
     ctx.controllers.forEach(controller=>controller.abort());ctx.controllers.clear();ctx.playbacks?.clear();ctx.host.replaceChildren();
     ctx.active=false;current=null;epoch++;try{sessionStorage.removeItem(storageKey);sessionStorage.removeItem(playbackStorageKey);}catch{}
   }
@@ -927,7 +1096,7 @@
       }else await loadCatalog(ctx);
       schedulePoll(ctx);return;
     }
-    destroy();const ctx={host,owner:app().accountKey(),epoch:++epoch,active:true,loading:true,catalog:null,run:null,step:0,draft:{answers:{},essays:{writing1:"",writing2:""}},dirty:false,editVersion:0,saving:false,savePromise:null,posting:false,controllers:new Set(),media:null,mediaVersion:0,pendingOp:null,error:null};
+    destroy();const ctx={host,owner:app().accountKey(),epoch:++epoch,active:true,loading:true,catalog:null,run:null,step:0,draft:{answers:{},essays:{writing1:"",writing2:""}},dirty:false,editVersion:0,saving:false,savePromise:null,posting:false,controllers:new Set(),media:null,mediaVersion:0,photos:{},photoReviews:{},photoVersion:0,pendingOp:null,error:null};
     current=ctx;await loadCatalog(ctx);
   }
   function onLanguageChange(){
@@ -943,7 +1112,7 @@
       ctx.host.querySelectorAll("audio").forEach(audio=>audio.pause());clearTimeout(ctx.pollTimer);keepDraft(ctx);flushSave(ctx);
     }else if(ctx.active){render(ctx);schedulePoll(ctx);}
   });
-  window.addEventListener("pagehide",()=>{if(current){keepDraft(current);stopMedia(current);}});
+  window.addEventListener("pagehide",()=>{if(current){keepDraft(current);stopMedia(current);stopPhotos(current);}});
   window.addEventListener("beforeunload",event=>{if(current?.dirty){keepDraft(current);event.preventDefault();event.returnValue="";}});
   window.LexiExam={onOpen,onLanguageChange};
 })();

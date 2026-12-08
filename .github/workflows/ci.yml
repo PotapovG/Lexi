@@ -38,6 +38,8 @@ jobs:
           python3 tests/test_ai_transport.py
           python3 tests/test_ai_evaluation.py
           python3 tests/test_ai_egress.py
+      - name: Install optional photo decoder for offline image tests
+        run: python3 -m pip install 'Pillow==13.0.0'
       - name: A1 practice exam content, media, ownership and grading
         run: |
           python3 tests/test_exam_content.py
@@ -45,6 +47,9 @@ jobs:
           python3 tests/test_exam_service.py
           python3 tests/test_exam_routes.py
           python3 tests/test_exam_reciprocal.py
+          python3 tests/test_exam_photo.py
+          python3 tests/test_exam_photo_service.py
+          python3 tests/test_exam_photo_routes.py
           node --check exam_ui.js
       - name: Cyprus Culture content contract and regression tests
         run: |
@@ -153,6 +158,7 @@ jobs:
           node tests/test_ai_insights_ui.cjs
           node tests/test_ai_budget_ui.cjs
           node tests/test_exam_ui.cjs
+          node tests/test_exam_photo_ui.cjs
       - name: Open navigation contrast, layout and keyboard
         # Separate disposable state preserves production auth throttles without sharing signup quota.
         env:

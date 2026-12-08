@@ -1,9 +1,14 @@
 # No heavyweight model runtime: the web application is Python stdlib only.
 FROM python:3.11-slim
 ARG WITH_AI_AUDIO=0
+ARG WITH_EXAM_PHOTO=0
 RUN if [ "$WITH_AI_AUDIO" = "1" ]; then \
       apt-get update && apt-get install -y --no-install-recommends ffmpeg ca-certificates \
       && rm -rf /var/lib/apt/lists/*; \
+    fi
+# Optional bounded photo decoding; plain lessons and typed exams stay dependency-free.
+RUN if [ "$WITH_EXAM_PHOTO" = "1" ]; then \
+      pip install --no-cache-dir 'Pillow==13.0.0'; \
     fi
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 \
     GREEK_HOST=0.0.0.0 GREEK_PORT=18560 \
