@@ -222,3 +222,13 @@
   .lexi-exam .exam-question-bubble{padding:1rem}
 }
 @media(prefers-reduced-motion:reduce){.lexi-exam *{scroll-behavior:auto;transition:none!important;animation:none!important}}
+
+/* Photo compositions reuse the existing writing task and keep controls readable on phones. */
+.lexi-exam .exam-photo{min-width:0;margin-block:1.5rem;padding:1rem;border:1px solid var(--line);border-radius:.85rem;background:var(--bg)}
+.lexi-exam .exam-photo h3{margin-block:0 .6rem}
+.lexi-exam .exam-photo-preview{max-width:100%;margin:1rem 0}
+.lexi-exam .exam-photo-preview img{display:block;width:auto;height:auto;max-width:100%;max-height:28rem;object-fit:contain;object-position:top;border:1px solid var(--line);border-radius:.5rem;background:#fff}
+.lexi-exam .exam-photo-preview figcaption{margin-block-start:.5rem}
+.lexi-exam .exam-photo textarea{background:var(--panel,var(--bg))}
+.lexi-exam .exam-typed-alternative{margin-block:1.5rem .3rem;color:var(--muted);font-size:1rem}
+@media(max-width:480px){.lexi-exam .exam-photo{padding:.8rem}.lexi-exam .exam-photo-preview img{max-height:22rem}.lexi-exam .exam-photo-actions{gap:.5rem}}

@@ -4,6 +4,7 @@ Official contracts checked 2026-11-26. No automatic paid retries, arbitrary
 base URLs, provider tools, persisted Responses, or audio reference prompting.
 """
 from __future__ import annotations
+import base64
 import json
 import math
 import re
@@ -95,6 +96,10 @@ class OpenAIProvider:
         }
         response = self._post("responses",
                               json.dumps(payload).encode(), "application/json")
+        return self._structured_response(response)
+
+    @staticmethod
+    def _structured_response(response):
         usage = _response_usage(response)
         if response.get("status") != "completed":
             raise ProviderError("provider_incomplete", usage=usage,
@@ -115,6 +120,33 @@ class OpenAIProvider:
             raise ProviderError("provider_invalid_schema", usage=usage,
                                 uncertain=text_cost(usage) is None) from None
         return result, usage
+
+    def read_handwriting(self, image, mime, instructions, schema, *,
+                         max_output_tokens=MAX_EXAM_OUTPUT_TOKENS):
+        """One server-normalized image; no URLs, file IDs, tools or paid retries."""
+        if (type(max_output_tokens) is not int
+                or not 1 <= max_output_tokens <= MAX_EXAM_OUTPUT_TOKENS):
+            raise ValueError("invalid_output_limit")
+        if (not isinstance(image, bytes) or not 1 <= len(image) <= 8 * 1024 * 1024
+                or mime != "image/jpeg" or not image.startswith(b"\xff\xd8\xff")):
+            raise ValueError("invalid_photo_input")
+        payload = {
+            "model": self.text_model, "store": False, "service_tier": "default",
+            "reasoning": {"effort": "none"},
+            "max_output_tokens": max_output_tokens,
+            "input": [
+                {"role": "developer", "content": instructions},
+                {"role": "user", "content": [
+                    {"type": "input_text", "text": "Transcribe this handwritten composition literally."},
+                    {"type": "input_image", "detail": "high",
+                     "image_url": "data:image/jpeg;base64," + base64.b64encode(image).decode("ascii")},
+                ]},
+            ],
+            "text": {"format": {"type": "json_schema", "name": "lexi_handwriting",
+                                "strict": True, "schema": schema}},
+        }
+        response = self._post("responses", json.dumps(payload).encode(), "application/json")
+        return self._structured_response(response)
 
     def transcribe(self, audio, mime, extension):
         boundary = "lexi" + secrets.token_hex(16)

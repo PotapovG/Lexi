@@ -1365,7 +1365,7 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Referrer-Policy","no-referrer")
         self.send_header("X-Frame-Options","DENY")
         self.send_header("Cache-Control","public, max-age=300" if cache else "no-store")
-        self.send_header("Content-Security-Policy","default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; media-src 'self' blob:; img-src 'self' data:; font-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
+        self.send_header("Content-Security-Policy","default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; media-src 'self' blob:; img-src 'self' data: blob:; font-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'")
         if fresh_cookie and user_id:
             self.send_header("Set-Cookie",f"{COOKIE}={user_id}; Path=/greek/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax")
         self.end_headers()

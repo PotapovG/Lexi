@@ -23,6 +23,12 @@ private-ASR path. A stored, previously recognized answer can continue without
 asking the learner to edit or confirm it. Finished historical scores are never
 silently recalculated.
 
+## Handwritten compositions
+
+Both existing composition tasks can accept camera/gallery photos. See
+[handwritten compositions](EXAM_HANDWRITING.md) for the review flow, optional
+decoder, bounded cost, privacy and deployment requirements.
+
 ## Mobile tasks and listening
 
 Fact matching uses readable fact cards and named choices on phones, including
