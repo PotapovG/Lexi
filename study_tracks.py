@@ -13,6 +13,7 @@ from collections import defaultdict
 import vocab_lessons as vocab
 import topics_verbs
 import lexical_overlap
+import lexical_guidance
 import word_audio as _word_audio
 import listening_catalog as _listening
 
@@ -196,6 +197,7 @@ def anki_action(db,uid,lang,body):
         accepted=[card[lang]]+lexical_overlap.alternatives(card,"gr-target",lang)
         correct=_normalized(selected) in {_normalized(x) for x in accepted}
         feedback={"correct":correct,"greek":card["gr"],"translation":card[lang]}
+        lexical_guidance.after_score(feedback,card,"gr-target",lang,selected,card[lang])
         s["queue"].pop(0)
         if correct:
             if cid not in s["known"]:s["known"].append(cid)

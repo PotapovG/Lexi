@@ -79,6 +79,8 @@ const bank=fs.readdirSync(path.join(__dirname,"../content/culture/questions")).f
   await page.locator('#culture-theory summary').first().click();assert.ok(await page.locator('#culture-theory p[lang="el"]').first().isVisible());
   await page.locator('[data-culture-pane="vocabulary"]').click();
   await page.waitForFunction(()=>document.querySelectorAll('#culture-dictionary article').length===50);
+  // Dictionary rows and vocabulary metadata are independent requests.
+  await page.waitForFunction(()=>document.querySelector('#culture-vocab-total')?.textContent==='500');
   assert.equal(await page.locator('#culture-vocab-total').innerText(),'500');
   assert.equal((await read('vocab/meta')).count,1700);
   const dictionary=await read('vocab/words?scope=culture&lang=ru');assert.equal(dictionary.total,500);

@@ -31,6 +31,7 @@ import verb_phrase
 import personalized
 import accepted_glosses
 import lexical_overlap
+import lexical_guidance
 import greek_variants
 import final_n_guidance
 import verb_curriculum
@@ -977,6 +978,9 @@ def mark(user_id,body,injected_db=None):
                                "persons":list(__import__("topics_verbs").PEOPLE),
                                "forms":card["forms"],"accepted":card["accepted"],
                                "person":card["person"]}
+    lexical_source = BY_ID[card['sourceId']] if card['kind']=='listening' else card
+    lexical_direction = 'gr-ru' if card['kind']=='listening' else direction
+    lexical_guidance.after_score(result,lexical_source,lexical_direction,lang,selected,correct_answer)
     return result
 
 def culture_stats(user_id):
