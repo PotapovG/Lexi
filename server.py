@@ -1032,10 +1032,13 @@ def _board_materials():
 
 def board_read(db,uid,lang,namespace="board"):
     practice=namespace=="weak"
+    # Service schema initialization uses another connection: finish it before
+    # the track GET can hold a write lock while migrating saved questions.
+    practice_engine=_ai_routes.engine(sys.modules[__name__]) if practice else None
     result=(_weak.get(db,uid,lang,_board_materials()) if practice else
             _board.board_get(db,uid,lang,*_board_materials()))
     if practice:
-        caps=_ai_routes.engine(sys.modules[__name__]).capabilities(uid)
+        caps=practice_engine.capabilities(uid)
         if caps["features"].get("reading") or caps["features"].get("dialogue"):
             result["skills"].append("speech")
             result["speechRuns"]=_weak.speech_runs(db,uid,result["selectedChapters"])

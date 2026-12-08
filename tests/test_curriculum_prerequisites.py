@@ -7,6 +7,7 @@ import sys
 import unicodedata
 import unittest
 from uuid import uuid4
+from unittest.mock import patch
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import board_course as board
@@ -248,6 +249,20 @@ class WeakPrerequisiteMigration(IsolatedDatabase):
         state["backlog"]={"grammar:synthetic-prior-error":
                           dict(id="synthetic-prior-error",errors=1,due=True,chapter=3)}
         return copy.deepcopy(state),self.save(state,0)
+
+    def test_cold_weak_get_initializes_capabilities_before_migration_write_lock(self):
+        _,revision=self.seed()
+        with patch.object(server,"_lexi_ai_engine",None,create=True):
+            try:
+                view=self.read()
+                self.assertIsNone(view["lesson"])
+                self.assertEqual(view["revision"],revision+1)
+                self.assertIsNotNone(server._lexi_ai_engine)
+                self.assertNotIn("speech",view["skills"])
+                self.assertEqual(self.read()["revision"],revision+1)
+            finally:
+                if server._lexi_ai_engine:
+                    server._lexi_ai_engine.close()
 
     def test_reload_discards_only_unanswered_old_contexts_and_persists_once(self):
         state,revision=self.seed()

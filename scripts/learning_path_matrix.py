@@ -64,11 +64,29 @@ def matrix(listening=False):
 
 INTRO="""# Existing-material learning path
 
-This document describes guided lesson composition version 4. It maps the existing
+This document describes guided lesson composition version 5. It maps the existing
 authored catalog to a reproducible representative lesson in each chapter and
 family. It does not certify correspondence to an exact commercial-book page or
 independent linguistic review. IDs, canonical Greek text and historical grades
 are unchanged.
+
+## Optional skill practice
+
+Weak Points uses the same first-response engine and question renderer as guided
+lessons, with `learning_tracks(name='weak', lang='shared')` and its own receipt
+namespace. Each skill and exact chapter set has a saved active run and finite
+cycle; results never grant course completion. Batches contain up to twelve
+existing cards (all gaps of each dialogue remain ordered). Prior errors and
+unseen vocabulary determine order; the learner explicitly requests another
+batch, error repeat or new cycle. A scope with no eligible material is empty.
+
+Reading uses existing independently authored A1 passages and their objective
+comprehension scorer, without creating exam attempts. The existing content
+contract declares chapters 1–10 together, so all ten must be selected. Listening
+requires the existing ready Pocket files and never substitutes text tasks.
+Writing includes existing ordered phrases and Greek Life free-response scenes.
+The optional speech entry reuses the existing gated AI completion experience,
+owned recent evidence and selected chapter scope. No content/answer IDs change.
 
 ## Learning and progress contract
 
@@ -114,12 +132,50 @@ Active time is approximate server event time, capped at 120 seconds per event.
 Paused intervals are excluded. The browser lifecycle should pause on leaving
 the lesson and stop its audio; a lost final request cannot prove exact time.
 
+## Selecting chapters
+
+The visible shared chapter picker accepts one chapter, an inclusive range or an
+arbitrary set. Its available IDs come from the existing catalog. An empty set
+can be saved but cannot start a lesson. Selection itself grants no completion.
+New lessons use only selected chapters at or before their current chapter;
+review, Life scenes and vocabulary/distractor pools follow the same filter.
+For an explicit selection of several chapters, the course alternates chapters
+between lessons: complete the first available slot in each selected chapter,
+then the next slot in each. Stable chapter/slot indices and all existing results
+remain unchanged. A single selected chapter keeps its eight sequential slots.
+
+The picker shows localized chapter names, Greek book titles and concise study
+topics. The course view previews the actual upcoming chapters and shows the
+current chapter and lesson goal. Noun/proper-name genitive questions are routed
+to chapter 11, while earlier possessive and personal clitics remain available.
+Linked scenarios move together; IDs, canonical answers and stored grades do not
+change. Unanswered pre-version-5 guided lessons rebuild; answered saved runs
+continue unchanged. See `docs/CHAPTER_SCOPE_20261208.md` for validation.
+
+Existing `chapterLimit` snapshots retain their original cursor and in-flight
+questions; the API exposes their equivalent selection. On explicit selection,
+an included active lesson continues unchanged. An excluded lesson is paused and
+parked by stable index, preserving its run ID, items, language, grades, timing
+and unread answer feedback. Returning restores it. Completed lessons, ordinary
+attempts and SRS are untouched, and guided totals include parked answers.
+
+A narrowly selected chapter may lack material for an existing lesson slot.
+Such slots are recorded as unavailable, without completion credit or borrowed
+material from unselected chapters. The learner sees an explanatory notice and
+can proceed to available work. Changing scope recomputes availability. This
+particularly matters for review chapters that normally draw on earlier chapters.
+
+The new scope and renderer contracts are covered by `test_chapter_scope.py`
+and `test_chapter_picker.cjs`, including real catalog completion, sparse scopes,
+park/resume, six interface locales and phone widths. Localized UI labels are
+not a claim of independent native-speaker review.
+
 ## Compatibility and review
 
 New lesson runs have a stable random runId; legacy started runs receive a
 deterministic identity. Saved partially answered lessons retain their existing
 items and grades. An unanswered older generated lesson may rebuild under version
-4. Completion records preserve the run ID, content language and logical count.
+5. Completion records preserve the run ID, content language and logical count.
 
 The six course locales have explicit backend titles, goals, scene prompts,
 translations and deterministic correction messages. Lesson content language is

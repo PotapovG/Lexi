@@ -93,10 +93,11 @@ class ScenarioFeedback(IsolatedDatabase):
             with server.conn() as db:
                 return server.board_write(db, self.uid, body, "weak")
         action("skills", skills=["grammar"])
-        action("scope", chapters=[3])
+        action("scope", chapters=[11])  # The complete family scene requires noun genitive.
         view = action("lesson_start")
         question = view["lesson"]["question"]
         self.assertEqual(question["id"], "g2261021_511")
+        self.assertEqual(question["chapter"], 11)
         body = dict(action="answer", revision=view["revision"], requestId=str(uuid4()),
                     lang="ru", questionId=question["id"],
                     lessonIndex=view["lesson"]["index"], selected="ένα")
