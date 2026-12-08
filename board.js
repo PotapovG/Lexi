@@ -331,7 +331,7 @@ function createLessonController(namespace="board") {
     const title=node("h3",t(result.correct?"correct":result.unverified?"unverified":"wrong"),result.correct?"lesson-correct":result.unverified?"lesson-uncertain":"lesson-incorrect");
     title.id=domId("lesson-feedback-title");panel.append(title);
     if(!result.correct&&selected!=null)detailText(panel,t("yourAnswer"),Array.isArray(selected)?selected.map(i=>currentQuestion?.tokens?.[i]||i).join(" "):selected,true);
-    detailText(panel,t("correction"),result.closestAnswer||result.answer,true);
+    detailText(panel,t(result.correct&&result.lexicalEquivalent?"yourAnswer":"correction"),result.closestAnswer||result.answer,true);
     detailText(panel,t("explanation"),result.explanation||result.clozeFormHint||result.grammarTip);
     if(result.clozeGreek&&["grammar","article"].includes(currentQuestion?.kind)){
       const prompt=$("lesson-question-heading");prompt.textContent=result.clozeGreek;prompt.lang="el";prompt.dir="ltr";

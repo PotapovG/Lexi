@@ -533,6 +533,7 @@
           anki=data;form.querySelectorAll("input,button").forEach(el=>el.disabled=true);
           const feedback=text("p",data.feedback.correct?t("correct"):t("wrong")+" "+data.feedback.translation,data.feedback.correct?"track-success":"track-error");
           feedback.id="track-result";feedback.setAttribute("role","status");panel.append(feedback);
+          if(data.feedback.explanation)panel.append(text("p",data.feedback.explanation,"track-small"));
           const next=control(t("continue"),()=>renderAnki(),"primary");next.setAttribute("aria-describedby","track-result");panel.append(next);next.focus({preventScroll:true});
           document.dispatchEvent(new CustomEvent("lexi:progress"));
         }).finally(()=>{if(!busy&&form.isConnected&&!form.querySelector("input").disabled)check.disabled=false;});

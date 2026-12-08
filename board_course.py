@@ -14,6 +14,7 @@ import uuid
 import mixed_review_selection
 import distractor_quality
 import accepted_glosses
+import lexical_guidance
 import chapter_scope
 from learning_locales import text as _text, scene_text, TEXT
 
@@ -642,10 +643,13 @@ def answer_active(db,uid,s,body,scorer,extra_scorer=None):
             if selected not in q["choices"]:raise ValueError("invalid_choice")
             import vocab_lessons as vocab_mod
             original=vocab_mod.VOCAB_BY_ID[q["id"]]
-            correct=tracks._normalized(selected)==tracks._normalized(original[q["lang"]])
-            feedback={"correct":correct,"answer":original[q["lang"]],
+            expected=original[q["lang"]]
+            accepted=accepted_glosses.accepted(original,"gr-ru",q["lang"],expected)
+            correct=tracks._normalized(selected) in {tracks._normalized(value) for value in accepted}
+            feedback={"correct":correct,"answer":expected,"acceptedAnswers":accepted,
                       "explanation":None if correct else
                       _text(q["lang"],"lexicon_review")}
+            lexical_guidance.after_score(feedback,original,"gr-target",q["lang"],selected,expected)
             s["canSkip"]=False
         else:
             # Grammar-fill cards may use an authored free-text answer,

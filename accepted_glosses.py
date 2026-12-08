@@ -1,9 +1,9 @@
-"""Small *explicitly reviewed* alternative-translations atlas (no fuzzy AI).
+"""Small explicitly reviewed alternative-translations atlas; no fuzzy AI.
 
-Only the target-language side (Greek -> selected interface translation) may
-use aliases. The source-language-to-Greek direction remains deterministic.
-All aliases have been curated to retain person/register and original sense.
-Avoid inserting guesses for Arabic/Chinese/Spanish/Portuguese.
+Exact editorial aliases, Greek spelling variants and bounded contextless
+semantic overlap may apply in their reviewed directions. Parent-register
+equivalents require recognized identities and exact source-gloss snapshots;
+contextual/register exercises and unreviewed locale aliases stay excluded.
 """
 from unicodedata import normalize
 import greek_variants

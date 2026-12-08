@@ -1,5 +1,6 @@
 import greek_variants
 import lexical_overlap
+import lexical_guidance
 """Independent authored A1/A2 vocabulary lessons; never injected into book exercises.
 CEFR descriptors do not prescribe exact word counts. Levels are editorial estimates.
 """
@@ -515,4 +516,5 @@ def answer(db,user,body):
         _,srs=learning_engine.record_attempt(db,user,wid+":vocab_select","culture",-100,correct,now,srs=body.get("srsOptIn") is True)
         output.update(example=w["resource"]["example_el"],exampleTranslation=w["resource"]["example_translations"][lang])
         if srs:output.update(srs)
+    lexical_guidance.after_score(output,w,direction,lang,selected,expected)
     return output
