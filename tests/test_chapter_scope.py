@@ -80,7 +80,7 @@ class ChapterScopes(IsolatedDatabase):
 
     def test_selected_round_completion_and_final_chapter(self):
         self.action("scope",chapters=[3,6])
-        # Play actual catalog through both complete chapter rounds.
+        # Play actual catalog through two interleaved chapter rounds.
         visited=[]
         for _ in range(500):
             view=self.read()
@@ -92,7 +92,7 @@ class ChapterScopes(IsolatedDatabase):
                 view=self.action("lesson_start");visited.append(view["lesson"]["chapter"])
             self.answer()
         else:self.fail("selected chapter path did not finish")
-        self.assertEqual(visited,[3]*8+[6]*8)
+        self.assertEqual(visited,[3,6]*8)
         self.assertEqual(view["totals"]["lessons"],16)
         self.assertEqual(view["roundStats"]["chapter"],6)
         self.assertEqual(self.action("scope",chapters=[3])["totals"],view["totals"])

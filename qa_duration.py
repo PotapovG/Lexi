@@ -15,6 +15,15 @@ import grammar2_cards
 import server
 
 cards=duration_cards.CARDS
+
+# Preserve raw source metadata above/below; runtime eligibility uses routed copies.
+RUNTIME_CARDS=[server.GRAMMAR2_BY_ID[c["id"]] for c in cards]
+MOVED_IDS={"g2261021_302","g2261021_303","g2261021_304","g2261021_305"}
+assert {c["id"] for c in cards
+        if server.GRAMMAR2_BY_ID[c["id"]]["chapter"]!=c["chapter"]}==MOVED_IDS
+assert all(server.GRAMMAR2_BY_ID[cid]["chapter"]==11 for cid in MOVED_IDS)
+assert all(server.GRAMMAR2_BY_ID[c["id"]]["curriculum_original_chapter"]==c["chapter"]
+           for c in cards if c["id"] in MOVED_IDS)
 assert len(cards)==38 and len(grammar2_cards.CARDS)>=339  # later weather cards append, preserve original IDs
 assert [c["id"] for c in grammar2_cards.CARDS[:301]]==[
     f"g2261021_{i:03d}" for i in range(1,302)
@@ -142,14 +151,14 @@ with tempfile.TemporaryDirectory(prefix="lexi-duration-") as temp:
         attempts+=1
         assert not wrong_user["correct"] and wrong_user["missDebt"]==2
         weak=server.make_quiz("weak-duration",{
-            "scope":["chapters"],"chapters":[str(sample["chapter"])],
+            "scope":["chapters"],"chapters":[str(server.GRAMMAR2_BY_ID[sample["id"]]["chapter"])],
             "types":["grammar"],"mode":["weak"],"count":["60"],"lang":["ru"]
         })
         assert any(c["id"]==sample["id"] for c in weak["questions"])
         # Isolate this batch within each stage: the ordinary session cap is 60
         # and cannot show every existing grammar item in a heavily populated unit.
-        for chapter in (7,11,13):
-            wanted={c["id"] for c in cards if c["chapter"]==chapter}
+        for chapter in sorted({c["chapter"] for c in RUNTIME_CARDS}):
+            wanted={c["id"] for c in RUNTIME_CARDS if c["chapter"]==chapter}
             excluded=",".join(c["id"] for c in server.GRAMMAR2_ALL
                               if c["chapter"]==chapter and c["id"] not in wanted)
             quiz=server.make_quiz("fresh",{
@@ -157,7 +166,11 @@ with tempfile.TemporaryDirectory(prefix="lexi-duration-") as temp:
                 "types":["grammar"],"count":["60"],"lang":["en"],
                 "exclude":[excluded]
             })
-            assert wanted.issubset({q["id"] for q in quiz["questions"]}),chapter
+            got={q["id"] for q in quiz["questions"]}
+            assert wanted.issubset(got),(chapter,wanted-got)
+            assert all(q["chapter"]==chapter for q in quiz["questions"])
+            if chapter<11:assert not MOVED_IDS & got
+            if chapter==11:assert MOVED_IDS<=got
         assert not any(c["chapter"]<7 for c in cards)
         with server.conn() as db:
             assert db.execute("PRAGMA quick_check").fetchone()[0]=="ok"

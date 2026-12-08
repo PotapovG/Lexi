@@ -32,7 +32,8 @@ const expected=feedback.g2261021_511.ru;
     await page.locator('.tabs > button[data-page="weak"]').click();
     const chosen=waitPost("skills");await home.locator('input[name="weak-skill"][value="grammar"]').check();assert.equal((await chosen).status(),200);
     await home.locator(".chapter-picker").waitFor();
-    await home.locator('.chapter-picker input[type="text"]').fill("3");
+    // The full family scenario requires noun genitive, introduced in chapter 11.
+    await home.locator('.chapter-picker input[type="text"]').fill("11");
     const scoped=waitPost("scope");await home.locator('.chapter-picker button[type="submit"]').click();assert.equal((await scoped).status(),200);
     await page.waitForFunction(()=>!document.querySelector('#weak-map .chapter-picker button[type="submit"]')?.disabled);
     await home.locator(".lesson-resume .primary").click();

@@ -1,4 +1,4 @@
-"""Lexi lessons v2: eight LOCKED multi-question lessons per chapter/round.
+"""Lexi lessons v2: eight stable multi-question lesson slots per chapter.
 
 Existing board v1 steps are archived without pretending they represent
 completed 5–10 minute lessons. The unchanged Classic API owns quiz scoring;
@@ -48,15 +48,27 @@ def _load(db,uid):
         s.setdefault("roundSeen",[])
         # An unanswered pre-fix lesson is safe to rebuild. Retain sessions
         # with recorded answers to avoid rewriting an in-progress score.
+        changed=False
         active=s.get("active")
-        if active and active.get("at",0)==0 and active.get("generatorVersion",0)<4:
+        if active and active.get("at",0)==0 and active.get("generatorVersion",0)<5:
             s["active"]=None
-            return s,revision,True
+            changed=True
+        for key,saved in list(s.get("parkedLessons",{}).items()):
+            if saved.get("at",0)==0 and saved.get("generatorVersion",0)<5:
+                del s["parkedLessons"][key]
+                changed=True
+        # A saved chapter selection adopts the new schedule without changing
+        # any completed slot or interrupting an answered active lesson.
+        if _interleaved(s) and not s.get("active"):
+            before=s["position"]
+            _select_position(s)
+            changed=changed or before!=s["position"] or bool(s.get("active"))
+        active=s.get("active")
         if active and not active.get("runId"):
             active["runId"]=uuid.uuid5(uuid.NAMESPACE_URL,
                 f"lexi:board:{uid}:{active['index']}:{active.get('startedAt','')}").hex
-            return s,revision,True
-        return s,revision,False
+            changed=True
+        return s,revision,changed
     # v1's one-question board moves are not the equivalent of full lessons.
     # Archive all old counters and choose the chapter previously reached.
     old=dict(s)
@@ -71,15 +83,41 @@ def _load(db,uid):
 def _cap(s):
     return max(1,min(MAX_CHAPTER,int(s["chapterLimit"])))
 
+def _interleaved(s):
+    return "selectedChapters" in s and len(chapter_scope.selected(s))>1
+
+def _schedule(s):
+    """Keep immutable chapter/skill indices while alternating selected topics."""
+    selected=chapter_scope.selected(s)
+    if _interleaved(s):
+        return [(ch-1)*PER_CHAPTER+slot
+                for slot in range(PER_CHAPTER) for ch in selected]
+    return [i for ch in selected
+            for i in range((ch-1)*PER_CHAPTER,ch*PER_CHAPTER)]
+
+def _resolved(s):
+    # Missing material is skipped for navigation, never counted as completion.
+    return {x["index"] for x in s["lessons"]}|set(s.get("unavailableLessons",[]))
+
+def _remaining_positions(s):
+    resolved=_resolved(s)
+    remaining=[i for i in _schedule(s) if i not in resolved]
+    active=s.get("active")
+    if active and active["chapter"] in chapter_scope.selected(s):
+        remaining=[active["index"]]+[i for i in remaining if i!=active["index"]]
+    return remaining
+
+def _chapter_resolved(s,chapter):
+    return set(range((chapter-1)*PER_CHAPTER,chapter*PER_CHAPTER))<=_resolved(s)
+
 def _select_position(s):
     """Find actual unfinished work; selecting chapters never awards completion."""
     selected=chapter_scope.selected(s)
     if s.get("active") and s["active"]["chapter"] in selected:
         s["position"]=s["active"]["index"]
         return
-    completed={x["index"] for x in s["lessons"]}|set(s.get("unavailableLessons",[]))
-    s["position"]=next((i for ch in selected for i in range((ch-1)*8,ch*8)
-                        if i not in completed),MAX_CHAPTER*8)
+    remaining=_remaining_positions(s)
+    s["position"]=remaining[0] if remaining else MAX_CHAPTER*PER_CHAPTER
     saved=s.setdefault("parkedLessons",{}).pop(str(s["position"]),None)
     if saved:s["active"]=saved
 
@@ -427,7 +465,7 @@ def _build_lesson(s,uid,lang,cards,vocab,fmt,ready,listening_on,audio):
     stamp=_stamp()
     return dict(index=pos,chapter=chapter,family=family,nameKey=name_key,
                 name=_text(lang,name_key),goal=_text(lang,_goal_key(family,chapter)),
-                generatorVersion=4,runId=uuid.uuid4().hex,lang=lang,
+                generatorVersion=5,runId=uuid.uuid4().hex,lang=lang,
                 items=items,at=0,startedAt=stamp,lastAt=stamp,activeSeconds=0,
                 attempts=0,errors=0,correct=0,skips=0,paused=False)
 
@@ -449,8 +487,10 @@ def _summary(s,lang):
     shown=(s["position"]//PER_CHAPTER if prior else min(_cap(s),chapter))
     shown=max(1,min(_cap(s),shown))
     if "selectedChapters" in s:
-        shown=s.get("pendingRound") or (chapter if chapter in s["selectedChapters"] else
-            (s["selectedChapters"][-1] if s["selectedChapters"] else 1))
+        selected=s["selectedChapters"]
+        latest=next((x["chapter"] for x in reversed(s["lessons"])
+                     if x["chapter"] in selected),selected[-1] if selected else 1)
+        shown=s.get("pendingRound") or (chapter if chapter in selected else latest)
     floor=(shown-1)*PER_CHAPTER
     results=[x for x in s["lessons"] if floor<=x["index"]<floor+PER_CHAPTER]
     finished=len(results)==8
@@ -496,20 +536,23 @@ def _view(s,rev,lang):
         waiting_round=bool(s.get("pendingRound")) and not finished
     done={x["index"]:x for x in s["lessons"]}
     nodes=[]
-    labels=TITLE.get(lang,TITLE["en"])
-    for i in range((shown_ch-1)*PER_CHAPTER,shown_ch*PER_CHAPTER):
+    upcoming=_interleaved(s) and not waiting_round and not finished
+    indices=(_remaining_positions(s)[:PER_CHAPTER] if upcoming else
+             range((shown_ch-1)*PER_CHAPTER,shown_ch*PER_CHAPTER))
+    for sequence,i in enumerate(indices,1):
         chapter=i//PER_CHAPTER+1
         status=("completed" if i in done else
                 "current" if i==s["position"] and not finished else
                 "unavailable" if i in s.get("unavailableLessons",[]) else
                 "skipped" if i<s.get("jumpedThrough",0) else "locked")
         family=FAMILIES[i%PER_CHAPTER]
-        node={"index":i,"number":i%PER_CHAPTER+1,"state":status}
-        if status in ("completed","current"):
+        node={"index":i,"number":i%PER_CHAPTER+1,"chapter":chapter,
+              "sequence":sequence,"state":status}
+        if status in ("completed","current") or upcoming:
             if status=="completed" and i in done:node["name"]=_text(lang,done[i]["nameKey"]) if done[i].get("nameKey") else done[i]["name"]
             else:node["name"]=_meta(s,i,lang)["name"]
             node["family"]=family
-            if status=="current":node["goal"]=_text(lang,_goal_key(family,chapter))
+            if status=="current" or upcoming:node["goal"]=_text(lang,_goal_key(family,chapter))
         if status=="completed":
             info=done[i]
             node["stats"]={k:info[k] for k in ("attempts","errors","activeSeconds","correct")}
@@ -527,6 +570,8 @@ def _view(s,rev,lang):
             "parkedChapters":sorted({x["chapter"] for x in parked}),
             "unavailableLessons":list(s.get("unavailableLessons",[])),
             "round":shown_ch,"finished":finished,"nodes":nodes,
+            "pathMode":"interleaved" if _interleaved(s) else "chapter",
+            "nodesScope":"upcoming_lessons" if upcoming else "chapter",
             "hasStarted":s["hasStarted"],"canJump":"selectedChapters" not in s and s["position"]==0 and not s["lessons"] and not s.get("active"),
         "roundReady":waiting_round,
             "lesson":({"index":active["index"],"runId":active.get("runId"),
@@ -550,7 +595,7 @@ def _view(s,rev,lang):
                       "errors":sum(x["errors"] for x in s["lessons"]+progress_active)}}
 
 def _retitle_current(view,lang,materials):
-    """Preview the *actual* lesson family instead of a misleading locked title.
+    """Preview scheduled lesson families without generating future questions.
 
     No generation or DB mutation: the preview reads only candidate availability.
     """
@@ -558,7 +603,8 @@ def _retitle_current(view,lang,materials):
     cards,_,_,ready,listening_on,_=materials
     cards=[c for c in cards if c.get("chapter") in view["selectedChapters"]]
     for node in view["nodes"]:
-        if node["state"]!="current":continue
+        if node["state"]!="current" and not (
+                view.get("nodesScope")=="upcoming_lessons" and node["state"]=="locked"):continue
         meta=_meta(None,node["index"],lang)
         family=meta["family"]
         if not _candidates(family,meta["chapter"],cards,ready,listening_on) and family!="life":
@@ -725,7 +771,8 @@ def board_action(db,uid,lang,body,scorer,materials=None):
         if not chapter_scope.selected(s):raise ValueError("empty_chapter_scope")
         if s.get("pendingRound"):raise ValueError("round_report_not_seen")
         if s["position"]>=_cap(s)*PER_CHAPTER:raise ValueError("chapter_limit_reached")
-        if (s["position"]>0 and s["position"]%PER_CHAPTER==0 and
+        if ("selectedChapters" not in s and s["position"]>0 and
+            s["position"]%PER_CHAPTER==0 and
             any(x["index"]==s["position"]-1 for x in s["lessons"]) and
             s["position"]//PER_CHAPTER not in s["roundSeen"]):
             raise ValueError("round_report_not_seen")
@@ -742,12 +789,14 @@ def board_action(db,uid,lang,body,scorer,materials=None):
                         raise
                     unavailable=s["position"]
                     s.setdefault("unavailableLessons",[]).append(unavailable)
+                    chapter=unavailable//PER_CHAPTER+1
+                    chapter_resolved=_chapter_resolved(s,chapter)
                     _select_position(s)
-                    if s.get("active"):break
-                    if unavailable%PER_CHAPTER==PER_CHAPTER-1:
-                        if s["position"]<MAX_CHAPTER*PER_CHAPTER:
-                            s["pendingRound"]=unavailable//PER_CHAPTER+1
+                    if (chapter_resolved and s["position"]<MAX_CHAPTER*PER_CHAPTER
+                            and chapter not in s["roundSeen"]):
+                        s["pendingRound"]=chapter
                         break
+                    if s.get("active"):break
         elif s["active"]["paused"]:
             s["active"]["paused"]=False;s["active"]["lastAt"]=_stamp()
         elif s["active"]["items"][s["active"]["at"]].get("lang")!=lang:
@@ -778,8 +827,10 @@ def board_action(db,uid,lang,body,scorer,materials=None):
             feedback["lessonComplete"]=complete
             round_finished=s["position"]%PER_CHAPTER==0
             if "selectedChapters" in s:
+                round_finished=_chapter_resolved(s,complete["chapter"])
                 _select_position(s)
-                if round_finished and s["position"]<MAX_CHAPTER*8:
+                if (round_finished and s["position"]<MAX_CHAPTER*PER_CHAPTER
+                        and complete["chapter"] not in s["roundSeen"]):
                     s["pendingRound"]=complete["chapter"]
             if round_finished:
                 feedback["roundFinished"]=True

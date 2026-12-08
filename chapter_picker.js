@@ -30,10 +30,28 @@
     }
     return [...selected].sort((a, b) => a - b);
   }
+  const pathLabels = {
+    ru: {upcoming:"Ближайшие уроки", rotation:"Уроки чередуются между выбранными главами.", topics:"Что изучаем"},
+    en: {upcoming:"Coming up", rotation:"Lessons alternate between the selected chapters.", topics:"What you’ll practise"},
+    zh: {upcoming:"接下来的课程", rotation:"课程会在所选章节之间轮换。", topics:"学习内容"},
+    ar: {upcoming:"الدروس التالية", rotation:"تتناوب الدروس بين الفصول المحددة.", topics:"ما ستتدرّب عليه"},
+    es: {upcoming:"Próximas lecciones", rotation:"Las lecciones alternan entre los capítulos seleccionados.", topics:"Qué practicarás"},
+    pt: {upcoming:"Próximas lições", rotation:"As lições alternam entre os capítulos selecionados.", topics:"O que vai praticar"}
+  };
+  const pathText = (key, lang) => (pathLabels[lang] || pathLabels.en)[key] || "";
+  function describe(chapter, lang = "en") {
+    const title = typeof chapter?.title === "string" ? chapter.title : "";
+    const name = chapter?.names?.[lang] || (lang === "en" ? chapter?.en : "") || title;
+    const topics = chapter?.topics?.[lang] || "";
+    return {name:String(name || ""), title, topics:Array.isArray(topics) ? topics.join("; ") : String(topics)};
+  }
+  let pickerCount = 0;
   function create({chapters, selected, lang = "en", disabled = false, onApply}) {
     const t = labels[lang] || labels.en, ids = chapters.map(c => c.id);
     let choice = new Set(selected), busy = false;
     const root = el("form", undefined, "chapter-picker");
+    root.dir = lang === "ar" ? "rtl" : "ltr";
+    const pickerId = "chapter-picker-" + (++pickerCount);
     root.append(el("h2", t[0]), el("p", t[1], "lesson-muted"));
     const label = el("label", t[8], "chapter-expression-label"), input = el("input");
     input.type = "text"; input.dir = "ltr"; input.placeholder = "1–7 / 1, 3, 6";
@@ -44,7 +62,22 @@
     for (const chapter of chapters) {
       const item = el("label", undefined, "chapter-option"), box = el("input");
       box.type = "checkbox"; box.value = String(chapter.id);
-      item.append(box, el("span", String(chapter.id))); grid.append(item); boxes.push(box);
+      item.dataset.chapter = String(chapter.id);
+      const detail = describe(chapter, lang), copy = el("span", undefined, "chapter-option-copy");
+      const heading = el("strong", chapter.id + (detail.name ? ". " + detail.name : ""), "chapter-option-title");
+      heading.id = pickerId + "-" + chapter.id + "-title";
+      box.setAttribute("aria-labelledby", heading.id); copy.append(heading);
+      if (detail.title && detail.title !== detail.name) {
+        const original = el("span", detail.title, "chapter-option-original");
+        original.lang = "el"; original.dir = "ltr"; copy.append(original);
+      }
+      if (detail.topics) {
+        const topics = el("span", detail.topics, "chapter-option-topics");
+        topics.id = pickerId + "-" + chapter.id + "-topics";
+        topics.lang = lang; topics.dir = "auto";
+        box.setAttribute("aria-describedby", topics.id); copy.append(topics);
+      }
+      item.append(box, copy); grid.append(item); boxes.push(box);
       box.addEventListener("change", () => { box.checked ? choice.add(chapter.id) : choice.delete(chapter.id); sync(); });
     }
     const summary = el("p", undefined, "chapter-selection-summary"); summary.setAttribute("aria-live", "polite");
@@ -85,6 +118,6 @@
     es:"Algunas lecciones no tienen suficiente material en los capítulos elegidos. Se omiten sin darlas por completadas; puedes elegir más capítulos.",
     pt:"Algumas lições não têm material suficiente nos capítulos selecionados. São ignoradas sem contar como concluídas; pode selecionar mais capítulos."
   };
-  window.LexiChapterPicker = {create, parse, empty: lang => (labels[lang] || labels.en)[6],
+  window.LexiChapterPicker = {create, parse, describe, pathText, empty: lang => (labels[lang] || labels.en)[6],
     unavailable: lang => unavailable[lang] || unavailable.en};
 })();

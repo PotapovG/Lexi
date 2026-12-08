@@ -120,4 +120,7 @@ assert len(CARDS)==543,len(CARDS)
 from verb_gamma_cards import CARDS as VERB_GAMMA_CARDS
 CARDS.extend(VERB_GAMMA_CARDS)
 assert len({x['id'] for x in CARDS})==len(CARDS)
+# Correct chapter routing on copies, keeping all historical IDs and answers.
+from grammar_scope_guard import align_prerequisites as _align_prerequisites
+CARDS=_align_prerequisites(CARDS)
 BY_ID={c['id']:c for c in CARDS}

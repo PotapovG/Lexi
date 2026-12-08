@@ -262,6 +262,7 @@ class WeakPractice(IsolatedDatabase):
 
     def test_pre_multiselect_state_retains_single_run_and_question_ids(self):
         self.action("skill",skill="words");self.action("scope",chapters=[3]);self.action("lesson_start")
+        self.answer()  # Answered legacy runs keep their frozen question IDs.
         with server.conn() as db:
             state,revision=weak._load(db,self.uid)
             state.pop("selectedSkills")
@@ -278,7 +279,7 @@ class WeakPractice(IsolatedDatabase):
             self.assertEqual(weak.active(state)["items"],frozen["items"])
         self.action("lesson_start")
         self.answer()
-        self.assertEqual(self.read()["lesson"]["attempts"],1)
+        self.assertEqual(self.read()["lesson"]["attempts"],2)
 
     def test_empty_and_invalid_multi_selection_never_falls_back_or_enables_ai(self):
         self.action("skills",skills=["words","grammar"]);self.action("scope",chapters=[3])
