@@ -120,6 +120,10 @@ assert len(CARDS)==543,len(CARDS)
 from verb_gamma_cards import CARDS as VERB_GAMMA_CARDS
 CARDS.extend(VERB_GAMMA_CARDS)
 assert len({x['id'] for x in CARDS})==len(CARDS)
+# Teacher-requested A1 preparation reuses the established typed grammar kind.
+from a1_preparation_cards import CARDS as A1_PREPARATION_CARDS
+CARDS.extend(A1_PREPARATION_CARDS)
+assert len({x['id'] for x in CARDS})==len(CARDS)
 # Correct chapter routing on copies, keeping all historical IDs and answers.
 from grammar_scope_guard import align_prerequisites as _align_prerequisites
 CARDS=_align_prerequisites(CARDS)

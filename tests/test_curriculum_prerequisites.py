@@ -14,6 +14,7 @@ import board_course as board
 import chapter_scope
 import grammar2_cards as grammar
 import grammar_scope_guard as guard
+import pedagogy_rules
 import mixed_review_cards as scenarios
 import server
 import verb_gamma_cards as gamma
@@ -81,6 +82,40 @@ class PrerequisiteRules(unittest.TestCase):
                 self.assertFalse(guard.requires_noun_genitive(card(text)))
         sample=card("Ο αδελφός ___.",kind="grammar",correct="της")
         self.assertFalse(guard.requires_noun_genitive(sample))
+
+    def test_fixed_polite_shopping_request_is_available_from_chapter_eight(self):
+        for text in ("Θα ήθελα ένα νερό, παρακαλώ.",
+                     "ΘΑ ήθελα δύο εισιτήρια.",
+                     "Θα  ήθελα μισό κιλό τυρί."):
+            with self.subTest(text=text):
+                sample=card(text,chapter=7)
+                tagged=pedagogy_rules.tag(copy.deepcopy(sample))
+                self.assertEqual(guard.milestone(sample),8)
+                self.assertEqual(tagged["curriculum_ready_unit"],8)
+                self.assertIn("polite_shopping_request",tagged["grammar_tags"])
+                self.assertNotIn("future_tense",tagged["grammar_tags"])
+                self.assertEqual(guard.filter_ready([sample],7)[0],[])
+                self.assertEqual(guard.filter_ready([sample],8)[0],[sample])
+        cloze=card("Θα ___ δύο χυμούς.",kind="grammar",chapter=8,
+                   correct="ήθελα")
+        self.assertEqual(guard.milestone(cloze),8)
+
+    def test_polite_chunk_does_not_open_future_or_subjunctive_grammar(self):
+        examples=(
+            ("Θα πάρω δύο χυμούς.",14),
+            ("Θα ήθελες ένα νερό;",14),
+            ("Θα ήθελα έναν καφέ και θα πάρω ένα νερό.",14),
+            ("Θα ήθελα να πληρώσω.",16),
+            ("Θα ήθελα το βιβλίο της Μαρίας.",11),
+        )
+        for text,required in examples:
+            with self.subTest(text=text):
+                sample=card(text,chapter=8)
+                self.assertEqual(guard.milestone(sample),required)
+                self.assertFalse(guard.filter_ready([sample],9)[0])
+                if required in (14,16):
+                    tagged=pedagogy_rules.tag(copy.deepcopy(sample))
+                    self.assertGreaterEqual(tagged["curriculum_ready_unit"],required)
 
     def test_routing_copies_without_mutating_sources_or_grading_fields(self):
         source=[

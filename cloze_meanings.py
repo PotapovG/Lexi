@@ -221,15 +221,16 @@ def validate():
     for kind,cards in KINDS.items():
         for lang in ("ru","en"):
             lines=TABLES[kind][lang]
-            legacy=[c for c in cards if c.get("group") not in ("possessive","verb_A","verb_B1","verb_B2","likes","schedule","duration","weather","verb_core","phonetic","consonant","review_scenario","verb_G1","verb_G2","gamma_review")] if kind=="grammar" else cards
+            legacy=[c for c in cards if c.get("group") not in ("possessive","verb_A","verb_B1","verb_B2","likes","schedule","duration","weather","verb_core","phonetic","consonant","review_scenario","verb_G1","verb_G2","gamma_review","a1_preparation")] if kind=="grammar" else cards
             assert len(lines)==len(legacy),(kind,lang,len(lines),len(legacy))
             assert all(lines),(kind,lang)
-    assert len(ARTICLES)==24 and len(GRAMMAR)==615
+    from a1_preparation_cards import CARDS as A1_PREPARATION_CARDS
+    assert len(ARTICLES)==24 and len(GRAMMAR)==615+len(A1_PREPARATION_CARDS)
     assert len(CASE_RU)==len(CASE_EN)==10
     return sum(len(cards) for cards in KINDS.values())
 
 def translation(card,lang):
-    if card["kind"]=="grammar" and card.get("group") in ("verb_G1","verb_G2","gamma_review"):
+    if card["kind"]=="grammar" and card.get("group") in ("verb_G1","verb_G2","gamma_review","a1_preparation"):
         return card["fullTranslations"][lang],lang
     if card["kind"]=="grammar" and card.get("group")=="review_scenario":
         return card["fullTranslations"][lang],lang
@@ -567,7 +568,7 @@ def _core_present_explanation(card,lang):
     )
 
 def explanation(card,lang):
-    if card["kind"]=="grammar" and card.get("group") in ("verb_G1","verb_G2","gamma_review"):
+    if card["kind"]=="grammar" and card.get("group") in ("verb_G1","verb_G2","gamma_review","a1_preparation"):
         return card["fullTips"][lang]
     if card["kind"]=="grammar" and card.get("group")=="review_scenario":
         return card["fullTips"][lang]

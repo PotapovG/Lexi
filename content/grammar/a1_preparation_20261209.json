@@ -1,0 +1,2637 @@
+[
+  {
+    "id": "cm06_9001",
+    "chapter": 6,
+    "page": 76,
+    "prompt": "Στο πάρκο πηγαίνουμε ___ ποδήλατο.",
+    "correct": "με το",
+    "wrong": [
+      "με τη",
+      "με τον",
+      "στο"
+    ],
+    "acceptedForms": [
+      "με το"
+    ],
+    "fullTranslations": {
+      "ru": "В парк мы едем на велосипеде.",
+      "en": "We go to the park by bicycle.",
+      "zh": "我们骑自行车去公园。",
+      "ar": "نذهب إلى الحديقة بالدراجة.",
+      "es": "Vamos al parque en bicicleta.",
+      "pt": "Vamos ao parque de bicicleta."
+    },
+    "fullTips": {
+      "ru": "Με + винительный обозначает транспорт: με το ποδήλατο. Артикль το относится к среднему роду ποδήλατο.",
+      "en": "Με + accusative names the means of transport: με το ποδήλατο. Το agrees with the neuter noun ποδήλατο.",
+      "zh": "με 加宾格表示交通方式：με το ποδήλατο。το 与中性名词 ποδήλατο 一致。",
+      "ar": "يأتي بعد με المفعول به للدلالة على وسيلة النقل: με το ποδήλατο. الأداة το توافق الاسم المحايد ποδήλατο.",
+      "es": "Με + acusativo indica el medio de transporte: με το ποδήλατο. Το concuerda con el sustantivo neutro ποδήλατο.",
+      "pt": "Με + acusativo indica o meio de transporte: με το ποδήλατο. Το concorda com o nome neutro ποδήλατο."
+    },
+    "instructions": {
+      "ru": "Укажи транспорт: вставь με и определённый артикль.",
+      "en": "Name the transport: insert με and the definite article.",
+      "zh": "表示交通方式：填入 με 和定冠词。",
+      "ar": "اذكر وسيلة النقل بإدخال με وأداة التعريف.",
+      "es": "Indica el transporte: inserta με y el artículo definido.",
+      "pt": "Indica o transporte: insere με e o artigo definido."
+    }
+  },
+  {
+    "id": "cm06_9002",
+    "chapter": 6,
+    "page": 76,
+    "prompt": "Κάθε ___ περνάει το λεωφορείο; Κάθε είκοσι λεπτά.",
+    "correct": "πότε",
+    "wrong": [
+      "πού",
+      "ποιος",
+      "πόσο"
+    ],
+    "acceptedForms": [
+      "πότε",
+      "πόσο"
+    ],
+    "fullTranslations": {
+      "ru": "Как часто ходит автобус? Каждые двадцать минут.",
+      "en": "How often does the bus run? Every twenty minutes.",
+      "zh": "公交车多久一班？每二十分钟一班。",
+      "ar": "كم مرة تمر الحافلة؟ كل عشرين دقيقة.",
+      "es": "¿Con qué frecuencia pasa el autobús? Cada veinte minutos.",
+      "pt": "Com que frequência passa o autocarro? De vinte em vinte minutos."
+    },
+    "fullTips": {
+      "ru": "Κάθε πότε спрашивает «как часто»: например, κάθε είκοσι λεπτά. Πού спрашивает о месте, τι ώρα — о времени на часах.",
+      "en": "Κάθε πότε asks how often, for example κάθε είκοσι λεπτά. Πού asks where; τι ώρα asks the clock time.",
+      "zh": "Κάθε πότε 询问频率，例如 κάθε είκοσι λεπτά（每二十分钟）。πού 问地点，τι ώρα 问钟点。",
+      "ar": "يسأل Κάθε πότε عن التكرار، مثل κάθε είκοσι λεπτά. أما πού فيسأل عن المكان وτι ώρα عن الساعة.",
+      "es": "Κάθε πότε pregunta la frecuencia, por ejemplo cada veinte minutos. Πού pregunta dónde; τι ώρα pregunta la hora.",
+      "pt": "Κάθε πότε pergunta a frequência, por exemplo de vinte em vinte minutos. Πού pergunta onde; τι ώρα pergunta a hora."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm06_9003",
+    "chapter": 6,
+    "page": 76,
+    "prompt": "Από ___ περνάει το λεωφορείο; Από την πλατεία.",
+    "correct": "πού",
+    "wrong": [
+      "πότε",
+      "πόσο",
+      "ποιος"
+    ],
+    "acceptedForms": [
+      "πού"
+    ],
+    "fullTranslations": {
+      "ru": "Через какое место проходит автобус? Через площадь.",
+      "en": "Where does the bus pass? Through the square.",
+      "zh": "公交车经过哪里？经过广场。",
+      "ar": "من أين تمر الحافلة؟ من الساحة.",
+      "es": "¿Por dónde pasa el autobús? Por la plaza.",
+      "pt": "Por onde passa o autocarro? Pela praça."
+    },
+    "fullTips": {
+      "ru": "Από πού — «через какое место / откуда». В этом вопросе спрашиваем, где проходит маршрут автобуса.",
+      "en": "Από πού means through which place or from where. Here it asks which place the bus route passes through.",
+      "zh": "Από πού 表示经过哪里或从哪里来；这里询问公交路线经过的地点。",
+      "ar": "تعني Από πού «من أين» أو «عبر أي مكان». هنا نسأل عن المكان الذي يمر به خط الحافلة.",
+      "es": "Από πού significa por dónde o de dónde. Aquí pregunta por dónde pasa la ruta del autobús.",
+      "pt": "Από πού significa por onde ou de onde. Aqui pergunta por onde passa o percurso do autocarro."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm06_9004",
+    "chapter": 6,
+    "page": 76,
+    "prompt": "Δεν θέλω απλό εισιτήριο. Θέλω ένα εισιτήριο με ___.",
+    "correct": "επιστροφή",
+    "wrong": [
+      "στάση",
+      "άφιξη",
+      "αναχώρηση"
+    ],
+    "acceptedForms": [
+      "επιστροφή"
+    ],
+    "fullTranslations": {
+      "ru": "Я не хочу билет в одну сторону. Я хочу билет туда и обратно.",
+      "en": "I do not want a single ticket. I want a return ticket.",
+      "zh": "我不想要单程票。我想要往返票。",
+      "ar": "لا أريد تذكرة ذهاب فقط. أريد تذكرة ذهاب وعودة.",
+      "es": "No quiero un billete de ida. Quiero uno de ida y vuelta.",
+      "pt": "Não quero um bilhete só de ida. Quero um de ida e volta."
+    },
+    "fullTips": {
+      "ru": "Με επιστροφή — билет с обратной поездкой. Απλό — в одну сторону. После με здесь нужно существительное επιστροφή.",
+      "en": "Με επιστροφή is a return ticket; απλό is a single ticket. This phrase uses the noun επιστροφή after με.",
+      "zh": "με επιστροφή 是往返票，απλό 是单程票。这里 με 后接名词 επιστροφή。",
+      "ar": "Με επιστροφή تذكرة ذهاب وعودة؛ وαπλό تذكرة ذهاب فقط. يأتي الاسم επιστροφή بعد με هنا.",
+      "es": "Με επιστροφή es un billete de ida y vuelta; απλό es de ida. Aquí, με va seguido del sustantivo επιστροφή.",
+      "pt": "Με επιστροφή é um bilhete de ida e volta; απλό é só de ida. Aqui, με é seguido do nome επιστροφή."
+    },
+    "instructions": {
+      "ru": "Попроси билет туда и обратно. Вставь одно существительное.",
+      "en": "Ask for a return ticket. Insert one noun.",
+      "zh": "请求往返票，填入一个名词。",
+      "ar": "اطلب تذكرة ذهاب وعودة. أدخل اسماً واحداً.",
+      "es": "Pide un billete de ida y vuelta. Inserta un sustantivo.",
+      "pt": "Pede um bilhete de ida e volta. Insere um nome."
+    }
+  },
+  {
+    "id": "cm06_9005",
+    "chapter": 6,
+    "page": 76,
+    "prompt": "Το λεωφορείο φεύγει στις εννέα και ___ στη Λάρνακα στις δέκα. (φτάνω)",
+    "correct": "φτάνει",
+    "wrong": [
+      "φτάνω",
+      "φτάνετε",
+      "φτάνουμε"
+    ],
+    "acceptedForms": [
+      "φτάνει"
+    ],
+    "fullTranslations": {
+      "ru": "Автобус отправляется в девять и прибывает в Ларнаку в десять.",
+      "en": "The bus leaves at nine and arrives in Larnaca at ten.",
+      "zh": "公交车九点出发，十点到达拉纳卡。",
+      "ar": "تغادر الحافلة في التاسعة وتصل إلى لارنكا في العاشرة.",
+      "es": "El autobús sale a las nueve y llega a Lárnaca a las diez.",
+      "pt": "O autocarro parte às nove e chega a Larnaca às dez."
+    },
+    "fullTips": {
+      "ru": "Φεύγει — отправляется, φτάνει — прибывает. Подлежащее το λεωφορείο — единственное число: φτάνω → φτάνει.",
+      "en": "Φεύγει means departs; φτάνει means arrives. Το λεωφορείο is singular, so φτάνω becomes φτάνει.",
+      "zh": "φεύγει 表示出发，φτάνει 表示到达。主语 το λεωφορείο 是单数，因此 φτάνω 变为 φτάνει。",
+      "ar": "Φεύγει تعني يغادر، وφτάνει تعني يصل. الفاعل το λεωφορείο مفرد، لذلك تصبح φτάνω: φτάνει.",
+      "es": "Φεύγει significa sale; φτάνει, llega. Το λεωφορείο es singular: φτάνω pasa a φτάνει.",
+      "pt": "Φεύγει significa parte; φτάνει, chega. Το λεωφορείο está no singular: φτάνω passa a φτάνει."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm06_9006",
+    "chapter": 6,
+    "page": 76,
+    "prompt": "Εμείς ___ στον σταθμό και μετά πάμε με τα πόδια. (κατεβαίνω)",
+    "correct": "κατεβαίνουμε",
+    "wrong": [
+      "κατεβαίνω",
+      "κατεβαίνετε",
+      "κατεβαίνουν"
+    ],
+    "acceptedForms": [
+      "κατεβαίνουμε"
+    ],
+    "fullTranslations": {
+      "ru": "Мы выходим на станции и затем идём пешком.",
+      "en": "We get off at the station and then walk.",
+      "zh": "我们在车站下车，然后步行。",
+      "ar": "ننزل في المحطة ثم نمشي.",
+      "es": "Bajamos en la estación y después vamos andando.",
+      "pt": "Saímos na estação e depois vamos a pé."
+    },
+    "fullTips": {
+      "ru": "Κατεβαίνω — выходить из транспорта. Εμείς требует -ουμε: κατεβαίνουμε. Место: στη στάση, στον σταθμό.",
+      "en": "Κατεβαίνω means get off a vehicle. Εμείς takes -ουμε: κατεβαίνουμε. Use στη στάση or στον σταθμό for the stop or station.",
+      "zh": "κατεβαίνω 表示下车。εμείς 对应 -ουμε：κατεβαίνουμε。下车地点可用 στη στάση 或 στον σταθμό。",
+      "ar": "Κατεβαίνω تعني النزول من وسيلة النقل. مع εμείς نستخدم -ουμε: κατεβαίνουμε. للمكان نقول στη στάση أو στον σταθμό.",
+      "es": "Κατεβαίνω significa bajar del transporte. Εμείς lleva -ουμε: κατεβαίνουμε. El lugar se indica con στη στάση o στον σταθμό.",
+      "pt": "Κατεβαίνω significa sair do transporte. Εμείς exige -ουμε: κατεβαίνουμε. O local indica-se com στη στάση ou στον σταθμό."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9001",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Εμείς ___ την κουζίνα κάθε Σάββατο. (καθαρίζω)",
+    "correct": "καθαρίζουμε",
+    "wrong": [
+      "καθαρίζω",
+      "καθαρίζετε",
+      "καθαρίζουν"
+    ],
+    "acceptedForms": [
+      "καθαρίζουμε"
+    ],
+    "fullTranslations": {
+      "ru": "Мы убираем кухню каждую субботу.",
+      "en": "We clean the kitchen every Saturday.",
+      "zh": "我们每周六打扫厨房。",
+      "ar": "ننظف المطبخ كل سبت.",
+      "es": "Limpiamos la cocina todos los sábados.",
+      "pt": "Limpamos a cozinha todos os sábados."
+    },
+    "fullTips": {
+      "ru": "Для εμείς в группе Α окончание -ουμε: καθαρίζω → καθαρίζουμε. Сравни: εγώ καθαρίζω, εσείς καθαρίζετε.",
+      "en": "For εμείς, group Α uses -ουμε: καθαρίζω → καθαρίζουμε. Compare εγώ καθαρίζω and εσείς καθαρίζετε.",
+      "zh": "Α 组动词的 εμείς 形式以 -ουμε 结尾：καθαρίζω → καθαρίζουμε。对比 εγώ καθαρίζω、εσείς καθαρίζετε。",
+      "ar": "مع εμείς في المجموعة Α نستخدم النهاية -ουμε: καθαρίζω ← καθαρίζουμε. قارن: εγώ καθαρίζω وεσείς καθαρίζετε.",
+      "es": "Con εμείς, el grupo Α usa -ουμε: καθαρίζω → καθαρίζουμε. Compara εγώ καθαρίζω y εσείς καθαρίζετε.",
+      "pt": "Com εμείς, o grupo Α usa -ουμε: καθαρίζω → καθαρίζουμε. Compara εγώ καθαρίζω e εσείς καθαρίζετε."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9002",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Εσείς ___ νωρίς την Παρασκευή; (ξυπνάω)",
+    "correct": "ξυπνάτε",
+    "wrong": [
+      "ξυπνάμε",
+      "ξυπνάς",
+      "ξυπνάνε"
+    ],
+    "acceptedForms": [
+      "ξυπνάτε"
+    ],
+    "fullTranslations": {
+      "ru": "Вы просыпаетесь рано в пятницу?",
+      "en": "Do you wake up early on Friday?",
+      "zh": "你们星期五早起吗？",
+      "ar": "هل تستيقظون باكراً يوم الجمعة؟",
+      "es": "¿Os despertáis temprano el viernes?",
+      "pt": "Acordam cedo na sexta-feira?"
+    },
+    "fullTips": {
+      "ru": "Группа Β1: ξυπνάω → ξυπνάτε для εσείς; περπατάω → περπατάνε / περπατούν для они. Сохраняй ударение.",
+      "en": "Group Β1: ξυπνάω → ξυπνάτε for εσείς; περπατάω → περπατάνε / περπατούν for they. Keep the written accent.",
+      "zh": "Β1 组：ξυπνάω 对应 εσείς 的形式是 ξυπνάτε；περπατάω 的第三人称复数是 περπατάνε / περπατούν。注意重音。",
+      "ar": "المجموعة Β1: تصبح ξυπνάω مع εσείς: ξυπνάτε، وتصبح περπατάω مع هم: περπατάνε أو περπατούν. انتبه للنبر.",
+      "es": "Grupo Β1: ξυπνάω → ξυπνάτε con εσείς; περπατάω → περπατάνε / περπατούν para ellos. Conserva el acento.",
+      "pt": "Grupo Β1: ξυπνάω → ξυπνάτε com εσείς; περπατάω → περπατάνε / περπατούν para eles. Mantém o acento."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9003",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Τα παιδιά ___ μέχρι το σχολείο κάθε πρωί. (περπατάω)",
+    "correct": "περπατάνε",
+    "wrong": [
+      "περπατάμε",
+      "περπατάτε",
+      "περπατάει"
+    ],
+    "acceptedForms": [
+      "περπατάνε",
+      "περπατούν"
+    ],
+    "fullTranslations": {
+      "ru": "Дети каждое утро идут пешком до школы.",
+      "en": "The children walk to school every morning.",
+      "zh": "孩子们每天早上步行去学校。",
+      "ar": "يمشي الأطفال إلى المدرسة كل صباح.",
+      "es": "Los niños van andando al colegio cada mañana.",
+      "pt": "As crianças vão a pé para a escola todas as manhãs."
+    },
+    "fullTips": {
+      "ru": "Группа Β1: ξυπνάω → ξυπνάτε для εσείς; περπατάω → περπατάνε / περπατούν для они. Сохраняй ударение.",
+      "en": "Group Β1: ξυπνάω → ξυπνάτε for εσείς; περπατάω → περπατάνε / περπατούν for they. Keep the written accent.",
+      "zh": "Β1 组：ξυπνάω 对应 εσείς 的形式是 ξυπνάτε；περπατάω 的第三人称复数是 περπατάνε / περπατούν。注意重音。",
+      "ar": "المجموعة Β1: تصبح ξυπνάω مع εσείς: ξυπνάτε، وتصبح περπατάω مع هم: περπατάνε أو περπατούν. انتبه للنبر.",
+      "es": "Grupo Β1: ξυπνάω → ξυπνάτε con εσείς; περπατάω → περπατάνε / περπατούν para ellos. Conserva el acento.",
+      "pt": "Grupo Β1: ξυπνάω → ξυπνάτε com εσείς; περπατάω → περπατάνε / περπατούν para eles. Mantém o acento."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9004",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Πόσον καιρό είσαι εδώ; Είμαι εδώ έναν ___. (χρόνος)",
+    "correct": "χρόνο",
+    "wrong": [
+      "χρόνος",
+      "χρόνια",
+      "χρόνους"
+    ],
+    "acceptedForms": [
+      "χρόνο"
+    ],
+    "fullTranslations": {
+      "ru": "Как долго ты здесь? Я здесь один год.",
+      "en": "How long have you been here? I have been here for one year.",
+      "zh": "你来这里多久了？我在这里一年了。",
+      "ar": "منذ متى وأنت هنا؟ أنا هنا منذ سنة.",
+      "es": "¿Cuánto tiempo llevas aquí? Llevo aquí un año.",
+      "pt": "Há quanto tempo estás aqui? Estou aqui há um ano."
+    },
+    "fullTips": {
+      "ru": "Πόσον καιρό — «как долго» (например, месяцы и годы); πόση ώρα — длительность в часах/минутах. Έναν χρόνο: χρόνος мужского рода, длительность выражена винительным.",
+      "en": "Πόσον καιρό asks how long, often months or years; πόση ώρα asks a duration in hours or minutes. Έναν χρόνο uses masculine accusative to express duration.",
+      "zh": "πόσον καιρό 询问较长的时间，例如月或年；πόση ώρα 常问小时或分钟。έναν χρόνο 用阳性宾格表示持续时间。",
+      "ar": "Πόσον καιρό يسأل عن مدة مثل الشهور أو السنوات؛ وπόση ώρα عن مدة بالساعات أو الدقائق. έναν χρόνο مذكر منصوب للدلالة على المدة.",
+      "es": "Πόσον καιρό pregunta por una duración, a menudo meses o años; πόση ώρα, por horas o minutos. Έναν χρόνο usa el acusativo masculino para expresar duración.",
+      "pt": "Πόσον καιρό pergunta uma duração, muitas vezes em meses ou anos; πόση ώρα, em horas ou minutos. Έναν χρόνο usa o acusativo masculino para indicar duração."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9005",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "___ ώρα διαρκεί η διαδρομή; Μία ώρα.",
+    "correct": "Πόση",
+    "wrong": [
+      "Πόσος",
+      "Πόσον",
+      "Πόσα"
+    ],
+    "acceptedForms": [
+      "Πόση",
+      "πόση"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько времени длится поездка? Один час.",
+      "en": "How long does the journey take? One hour.",
+      "zh": "路程需要多久？一个小时。",
+      "ar": "كم تستغرق الرحلة؟ ساعة واحدة.",
+      "es": "¿Cuánto dura el trayecto? Una hora.",
+      "pt": "Quanto tempo demora a viagem? Uma hora."
+    },
+    "fullTips": {
+      "ru": "Πόσον καιρό — «как долго» (например, месяцы и годы); πόση ώρα — длительность в часах/минутах. Έναν χρόνο: χρόνος мужского рода, длительность выражена винительным.",
+      "en": "Πόσον καιρό asks how long, often months or years; πόση ώρα asks a duration in hours or minutes. Έναν χρόνο uses masculine accusative to express duration.",
+      "zh": "πόσον καιρό 询问较长的时间，例如月或年；πόση ώρα 常问小时或分钟。έναν χρόνο 用阳性宾格表示持续时间。",
+      "ar": "Πόσον καιρό يسأل عن مدة مثل الشهور أو السنوات؛ وπόση ώρα عن مدة بالساعات أو الدقائق. έναν χρόνο مذكر منصوب للدلالة على المدة.",
+      "es": "Πόσον καιρό pregunta por una duración, a menudo meses o años; πόση ώρα, por horas o minutos. Έναν χρόνο usa el acusativo masculino para expresar duración.",
+      "pt": "Πόσον καιρό pergunta uma duração, muitas vezes em meses ou anos; πόση ώρα, em horas ou minutos. Έναν χρόνο usa o acusativo masculino para indicar duração."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9006",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Η συνάντηση είναι ___ μία το μεσημέρι.",
+    "correct": "στη",
+    "wrong": [
+      "στις",
+      "στο",
+      "στον"
+    ],
+    "acceptedForms": [
+      "στη",
+      "στην"
+    ],
+    "fullTranslations": {
+      "ru": "Встреча в час дня.",
+      "en": "The meeting is at one in the afternoon.",
+      "zh": "见面时间是下午一点。",
+      "ar": "الموعد في الواحدة ظهراً.",
+      "es": "La cita es a la una de la tarde.",
+      "pt": "O encontro é à uma da tarde."
+    },
+    "fullTips": {
+      "ru": "Время: στη μία, но στις δύο/τρεις/τέσσερις. Και μισή — половина часа; παρά τέταρτο — без четверти. В 02:45 говорим στις τρεις παρά τέταρτο.",
+      "en": "Use στη μία for one o'clock but στις δύο/τρεις/τέσσερις for other hours. Και μισή means half past; παρά τέταρτο means quarter to. 02:45 is στις τρεις παρά τέταρτο.",
+      "zh": "一点用 στη μία，其他钟点如 δύο/τρεις/τέσσερις 用 στις。και μισή 表示半点，παρά τέταρτο 表示差一刻。02:45 是 στις τρεις παρά τέταρτο。",
+      "ar": "نقول στη μία للساعة الواحدة، لكن στις δύο/τρεις/τέσσερις للساعات الأخرى. και μισή تعني والنصف، وπαρά τέταρτο تعني إلا ربعاً. 02:45 هي στις τρεις παρά τέταρτο.",
+      "es": "Se dice στη μία, pero στις δύο/τρεις/τέσσερις. Και μισή es «y media»; παρά τέταρτο, «menos cuarto». 02:45 es στις τρεις παρά τέταρτο.",
+      "pt": "Diz-se στη μία, mas στις δύο/τρεις/τέσσερις. Και μισή é «e meia»; παρά τέταρτο, «menos um quarto». 02:45 é στις τρεις παρά τέταρτο."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9007",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "02:45 · Το μάθημα αρχίζει στις τρεις ___ τέταρτο.",
+    "correct": "παρά",
+    "wrong": [
+      "και",
+      "από",
+      "μέχρι"
+    ],
+    "acceptedForms": [
+      "παρά"
+    ],
+    "fullTranslations": {
+      "ru": "02:45 — занятие начинается без четверти три.",
+      "en": "02:45 — the lesson starts at quarter to three.",
+      "zh": "02:45——课在差一刻三点开始。",
+      "ar": "02:45 — يبدأ الدرس في الثالثة إلا ربعاً.",
+      "es": "02:45: la clase empieza a las tres menos cuarto.",
+      "pt": "02:45: a aula começa às três menos um quarto."
+    },
+    "fullTips": {
+      "ru": "Время: στη μία, но στις δύο/τρεις/τέσσερις. Και μισή — половина часа; παρά τέταρτο — без четверти. В 02:45 говорим στις τρεις παρά τέταρτο.",
+      "en": "Use στη μία for one o'clock but στις δύο/τρεις/τέσσερις for other hours. Και μισή means half past; παρά τέταρτο means quarter to. 02:45 is στις τρεις παρά τέταρτο.",
+      "zh": "一点用 στη μία，其他钟点如 δύο/τρεις/τέσσερις 用 στις。και μισή 表示半点，παρά τέταρτο 表示差一刻。02:45 是 στις τρεις παρά τέταρτο。",
+      "ar": "نقول στη μία للساعة الواحدة، لكن στις δύο/τρεις/τέσσερις للساعات الأخرى. και μισή تعني والنصف، وπαρά τέταρτο تعني إلا ربعاً. 02:45 هي στις τρεις παρά τέταρτο.",
+      "es": "Se dice στη μία, pero στις δύο/τρεις/τέσσερις. Και μισή es «y media»; παρά τέταρτο, «menos cuarto». 02:45 es στις τρεις παρά τέταρτο.",
+      "pt": "Diz-se στη μία, mas στις δύο/τρεις/τέσσερις. Και μισή é «e meia»; παρά τέταρτο, «menos um quarto». 02:45 é στις τρεις παρά τέταρτο."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9008",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "04:30 · Το λεωφορείο φεύγει στις τέσσερις και ___.",
+    "correct": "μισή",
+    "wrong": [
+      "μισό",
+      "μισός",
+      "μισές"
+    ],
+    "acceptedForms": [
+      "μισή"
+    ],
+    "fullTranslations": {
+      "ru": "04:30 — автобус отправляется в половине пятого.",
+      "en": "04:30 — the bus leaves at half past four.",
+      "zh": "04:30——公交车四点半出发。",
+      "ar": "04:30 — تغادر الحافلة في الرابعة والنصف.",
+      "es": "04:30: el autobús sale a las cuatro y media.",
+      "pt": "04:30: o autocarro parte às quatro e meia."
+    },
+    "fullTips": {
+      "ru": "Время: στη μία, но στις δύο/τρεις/τέσσερις. Και μισή — половина часа; παρά τέταρτο — без четверти. В 02:45 говорим στις τρεις παρά τέταρτο.",
+      "en": "Use στη μία for one o'clock but στις δύο/τρεις/τέσσερις for other hours. Και μισή means half past; παρά τέταρτο means quarter to. 02:45 is στις τρεις παρά τέταρτο.",
+      "zh": "一点用 στη μία，其他钟点如 δύο/τρεις/τέσσερις 用 στις。και μισή 表示半点，παρά τέταρτο 表示差一刻。02:45 是 στις τρεις παρά τέταρτο。",
+      "ar": "نقول στη μία للساعة الواحدة، لكن στις δύο/τρεις/τέσσερις للساعات الأخرى. και μισή تعني والنصف، وπαρά τέταρτο تعني إلا ربعاً. 02:45 هي στις τρεις παρά τέταρτο.",
+      "es": "Se dice στη μία, pero στις δύο/τρεις/τέσσερις. Και μισή es «y media»; παρά τέταρτο, «menos cuarto». 02:45 es στις τρεις παρά τέταρτο.",
+      "pt": "Diz-se στη μία, mas στις δύο/τρεις/τέσσερις. Και μισή é «e meia»; παρά τέταρτο, «menos um quarto». 02:45 é στις τρεις παρά τέταρτο."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9009",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Τι λες, πάμε ___ καφέ μετά το μάθημα;",
+    "correct": "για",
+    "wrong": [
+      "από",
+      "μέχρι",
+      "κατά"
+    ],
+    "acceptedForms": [
+      "για"
+    ],
+    "fullTranslations": {
+      "ru": "Как думаешь, пойдём на кофе после занятия?",
+      "en": "What do you think: shall we go for coffee after the lesson?",
+      "zh": "你觉得下课后一起去喝咖啡怎么样？",
+      "ar": "ما رأيك أن نذهب لشرب القهوة بعد الدرس؟",
+      "es": "¿Qué te parece si vamos a tomar café después de clase?",
+      "pt": "Que achas de irmos tomar café depois da aula?"
+    },
+    "fullTips": {
+      "ru": "Πάμε για καφέ — «пойдём на кофе». При отказе можно сказать δεν μπορώ и назвать причину; затем предложить другой день и время.",
+      "en": "Πάμε για καφέ means let's go for coffee. To decline, use δεν μπορώ and give a reason; then suggest another day and time.",
+      "zh": "πάμε για καφέ 表示一起去喝咖啡。拒绝时可说 δεν μπορώ 并给出理由，然后提出另一个日期和时间。",
+      "ar": "Πάμε για καφέ تعني لنذهب لشرب القهوة. للاعتذار قل δεν μπορώ واذكر السبب، ثم اقترح يوماً ووقتاً آخر.",
+      "es": "Πάμε για καφέ significa vamos a tomar café. Para rechazar, usa δεν μπορώ y da una razón; después propone otro día y otra hora.",
+      "pt": "Πάμε για καφέ significa vamos tomar café. Para recusar, usa δεν μπορώ e dá uma razão; depois propõe outro dia e outra hora."
+    },
+    "instructions": {
+      "ru": "Предложи пойти выпить кофе. Вставь предлог.",
+      "en": "Suggest going out to drink coffee. Insert the preposition.",
+      "zh": "提议出去喝咖啡，填入介词。",
+      "ar": "اقترح الخروج لشرب القهوة. أدخل حرف الجر.",
+      "es": "Propón salir a tomar café. Inserta la preposición.",
+      "pt": "Propõe sair para tomar café. Insere a preposição."
+    }
+  },
+  {
+    "id": "cm07_9010",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Ωραία ιδέα, αλλά δεν ___ σήμερα. Έχουμε δουλειά. (μπορώ)",
+    "correct": "μπορούμε",
+    "wrong": [
+      "μπορώ",
+      "μπορείτε",
+      "μπορούν"
+    ],
+    "acceptedForms": [
+      "μπορούμε"
+    ],
+    "fullTranslations": {
+      "ru": "Хорошая идея, но сегодня мы не можем. У нас работа.",
+      "en": "Good idea, but we cannot today. We have work.",
+      "zh": "好主意，但我们今天不行。我们有工作。",
+      "ar": "فكرة جميلة، لكن لا نستطيع اليوم. لدينا عمل.",
+      "es": "Buena idea, pero hoy no podemos. Tenemos trabajo.",
+      "pt": "Boa ideia, mas hoje não podemos. Temos trabalho."
+    },
+    "fullTips": {
+      "ru": "Έχουμε δουλειά — «у нас работа», поэтому речь о нас: εμείς. Для εμείς глагол μπορώ принимает форму μπορούμε: «мы можем». Δεν μπορούμε — «мы не можем»; окончание -ούμε показывает первое лицо множественного числа.",
+      "en": "Έχουμε δουλειά means “we have work”, so the subject is εμείς (we). With εμείς, μπορώ becomes μπορούμε: “we can”. Δεν μπορούμε means “we cannot”; -ούμε marks the first-person plural.",
+      "zh": "Έχουμε δουλειά 意为“我们有工作”，所以主语是 εμείς（我们）。μπορώ 与 εμείς 搭配时变为 μπορούμε，表示“我们能”。Δεν μπορούμε 表示“我们不能”；词尾 -ούμε 标记第一人称复数。",
+      "ar": "تعني Έχουμε δουλειά «لدينا عمل»، لذا فالفاعل هو εμείς (نحن). مع εμείς تتحول μπορώ إلى μπορούμε أي «نستطيع». وتعني Δεν μπορούμε «لا نستطيع»؛ وتدل النهاية -ούμε على المتكلم الجمع.",
+      "es": "Έχουμε δουλειά significa «tenemos trabajo», así que el sujeto es εμείς (nosotros). Con εμείς, μπορώ pasa a μπορούμε: «podemos». Δεν μπορούμε significa «no podemos»; -ούμε indica la primera persona del plural.",
+      "pt": "Έχουμε δουλειά significa «temos trabalho», por isso o sujeito é εμείς (nós). Com εμείς, μπορώ passa a μπορούμε: «podemos». Δεν μπορούμε significa «não podemos»; -ούμε indica a primeira pessoa do plural."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9001",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "___ κιμά θέλετε για το φαγητό; (πόσος)",
+    "correct": "Πόσον",
+    "wrong": [
+      "Πόση",
+      "Πόσους",
+      "Πόσα"
+    ],
+    "acceptedForms": [
+      "Πόσον",
+      "Πόσο",
+      "πόσον",
+      "πόσο"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько фарша вы хотите для блюда?",
+      "en": "How much minced meat would you like for the meal?",
+      "zh": "做这道菜您要多少肉末？",
+      "ar": "كم تريدون من اللحم المفروم للطعام؟",
+      "es": "¿Cuánta carne picada quiere para la comida?",
+      "pt": "Quanto de carne picada deseja para a refeição?"
+    },
+    "fullTips": {
+      "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+      "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+      "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9002",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "___ ζάχαρη βάζετε στον καφέ; (πόσος)",
+    "correct": "Πόση",
+    "wrong": [
+      "Πόσον",
+      "Πόσες",
+      "Πόσα"
+    ],
+    "acceptedForms": [
+      "Πόση"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько сахара вы кладёте в кофе?",
+      "en": "How much sugar do you put in the coffee?",
+      "zh": "您在咖啡里放多少糖？",
+      "ar": "كم تضعون من السكر في القهوة؟",
+      "es": "¿Cuánto azúcar pone en el café?",
+      "pt": "Quanto açúcar põe no café?"
+    },
+    "fullTips": {
+      "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+      "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+      "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9003",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "___ τυρί θέλετε για τα σάντουιτς; (πόσος)",
+    "correct": "Πόσο",
+    "wrong": [
+      "Πόση",
+      "Πόσους",
+      "Πόσα"
+    ],
+    "acceptedForms": [
+      "Πόσο"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько сыра вы хотите для сэндвичей?",
+      "en": "How much cheese would you like for the sandwiches?",
+      "zh": "做三明治您要多少奶酪？",
+      "ar": "كم تريدون من الجبن للشطائر؟",
+      "es": "¿Cuánto queso quiere para los sándwiches?",
+      "pt": "Quanto queijo deseja para as sandes?"
+    },
+    "fullTips": {
+      "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+      "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+      "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9004",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "___ χυμούς αγοράζετε για τα παιδιά; (πόσος)",
+    "correct": "Πόσους",
+    "wrong": [
+      "Πόσες",
+      "Πόσα",
+      "Πόσον"
+    ],
+    "acceptedForms": [
+      "Πόσους"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько соков вы покупаете для детей?",
+      "en": "How many juices are you buying for the children?",
+      "zh": "您给孩子们买几份果汁？",
+      "ar": "كم علبة عصير تشترون للأطفال؟",
+      "es": "¿Cuántos zumos compra para los niños?",
+      "pt": "Quantos sumos compra para as crianças?"
+    },
+    "fullTips": {
+      "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+      "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+      "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9005",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "___ μπίρες θέλετε για το τραπέζι; (πόσος)",
+    "correct": "Πόσες",
+    "wrong": [
+      "Πόσους",
+      "Πόσα",
+      "Πόση"
+    ],
+    "acceptedForms": [
+      "Πόσες"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько порций пива вы хотите к столу?",
+      "en": "How many beers would you like for the table?",
+      "zh": "这一桌要几份啤酒？",
+      "ar": "كم زجاجة بيرة تريدون للمائدة؟",
+      "es": "¿Cuántas cervezas quiere para la mesa?",
+      "pt": "Quantas cervejas deseja para a mesa?"
+    },
+    "fullTips": {
+      "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+      "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+      "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9006",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "___ πορτοκάλια έχει αυτή η σακούλα; (πόσος)",
+    "correct": "Πόσα",
+    "wrong": [
+      "Πόσες",
+      "Πόσους",
+      "Πόσο"
+    ],
+    "acceptedForms": [
+      "Πόσα"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько апельсинов в этом пакете?",
+      "en": "How many oranges does this bag contain?",
+      "zh": "这个袋子里有几个橙子？",
+      "ar": "كم برتقالة في هذا الكيس؟",
+      "es": "¿Cuántas naranjas contiene esta bolsa?",
+      "pt": "Quantas laranjas contém este saco?"
+    },
+    "fullTips": {
+      "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+      "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+      "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+      "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9007",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Θα ήθελα ___ καφέ και ένα νερό. (ένας)",
+    "correct": "έναν",
+    "wrong": [
+      "ένας",
+      "μία",
+      "ένα"
+    ],
+    "acceptedForms": [
+      "έναν"
+    ],
+    "fullTranslations": {
+      "ru": "Я хотел(а) бы кофе и воду.",
+      "en": "I would like a coffee and a water.",
+      "zh": "我想要一杯咖啡和一份水。",
+      "ar": "أود قهوة وماءً.",
+      "es": "Quisiera un café y un agua.",
+      "pt": "Gostaria de um café e uma água."
+    },
+    "fullTips": {
+      "ru": "После Θα ήθελα товар — дополнение: мужской род έναν καφέ, женский μία/μια σοκολάτα, средний ένα παγωτό. Θα ήθελα здесь готовая вежливая формула «я хотел(а) бы».",
+      "en": "After Θα ήθελα the item is the object: masculine έναν καφέ, feminine μία/μια σοκολάτα, neuter ένα παγωτό. Θα ήθελα is the fixed polite expression I would like.",
+      "zh": "Θα ήθελα 后的商品是宾语：阳性 έναν καφέ，阴性 μία/μια σοκολάτα，中性 ένα παγωτό。Θα ήθελα 是「我想要」的固定礼貌表达。",
+      "ar": "بعد Θα ήθελα تكون السلعة مفعولاً به: للمذكر έναν καφέ، وللمؤنث μία/μια σοκολάτα، وللمحايد ένα παγωτό. Θα ήθελα عبارة مهذبة ثابتة بمعنى أودّ.",
+      "es": "Después de Θα ήθελα, el producto es objeto: masculino έναν καφέ, femenino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα es la fórmula cortés fija «me gustaría».",
+      "pt": "Depois de Θα ήθελα, o produto é objeto: masculino έναν καφέ, feminino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα é a fórmula de cortesia fixa «gostaria de»."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9008",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Θα ήθελα ___ σοκολάτα και ένα νερό. (ένας)",
+    "correct": "μία",
+    "wrong": [
+      "έναν",
+      "ένας",
+      "ένα"
+    ],
+    "acceptedForms": [
+      "μία",
+      "μια"
+    ],
+    "fullTranslations": {
+      "ru": "Я хотел(а) бы шоколадку и воду.",
+      "en": "I would like a chocolate bar and a water.",
+      "zh": "我想要一块巧克力和一份水。",
+      "ar": "أود لوح شوكولاتة وماءً.",
+      "es": "Quisiera una chocolatina y un agua.",
+      "pt": "Gostaria de uma barra de chocolate e uma água."
+    },
+    "fullTips": {
+      "ru": "После Θα ήθελα товар — дополнение: мужской род έναν καφέ, женский μία/μια σοκολάτα, средний ένα παγωτό. Θα ήθελα здесь готовая вежливая формула «я хотел(а) бы».",
+      "en": "After Θα ήθελα the item is the object: masculine έναν καφέ, feminine μία/μια σοκολάτα, neuter ένα παγωτό. Θα ήθελα is the fixed polite expression I would like.",
+      "zh": "Θα ήθελα 后的商品是宾语：阳性 έναν καφέ，阴性 μία/μια σοκολάτα，中性 ένα παγωτό。Θα ήθελα 是「我想要」的固定礼貌表达。",
+      "ar": "بعد Θα ήθελα تكون السلعة مفعولاً به: للمذكر έναν καφέ، وللمؤنث μία/μια σοκολάτα، وللمحايد ένα παγωτό. Θα ήθελα عبارة مهذبة ثابتة بمعنى أودّ.",
+      "es": "Después de Θα ήθελα, el producto es objeto: masculino έναν καφέ, femenino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα es la fórmula cortés fija «me gustaría».",
+      "pt": "Depois de Θα ήθελα, o produto é objeto: masculino έναν καφέ, feminino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα é a fórmula de cortesia fixa «gostaria de»."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9009",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Θα ήθελα ___ παγωτό και έναν καφέ. (ένας)",
+    "correct": "ένα",
+    "wrong": [
+      "έναν",
+      "ένας",
+      "μία"
+    ],
+    "acceptedForms": [
+      "ένα"
+    ],
+    "fullTranslations": {
+      "ru": "Я хотел(а) бы мороженое и кофе.",
+      "en": "I would like an ice cream and a coffee.",
+      "zh": "我想要一份冰淇淋和一杯咖啡。",
+      "ar": "أود مثلجات وقهوة.",
+      "es": "Quisiera un helado y un café.",
+      "pt": "Gostaria de um gelado e um café."
+    },
+    "fullTips": {
+      "ru": "После Θα ήθελα товар — дополнение: мужской род έναν καφέ, женский μία/μια σοκολάτα, средний ένα παγωτό. Θα ήθελα здесь готовая вежливая формула «я хотел(а) бы».",
+      "en": "After Θα ήθελα the item is the object: masculine έναν καφέ, feminine μία/μια σοκολάτα, neuter ένα παγωτό. Θα ήθελα is the fixed polite expression I would like.",
+      "zh": "Θα ήθελα 后的商品是宾语：阳性 έναν καφέ，阴性 μία/μια σοκολάτα，中性 ένα παγωτό。Θα ήθελα 是「我想要」的固定礼貌表达。",
+      "ar": "بعد Θα ήθελα تكون السلعة مفعولاً به: للمذكر έναν καφέ، وللمؤنث μία/μια σοκολάτα، وللمحايد ένα παγωτό. Θα ήθελα عبارة مهذبة ثابتة بمعنى أودّ.",
+      "es": "Después de Θα ήθελα, el producto es objeto: masculino έναν καφέ, femenino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα es la fórmula cortés fija «me gustaría».",
+      "pt": "Depois de Θα ήθελα, o produto é objeto: masculino έναν καφέ, feminino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα é a fórmula de cortesia fixa «gostaria de»."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9010",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Θέλω ___ χυμούς για το πικνίκ. (3)",
+    "correct": "τρεις",
+    "wrong": [
+      "τρία",
+      "τρίτος",
+      "τρίτη"
+    ],
+    "acceptedForms": [
+      "τρεις"
+    ],
+    "fullTranslations": {
+      "ru": "Я хочу три сока для пикника.",
+      "en": "I want three juices for the picnic.",
+      "zh": "我想要三份果汁带去野餐。",
+      "ar": "أريد ثلاثة عصائر للنزهة.",
+      "es": "Quiero tres zumos para el pícnic.",
+      "pt": "Quero três sumos para o piquenique."
+    },
+    "fullTips": {
+      "ru": "Три/четыре: τρεις/τέσσερις с мужским и женским родом, τρία/τέσσερα со средним. Поэтому τρεις χυμούς, но τέσσερα παγωτά.",
+      "en": "Three/four are τρεις/τέσσερις with masculine and feminine nouns, τρία/τέσσερα with neuter nouns: τρεις χυμούς but τέσσερα παγωτά.",
+      "zh": "三、四与阳性或阴性名词搭配用 τρεις/τέσσερις，与中性名词搭配用 τρία/τέσσερα：τρεις χυμούς，但 τέσσερα παγωτά。",
+      "ar": "ثلاثة وأربعة هما τρεις/τέσσερις للمذكر والمؤنث، وτρία/τέσσερα للمحايد: τρεις χυμούς لكن τέσσερα παγωτά.",
+      "es": "Tres/cuatro son τρεις/τέσσερις con masculino y femenino, τρία/τέσσερα con neutro: τρεις χυμούς, pero τέσσερα παγωτά.",
+      "pt": "Três/quatro são τρεις/τέσσερις com masculino e feminino, τρία/τέσσερα com neutro: τρεις χυμούς, mas τέσσερα παγωτά."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9011",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Θέλω ___ παγωτά για τα παιδιά. (4)",
+    "correct": "τέσσερα",
+    "wrong": [
+      "τέσσερις",
+      "τέταρτο",
+      "τέταρτη"
+    ],
+    "acceptedForms": [
+      "τέσσερα"
+    ],
+    "fullTranslations": {
+      "ru": "Я хочу четыре мороженых для детей.",
+      "en": "I want four ice creams for the children.",
+      "zh": "我想给孩子们买四份冰淇淋。",
+      "ar": "أريد أربع قطع مثلجات للأطفال.",
+      "es": "Quiero cuatro helados para los niños.",
+      "pt": "Quero quatro gelados para as crianças."
+    },
+    "fullTips": {
+      "ru": "Три/четыре: τρεις/τέσσερις с мужским и женским родом, τρία/τέσσερα со средним. Поэтому τρεις χυμούς, но τέσσερα παγωτά.",
+      "en": "Three/four are τρεις/τέσσερις with masculine and feminine nouns, τρία/τέσσερα with neuter nouns: τρεις χυμούς but τέσσερα παγωτά.",
+      "zh": "三、四与阳性或阴性名词搭配用 τρεις/τέσσερις，与中性名词搭配用 τρία/τέσσερα：τρεις χυμούς，但 τέσσερα παγωτά。",
+      "ar": "ثلاثة وأربعة هما τρεις/τέσσερις للمذكر والمؤنث، وτρία/τέσσερα للمحايد: τρεις χυμούς لكن τέσσερα παγωτά.",
+      "es": "Tres/cuatro son τρεις/τέσσερις con masculino y femenino, τρία/τέσσερα con neutro: τρεις χυμούς, pero τέσσερα παγωτά.",
+      "pt": "Três/quatro são τρεις/τέσσερις com masculino e feminino, τρία/τέσσερα com neutro: τρεις χυμούς, mas τέσσερα παγωτά."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9012",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Θέλω ___ κιλό τυρί, παρακαλώ. (0,5)",
+    "correct": "μισό",
+    "wrong": [
+      "μισή",
+      "μισός",
+      "μισά"
+    ],
+    "acceptedForms": [
+      "μισό"
+    ],
+    "fullTranslations": {
+      "ru": "Я хочу полкилограмма сыра, пожалуйста.",
+      "en": "I would like half a kilo of cheese, please.",
+      "zh": "请给我半公斤奶酪。",
+      "ar": "أريد نصف كيلو من الجبن، من فضلك.",
+      "es": "Quiero medio kilo de queso, por favor.",
+      "pt": "Quero meio quilo de queijo, por favor."
+    },
+    "fullTips": {
+      "ru": "Μισό κιλό — полкилограмма. Μισό согласуется с το κιλό, средний род. Товар стоит после меры: μισό κιλό τυρί.",
+      "en": "Μισό κιλό means half a kilo. Μισό agrees with neuter το κιλό. The item follows the measure: μισό κιλό τυρί.",
+      "zh": "μισό κιλό 表示半公斤。μισό 与中性 το κιλό 一致，商品放在单位之后：μισό κιλό τυρί。",
+      "ar": "Μισό κιλό تعني نصف كيلو. تتطابق μισό مع الاسم المحايد το κιλό، وتأتي السلعة بعد الكمية: μισό κιλό τυρί.",
+      "es": "Μισό κιλό significa medio kilo. Μισό concuerda con el neutro το κιλό. El producto sigue a la medida: μισό κιλό τυρί.",
+      "pt": "Μισό κιλό significa meio quilo. Μισό concorda com o neutro το κιλό. O produto vem depois da medida: μισό κιλό τυρί."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9013",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Πόσο ___ τα δύο κιλά αχλάδια; (κάνω)",
+    "correct": "κάνουν",
+    "wrong": [
+      "κάνει",
+      "κάνω",
+      "κάνεις"
+    ],
+    "acceptedForms": [
+      "κάνουν"
+    ],
+    "fullTranslations": {
+      "ru": "Сколько стоят два килограмма груш?",
+      "en": "How much do the two kilos of pears cost?",
+      "zh": "这两公斤梨多少钱？",
+      "ar": "كم ثمن كيلوغرامين من الكمثرى؟",
+      "es": "¿Cuánto cuestan los dos kilos de peras?",
+      "pt": "Quanto custam os dois quilos de peras?"
+    },
+    "fullTips": {
+      "ru": "Согласование зависит от количества предметов: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο спрашивает стоимость; πόσα — количество предметов среднего рода.",
+      "en": "Agreement follows the number of items: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο asks the price; πόσα asks how many neuter items.",
+      "zh": "动词与物品的数一致：ένα κιλό κάνει，δύο κιλά κάνουν。πόσο 问价钱，πόσα 问中性物品的数量。",
+      "ar": "يتبع الفعل عدد الأشياء: ένα κιλό κάνει وδύο κιλά κάνουν. Πόσο للسعر وπόσα لعدد الأشياء المحايدة.",
+      "es": "La concordancia depende del número: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο pregunta el precio; πόσα, cuántos objetos neutros.",
+      "pt": "A concordância depende do número: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο pergunta o preço; πόσα, quantos objetos neutros."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm08_9014",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Εμένα ___ βάζετε ένα κιλό ντομάτες, παρακαλώ;",
+    "correct": "μου",
+    "wrong": [
+      "με",
+      "σου",
+      "σας"
+    ],
+    "acceptedForms": [
+      "μου"
+    ],
+    "fullTranslations": {
+      "ru": "Мне положите килограмм помидоров, пожалуйста.",
+      "en": "Could you put in a kilo of tomatoes for me, please?",
+      "zh": "请给我装一公斤西红柿，好吗？",
+      "ar": "هل تضعون لي كيلو من الطماطم، من فضلكم؟",
+      "es": "¿Me pone un kilo de tomates, por favor?",
+      "pt": "Põe-me um quilo de tomates, por favor?"
+    },
+    "fullTips": {
+      "ru": "Μου δίνετε / μου βάζετε — вежливая просьба «дайте / положите мне». Μου указывает получателя; окончание -ετε обращено к собеседнику на «вы».",
+      "en": "Μου δίνετε / μου βάζετε are polite requests: give me / put some in for me. Μου marks the recipient; -ετε is the polite you form.",
+      "zh": "μου δίνετε / μου βάζετε 是礼貌请求：请给我／请给我装一些。μου 表示接受者，-ετε 是礼貌的第二人称形式。",
+      "ar": "Μου δίνετε وμου βάζετε طلبان مهذبان بمعنى أعطني أو ضع لي. Μου تحدد المتلقي، و-ετε صيغة المخاطبة المهذبة.",
+      "es": "Μου δίνετε / μου βάζετε son peticiones corteses: deme / póngame. Μου indica el destinatario; -ετε es la forma de trato cortés.",
+      "pt": "Μου δίνετε / μου βάζετε são pedidos de cortesia: dê-me / ponha-me. Μου indica o destinatário; -ετε é a forma de tratamento de cortesia."
+    },
+    "instructions": {
+      "ru": "Вставь короткое местоимение для «мне».",
+      "en": "Insert the short pronoun meaning to me.",
+      "zh": "填入表示「给我／对我」的简短代词。",
+      "ar": "أدخل الضمير القصير الذي يعني «لي».",
+      "es": "Inserta el pronombre átono que expresa a mí.",
+      "pt": "Insere o pronome átono que exprime a mim."
+    }
+  },
+  {
+    "id": "cm08_9015",
+    "chapter": 8,
+    "page": 101,
+    "prompt": "Δεν πληρώνω με κάρτα. Πληρώνω με ___.",
+    "correct": "μετρητά",
+    "wrong": [
+      "απόδειξη",
+      "ρέστα",
+      "τιμή"
+    ],
+    "acceptedForms": [
+      "μετρητά"
+    ],
+    "fullTranslations": {
+      "ru": "Я плачу не картой. Я плачу наличными.",
+      "en": "I am not paying by card. I am paying in cash.",
+      "zh": "我不用卡付款。我付现金。",
+      "ar": "لا أدفع بالبطاقة. أدفع نقداً.",
+      "es": "No pago con tarjeta. Pago en efectivo.",
+      "pt": "Não pago com cartão. Pago em dinheiro."
+    },
+    "fullTips": {
+      "ru": "Платить картой — με κάρτα, наличными — με μετρητά. Απόδειξη — чек; η απόδειξή σας — ваш чек, с дополнительным ударением перед σας.",
+      "en": "Pay by card is με κάρτα; pay in cash is με μετρητά. Απόδειξη means receipt; η απόδειξή σας means your receipt, with an extra accent before σας.",
+      "zh": "刷卡付款是 με κάρτα，现金付款是 με μετρητά。απόδειξη 是收据；η απόδειξή σας 是您的收据，在 σας 前要加重音。",
+      "ar": "الدفع بالبطاقة هو με κάρτα، والنقد هو με μετρητά. Απόδειξη تعني إيصالاً؛ وη απόδειξή σας تعني إيصالكم، مع نبرة إضافية قبل σας.",
+      "es": "Pagar con tarjeta es με κάρτα; en efectivo, με μετρητά. Απόδειξη significa recibo; η απόδειξή σας es su recibo, con un acento adicional antes de σας.",
+      "pt": "Pagar com cartão é με κάρτα; em dinheiro, με μετρητά. Απόδειξη significa recibo; η απόδειξή σας é o seu recibo, com um acento adicional antes de σας."
+    },
+    "instructions": {
+      "ru": "Назови способ оплаты «наличными». Вставь существительное.",
+      "en": "Name the payment method cash. Insert the noun.",
+      "zh": "表示现金付款，填入名词。",
+      "ar": "اذكر طريقة الدفع نقداً. أدخل الاسم.",
+      "es": "Indica el pago en efectivo. Inserta el sustantivo.",
+      "pt": "Indica o pagamento em dinheiro. Insere o nome."
+    }
+  },
+  {
+    "id": "cm09_9001",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Προτιμώ ___ τον υπολογιστή εδώ, όχι εκείνον. (αυτός)",
+    "correct": "αυτόν",
+    "wrong": [
+      "αυτός",
+      "αυτή",
+      "αυτό"
+    ],
+    "acceptedForms": [
+      "αυτόν"
+    ],
+    "fullTranslations": {
+      "ru": "Я предпочитаю этот компьютер здесь, а не тот.",
+      "en": "I prefer this computer here, not that one.",
+      "zh": "我更喜欢这里这台电脑，不是那台。",
+      "ar": "أفضل هذا الحاسوب هنا، لا ذاك.",
+      "es": "Prefiero este ordenador de aquí, no aquel.",
+      "pt": "Prefiro este computador aqui, não aquele."
+    },
+    "fullTips": {
+      "ru": "Когда выбираем предмет, он дополнение: προτιμώ αυτόν τον υπολογιστή. Когда описываем его, он подлежащее: αυτός ο υπολογιστής είναι ακριβός.",
+      "en": "When choosing an item it is the object: προτιμώ αυτόν τον υπολογιστή. When describing it, it is the subject: αυτός ο υπολογιστής είναι ακριβός.",
+      "zh": "选择物品时，物品是宾语：προτιμώ αυτόν τον υπολογιστή。描述物品时，物品是主语：αυτός ο υπολογιστής είναι ακριβός。",
+      "ar": "عند اختيار الشيء يكون مفعولاً به: προτιμώ αυτόν τον υπολογιστή. وعند وصفه يكون فاعلاً: αυτός ο υπολογιστής είναι ακριβός.",
+      "es": "Al elegir un objeto, va en acusativo: προτιμώ αυτόν τον υπολογιστή. Al describirlo es sujeto: αυτός ο υπολογιστής είναι ακριβός.",
+      "pt": "Ao escolher um objeto, usa-se o acusativo: προτιμώ αυτόν τον υπολογιστή. Ao descrevê-lo, é sujeito: αυτός ο υπολογιστής είναι ακριβός."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9002",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "___ ο υπολογιστής εδώ είναι ακριβός. (αυτός)",
+    "correct": "Αυτός",
+    "wrong": [
+      "Αυτόν",
+      "Αυτή",
+      "Αυτό"
+    ],
+    "acceptedForms": [
+      "Αυτός"
+    ],
+    "fullTranslations": {
+      "ru": "Этот компьютер здесь дорогой.",
+      "en": "This computer here is expensive.",
+      "zh": "这里这台电脑很贵。",
+      "ar": "هذا الحاسوب هنا غالٍ.",
+      "es": "Este ordenador de aquí es caro.",
+      "pt": "Este computador aqui é caro."
+    },
+    "fullTips": {
+      "ru": "Когда выбираем предмет, он дополнение: προτιμώ αυτόν τον υπολογιστή. Когда описываем его, он подлежащее: αυτός ο υπολογιστής είναι ακριβός.",
+      "en": "When choosing an item it is the object: προτιμώ αυτόν τον υπολογιστή. When describing it, it is the subject: αυτός ο υπολογιστής είναι ακριβός.",
+      "zh": "选择物品时，物品是宾语：προτιμώ αυτόν τον υπολογιστή。描述物品时，物品是主语：αυτός ο υπολογιστής είναι ακριβός。",
+      "ar": "عند اختيار الشيء يكون مفعولاً به: προτιμώ αυτόν τον υπολογιστή. وعند وصفه يكون فاعلاً: αυτός ο υπολογιστής είναι ακριβός.",
+      "es": "Al elegir un objeto, va en acusativo: προτιμώ αυτόν τον υπολογιστή. Al describirlo es sujeto: αυτός ο υπολογιστής είναι ακριβός.",
+      "pt": "Ao escolher um objeto, usa-se o acusativo: προτιμώ αυτόν τον υπολογιστή. Ao descrevê-lo, é sujeito: αυτός ο υπολογιστής είναι ακριβός."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9003",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Θέλετε τον υπολογιστή; Ναι, ___ θέλω σε μαύρο χρώμα.",
+    "correct": "τον",
+    "wrong": [
+      "την",
+      "το",
+      "του"
+    ],
+    "acceptedForms": [
+      "τον"
+    ],
+    "fullTranslations": {
+      "ru": "Вы хотите этот компьютер? Да, я хочу его в чёрном цвете.",
+      "en": "Do you want the computer? Yes, I want it in black.",
+      "zh": "您想要这台电脑吗？是的，我想要黑色的。",
+      "ar": "هل تريدون الحاسوب؟ نعم، أريده باللون الأسود.",
+      "es": "¿Quiere el ordenador? Sí, lo quiero en negro.",
+      "pt": "Quer o computador? Sim, quero-o em preto."
+    },
+    "fullTips": {
+      "ru": "Τον/την/το перед глаголом заменяют уже названный предмет: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Это дополнение, а не артикль перед существительным.",
+      "en": "Τον/την/το before the verb replace an item already mentioned: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. They are object pronouns here, not articles before nouns.",
+      "zh": "动词前的 τον/την/το 代替前面提过的物品：τον υπολογιστή → τον，την τσάντα → την，το πουκάμισο → το。这里它们是宾语代词，不是名词前的冠词。",
+      "ar": "تحلّ τον/την/το قبل الفعل محل شيء سبق ذكره: τον υπολογιστή ← τον وτην τσάντα ← την وτο πουκάμισο ← το. هي هنا ضمائر مفعول به وليست أدوات تعريف قبل الاسم.",
+      "es": "Τον/την/το delante del verbo sustituyen algo ya mencionado: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aquí son pronombres de objeto, no artículos.",
+      "pt": "Τον/την/το antes do verbo substituem algo já referido: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aqui são pronomes de objeto, não artigos."
+    },
+    "instructions": {
+      "ru": "Замени уже названный предмет коротким местоимением дополнения.",
+      "en": "Replace the item already mentioned with a short object pronoun.",
+      "zh": "用简短的宾语代词替代已提及的物品。",
+      "ar": "استبدل الشيء المذكور سابقاً بضمير مفعول به قصير.",
+      "es": "Sustituye el objeto ya mencionado por un pronombre átono de objeto.",
+      "pt": "Substitui o objeto já referido por um pronome átono de objeto."
+    }
+  },
+  {
+    "id": "cm09_9004",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Θέλετε την τσάντα; Ναι, ___ θέλω σε κόκκινο χρώμα.",
+    "correct": "την",
+    "wrong": [
+      "τον",
+      "το",
+      "της"
+    ],
+    "acceptedForms": [
+      "την",
+      "τη"
+    ],
+    "fullTranslations": {
+      "ru": "Вы хотите сумку? Да, я хочу её в красном цвете.",
+      "en": "Do you want the bag? Yes, I want it in red.",
+      "zh": "您想要这个包吗？是的，我想要红色的。",
+      "ar": "هل تريدون الحقيبة؟ نعم، أريدها باللون الأحمر.",
+      "es": "¿Quiere el bolso? Sí, lo quiero en rojo.",
+      "pt": "Quer a mala? Sim, quero-a em vermelho."
+    },
+    "fullTips": {
+      "ru": "Τον/την/το перед глаголом заменяют уже названный предмет: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Это дополнение, а не артикль перед существительным.",
+      "en": "Τον/την/το before the verb replace an item already mentioned: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. They are object pronouns here, not articles before nouns.",
+      "zh": "动词前的 τον/την/το 代替前面提过的物品：τον υπολογιστή → τον，την τσάντα → την，το πουκάμισο → το。这里它们是宾语代词，不是名词前的冠词。",
+      "ar": "تحلّ τον/την/το قبل الفعل محل شيء سبق ذكره: τον υπολογιστή ← τον وτην τσάντα ← την وτο πουκάμισο ← το. هي هنا ضمائر مفعول به وليست أدوات تعريف قبل الاسم.",
+      "es": "Τον/την/το delante del verbo sustituyen algo ya mencionado: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aquí son pronombres de objeto, no artículos.",
+      "pt": "Τον/την/το antes do verbo substituem algo já referido: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aqui são pronomes de objeto, não artigos."
+    },
+    "instructions": {
+      "ru": "Замени уже названный предмет коротким местоимением дополнения.",
+      "en": "Replace the item already mentioned with a short object pronoun.",
+      "zh": "用简短的宾语代词替代已提及的物品。",
+      "ar": "استبدل الشيء المذكور سابقاً بضمير مفعول به قصير.",
+      "es": "Sustituye el objeto ya mencionado por un pronombre átono de objeto.",
+      "pt": "Substitui o objeto já referido por um pronome átono de objeto."
+    }
+  },
+  {
+    "id": "cm09_9005",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Θέλετε το πουκάμισο; Ναι, ___ θέλω σε άσπρο χρώμα.",
+    "correct": "το",
+    "wrong": [
+      "τον",
+      "την",
+      "του"
+    ],
+    "acceptedForms": [
+      "το"
+    ],
+    "fullTranslations": {
+      "ru": "Вы хотите рубашку? Да, я хочу её в белом цвете.",
+      "en": "Do you want the shirt? Yes, I want it in white.",
+      "zh": "您想要这件衬衫吗？是的，我想要白色的。",
+      "ar": "هل تريدون القميص؟ نعم، أريده باللون الأبيض.",
+      "es": "¿Quiere la camisa? Sí, la quiero en blanco.",
+      "pt": "Quer a camisa? Sim, quero-a em branco."
+    },
+    "fullTips": {
+      "ru": "Τον/την/το перед глаголом заменяют уже названный предмет: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Это дополнение, а не артикль перед существительным.",
+      "en": "Τον/την/το before the verb replace an item already mentioned: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. They are object pronouns here, not articles before nouns.",
+      "zh": "动词前的 τον/την/το 代替前面提过的物品：τον υπολογιστή → τον，την τσάντα → την，το πουκάμισο → το。这里它们是宾语代词，不是名词前的冠词。",
+      "ar": "تحلّ τον/την/το قبل الفعل محل شيء سبق ذكره: τον υπολογιστή ← τον وτην τσάντα ← την وτο πουκάμισο ← το. هي هنا ضمائر مفعول به وليست أدوات تعريف قبل الاسم.",
+      "es": "Τον/την/το delante del verbo sustituyen algo ya mencionado: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aquí son pronombres de objeto, no artículos.",
+      "pt": "Τον/την/το antes do verbo substituem algo já referido: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aqui são pronomes de objeto, não artigos."
+    },
+    "instructions": {
+      "ru": "Замени уже названный предмет коротким местоимением дополнения.",
+      "en": "Replace the item already mentioned with a short object pronoun.",
+      "zh": "用简短的宾语代词替代已提及的物品。",
+      "ar": "استبدل الشيء المذكور سابقاً بضمير مفعول به قصير.",
+      "es": "Sustituye el objeto ya mencionado por un pronombre átono de objeto.",
+      "pt": "Substitui o objeto já referido por um pronome átono de objeto."
+    }
+  },
+  {
+    "id": "cm09_9006",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Αυτή η φούστα είναι ___. (πράσινος)",
+    "correct": "πράσινη",
+    "wrong": [
+      "πράσινος",
+      "πράσινο",
+      "πράσινα"
+    ],
+    "acceptedForms": [
+      "πράσινη"
+    ],
+    "fullTranslations": {
+      "ru": "Эта юбка зелёная.",
+      "en": "This skirt is green.",
+      "zh": "这条裙子是绿色的。",
+      "ar": "هذه التنورة خضراء.",
+      "es": "Esta falda es verde.",
+      "pt": "Esta saia é verde."
+    },
+    "fullTips": {
+      "ru": "Цвет согласуется с вещью: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. В этой фразе φούστα женского рода.",
+      "en": "The colour agrees with the item: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. Φούστα is feminine here.",
+      "zh": "颜色词要与物品一致：η φούστα → πράσινη，το πουκάμισο → πράσινο，ο σκούφος → πράσινος。这里 φούστα 是阴性。",
+      "ar": "يتطابق اللون مع القطعة: η φούστα ← πράσινη وτο πουκάμισο ← πράσινο وο σκούφος ← πράσινος. φούστα مؤنث هنا.",
+      "es": "El color concuerda con la prenda: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. Φούστα es femenino.",
+      "pt": "A cor concorda com a peça: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. Φούστα é feminino."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9007",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Εμένα ___ αρέσει το άσπρο πουκάμισο.",
+    "correct": "μου",
+    "wrong": [
+      "με",
+      "σου",
+      "σας"
+    ],
+    "acceptedForms": [
+      "μου"
+    ],
+    "fullTranslations": {
+      "ru": "Мне нравится белая рубашка.",
+      "en": "I like the white shirt.",
+      "zh": "我喜欢白色衬衫。",
+      "ar": "يعجبني القميص الأبيض.",
+      "es": "Me gusta la camisa blanca.",
+      "pt": "Gosto da camisa branca."
+    },
+    "fullTips": {
+      "ru": "Μου — «мне» в конструкции μου αρέσει. Форма глагола зависит от понравившегося предмета: το πουκάμισο αρέσει, τα παπούτσια αρέσουν. Με здесь не подходит.",
+      "en": "Μου means to me in μου αρέσει. The verb agrees with the liked item: το πουκάμισο αρέσει, τα παπούτσια αρέσουν. Με does not fit this construction.",
+      "zh": "在 μου αρέσει 中，μου 表示「对我来说」。动词与喜欢的物品一致：το πουκάμισο αρέσει，τα παπούτσια αρέσουν。这里不能用 με。",
+      "ar": "Μου تعني «لي» في μου αρέσει. يتطابق الفعل مع الشيء المحبوب: το πουκάμισο αρέσει وτα παπούτσια αρέσουν. لا تناسب με هذا التركيب.",
+      "es": "Μου expresa a mí en μου αρέσει. El verbo concuerda con lo que gusta: το πουκάμισο αρέσει, τα παπούτσια αρέσουν. Με no corresponde a esta construcción.",
+      "pt": "Μου exprime a mim em μου αρέσει. O verbo concorda com aquilo de que se gosta: το πουκάμισο αρέσει, τα παπούτσια αρέσουν. Με não serve nesta construção."
+    },
+    "instructions": {
+      "ru": "Вставь короткое местоимение для «мне».",
+      "en": "Insert the short pronoun meaning to me.",
+      "zh": "填入表示「给我／对我」的简短代词。",
+      "ar": "أدخل الضمير القصير الذي يعني «لي».",
+      "es": "Inserta el pronombre átono que expresa a mí.",
+      "pt": "Insere o pronome átono que exprime a mim."
+    }
+  },
+  {
+    "id": "cm09_9008",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Το παντελόνι είναι στο σωστό νούμερο. Μου ___. (κάνω)",
+    "correct": "κάνει",
+    "wrong": [
+      "κάνουν",
+      "κάνω",
+      "κάνεις"
+    ],
+    "acceptedForms": [
+      "κάνει"
+    ],
+    "fullTranslations": {
+      "ru": "У брюк правильный размер. Они мне подходят.",
+      "en": "The trousers are the right size. They fit me.",
+      "zh": "这条裤子尺码正好，很合身。",
+      "ar": "البنطال بالمقاس الصحيح. إنه يناسبني.",
+      "es": "El pantalón es de la talla correcta. Me queda bien.",
+      "pt": "As calças têm o tamanho certo. Servem-me."
+    },
+    "fullTips": {
+      "ru": "Μου κάνει — подходит мне по размеру; μου πάει — мне идёт. Глагол согласуется с вещью: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+      "en": "Μου κάνει means it fits me in size; μου πάει means it suits me. The verb agrees with the item: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+      "zh": "μου κάνει 表示尺寸合适，μου πάει 表示穿起来好看。动词与物品一致：το παντελόνι κάνει/πάει，τα παπούτσια κάνουν/πάνε。",
+      "ar": "Μου κάνει تعني يناسبني من حيث المقاس؛ وμου πάει تعني يليق بي. يتطابق الفعل مع القطعة: το παντελόνι κάνει/πάει وτα παπούτσια κάνουν/πάνε.",
+      "es": "Μου κάνει significa que la talla me queda bien; μου πάει, que me favorece. El verbo concuerda: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+      "pt": "Μου κάνει significa que o tamanho me serve; μου πάει, que me fica bem. O verbo concorda: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9009",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Τα παπούτσια είναι όμορφα και μου ___. (πάω)",
+    "correct": "πάνε",
+    "wrong": [
+      "πάει",
+      "πάω",
+      "πάμε"
+    ],
+    "acceptedForms": [
+      "πάνε",
+      "πηγαίνουν"
+    ],
+    "fullTranslations": {
+      "ru": "Туфли красивые и мне идут.",
+      "en": "The shoes are beautiful and suit me.",
+      "zh": "这双鞋很漂亮，也很适合我。",
+      "ar": "الحذاء جميل ويليق بي.",
+      "es": "Los zapatos son bonitos y me favorecen.",
+      "pt": "Os sapatos são bonitos e ficam-me bem."
+    },
+    "fullTips": {
+      "ru": "Μου κάνει — подходит мне по размеру; μου πάει — мне идёт. Глагол согласуется с вещью: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+      "en": "Μου κάνει means it fits me in size; μου πάει means it suits me. The verb agrees with the item: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+      "zh": "μου κάνει 表示尺寸合适，μου πάει 表示穿起来好看。动词与物品一致：το παντελόνι κάνει/πάει，τα παπούτσια κάνουν/πάνε。",
+      "ar": "Μου κάνει تعني يناسبني من حيث المقاس؛ وμου πάει تعني يليق بي. يتطابق الفعل مع القطعة: το παντελόνι κάνει/πάει وτα παπούτσια κάνουν/πάνε.",
+      "es": "Μου κάνει significa que la talla me queda bien; μου πάει, que me favorece. El verbo concuerda: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+      "pt": "Μου κάνει significa que o tamanho me serve; μου πάει, que me fica bem. O verbo concorda: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9010",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Τι ___ φοράτε; Σαράντα δύο.",
+    "correct": "νούμερο",
+    "wrong": [
+      "χρώμα",
+      "ρούχο",
+      "κατάστημα"
+    ],
+    "acceptedForms": [
+      "νούμερο"
+    ],
+    "fullTranslations": {
+      "ru": "Какой размер вы носите? Сорок второй.",
+      "en": "What size do you wear? Forty-two.",
+      "zh": "您穿什么尺码？四十二码。",
+      "ar": "ما المقاس الذي ترتدونه؟ اثنان وأربعون.",
+      "es": "¿Qué talla usa? La cuarenta y dos.",
+      "pt": "Que tamanho usa? Quarenta e dois."
+    },
+    "fullTips": {
+      "ru": "Τι νούμερο φοράτε; спрашивает размер одежды/обуви. Νούμερο — размер, χρώμα — цвет. Φοράτε — вежливое «вы носите».",
+      "en": "Τι νούμερο φοράτε; asks a clothing or shoe size. Νούμερο is size; χρώμα is colour. Φοράτε is polite you wear.",
+      "zh": "Τι νούμερο φοράτε; 询问衣服或鞋子的尺码。νούμερο 是尺码，χρώμα 是颜色。φοράτε 是礼貌的「您穿」。",
+      "ar": "Τι νούμερο φοράτε; سؤال عن مقاس الملابس أو الحذاء. Νούμερο هو المقاس وχρώμα هو اللون. Φοράτε صيغة مهذبة بمعنى ترتدون.",
+      "es": "Τι νούμερο φοράτε; pregunta la talla de ropa o calzado. Νούμερο es talla; χρώμα es color. Φοράτε es la forma cortés de llevar.",
+      "pt": "Τι νούμερο φοράτε; pergunta o tamanho de roupa ou calçado. Νούμερο é tamanho; χρώμα é cor. Φοράτε é a forma de cortesia de usar."
+    },
+    "instructions": {
+      "ru": "Спроси размер одежды. Вставь существительное.",
+      "en": "Ask for a clothing size. Insert the noun.",
+      "zh": "询问服装尺码，填入名词。",
+      "ar": "اسأل عن مقاس الملابس. أدخل الاسم.",
+      "es": "Pregunta la talla de ropa. Inserta el sustantivo.",
+      "pt": "Pergunta o tamanho da roupa. Insere o nome."
+    }
+  },
+  {
+    "id": "cm08_9016",
+    "chapter": 8,
+    "page": 104,
+    "prompt": "Ορίστε η ___ σας. (απόδειξη)",
+    "correct": "απόδειξή",
+    "wrong": [
+      "απόδειξη",
+      "απόδειξης",
+      "αποδείξεις"
+    ],
+    "acceptedForms": [
+      "απόδειξή"
+    ],
+    "fullTranslations": {
+      "ru": "Вот ваш чек.",
+      "en": "Here is your receipt.",
+      "zh": "这是您的收据。",
+      "ar": "تفضل إيصالك.",
+      "es": "Aquí tiene su recibo.",
+      "pt": "Aqui está o seu recibo."
+    },
+    "fullTips": {
+      "ru": "Платить картой — με κάρτα, наличными — με μετρητά. Απόδειξη — чек; η απόδειξή σας — ваш чек, с дополнительным ударением перед σας.",
+      "en": "Pay by card is με κάρτα; pay in cash is με μετρητά. Απόδειξη means receipt; η απόδειξή σας means your receipt, with an extra accent before σας.",
+      "zh": "刷卡付款是 με κάρτα，现金付款是 με μετρητά。απόδειξη 是收据；η απόδειξή σας 是您的收据，在 σας 前要加重音。",
+      "ar": "الدفع بالبطاقة هو με κάρτα، والنقد هو με μετρητά. Απόδειξη تعني إيصالاً؛ وη απόδειξή σας تعني إيصالكم، مع نبرة إضافية قبل σας.",
+      "es": "Pagar con tarjeta es με κάρτα; en efectivo, με μετρητά. Απόδειξη significa recibo; η απόδειξή σας es su recibo, con un acento adicional antes de σας.",
+      "pt": "Pagar com cartão é με κάρτα; em dinheiro, με μετρητά. Απόδειξη significa recibo; η απόδειξή σας é o seu recibo, com um acento adicional antes de σας."
+    },
+    "instructions": {
+      "ru": "Сохрани слово, добавив нужное ударение перед σας.",
+      "en": "Keep the word and add the accent required before σας.",
+      "zh": "保留该词，并加上 σας 前需要的重音。",
+      "ar": "احتفظ بالكلمة وأضف النبرة المطلوبة قبل σας.",
+      "es": "Mantén la palabra y añade el acento necesario antes de σας.",
+      "pt": "Mantém a palavra e acrescenta o acento necessário antes de σας."
+    }
+  },
+  {
+    "id": "cm07_9101",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το μάθημα αρχίζει τον ___. (μήνας 1)",
+    "correct": "Ιανουάριο",
+    "wrong": [
+      "Ιανουάριος",
+      "Φεβρουάριο",
+      "Ιούλιο"
+    ],
+    "acceptedForms": [
+      "Ιανουάριο",
+      "Γενάρη"
+    ],
+    "fullTranslations": {
+      "ru": "Занятие начинается в январе.",
+      "en": "The class starts in January.",
+      "zh": "课程一月开始。",
+      "ar": "يبدأ الدرس في يناير.",
+      "es": "La clase empieza en enero.",
+      "pt": "A aula começa em janeiro."
+    },
+    "fullTips": {
+      "ru": "Месяц 1: Ιανουάριος. В ответе «когда» после τον нужна форма Ιανουάριο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 1: Ιανουάριος. To say when, use Ιανουάριο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 1 个月是 Ιανουάριος。表示时间时，τον 后用阳性宾格 Ιανουάριο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 1 هو Ιανουάριος. للتعبير عن الوقت نستخدم Ιανουάριο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 1: Ιανουάριος. Para decir cuándo, usa Ιανουάριο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 1: Ιανουάριος. Para indicar quando, usa Ιανουάριο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9102",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το κατάστημα ανοίγει τον ___. (μήνας 2)",
+    "correct": "Φεβρουάριο",
+    "wrong": [
+      "Φεβρουάριος",
+      "Μάρτιο",
+      "Αύγουστο"
+    ],
+    "acceptedForms": [
+      "Φεβρουάριο",
+      "Φλεβάρη"
+    ],
+    "fullTranslations": {
+      "ru": "Магазин открывается в феврале.",
+      "en": "The shop opens in February.",
+      "zh": "商店二月开业。",
+      "ar": "يفتتح المتجر في فبراير.",
+      "es": "La tienda abre en febrero.",
+      "pt": "A loja abre em fevereiro."
+    },
+    "fullTips": {
+      "ru": "Месяц 2: Φεβρουάριος. В ответе «когда» после τον нужна форма Φεβρουάριο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 2: Φεβρουάριος. To say when, use Φεβρουάριο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 2 个月是 Φεβρουάριος。表示时间时，τον 后用阳性宾格 Φεβρουάριο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 2 هو Φεβρουάριος. للتعبير عن الوقت نستخدم Φεβρουάριο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 2: Φεβρουάριος. Para decir cuándo, usa Φεβρουάριο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 2: Φεβρουάριος. Para indicar quando, usa Φεβρουάριο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9103",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Έχουμε ραντεβού τον ___. (μήνας 3)",
+    "correct": "Μάρτιο",
+    "wrong": [
+      "Μάρτιος",
+      "Απρίλιο",
+      "Σεπτέμβριο"
+    ],
+    "acceptedForms": [
+      "Μάρτιο",
+      "Μάρτη"
+    ],
+    "fullTranslations": {
+      "ru": "У нас встреча в марте.",
+      "en": "We have an appointment in March.",
+      "zh": "我们三月有约。",
+      "ar": "لدينا موعد في مارس.",
+      "es": "Tenemos una cita en marzo.",
+      "pt": "Temos um encontro em março."
+    },
+    "fullTips": {
+      "ru": "Месяц 3: Μάρτιος. В ответе «когда» после τον нужна форма Μάρτιο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 3: Μάρτιος. To say when, use Μάρτιο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 3 个月是 Μάρτιος。表示时间时，τον 后用阳性宾格 Μάρτιο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 3 هو Μάρτιος. للتعبير عن الوقت نستخدم Μάρτιο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 3: Μάρτιος. Para decir cuándo, usa Μάρτιο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 3: Μάρτιος. Para indicar quando, usa Μάρτιο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9104",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Πάμε στην Πάφο τον ___. (μήνας 4)",
+    "correct": "Απρίλιο",
+    "wrong": [
+      "Απρίλιος",
+      "Μάιο",
+      "Οκτώβριο"
+    ],
+    "acceptedForms": [
+      "Απρίλιο",
+      "Απρίλη"
+    ],
+    "fullTranslations": {
+      "ru": "Мы едем в Пафос в апреле.",
+      "en": "We go to Paphos in April.",
+      "zh": "我们四月去帕福斯。",
+      "ar": "نذهب إلى بافوس في أبريل.",
+      "es": "Vamos a Pafos en abril.",
+      "pt": "Vamos a Pafos em abril."
+    },
+    "fullTips": {
+      "ru": "Месяц 4: Απρίλιος. В ответе «когда» после τον нужна форма Απρίλιο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 4: Απρίλιος. To say when, use Απρίλιο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 4 个月是 Απρίλιος。表示时间时，τον 后用阳性宾格 Απρίλιο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 4 هو Απρίλιος. للتعبير عن الوقت نستخدم Απρίλιο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 4: Απρίλιος. Para decir cuándo, usa Απρίλιο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 4: Απρίλιος. Para indicar quando, usa Απρίλιο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9105",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το μάθημα τελειώνει τον ___. (μήνας 5)",
+    "correct": "Μάιο",
+    "wrong": [
+      "Μάιος",
+      "Ιούνιο",
+      "Νοέμβριο"
+    ],
+    "acceptedForms": [
+      "Μάιο",
+      "Μάη"
+    ],
+    "fullTranslations": {
+      "ru": "Занятие заканчивается в мае.",
+      "en": "The class ends in May.",
+      "zh": "课程五月结束。",
+      "ar": "ينتهي الدرس في مايو.",
+      "es": "La clase termina en mayo.",
+      "pt": "A aula termina em maio."
+    },
+    "fullTips": {
+      "ru": "Месяц 5: Μάιος. В ответе «когда» после τον нужна форма Μάιο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 5: Μάιος. To say when, use Μάιο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 5 个月是 Μάιος。表示时间时，τον 后用阳性宾格 Μάιο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 5 هو Μάιος. للتعبير عن الوقت نستخدم Μάιο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 5: Μάιος. Para decir cuándo, usa Μάιο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 5: Μάιος. Para indicar quando, usa Μάιο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9106",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το ταξίδι είναι τον ___. (μήνας 6)",
+    "correct": "Ιούνιο",
+    "wrong": [
+      "Ιούνιος",
+      "Ιούλιο",
+      "Δεκέμβριο"
+    ],
+    "acceptedForms": [
+      "Ιούνιο",
+      "Ιούνη"
+    ],
+    "fullTranslations": {
+      "ru": "Поездка в июне.",
+      "en": "The trip is in June.",
+      "zh": "旅行在六月。",
+      "ar": "الرحلة في يونيو.",
+      "es": "El viaje es en junio.",
+      "pt": "A viagem é em junho."
+    },
+    "fullTips": {
+      "ru": "Месяц 6: Ιούνιος. В ответе «когда» после τον нужна форма Ιούνιο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 6: Ιούνιος. To say when, use Ιούνιο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 6 个月是 Ιούνιος。表示时间时，τον 后用阳性宾格 Ιούνιο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 6 هو Ιούνιος. للتعبير عن الوقت نستخدم Ιούνιο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 6: Ιούνιος. Para decir cuándo, usa Ιούνιο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 6: Ιούνιος. Para indicar quando, usa Ιούνιο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9107",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το πάρκο ανοίγει τον ___. (μήνας 7)",
+    "correct": "Ιούλιο",
+    "wrong": [
+      "Ιούλιος",
+      "Αύγουστο",
+      "Ιανουάριο"
+    ],
+    "acceptedForms": [
+      "Ιούλιο",
+      "Ιούλη"
+    ],
+    "fullTranslations": {
+      "ru": "Парк открывается в июле.",
+      "en": "The park opens in July.",
+      "zh": "公园七月开放。",
+      "ar": "تفتح الحديقة في يوليو.",
+      "es": "El parque abre en julio.",
+      "pt": "O parque abre em julho."
+    },
+    "fullTips": {
+      "ru": "Месяц 7: Ιούλιος. В ответе «когда» после τον нужна форма Ιούλιο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 7: Ιούλιος. To say when, use Ιούλιο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 7 个月是 Ιούλιος。表示时间时，τον 后用阳性宾格 Ιούλιο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 7 هو Ιούλιος. للتعبير عن الوقت نستخدم Ιούλιο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 7: Ιούλιος. Para decir cuándo, usa Ιούλιο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 7: Ιούλιος. Para indicar quando, usa Ιούλιο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9108",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Η συνάντηση είναι τον ___. (μήνας 8)",
+    "correct": "Αύγουστο",
+    "wrong": [
+      "Αύγουστος",
+      "Σεπτέμβριο",
+      "Φεβρουάριο"
+    ],
+    "acceptedForms": [
+      "Αύγουστο"
+    ],
+    "fullTranslations": {
+      "ru": "Встреча в августе.",
+      "en": "The meeting is in August.",
+      "zh": "见面安排在八月。",
+      "ar": "اللقاء في أغسطس.",
+      "es": "La reunión es en agosto.",
+      "pt": "O encontro é em agosto."
+    },
+    "fullTips": {
+      "ru": "Месяц 8: Αύγουστος. В ответе «когда» после τον нужна форма Αύγουστο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 8: Αύγουστος. To say when, use Αύγουστο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 8 个月是 Αύγουστος。表示时间时，τον 后用阳性宾格 Αύγουστο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 8 هو Αύγουστος. للتعبير عن الوقت نستخدم Αύγουστο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 8: Αύγουστος. Para decir cuándo, usa Αύγουστο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 8: Αύγουστος. Para indicar quando, usa Αύγουστο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9109",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το σχολείο ανοίγει τον ___. (μήνας 9)",
+    "correct": "Σεπτέμβριο",
+    "wrong": [
+      "Σεπτέμβριος",
+      "Οκτώβριο",
+      "Μάρτιο"
+    ],
+    "acceptedForms": [
+      "Σεπτέμβριο",
+      "Σεπτέμβρη"
+    ],
+    "fullTranslations": {
+      "ru": "Школа открывается в сентябре.",
+      "en": "The school opens in September.",
+      "zh": "学校九月开放。",
+      "ar": "تفتح المدرسة في سبتمبر.",
+      "es": "El colegio abre en septiembre.",
+      "pt": "A escola abre em setembro."
+    },
+    "fullTips": {
+      "ru": "Месяц 9: Σεπτέμβριος. В ответе «когда» после τον нужна форма Σεπτέμβριο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 9: Σεπτέμβριος. To say when, use Σεπτέμβριο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 9 个月是 Σεπτέμβριος。表示时间时，τον 后用阳性宾格 Σεπτέμβριο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 9 هو Σεπτέμβριος. للتعبير عن الوقت نستخدم Σεπτέμβριο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 9: Σεπτέμβριος. Para decir cuándo, usa Σεπτέμβριο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 9: Σεπτέμβριος. Para indicar quando, usa Σεπτέμβριο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9110",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Δουλεύω στην Αθήνα τον ___. (μήνας 10)",
+    "correct": "Οκτώβριο",
+    "wrong": [
+      "Οκτώβριος",
+      "Νοέμβριο",
+      "Απρίλιο"
+    ],
+    "acceptedForms": [
+      "Οκτώβριο",
+      "Οκτώβρη"
+    ],
+    "fullTranslations": {
+      "ru": "Я работаю в Афинах в октябре.",
+      "en": "I work in Athens in October.",
+      "zh": "我十月在雅典工作。",
+      "ar": "أعمل في أثينا في أكتوبر.",
+      "es": "Trabajo en Atenas en octubre.",
+      "pt": "Trabalho em Atenas em outubro."
+    },
+    "fullTips": {
+      "ru": "Месяц 10: Οκτώβριος. В ответе «когда» после τον нужна форма Οκτώβριο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 10: Οκτώβριος. To say when, use Οκτώβριο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 10 个月是 Οκτώβριος。表示时间时，τον 后用阳性宾格 Οκτώβριο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 10 هو Οκτώβριος. للتعبير عن الوقت نستخدم Οκτώβριο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 10: Οκτώβριος. Para decir cuándo, usa Οκτώβριο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 10: Οκτώβριος. Para indicar quando, usa Οκτώβριο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9111",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Η γιορτή είναι τον ___. (μήνας 11)",
+    "correct": "Νοέμβριο",
+    "wrong": [
+      "Νοέμβριος",
+      "Δεκέμβριο",
+      "Μάιο"
+    ],
+    "acceptedForms": [
+      "Νοέμβριο",
+      "Νοέμβρη"
+    ],
+    "fullTranslations": {
+      "ru": "Праздник в ноябре.",
+      "en": "The celebration is in November.",
+      "zh": "庆祝活动在十一月。",
+      "ar": "الاحتفال في نوفمبر.",
+      "es": "La celebración es en noviembre.",
+      "pt": "A celebração é em novembro."
+    },
+    "fullTips": {
+      "ru": "Месяц 11: Νοέμβριος. В ответе «когда» после τον нужна форма Νοέμβριο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 11: Νοέμβριος. To say when, use Νοέμβριο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 11 个月是 Νοέμβριος。表示时间时，τον 后用阳性宾格 Νοέμβριο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 11 هو Νοέμβριος. للتعبير عن الوقت نستخدم Νοέμβριο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 11: Νοέμβριος. Para decir cuándo, usa Νοέμβριο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 11: Νοέμβριος. Para indicar quando, usa Νοέμβριο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9112",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το μαγαζί κλείνει τον ___. (μήνας 12)",
+    "correct": "Δεκέμβριο",
+    "wrong": [
+      "Δεκέμβριος",
+      "Ιανουάριο",
+      "Ιούνιο"
+    ],
+    "acceptedForms": [
+      "Δεκέμβριο",
+      "Δεκέμβρη"
+    ],
+    "fullTranslations": {
+      "ru": "Магазин закрывается в декабре.",
+      "en": "The shop closes in December.",
+      "zh": "商店十二月关门。",
+      "ar": "يغلق المتجر في ديسمبر.",
+      "es": "La tienda cierra en diciembre.",
+      "pt": "A loja fecha em dezembro."
+    },
+    "fullTips": {
+      "ru": "Месяц 12: Δεκέμβριος. В ответе «когда» после τον нужна форма Δεκέμβριο: мужской род, винительный падеж. Окончание -ος меняется на -ο.",
+      "en": "Month 12: Δεκέμβριος. To say when, use Δεκέμβριο after τον: masculine accusative. The ending -ος changes to -ο.",
+      "zh": "第 12 个月是 Δεκέμβριος。表示时间时，τον 后用阳性宾格 Δεκέμβριο；词尾 -ος 变为 -ο。",
+      "ar": "الشهر 12 هو Δεκέμβριος. للتعبير عن الوقت نستخدم Δεκέμβριο بعد τον، بصيغة المذكر المنصوب. تتغير النهاية -ος إلى -ο.",
+      "es": "Mes 12: Δεκέμβριος. Para decir cuándo, usa Δεκέμβριο después de τον, en acusativo masculino. La terminación -ος cambia a -ο.",
+      "pt": "Mês 12: Δεκέμβριος. Para indicar quando, usa Δεκέμβριο depois de τον, no acusativo masculino. A terminação -ος muda para -ο."
+    },
+    "instructions": {
+      "ru": "Назови месяц с указанным номером и поставь его в нужную форму.",
+      "en": "Name the month with the given number and use the required form.",
+      "zh": "写出指定编号的月份，并使用正确形式。",
+      "ar": "اذكر الشهر الذي يحمل الرقم المحدد بالصيغة المناسبة.",
+      "es": "Nombra el mes del número indicado y usa la forma adecuada.",
+      "pt": "Indica o mês com o número dado e usa a forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9113",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Την ___ πηγαίνουμε συχνά στο πάρκο.",
+    "correct": "άνοιξη",
+    "wrong": [
+      "καλοκαίρι",
+      "φθινόπωρο",
+      "χειμώνα"
+    ],
+    "acceptedForms": [
+      "άνοιξη"
+    ],
+    "fullTranslations": {
+      "ru": "Весной мы часто ходим в парк.",
+      "en": "In spring we often go to the park.",
+      "zh": "春天我们常去公园。",
+      "ar": "في الربيع نذهب كثيراً إلى الحديقة.",
+      "es": "En primavera vamos a menudo al parque.",
+      "pt": "Na primavera vamos muitas vezes ao parque."
+    },
+    "fullTips": {
+      "ru": "Названия времён года: η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Во времени употребляем винительный: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "en": "The seasons are η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Time expressions use the accusative: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "zh": "四季为 η άνοιξη、το καλοκαίρι、το φθινόπωρο、ο χειμώνας。表示时间时用宾格：την άνοιξη、το καλοκαίρι、το φθινόπωρο、τον χειμώνα。",
+      "ar": "الفصول هي η άνοιξη وτο καλοκαίρι وτο φθινόπωρο وο χειμώνας. للتعبير عن الوقت نستخدم النصب: την άνοιξη وτο καλοκαίρι وτο φθινόπωρο وτον χειμώνα.",
+      "es": "Las estaciones son η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Las expresiones de tiempo usan acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "pt": "As estações são η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. As expressões de tempo usam acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα."
+    },
+    "instructions": {
+      "ru": "Вставь греческое слово «весна».",
+      "en": "Insert the Greek word for spring.",
+      "zh": "填入「春天」的希腊语词。",
+      "ar": "أدخل الكلمة اليونانية للربيع.",
+      "es": "Inserta la palabra griega para primavera.",
+      "pt": "Insere a palavra grega para primavera."
+    }
+  },
+  {
+    "id": "cm07_9114",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το ___ κάνουμε μπάνιο στη θάλασσα.",
+    "correct": "καλοκαίρι",
+    "wrong": [
+      "άνοιξη",
+      "φθινόπωρο",
+      "χειμώνα"
+    ],
+    "acceptedForms": [
+      "καλοκαίρι"
+    ],
+    "fullTranslations": {
+      "ru": "Летом мы купаемся в море.",
+      "en": "In summer we swim in the sea.",
+      "zh": "夏天我们在海里游泳。",
+      "ar": "في الصيف نسبح في البحر.",
+      "es": "En verano nos bañamos en el mar.",
+      "pt": "No verão nadamos no mar."
+    },
+    "fullTips": {
+      "ru": "Названия времён года: η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Во времени употребляем винительный: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "en": "The seasons are η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Time expressions use the accusative: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "zh": "四季为 η άνοιξη、το καλοκαίρι、το φθινόπωρο、ο χειμώνας。表示时间时用宾格：την άνοιξη、το καλοκαίρι、το φθινόπωρο、τον χειμώνα。",
+      "ar": "الفصول هي η άνοιξη وτο καλοκαίρι وτο φθινόπωρο وο χειμώνας. للتعبير عن الوقت نستخدم النصب: την άνοιξη وτο καλοκαίρι وτο φθινόπωρο وτον χειμώνα.",
+      "es": "Las estaciones son η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Las expresiones de tiempo usan acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "pt": "As estações são η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. As expressões de tempo usam acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα."
+    },
+    "instructions": {
+      "ru": "Вставь греческое слово «лето».",
+      "en": "Insert the Greek word for summer.",
+      "zh": "填入「夏天」的希腊语词。",
+      "ar": "أدخل الكلمة اليونانية للصيف.",
+      "es": "Inserta la palabra griega para verano.",
+      "pt": "Insere a palavra grega para verão."
+    }
+  },
+  {
+    "id": "cm07_9115",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Το ___ αγοράζω ζεστά ρούχα.",
+    "correct": "φθινόπωρο",
+    "wrong": [
+      "άνοιξη",
+      "καλοκαίρι",
+      "χειμώνα"
+    ],
+    "acceptedForms": [
+      "φθινόπωρο"
+    ],
+    "fullTranslations": {
+      "ru": "Осенью я покупаю тёплую одежду.",
+      "en": "In autumn I buy warm clothes.",
+      "zh": "秋天我买暖和的衣服。",
+      "ar": "في الخريف أشتري ملابس دافئة.",
+      "es": "En otoño compro ropa de abrigo.",
+      "pt": "No outono compro roupa quente."
+    },
+    "fullTips": {
+      "ru": "Названия времён года: η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Во времени употребляем винительный: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "en": "The seasons are η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Time expressions use the accusative: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "zh": "四季为 η άνοιξη、το καλοκαίρι、το φθινόπωρο、ο χειμώνας。表示时间时用宾格：την άνοιξη、το καλοκαίρι、το φθινόπωρο、τον χειμώνα。",
+      "ar": "الفصول هي η άνοιξη وτο καλοκαίρι وτο φθινόπωρο وο χειμώνας. للتعبير عن الوقت نستخدم النصب: την άνοιξη وτο καλοκαίρι وτο φθινόπωρο وτον χειμώνα.",
+      "es": "Las estaciones son η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Las expresiones de tiempo usan acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "pt": "As estações são η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. As expressões de tempo usam acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα."
+    },
+    "instructions": {
+      "ru": "Вставь греческое слово «осень».",
+      "en": "Insert the Greek word for autumn.",
+      "zh": "填入「秋天」的希腊语词。",
+      "ar": "أدخل الكلمة اليونانية للخريف.",
+      "es": "Inserta la palabra griega para otoño.",
+      "pt": "Insere a palavra grega para outono."
+    }
+  },
+  {
+    "id": "cm07_9116",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Τον ___ φοράω παλτό.",
+    "correct": "χειμώνα",
+    "wrong": [
+      "άνοιξη",
+      "καλοκαίρι",
+      "φθινόπωρο"
+    ],
+    "acceptedForms": [
+      "χειμώνα"
+    ],
+    "fullTranslations": {
+      "ru": "Зимой я ношу пальто.",
+      "en": "In winter I wear a coat.",
+      "zh": "冬天我穿大衣。",
+      "ar": "في الشتاء أرتدي معطفاً.",
+      "es": "En invierno llevo abrigo.",
+      "pt": "No inverno uso um casaco."
+    },
+    "fullTips": {
+      "ru": "Названия времён года: η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Во времени употребляем винительный: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "en": "The seasons are η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Time expressions use the accusative: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "zh": "四季为 η άνοιξη、το καλοκαίρι、το φθινόπωρο、ο χειμώνας。表示时间时用宾格：την άνοιξη、το καλοκαίρι、το φθινόπωρο、τον χειμώνα。",
+      "ar": "الفصول هي η άνοιξη وτο καλοκαίρι وτο φθινόπωρο وο χειμώνας. للتعبير عن الوقت نستخدم النصب: την άνοιξη وτο καλοκαίρι وτο φθινόπωρο وτον χειμώνα.",
+      "es": "Las estaciones son η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. Las expresiones de tiempo usan acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+      "pt": "As estações são η άνοιξη, το καλοκαίρι, το φθινόπωρο, ο χειμώνας. As expressões de tempo usam acusativo: την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα."
+    },
+    "instructions": {
+      "ru": "Вставь греческое слово «зима» в нужной форме.",
+      "en": "Insert the Greek word for winter in the required form.",
+      "zh": "填入「冬天」的希腊语词，并使用正确形式。",
+      "ar": "أدخل الكلمة اليونانية للشتاء بالصيغة المناسبة.",
+      "es": "Inserta la palabra griega para invierno en la forma adecuada.",
+      "pt": "Insere a palavra grega para inverno na forma adequada."
+    }
+  },
+  {
+    "id": "cm07_9011",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Σήμερα κάνει πολλή ___.",
+    "correct": "ζέστη",
+    "wrong": [
+      "κρύο",
+      "ήλιος",
+      "βροχή"
+    ],
+    "acceptedForms": [
+      "ζέστη"
+    ],
+    "fullTranslations": {
+      "ru": "Сегодня очень жарко.",
+      "en": "It is very hot today.",
+      "zh": "今天很热。",
+      "ar": "الجو حار جداً اليوم.",
+      "es": "Hoy hace mucho calor.",
+      "pt": "Hoje está muito calor."
+    },
+    "fullTips": {
+      "ru": "Κάνει ζέστη — жарко, κάνει κρύο — холодно. Это описание погоды; форма κάνει остаётся в единственном числе.",
+      "en": "Κάνει ζέστη means it is hot; κάνει κρύο means it is cold. These describe weather and keep κάνει in the singular.",
+      "zh": "Κάνει ζέστη 表示天气热，κάνει κρύο 表示天气冷。描述天气时 κάνει 保持单数。",
+      "ar": "Κάνει ζέστη تعني الجو حار، وκάνει κρύο تعني الجو بارد. يظل κάνει بصيغة المفرد عند وصف الطقس.",
+      "es": "Κάνει ζέστη significa hace calor; κάνει κρύο, hace frío. Describen el tiempo y mantienen κάνει en singular.",
+      "pt": "Κάνει ζέστη significa está calor; κάνει κρύο, está frio. Descrevem o tempo e mantêm κάνει no singular."
+    },
+    "instructions": {
+      "ru": "Скажи, что сегодня очень жарко. Вставь существительное.",
+      "en": "Say that it is very hot today. Insert the noun.",
+      "zh": "表达今天很热，填入名词。",
+      "ar": "قل إن الجو حار جداً اليوم. أدخل الاسم.",
+      "es": "Di que hoy hace mucho calor. Inserta el sustantivo.",
+      "pt": "Diz que hoje está muito calor. Insere o nome."
+    }
+  },
+  {
+    "id": "cm07_9012",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Σήμερα κάνει πολύ ___.",
+    "correct": "κρύο",
+    "wrong": [
+      "ζέστη",
+      "ήλιος",
+      "βροχή"
+    ],
+    "acceptedForms": [
+      "κρύο"
+    ],
+    "fullTranslations": {
+      "ru": "Сегодня очень холодно.",
+      "en": "It is very cold today.",
+      "zh": "今天很冷。",
+      "ar": "الجو بارد جداً اليوم.",
+      "es": "Hoy hace mucho frío.",
+      "pt": "Hoje está muito frio."
+    },
+    "fullTips": {
+      "ru": "Κάνει ζέστη — жарко, κάνει κρύο — холодно. Это описание погоды; форма κάνει остаётся в единственном числе.",
+      "en": "Κάνει ζέστη means it is hot; κάνει κρύο means it is cold. These describe weather and keep κάνει in the singular.",
+      "zh": "Κάνει ζέστη 表示天气热，κάνει κρύο 表示天气冷。描述天气时 κάνει 保持单数。",
+      "ar": "Κάνει ζέστη تعني الجو حار، وκάνει κρύο تعني الجو بارد. يظل κάνει بصيغة المفرد عند وصف الطقس.",
+      "es": "Κάνει ζέστη significa hace calor; κάνει κρύο, hace frío. Describen el tiempo y mantienen κάνει en singular.",
+      "pt": "Κάνει ζέστη significa está calor; κάνει κρύο, está frio. Descrevem o tempo e mantêm κάνει no singular."
+    },
+    "instructions": {
+      "ru": "Скажи, что сегодня очень холодно. Вставь нужное слово.",
+      "en": "Say that it is very cold today. Insert the missing word.",
+      "zh": "表达今天很冷，填入缺失的词。",
+      "ar": "قل إن الجو بارد جداً اليوم. أدخل الكلمة الناقصة.",
+      "es": "Di que hoy hace mucho frío. Inserta la palabra que falta.",
+      "pt": "Diz que hoje está muito frio. Insere a palavra em falta."
+    }
+  },
+  {
+    "id": "cm07_9013",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Είμαι εδώ τρεις ___. (μήνας)",
+    "correct": "μήνες",
+    "wrong": [
+      "μήνα",
+      "μήνας",
+      "μηνών"
+    ],
+    "acceptedForms": [
+      "μήνες"
+    ],
+    "fullTranslations": {
+      "ru": "Я здесь три месяца.",
+      "en": "I have been here for three months.",
+      "zh": "我在这里三个月了。",
+      "ar": "أنا هنا منذ ثلاثة أشهر.",
+      "es": "Llevo aquí tres meses.",
+      "pt": "Estou aqui há três meses."
+    },
+    "fullTips": {
+      "ru": "Длительность: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες, χρόνος → χρόνια. С месяцами нужно τρεις (мужской род), с χρόνια — τρία (средний).",
+      "en": "Duration: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες; χρόνος → χρόνια. Use τρεις with masculine months but τρία with neuter χρόνια.",
+      "zh": "时长：έναν χρόνο、τρεις μήνες、τρία χρόνια。μήνας 的复数是 μήνες，χρόνος 的复数是 χρόνια。月份是阳性，用 τρεις；χρόνια 是中性，用 τρία。",
+      "ar": "للمدة: έναν χρόνο وτρεις μήνες وτρία χρόνια. جمع μήνας هو μήνες وجمع χρόνος هو χρόνια. نستخدم τρεις مع الشهور المذكرة وτρία مع χρόνια المحايدة.",
+      "es": "Duración: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες; χρόνος → χρόνια. Usa τρεις con meses masculinos, pero τρία con χρόνια neutro.",
+      "pt": "Duração: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες; χρόνος → χρόνια. Usa τρεις com meses masculinos, mas τρία com χρόνια neutro."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9014",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Είμαι εδώ τρία ___. (χρόνος)",
+    "correct": "χρόνια",
+    "wrong": [
+      "χρόνο",
+      "χρόνους",
+      "χρόνος"
+    ],
+    "acceptedForms": [
+      "χρόνια"
+    ],
+    "fullTranslations": {
+      "ru": "Я здесь три года.",
+      "en": "I have been here for three years.",
+      "zh": "我在这里三年了。",
+      "ar": "أنا هنا منذ ثلاث سنوات.",
+      "es": "Llevo aquí tres años.",
+      "pt": "Estou aqui há três anos."
+    },
+    "fullTips": {
+      "ru": "Длительность: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες, χρόνος → χρόνια. С месяцами нужно τρεις (мужской род), с χρόνια — τρία (средний).",
+      "en": "Duration: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες; χρόνος → χρόνια. Use τρεις with masculine months but τρία with neuter χρόνια.",
+      "zh": "时长：έναν χρόνο、τρεις μήνες、τρία χρόνια。μήνας 的复数是 μήνες，χρόνος 的复数是 χρόνια。月份是阳性，用 τρεις；χρόνια 是中性，用 τρία。",
+      "ar": "للمدة: έναν χρόνο وτρεις μήνες وτρία χρόνια. جمع μήνας هو μήνες وجمع χρόνος هو χρόνια. نستخدم τρεις مع الشهور المذكرة وτρία مع χρόνια المحايدة.",
+      "es": "Duración: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες; χρόνος → χρόνια. Usa τρεις con meses masculinos, pero τρία con χρόνια neutro.",
+      "pt": "Duração: έναν χρόνο, τρεις μήνες, τρία χρόνια. Μήνας → μήνες; χρόνος → χρόνια. Usa τρεις com meses masculinos, mas τρία com χρόνια neutro."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9015",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Πηγαίνουμε στην αγορά δύο φορές τον ___. (μήνας)",
+    "correct": "μήνα",
+    "wrong": [
+      "μήνας",
+      "μήνες",
+      "μηνών"
+    ],
+    "acceptedForms": [
+      "μήνα"
+    ],
+    "fullTranslations": {
+      "ru": "Мы ходим на рынок два раза в месяц.",
+      "en": "We go to the market twice a month.",
+      "zh": "我们每月去两次市场。",
+      "ar": "نذهب إلى السوق مرتين في الشهر.",
+      "es": "Vamos al mercado dos veces al mes.",
+      "pt": "Vamos ao mercado duas vezes por mês."
+    },
+    "fullTips": {
+      "ru": "Для частоты используем φορά/φορές и винительный периода: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Это повторение, а не длительность одной поездки.",
+      "en": "For frequency use φορά/φορές and an accusative period: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. This is repetition, not the duration of one journey.",
+      "zh": "频率用 φορά/φορές 和表示周期的宾格：μία φορά την εβδομάδα、δύο φορές τον μήνα、τρεις φορές τον χρόνο。这里表示重复次数，不是单次旅程时长。",
+      "ar": "للتكرار نستخدم φορά/φορές والفترة في النصب: μία φορά την εβδομάδα وδύο φορές τον μήνα وτρεις φορές τον χρόνο. هذا تكرار لا مدة رحلة واحدة.",
+      "es": "Para frecuencia usa φορά/φορές y el período en acusativo: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Es repetición, no duración de un viaje.",
+      "pt": "Para frequência usa φορά/φορές e o período no acusativo: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. É repetição, não duração de uma viagem."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm07_9016",
+    "chapter": 7,
+    "page": 83,
+    "prompt": "Πάμε στην Πάφο τρεις φορές τον ___. (χρόνος)",
+    "correct": "χρόνο",
+    "wrong": [
+      "χρόνος",
+      "χρόνια",
+      "χρόνους"
+    ],
+    "acceptedForms": [
+      "χρόνο"
+    ],
+    "fullTranslations": {
+      "ru": "Мы ездим в Пафос три раза в год.",
+      "en": "We go to Paphos three times a year.",
+      "zh": "我们每年去三次帕福斯。",
+      "ar": "نذهب إلى بافوس ثلاث مرات في السنة.",
+      "es": "Vamos a Pafos tres veces al año.",
+      "pt": "Vamos a Pafos três vezes por ano."
+    },
+    "fullTips": {
+      "ru": "Для частоты используем φορά/φορές и винительный периода: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Это повторение, а не длительность одной поездки.",
+      "en": "For frequency use φορά/φορές and an accusative period: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. This is repetition, not the duration of one journey.",
+      "zh": "频率用 φορά/φορές 和表示周期的宾格：μία φορά την εβδομάδα、δύο φορές τον μήνα、τρεις φορές τον χρόνο。这里表示重复次数，不是单次旅程时长。",
+      "ar": "للتكرار نستخدم φορά/φορές والفترة في النصب: μία φορά την εβδομάδα وδύο φορές τον μήνα وτρεις φορές τον χρόνο. هذا تكرار لا مدة رحلة واحدة.",
+      "es": "Para frecuencia usa φορά/φορές y el período en acusativo: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Es repetición, no duración de un viaje.",
+      "pt": "Para frequência usa φορά/φορές e o período no acusativo: μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. É repetição, não duração de uma viagem."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9011",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Προτιμώ ___ την τσάντα εδώ. (αυτός)",
+    "correct": "αυτή",
+    "wrong": [
+      "αυτόν",
+      "αυτός",
+      "αυτό"
+    ],
+    "acceptedForms": [
+      "αυτή",
+      "αυτήν"
+    ],
+    "fullTranslations": {
+      "ru": "Я предпочитаю эту сумку здесь.",
+      "en": "I prefer this bag here.",
+      "zh": "我更喜欢这里这个包。",
+      "ar": "أفضل هذه الحقيبة هنا.",
+      "es": "Prefiero este bolso de aquí.",
+      "pt": "Prefiro esta mala aqui."
+    },
+    "fullTips": {
+      "ru": "Η τσάντα — женский род. Подлежащее: αυτή η τσάντα. Дополнение: προτιμώ αυτή(ν) την τσάντα. При описании вещи прилагательное тоже женского рода: ακριβή.",
+      "en": "Η τσάντα is feminine. Subject: αυτή η τσάντα. Object: προτιμώ αυτή(ν) την τσάντα. The describing adjective is feminine too: ακριβή.",
+      "zh": "η τσάντα 是阴性。作主语：αυτή η τσάντα。作宾语：προτιμώ αυτή(ν) την τσάντα。描述它的形容词也用阴性：ακριβή。",
+      "ar": "Η τσάντα مؤنث. كفاعل: αυτή η τσάντα. كمفعول به: προτιμώ αυτή(ν) την τσάντα. والصفة مؤنثة أيضاً: ακριβή.",
+      "es": "Η τσάντα es femenino. Sujeto: αυτή η τσάντα. Objeto: προτιμώ αυτή(ν) την τσάντα. El adjetivo que la describe también es femenino: ακριβή.",
+      "pt": "Η τσάντα é feminino. Sujeito: αυτή η τσάντα. Objeto: προτιμώ αυτή(ν) την τσάντα. O adjetivo que a descreve também é feminino: ακριβή."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9012",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "___ η τσάντα εδώ είναι ακριβή. (αυτός)",
+    "correct": "Αυτή",
+    "wrong": [
+      "Αυτός",
+      "Αυτόν",
+      "Αυτό"
+    ],
+    "acceptedForms": [
+      "Αυτή"
+    ],
+    "fullTranslations": {
+      "ru": "Эта сумка здесь дорогая.",
+      "en": "This bag here is expensive.",
+      "zh": "这里这个包很贵。",
+      "ar": "هذه الحقيبة هنا غالية.",
+      "es": "Este bolso de aquí es caro.",
+      "pt": "Esta mala aqui é cara."
+    },
+    "fullTips": {
+      "ru": "Η τσάντα — женский род. Подлежащее: αυτή η τσάντα. Дополнение: προτιμώ αυτή(ν) την τσάντα. При описании вещи прилагательное тоже женского рода: ακριβή.",
+      "en": "Η τσάντα is feminine. Subject: αυτή η τσάντα. Object: προτιμώ αυτή(ν) την τσάντα. The describing adjective is feminine too: ακριβή.",
+      "zh": "η τσάντα 是阴性。作主语：αυτή η τσάντα。作宾语：προτιμώ αυτή(ν) την τσάντα。描述它的形容词也用阴性：ακριβή。",
+      "ar": "Η τσάντα مؤنث. كفاعل: αυτή η τσάντα. كمفعول به: προτιμώ αυτή(ν) την τσάντα. والصفة مؤنثة أيضاً: ακριβή.",
+      "es": "Η τσάντα es femenino. Sujeto: αυτή η τσάντα. Objeto: προτιμώ αυτή(ν) την τσάντα. El adjetivo que la describe también es femenino: ακριβή.",
+      "pt": "Η τσάντα é feminino. Sujeito: αυτή η τσάντα. Objeto: προτιμώ αυτή(ν) την τσάντα. O adjetivo que a descreve também é feminino: ακριβή."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  },
+  {
+    "id": "cm09_9013",
+    "chapter": 9,
+    "page": 115,
+    "prompt": "Αυτή η τσάντα είναι ___. (ακριβός)",
+    "correct": "ακριβή",
+    "wrong": [
+      "ακριβός",
+      "ακριβό",
+      "ακριβά"
+    ],
+    "acceptedForms": [
+      "ακριβή"
+    ],
+    "fullTranslations": {
+      "ru": "Эта сумка дорогая.",
+      "en": "This bag is expensive.",
+      "zh": "这个包很贵。",
+      "ar": "هذه الحقيبة غالية.",
+      "es": "Este bolso es caro.",
+      "pt": "Esta mala é cara."
+    },
+    "fullTips": {
+      "ru": "Η τσάντα — женский род. Подлежащее: αυτή η τσάντα. Дополнение: προτιμώ αυτή(ν) την τσάντα. При описании вещи прилагательное тоже женского рода: ακριβή.",
+      "en": "Η τσάντα is feminine. Subject: αυτή η τσάντα. Object: προτιμώ αυτή(ν) την τσάντα. The describing adjective is feminine too: ακριβή.",
+      "zh": "η τσάντα 是阴性。作主语：αυτή η τσάντα。作宾语：προτιμώ αυτή(ν) την τσάντα。描述它的形容词也用阴性：ακριβή。",
+      "ar": "Η τσάντα مؤنث. كفاعل: αυτή η τσάντα. كمفعول به: προτιμώ αυτή(ν) την τσάντα. والصفة مؤنثة أيضاً: ακριβή.",
+      "es": "Η τσάντα es femenino. Sujeto: αυτή η τσάντα. Objeto: προτιμώ αυτή(ν) την τσάντα. El adjetivo que la describe también es femenino: ακριβή.",
+      "pt": "Η τσάντα é feminino. Sujeito: αυτή η τσάντα. Objeto: προτιμώ αυτή(ν) την τσάντα. O adjetivo que a descreve também é feminino: ακριβή."
+    },
+    "instructions": {
+      "ru": "Введи пропущенную форму по контексту. Если есть подсказка, она указана в скобках.",
+      "en": "Type the missing form in context. Any supplied cue appears in brackets.",
+      "zh": "根据语境输入缺失形式；如有提示，会放在括号内。",
+      "ar": "اكتب الصيغة الناقصة حسب السياق. إن وُجد تلميح فهو بين قوسين.",
+      "es": "Escribe la forma que falta según el contexto. Si hay una pista, aparece entre paréntesis.",
+      "pt": "Escreve a forma em falta pelo contexto. Se houver uma pista, aparece entre parênteses."
+    }
+  }
+]

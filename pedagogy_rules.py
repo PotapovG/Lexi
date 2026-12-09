@@ -20,6 +20,7 @@ GRAMMAR_FIRST_UNIT = {
     'routine_and_days': 7,
     'enclitic_stress': 3,
     'plural_nouns': 8,
+    'polite_shopping_request': 8,
     'clothing_adjective_agreement': 9,
     'noun_genitive': 11,
     'home_comparatives': 11,
@@ -34,8 +35,10 @@ GRAMMAR_FIRST_UNIT = {
 # every token as a universal marker of a conjugation system.
 PREMATURE_TEXT_RULES = (
     ('aorist_narrative', re.compile(r'\b(?:ήρθες|ήρθα|ήμουν|ήταν|πήγα|πήγαμε|έδωσα|είδα|χθες)\b',re.I)),
-    ('future_tense', re.compile(r'\bθα\b',re.I)),
-    ('subjunctive_na', re.compile(r'\b(?:μπορείς να|θέλεις να|πρέπει να|προτιμώ να|πάμε να)\b',re.I)),
+    # A fixed polite request is taught before productive future morphology.
+    ('polite_shopping_request', re.compile(r'\bθα\s+ήθελα\b',re.I)),
+    ('future_tense', re.compile(r'\bθα\b(?!\s+ήθελα\b)',re.I)),
+    ('subjunctive_na', re.compile(r'\b(?:μπορείς να|θέλεις να|πρέπει να|προτιμώ να|πάμε να|θα\s+ήθελα\s+να)\b',re.I)),
     ('medical_conditional', re.compile(r'\bαν\s+(?:έχεις|νιώθεις|χρειάζεσαι)',re.I)),
 )
 # Textbook does not introduce these *verbs/expressions* in the printed
