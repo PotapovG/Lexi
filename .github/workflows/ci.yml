@@ -28,6 +28,7 @@ jobs:
           python3 tests/test_weak_practice.py
           python3 tests/test_adaptive_practice.py
           python3 tests/test_adaptive_integration.py
+          python3 tests/test_a1_preparation.py
           python3 qa_lessons.py
           python3 qa_greek_life.py
           python3 qa_life_answer_check.py
@@ -166,12 +167,14 @@ jobs:
           node tests/test_ai_ui.cjs
           node tests/test_ai_insights_ui.cjs
           node tests/test_adaptive_practice_ui.cjs
+          node tests/test_a1_preparation_ui.cjs
           node tests/test_ai_budget_ui.cjs
           node tests/test_exam_ui.cjs
           node tests/test_exam_photo_ui.cjs
       - name: Open navigation contrast, layout and keyboard
         # Each script gets disposable state; production signup throttles remain unchanged.
         env:
+          LEXI_A1_PREPARATION_DISPOSABLE: '1'
           GREEK_HOST: 127.0.0.1
           GREEK_PORT: '18560'
           GREEK_ORIGIN: http://localhost:18560
@@ -183,7 +186,7 @@ jobs:
           PYTHONDONTWRITEBYTECODE: '1'
         run: |
           mkdir -p "$LEXI_ARTIFACT_DIR"
-          for test_file in tests/test_navigation_ui.cjs tests/test_chapter_picker.cjs tests/test_chapter_details_ui.cjs tests/test_weak_practice.cjs tests/test_adaptive_journey.cjs tests/test_gamma_ui.cjs tests/test_scenario_feedback_ui.cjs tests/test_parent_equivalents_ui.cjs tests/test_culture_beta.cjs; do
+          for test_file in tests/test_navigation_ui.cjs tests/test_chapter_picker.cjs tests/test_chapter_details_ui.cjs tests/test_weak_practice.cjs tests/test_adaptive_journey.cjs tests/test_a1_preparation_journey.cjs tests/test_gamma_ui.cjs tests/test_scenario_feedback_ui.cjs tests/test_parent_equivalents_ui.cjs tests/test_culture_beta.cjs; do
             case_name="${test_file##*/}"
             case_name="${case_name%.cjs}"
             export GREEK_DB="$RUNNER_TEMP/lexi-${GITHUB_RUN_ID}-${case_name}.sqlite3"

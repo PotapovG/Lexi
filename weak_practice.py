@@ -16,6 +16,7 @@ import greek_life
 import study_tracks as tracks
 import ai_insights_rules
 import adaptive_practice
+import a1_preparation
 from learning_locales import scene_text
 
 SKILLS = ("reading", "words", "listening", "grammar", "writing", "dialogue")
@@ -63,6 +64,7 @@ def _migrate_unanswered(state):
 
 def _key(state):
     key=("+".join(selected_skills(state)) or "None") + ":" + ",".join(map(str, state["selectedChapters"]))
+    key += ":preparation:" + state["preparationObjective"] if state.get("preparationObjective") else ""
     key += ":"+state["focus"] if state.get("focus") else ""
     return key+(":"+state["focusResponse"] if state.get("focusResponse") else "")
 
@@ -76,6 +78,8 @@ def active(state):
 
 
 def _pool(state, materials):
+    if state.get("preparationObjective"):
+        return a1_preparation.pool(state["preparationObjective"], materials)
     cards, _, _, ready, listening_on, _ = materials
     selected = state["selectedChapters"]
     maximum = max(selected, default=0)
@@ -150,6 +154,26 @@ def _balanced_batch(eligible, skills, seen, debts, profile=None):
         for queue in queues:
             if queue and len(result) < BATCH:
                 result.append(queue.popleft())
+    return result
+
+
+def _preparation_batch(eligible, state, skills, seen, debts, profile):
+    # A mixed exam-preparation pass must not fill with the earliest chapter or
+    # a single grammatical skill. Reserve one available card per source topic
+    # (or per objective inside one topic), then continue the same round-robin.
+    # Debt/adaptive priority still ranks candidates within each source group.
+    groups = a1_preparation.coverage_groups(state["preparationObjective"])
+    queues = [deque(_balanced_batch([item for item in eligible if item["id"] in ids],
+                                    skills, seen, debts, profile)) for _, ids in groups]
+    result, chosen = [], set()
+    while len(result) < BATCH and any(queues):
+        for queue in queues:
+            while queue and queue[0]["id"] in chosen:
+                queue.popleft()
+            if queue and len(result) < BATCH:
+                item = queue.popleft()
+                result.append(item)
+                chosen.add(item["id"])
     return result
 
 
@@ -248,6 +272,8 @@ def _view(state, revision, lang, materials):
     ids = {item["id"] for item in pool}
     due = sum(bool(x.get("due")) and x["id"] in ids for x in state["backlog"].values())
     return {"revision": revision, "skill": state["skill"], "skills": list(SKILLS),
+            "preparation": a1_preparation.navigation(state["preparationObjective"], lang, materials)
+                           if state.get("preparationObjective") else None,
             "focus":state.get("focus"),"focusTitle":adaptive_practice.focus_title(state["focus"],lang,materials) if state.get("focus") else None,
             "selectedSkills": selected_skills(state),
             "unavailableSkills": [s for s in selected_skills(state) if s in SKILLS
@@ -283,6 +309,18 @@ def get(db, uid, lang, materials):
     return _view(state, revision, lang, materials)
 
 
+_PLAN_FIELDS = ("skill", "selectedSkills", "selectedChapters", "focus", "focusResponse")
+
+
+def _restore_preparation(state):
+    previous = state.pop("preparationReturn", None)
+    state.pop("preparationObjective", None)
+    if previous is not None:
+        for key in _PLAN_FIELDS:
+            state.pop(key, None)
+        state.update(copy.deepcopy(previous))
+
+
 def action(db, uid, lang, body, scorer, materials):
     if lang not in tracks.LANGUAGES: raise ValueError("invalid_language")
     if not db.in_transaction: db.execute("BEGIN IMMEDIATE")
@@ -294,6 +332,50 @@ def action(db, uid, lang, body, scorer, materials):
     context = _context(state)
     current = context["active"]
     feedback = None
+    # Preparation has its own context, but uses this track's existing revision,
+    # receipt and first-answer engine. Its source-defined scope never overwrites
+    # the learner's saved ordinary practice choices.
+    if command in ("scope", "skill", "skills", "plan", "clear_focus", "recommendation_start") and state.get("preparationObjective"):
+        if current:
+            board._update_time(current)
+            current["paused"] = True
+        _restore_preparation(state)
+        context = _context(state)
+        current = context["active"]
+    if command == "preparation_start":
+        chosen = a1_preparation.plan(body.get("objectiveId"), materials)
+        if not chosen["cards"] or not chosen["skills"]:
+            raise ValueError("preparation_unavailable")
+        if current:
+            board._update_time(current)
+            current["paused"] = True
+        if not state.get("preparationObjective"):
+            state["preparationReturn"] = {
+                key: copy.deepcopy(state[key]) for key in _PLAN_FIELDS if key in state
+            }
+        state.update(preparationObjective=chosen["objectiveId"],
+                     selectedChapters=chosen["chapters"],
+                     selectedSkills=chosen["skills"],
+                     skill=chosen["skills"][0] if len(chosen["skills"]) == 1 else "mixed")
+        state.pop("focus", None)
+        state.pop("focusResponse", None)
+        context = _context(state)
+        current = context["active"]
+        pool, _ = _pool(state, materials)
+        if not current and pool and all(item["id"] in context["seen"] for item in pool):
+            context["seen"] = []
+            context["cycle"] += 1
+        command = "lesson_start"
+    elif command == "preparation_end":
+        if not state.get("preparationObjective"):
+            raise ValueError("no_preparation")
+        if current:
+            board._update_time(current)
+            current["paused"] = True
+        _restore_preparation(state)
+        context = _context(state)
+        current = context["active"]
+        command = "preparation_restored"
     if command=="recommendation_start":
         chapters=chapter_scope.validate(body.get("chapters"))
         report=adaptive_practice.recommendations(db,uid,materials,chapters,lang)
@@ -364,7 +446,10 @@ def action(db, uid, lang, body, scorer, materials):
             else: eligible = [p for p in pool if p["id"] not in context["seen"]]
             if eligible:
                 items = []
-                for slot, item in enumerate(_balanced_batch(eligible, skills, seen, debts, profile)):
+                batch = (_preparation_batch(eligible, state, skills, seen, debts, profile)
+                         if state.get("preparationObjective") else
+                         _balanced_batch(eligible, skills, seen, debts, profile))
+                for slot, item in enumerate(batch):
                     questions = _questions(item, scoped, uid, len(state["results"]), slot, lang, materials)
                     for q in questions:
                         q.update(cardIndex=slot, practiceSkill=item["skill"], review=bool(debts.get(item["id"])),
@@ -379,6 +464,8 @@ def action(db, uid, lang, body, scorer, materials):
                     attempts=0, errors=0, correct=0, skips=0, activeSeconds=0, startedAt=stamp,
                     lastAt=stamp, paused=False, generatorVersion=3, repeat=command == "repeat_errors",
                     adaptiveCount=len({q["cardIndex"] for q in items if q.get("adaptive")}))
+    elif command == "preparation_restored":
+        pass
     elif command == "pause":
         if not current: raise ValueError("no_active_lesson")
         board._update_time(current)

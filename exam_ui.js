@@ -548,7 +548,25 @@
     wrap.append(controls,timing,node("p",t("listenRule"),"exam-fineprint"),audio,notice);
     queueMicrotask(()=>state.update());return wrap;
   }
+  function preparationAddress(enabled){
+    const address=new URL(location.href);
+    if(enabled)address.searchParams.set("prep","1");else address.searchParams.delete("prep");
+    history.replaceState(null,"",address.pathname+address.search+address.hash);
+  }
+  function showPreparation(ctx){
+    if(!alive(ctx))return;
+    ctx.preparing=true;preparationAddress(true);window.LexiA1Prep?.invalidate();render(ctx,true);
+  }
+  function showMock(ctx){
+    if(!alive(ctx))return;
+    ctx.preparing=false;preparationAddress(false);window.LexiA1Prep?.deactivate();
+    if(ctx.run)render(ctx,true);else loadCatalog(ctx);
+  }
+  function preparationEntry(ctx){
+    const entry=window.LexiA1Prep?.entry(()=>showPreparation(ctx));if(entry)ctx.host.append(entry);
+  }
   function catalog(ctx){
+    preparationEntry(ctx);
     titleBlock(ctx.host,t("badge"),t("title"),t("intro"));
     const summary=node("div",undefined,"exam-overview");
     summary.append(node("strong",t("structure")),node("p",t("passRule")),node("p",t("comprehensionRule"),"exam-muted"),node("p",t("practiceNote"),"exam-muted"));
@@ -1061,12 +1079,18 @@
   }
   function render(ctx,focus=false){
     if(!alive(ctx)||!ctx.active)return;
+    if(ctx.preparing&&window.LexiA1Prep){
+      window.LexiA1Prep.mount(ctx.host,{onMock:()=>showMock(ctx)});
+      if(focus)ctx.host.querySelector("h1")?.focus({preventScroll:true});
+      return;
+    }
+    window.LexiA1Prep?.deactivate();
     const activeElement=document.activeElement,oldFocus=ctx.host.contains(activeElement)?activeElement?.dataset?.exam:null;
     const selection=oldFocus&&activeElement.tagName==="TEXTAREA"?[activeElement.selectionStart,activeElement.selectionEnd]:null;
     ctx.host.querySelectorAll("audio").forEach(audio=>audio.pause());
     ctx.host.replaceChildren();ctx.host.classList.add("lexi-exam");ctx.host.lang=lang();ctx.host.dir=lang()==="ar"?"rtl":"ltr";
     const errors=node("div");errors.dataset.examErrors="";ctx.host.append(errors);
-    if(ctx.loading&&!ctx.run&&!ctx.catalog){const loading=node("p",t("loading"),"exam-working");loading.setAttribute("role","status");ctx.host.append(loading);}
+    if(ctx.loading&&!ctx.run&&!ctx.catalog){preparationEntry(ctx);const loading=node("p",t("loading"),"exam-working");loading.setAttribute("role","status");ctx.host.append(loading);}
     else if(ctx.run)attempt(ctx);else catalog(ctx);
     updateError(ctx);
     if(ctx.posting)ctx.host.querySelectorAll("button,input,textarea,select").forEach(el=>el.disabled=true);
@@ -1089,7 +1113,10 @@
       host.replaceChildren(node("p",t("login")),button(t("signin"),()=>app()?.requireLogin?.(),"login"));return;
     }
     if(current?.owner===app().accountKey()){
-      const ctx=current;ctx.active=true;ctx.error=null;render(ctx);
+      const ctx=current;ctx.active=true;ctx.error=null;
+      if(new URLSearchParams(location.search).get("prep")==="1")ctx.preparing=true;
+      if(ctx.preparing){window.LexiA1Prep?.invalidate();render(ctx,true);return;}
+      render(ctx);
       if(ctx.run){
         try{adopt(ctx,await request(ctx,"exam?runId="+encodeURIComponent(ctx.run.id)));render(ctx);if(ctx.dirty)flushSave(ctx);}
         catch(error){if(alive(ctx)){ctx.error=errorKey(error);render(ctx);}}
@@ -1097,7 +1124,8 @@
       schedulePoll(ctx);return;
     }
     destroy();const ctx={host,owner:app().accountKey(),epoch:++epoch,active:true,loading:true,catalog:null,run:null,step:0,draft:{answers:{},essays:{writing1:"",writing2:""}},dirty:false,editVersion:0,saving:false,savePromise:null,posting:false,controllers:new Set(),media:null,mediaVersion:0,photos:{},photoReviews:{},photoVersion:0,pendingOp:null,error:null};
-    current=ctx;await loadCatalog(ctx);
+    current=ctx;ctx.preparing=new URLSearchParams(location.search).get("prep")==="1";
+    if(ctx.preparing){ctx.loading=false;render(ctx,true);}else await loadCatalog(ctx);
   }
   function onLanguageChange(){
     if(!current||!alive(current))return;
@@ -1114,5 +1142,10 @@
   });
   window.addEventListener("pagehide",()=>{if(current){keepDraft(current);stopMedia(current);stopPhotos(current);}});
   window.addEventListener("beforeunload",event=>{if(current?.dirty){keepDraft(current);event.preventDefault();event.returnValue="";}});
-  window.LexiExam={onOpen,onLanguageChange};
+  function openPreparation(){
+    preparationAddress(true);
+    if(current&&alive(current)){current.preparing=true;window.LexiA1Prep?.invalidate();}
+    app()?.setPage?.("exam",{navigation:true});
+  }
+  window.LexiExam={onOpen,onLanguageChange,openPreparation};
 })();

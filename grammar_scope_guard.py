@@ -9,8 +9,11 @@ import unicodedata
 _RULES=(
   ("comparative",11,re.compile(r'\b(?:πιο\s+(?:μεγάλος|μεγάλη|μεγάλο|γρήγορος|γρήγορη|γρήγορο|ακριβός|ακριβή|ακριβό|ήσυχος|ήσυχη|ήσυχο)|μεγαλύτερ\w*|μικρότερ\w*)\b',re.I)),
   ("past",12,re.compile(r'\b(?:χθες|πήγα|πήγαμε|πήγες|ήρθα|ήρθες|είδα|είδαμε|φάγαμε|έφαγα|ήμουν)\b',re.I)),
-  ("future",14,re.compile(r'\bθα\b',re.I)),
-  ("subjunctive",16,re.compile(r'\b(?:μπορείς\s+να|θέλω\s+να|θέλεις\s+να|πρέπει\s+να|για\s+να)\b',re.I)),
+  # Fixed polite shopping chunk from the teacher's chapter 8–9 syllabus.
+  # Other θα forms still need the future unit; να complements stay later.
+  ("polite_shopping_request",8,re.compile(r'\bθα\s+ήθελα\b',re.I)),
+  ("future",14,re.compile(r'\bθα\b(?!\s+ήθελα\b)',re.I)),
+  ("subjunctive",16,re.compile(r'\b(?:μπορείς\s+να|θέλω\s+να|θέλεις\s+να|πρέπει\s+να|για\s+να|θα\s+ήθελα\s+να)\b',re.I)),
   ("conditional",18,re.compile(r'\bαν\s+(?:έχεις|νιώθεις|χρειάζεσαι|κάνει|είσαι|είναι|θέλεις)\b',re.I)),
 )
 # Audited noun forms, rather than a broad "της + word" heuristic: the latter

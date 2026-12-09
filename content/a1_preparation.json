@@ -1,0 +1,2304 @@
+{
+  "version": 1,
+  "id": "teacher-a1-2026-12",
+  "title": {
+    "ru": "Подготовка к А1",
+    "en": "A1 preparation",
+    "zh": "A1 备考",
+    "ar": "الاستعداد لمستوى A1",
+    "es": "Preparación para A1",
+    "pt": "Preparação para A1"
+  },
+  "sourceNote": {
+    "ru": "По трём листам преподавателя: темы глав 1–9 и шесть видов диалогов. Примеры Lexi написаны самостоятельно; страницы указывают, где повторять тему в учебнике. Это учебная подготовка, без утверждения об официальном формате экзамена.",
+    "en": "Based on the teacher’s three handouts: topics from chapters 1–9 and six dialogue families. Lexi examples are independently written; page references show where to revise a topic. This is study preparation, without a claim about the official exam format.",
+    "zh": "依据教师的三页资料：第1—9章主题和六类对话。Lexi 例句独立编写；页码用于查找教材中的复习主题。本部分用于备考，不宣称代表正式考试形式。",
+    "ar": "بناءً على أوراق المدرّس الثلاث: موضوعات الفصول 1–9 وستة أنواع من الحوارات. أمثلة Lexi مؤلفة بصورة مستقلة؛ وتشير الصفحات إلى مواضع مراجعة الموضوع في الكتاب. هذا تدريب دراسي ولا يدّعي تمثيل الشكل الرسمي للامتحان.",
+    "es": "Basado en las tres hojas del profesor: temas de los capítulos 1–9 y seis tipos de diálogo. Los ejemplos de Lexi son originales; las páginas indican dónde repasar el tema. Es preparación de estudio, sin afirmar que sea el formato oficial del examen.",
+    "pt": "Baseado nas três folhas do professor: temas dos capítulos 1–9 e seis tipos de diálogo. Os exemplos Lexi são originais; as páginas indicam onde rever o tema. É preparação de estudo, sem afirmar que representa o formato oficial do exame."
+  },
+  "missingMaterials": [
+    {
+      "ru": "В списке есть ссылка на отдельный листок о личной информации; он пока не приложен. Здесь используются проверенные темы глав 1–5.",
+      "en": "The list refers to a separate personal-information handout that has not been supplied. This section uses the verified chapter 1–5 topics.",
+      "zh": "清单提到另一份个人信息资料，尚未提供。本部分使用已核实的第1—5章主题。",
+      "ar": "تشير القائمة إلى ورقة منفصلة عن المعلومات الشخصية لم تُرفق بعد. يستخدم هذا القسم موضوعات الفصول 1–5 التي تم التحقق منها.",
+      "es": "La lista remite a otra hoja sobre información personal que aún no se ha facilitado. Se usan los temas verificados de los capítulos 1–5.",
+      "pt": "A lista remete para outra folha sobre informações pessoais que ainda não foi fornecida. Usam-se os temas verificados dos capítulos 1–5."
+    },
+    {
+      "ru": "Отдельный листок по погоде тоже не приложен. Погода, месяцы, времена года и длительность покрыты по явно указанным темам; дополнительные требования из того листка пока неизвестны.",
+      "en": "The separate weather handout is also missing. Weather, months, seasons and duration follow the explicitly listed topics; any extra requirements from that sheet remain unknown.",
+      "zh": "另一份天气资料也未提供。本部分覆盖清单明确列出的天气、月份、季节和时长；缺失资料中的其他要求尚不清楚。",
+      "ar": "ورقة الطقس المنفصلة غير مرفقة أيضاً. يغطي القسم الطقس والشهور والفصول والمدة وفق الموضوعات المذكورة صراحة؛ وأي متطلبات إضافية في تلك الورقة غير معروفة بعد.",
+      "es": "Falta también la hoja adicional del tiempo. Se cubren tiempo, meses, estaciones y duración según los temas expresos; se desconocen otros requisitos de esa hoja.",
+      "pt": "Falta também a folha adicional sobre o tempo. Cobrem-se tempo, meses, estações e duração segundo os temas explícitos; outros requisitos dessa folha são desconhecidos."
+    }
+  ],
+  "topics": [
+    {
+      "id": "personal_information",
+      "title": {
+        "ru": "Личная информация",
+        "en": "Personal information",
+        "zh": "个人信息",
+        "ar": "المعلومات الشخصية",
+        "es": "Información personal",
+        "pt": "Informações pessoais"
+      },
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages": [],
+      "objectives": [
+        {
+          "id": "personal_introduce",
+          "title": {
+            "ru": "Знакомство и приветствие",
+            "en": "Introduce yourself and greet",
+            "zh": "自我介绍与问候",
+            "ar": "التعارف والتحية",
+            "es": "Presentarse y saludar",
+            "pt": "Apresentar-se e cumprimentar"
+          },
+          "description": {
+            "ru": "Назови себя, спроси имя и страну собеседника. Можно отвечать о себе или вымышленном персонаже: единой правильной биографии нет.",
+            "en": "Give your name and ask the other person's name and country. Use real or fictional details: there is no single correct biography.",
+            "zh": "说出姓名，并询问对方的姓名和国家。可以使用真实或虚构信息，没有唯一正确的个人经历。",
+            "ar": "اذكر اسمك واسأل عن اسم الطرف الآخر وبلده. استخدم معلومات حقيقية أو خيالية؛ لا توجد سيرة شخصية واحدة صحيحة.",
+            "es": "Di tu nombre y pregunta el nombre y el país de la otra persona. Puedes usar datos reales o ficticios: no hay una biografía única correcta.",
+            "pt": "Diz o teu nome e pergunta o nome e o país da outra pessoa. Podes usar dados reais ou fictícios: não há uma biografia única correta."
+          },
+          "cardIds": [
+            "dlg001",
+            "dlg021",
+            "dlg103",
+            "dlg027"
+          ],
+          "chapters": [
+            1,
+            3
+          ],
+          "examples": [
+            "Γεια σας! Με λένε Δανάη. Εσάς;"
+          ],
+          "pages": []
+        },
+        {
+          "id": "personal_contacts",
+          "title": {
+            "ru": "Где живу и как связаться",
+            "en": "Where I live and contact details",
+            "zh": "居住地与联系方式",
+            "ar": "السكن ووسائل التواصل",
+            "es": "Dónde vivo y cómo contactar",
+            "pt": "Onde vivo e como contactar"
+          },
+          "description": {
+            "ru": "Расскажи, где живёшь, уточни адрес и телефон. Для учебного диалога используй вымышленные контакты.",
+            "en": "Say where you live and exchange an address or phone number. Use fictional contact details in practice.",
+            "zh": "说明住在哪里，并交流地址或电话号码。练习时使用虚构联系方式。",
+            "ar": "اذكر أين تسكن وتبادل العنوان أو رقم الهاتف. استخدم بيانات اتصال خيالية في التدريب.",
+            "es": "Di dónde vives e intercambia una dirección o un teléfono. Usa datos de contacto ficticios al practicar.",
+            "pt": "Diz onde moras e troca uma morada ou um número de telefone. Usa contactos fictícios ao praticar."
+          },
+          "cardIds": [
+            "dlg003",
+            "dlg026",
+            "dlg029",
+            "dlg105"
+          ],
+          "chapters": [
+            2
+          ],
+          "examples": [
+            "Μένω στην Πάφο. Εσύ πού μένεις;"
+          ],
+          "pages": []
+        },
+        {
+          "id": "personal_work_family",
+          "title": {
+            "ru": "Работа и семья",
+            "en": "Work and family",
+            "zh": "工作与家庭",
+            "ar": "العمل والعائلة",
+            "es": "Trabajo y familia",
+            "pt": "Trabalho e família"
+          },
+          "description": {
+            "ru": "Назови профессию и расскажи о семье простыми предложениями. Здесь тренируются уже изученные конструкции, без склонения имён в родительном падеже.",
+            "en": "Name a profession and describe a family in simple sentences. Practise familiar constructions without introducing genitive inflection of names.",
+            "zh": "用简单句介绍职业和家庭。练习已学结构，不引入人名的属格变化。",
+            "ar": "اذكر المهنة وتحدث عن العائلة بجمل بسيطة. تدرب على التراكيب المعروفة دون إدخال تصريف الأسماء الشخصية في حالة المضاف إليه.",
+            "es": "Nombra una profesión y describe la familia con frases sencillas. Se practican construcciones conocidas, sin introducir el genitivo de los nombres propios.",
+            "pt": "Indica uma profissão e descreve a família com frases simples. Praticam-se construções conhecidas, sem introduzir o genitivo dos nomes próprios."
+          },
+          "cardIds": [
+            "dlg006",
+            "dlg031",
+            "dlg032",
+            "dlg033",
+            "dlg035"
+          ],
+          "chapters": [
+            3
+          ],
+          "examples": [
+            "Είμαι οδηγός. Η αδελφή μου είναι γιατρός."
+          ],
+          "pages": []
+        },
+        {
+          "id": "personal_languages",
+          "title": {
+            "ru": "Языки и происхождение",
+            "en": "Languages and origin",
+            "zh": "语言与籍贯",
+            "ar": "اللغات والأصل",
+            "es": "Idiomas y origen",
+            "pt": "Línguas e origem"
+          },
+          "description": {
+            "ru": "Спроси, откуда человек и на каких языках говорит. Согласуй μιλάω с лицом: μιλάω, μιλάς, μιλάει, μιλάμε.",
+            "en": "Ask where someone is from and which languages they speak. Match μιλάω to the person: μιλάω, μιλάς, μιλάει, μιλάμε.",
+            "zh": "询问对方来自哪里、说哪些语言。μιλάω 按人称变化：μιλάω、μιλάς、μιλάει、μιλάμε。",
+            "ar": "اسأل من أين الشخص وما اللغات التي يتحدث بها. طابق μιλάω مع الشخص: μιλάω، μιλάς، μιλάει، μιλάμε.",
+            "es": "Pregunta de dónde es alguien y qué idiomas habla. Adapta μιλάω a la persona: μιλάω, μιλάς, μιλάει, μιλάμε.",
+            "pt": "Pergunta de onde é alguém e que línguas fala. Adapta μιλάω à pessoa: μιλάω, μιλάς, μιλάει, μιλάμε."
+          },
+          "cardIds": [
+            "dlg030",
+            "dlg111",
+            "dlg112",
+            "g2261021_148",
+            "g2261021_151"
+          ],
+          "chapters": [
+            4
+          ],
+          "examples": [
+            "Μιλάμε ελληνικά και ισπανικά."
+          ],
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "transport_directions",
+      "title": {
+        "ru": "Транспорт и дорога",
+        "en": "Transport and directions",
+        "zh": "交通与问路",
+        "ar": "النقل والاتجاهات",
+        "es": "Transporte e indicaciones",
+        "pt": "Transportes e direções"
+      },
+      "chapters": [
+        6
+      ],
+      "pages": [
+        70,
+        76
+      ],
+      "objectives": [
+        {
+          "id": "transport_modes",
+          "title": {
+            "ru": "Как добираюсь",
+            "en": "How I get there",
+            "zh": "如何到达",
+            "ar": "كيف أصل",
+            "es": "Cómo me desplazo",
+            "pt": "Como me desloco"
+          },
+          "description": {
+            "ru": "Με + винительный обозначает транспорт: με το ποδήλατο. Артикль το относится к среднему роду ποδήλατο.",
+            "en": "Με + accusative names the means of transport: με το ποδήλατο. Το agrees with the neuter noun ποδήλατο.",
+            "zh": "με 加宾格表示交通方式：με το ποδήλατο。το 与中性名词 ποδήλατο 一致。",
+            "ar": "يأتي بعد με المفعول به للدلالة على وسيلة النقل: με το ποδήλατο. الأداة το توافق الاسم المحايد ποδήλατο.",
+            "es": "Με + acusativo indica el medio de transporte: με το ποδήλατο. Το concuerda con el sustantivo neutro ποδήλατο.",
+            "pt": "Με + acusativo indica o meio de transporte: με το ποδήλατο. Το concorda com o nome neutro ποδήλατο."
+          },
+          "cardIds": [
+            "cm06_9001",
+            "x05p003",
+            "dlg041",
+            "g2261021_408"
+          ],
+          "chapters": [
+            6
+          ],
+          "examples": [
+            "Πηγαίνουμε στην πλατεία με το ποδήλατο."
+          ],
+          "pages": []
+        },
+        {
+          "id": "transport_route_frequency",
+          "title": {
+            "ru": "Маршрут и частота автобуса",
+            "en": "Bus route and frequency",
+            "zh": "公交路线与班次",
+            "ar": "خط الحافلة وتكرار مرورها",
+            "es": "Ruta y frecuencia del autobús",
+            "pt": "Percurso e frequência do autocarro"
+          },
+          "description": {
+            "ru": "Κάθε πότε спрашивает «как часто»: например, κάθε είκοσι λεπτά. Πού спрашивает о месте, τι ώρα — о времени на часах.",
+            "en": "Κάθε πότε asks how often, for example κάθε είκοσι λεπτά. Πού asks where; τι ώρα asks the clock time.",
+            "zh": "Κάθε πότε 询问频率，例如 κάθε είκοσι λεπτά（每二十分钟）。πού 问地点，τι ώρα 问钟点。",
+            "ar": "يسأل Κάθε πότε عن التكرار، مثل κάθε είκοσι λεπτά. أما πού فيسأل عن المكان وτι ώρα عن الساعة.",
+            "es": "Κάθε πότε pregunta la frecuencia, por ejemplo cada veinte minutos. Πού pregunta dónde; τι ώρα pregunta la hora.",
+            "pt": "Κάθε πότε pergunta a frequência, por exemplo de vinte em vinte minutos. Πού pergunta onde; τι ώρα pergunta a hora."
+          },
+          "cardIds": [
+            "cm06_9002",
+            "cm06_9003",
+            "dlg042",
+            "x05p002"
+          ],
+          "chapters": [
+            6
+          ],
+          "examples": [
+            "Το λεωφορείο περνάει από το πάρκο κάθε μισή ώρα."
+          ],
+          "pages": []
+        },
+        {
+          "id": "transport_tickets",
+          "title": {
+            "ru": "Билет, возвратная поездка и цена",
+            "en": "Tickets, return journeys and price",
+            "zh": "车票、往返与价格",
+            "ar": "التذاكر والعودة والسعر",
+            "es": "Billetes, ida y vuelta y precio",
+            "pt": "Bilhetes, ida e volta e preço"
+          },
+          "description": {
+            "ru": "Με επιστροφή — билет с обратной поездкой. Απλό — в одну сторону. После με здесь нужно существительное επιστροφή.",
+            "en": "Με επιστροφή is a return ticket; απλό is a single ticket. This phrase uses the noun επιστροφή after με.",
+            "zh": "με επιστροφή 是往返票，απλό 是单程票。这里 με 后接名词 επιστροφή。",
+            "ar": "Με επιστροφή تذكرة ذهاب وعودة؛ وαπλό تذكرة ذهاب فقط. يأتي الاسم επιστροφή بعد με هنا.",
+            "es": "Με επιστροφή es un billete de ida y vuelta; απλό es de ida. Aquí, με va seguido del sustantivo επιστροφή.",
+            "pt": "Με επιστροφή é um bilhete de ida e volta; απλό é só de ida. Aqui, με é seguido do nome επιστροφή."
+          },
+          "cardIds": [
+            "cm06_9004",
+            "dlg012",
+            "x05p005",
+            "g2261021_523"
+          ],
+          "chapters": [
+            6
+          ],
+          "examples": [
+            "Ένα εισιτήριο με επιστροφή για την Πάφο, παρακαλώ."
+          ],
+          "pages": []
+        },
+        {
+          "id": "transport_times",
+          "title": {
+            "ru": "Отправление, прибытие и остановка",
+            "en": "Departure, arrival and getting off",
+            "zh": "出发、到达与下车",
+            "ar": "المغادرة والوصول والنزول",
+            "es": "Salida, llegada y bajada",
+            "pt": "Partida, chegada e saída"
+          },
+          "description": {
+            "ru": "Φεύγει — отправляется, φτάνει — прибывает. Подлежащее το λεωφορείο — единственное число: φτάνω → φτάνει.",
+            "en": "Φεύγει means departs; φτάνει means arrives. Το λεωφορείο is singular, so φτάνω becomes φτάνει.",
+            "zh": "φεύγει 表示出发，φτάνει 表示到达。主语 το λεωφορείο 是单数，因此 φτάνω 变为 φτάνει。",
+            "ar": "Φεύγει تعني يغادر، وφτάνει تعني يصل. الفاعل το λεωφορείο مفرد، لذلك تصبح φτάνω: φτάνει.",
+            "es": "Φεύγει significa sale; φτάνει, llega. Το λεωφορείο es singular: φτάνω pasa a φτάνει.",
+            "pt": "Φεύγει significa parte; φτάνει, chega. Το λεωφορείο está no singular: φτάνω passa a φτάνει."
+          },
+          "cardIds": [
+            "cm06_9005",
+            "cm06_9006",
+            "g2261021_519",
+            "g2261021_520"
+          ],
+          "chapters": [
+            6
+          ],
+          "examples": [
+            "Φεύγουμε στις εννέα και φτάνουμε στις δέκα."
+          ],
+          "pages": []
+        },
+        {
+          "id": "transport_give_directions",
+          "title": {
+            "ru": "Объяснить дорогу",
+            "en": "Give directions",
+            "zh": "说明路线",
+            "ar": "شرح الطريق",
+            "es": "Dar indicaciones",
+            "pt": "Dar direções"
+          },
+          "description": {
+            "ru": "Используй ευθεία, δεξιά, αριστερά и знакомые ориентиры. Сначала определи точку назначения, затем порядок шагов; не путай направление и транспорт.",
+            "en": "Use ευθεία, δεξιά, αριστερά and familiar landmarks. Establish the destination, then the order of steps; distinguish direction from transport.",
+            "zh": "使用 ευθεία、δεξιά、αριστερά 和熟悉的地标。先确定目的地，再说明步骤顺序；区分方向和交通工具。",
+            "ar": "استخدم ευθεία وδεξιά وαριστερά ومعالم مألوفة. حدد الوجهة ثم ترتيب الخطوات، وميّز الاتجاه عن وسيلة النقل.",
+            "es": "Usa ευθεία, δεξιά, αριστερά y puntos de referencia conocidos. Indica el destino y luego el orden de los pasos; distingue dirección y transporte.",
+            "pt": "Usa ευθεία, δεξιά, αριστερά e pontos de referência conhecidos. Indica o destino e depois a ordem dos passos; distingue direção e transporte."
+          },
+          "cardIds": [
+            "dlg011",
+            "dlg043",
+            "x05w020",
+            "x05w021",
+            "x05w022"
+          ],
+          "chapters": [
+            6
+          ],
+          "examples": [
+            "Πάτε ευθεία και μετά δεξιά. Το πάρκο είναι κοντά."
+          ],
+          "pages": [
+            76
+          ]
+        }
+      ]
+    },
+    {
+      "id": "weather_months_seasons",
+      "title": {
+        "ru": "Погода, месяцы и времена года",
+        "en": "Weather, months and seasons",
+        "zh": "天气、月份与季节",
+        "ar": "الطقس والشهور والفصول",
+        "es": "Tiempo, meses y estaciones",
+        "pt": "Tempo, meses e estações"
+      },
+      "chapters": [
+        7
+      ],
+      "pages": [
+        83
+      ],
+      "objectives": [
+        {
+          "id": "weather_conditions",
+          "title": {
+            "ru": "Какая погода",
+            "en": "Describe the weather",
+            "zh": "描述天气",
+            "ar": "وصف الطقس",
+            "es": "Describir el tiempo",
+            "pt": "Descrever o tempo"
+          },
+          "description": {
+            "ru": "Тренируй вопрос о погоде и ответы: солнечно, облачно, дождь, снег, ветер. Отрицание δεν меняет смысл: δεν βρέχει — дождя нет.",
+            "en": "Practise asking about the weather and describing sun, clouds, rain, snow and wind. Δεν reverses the statement: δεν βρέχει means it is not raining.",
+            "zh": "练习询问天气并描述晴、阴、雨、雪、风。δεν 是否定词：δεν βρέχει 表示没下雨。",
+            "ar": "تدرب على السؤال عن الطقس ووصف الشمس والغيوم والمطر والثلج والرياح. تنفي δεν العبارة: δεν βρέχει تعني لا تمطر.",
+            "es": "Practica preguntar por el tiempo y describir sol, nubes, lluvia, nieve y viento. Δεν niega la frase: δεν βρέχει significa no llueve.",
+            "pt": "Pratica perguntar pelo tempo e descrever sol, nuvens, chuva, neve e vento. Δεν nega a frase: δεν βρέχει significa não chove."
+          },
+          "cardIds": [
+            "g2261021_360",
+            "g2261021_361",
+            "g2261021_362",
+            "g2261021_363",
+            "g2261021_364",
+            "g2261021_352",
+            "cm07_9011",
+            "cm07_9012"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Σήμερα φυσάει, αλλά δεν βρέχει."
+          ],
+          "pages": []
+        },
+        {
+          "id": "weather_calendar",
+          "title": {
+            "ru": "12 месяцев и 4 времени года",
+            "en": "12 months and 4 seasons",
+            "zh": "十二个月与四季",
+            "ar": "12 شهراً و4 فصول",
+            "es": "12 meses y 4 estaciones",
+            "pt": "12 meses e 4 estações"
+          },
+          "description": {
+            "ru": "Назови все месяцы и времена года. При указании времени: τον Ιανουάριο, την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+            "en": "Name every month and season. For time expressions use τον Ιανουάριο, την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+            "zh": "说出所有月份和季节。表示时间时用 τον Ιανουάριο、την άνοιξη、το καλοκαίρι、το φθινόπωρο、τον χειμώνα。",
+            "ar": "سمِّ كل الشهور والفصول. للتعبير عن الوقت نقول τον Ιανουάριο وτην άνοιξη وτο καλοκαίρι وτο φθινόπωρο وτον χειμώνα.",
+            "es": "Nombra todos los meses y estaciones. En expresiones temporales: τον Ιανουάριο, την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα.",
+            "pt": "Diz todos os meses e estações. Em expressões de tempo: τον Ιανουάριο, την άνοιξη, το καλοκαίρι, το φθινόπωρο, τον χειμώνα."
+          },
+          "cardIds": [
+            "cm07_9101",
+            "cm07_9102",
+            "cm07_9103",
+            "cm07_9104",
+            "cm07_9105",
+            "cm07_9106",
+            "cm07_9107",
+            "cm07_9108",
+            "cm07_9109",
+            "cm07_9110",
+            "cm07_9111",
+            "cm07_9112",
+            "cm07_9113",
+            "cm07_9114",
+            "cm07_9115",
+            "cm07_9116"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Ιανουάριος · Φεβρουάριος · Μάρτιος · Απρίλιος · Μάιος · Ιούνιος",
+            "Ιούλιος · Αύγουστος · Σεπτέμβριος · Οκτώβριος · Νοέμβριος · Δεκέμβριος",
+            "άνοιξη · καλοκαίρι · φθινόπωρο · χειμώνας"
+          ],
+          "pages": []
+        },
+        {
+          "id": "weather_duration",
+          "title": {
+            "ru": "Как долго: минуты, месяцы, годы",
+            "en": "How long: minutes, months, years",
+            "zh": "多久：分钟、月、年",
+            "ar": "المدة: دقائق وشهور وسنوات",
+            "es": "Cuánto tiempo: minutos, meses, años",
+            "pt": "Quanto tempo: minutos, meses, anos"
+          },
+          "description": {
+            "ru": "Πόσον καιρό — «как долго» (например, месяцы и годы); πόση ώρα — длительность в часах/минутах. Έναν χρόνο: χρόνος мужского рода, длительность выражена винительным.",
+            "en": "Πόσον καιρό asks how long, often months or years; πόση ώρα asks a duration in hours or minutes. Έναν χρόνο uses masculine accusative to express duration.",
+            "zh": "πόσον καιρό 询问较长的时间，例如月或年；πόση ώρα 常问小时或分钟。έναν χρόνο 用阳性宾格表示持续时间。",
+            "ar": "Πόσον καιρό يسأل عن مدة مثل الشهور أو السنوات؛ وπόση ώρα عن مدة بالساعات أو الدقائق. έναν χρόνο مذكر منصوب للدلالة على المدة.",
+            "es": "Πόσον καιρό pregunta por una duración, a menudo meses o años; πόση ώρα, por horas o minutos. Έναν χρόνο usa el acusativo masculino para expresar duración.",
+            "pt": "Πόσον καιρό pergunta uma duração, muitas vezes em meses ou anos; πόση ώρα, em horas ou minutos. Έναν χρόνο usa o acusativo masculino para indicar duração."
+          },
+          "cardIds": [
+            "cm07_9004",
+            "cm07_9005",
+            "g2261021_310",
+            "g2261021_313",
+            "g2261021_328",
+            "g2261021_331",
+            "cm07_9013",
+            "cm07_9014"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Είμαι εδώ τρεις μήνες. Η διαδρομή διαρκεί μία ώρα."
+          ],
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "daily_activities",
+      "title": {
+        "ru": "Повседневные дела и время",
+        "en": "Daily activities and time",
+        "zh": "日常活动与时间",
+        "ar": "النشاط اليومي والوقت",
+        "es": "Actividades diarias y hora",
+        "pt": "Atividades diárias e horas"
+      },
+      "chapters": [
+        7
+      ],
+      "pages": [],
+      "objectives": [
+        {
+          "id": "daily_verbs_a",
+          "title": {
+            "ru": "Глаголы Α: работаю, убираю",
+            "en": "Group Α: work, clean",
+            "zh": "Α 组：工作、打扫",
+            "ar": "المجموعة Α: العمل والتنظيف",
+            "es": "Grupo Α: trabajar, limpiar",
+            "pt": "Grupo Α: trabalhar, limpar"
+          },
+          "description": {
+            "ru": "Для εμείς в группе Α окончание -ουμε: καθαρίζω → καθαρίζουμε. Сравни: εγώ καθαρίζω, εσείς καθαρίζετε.",
+            "en": "For εμείς, group Α uses -ουμε: καθαρίζω → καθαρίζουμε. Compare εγώ καθαρίζω and εσείς καθαρίζετε.",
+            "zh": "Α 组动词的 εμείς 形式以 -ουμε 结尾：καθαρίζω → καθαρίζουμε。对比 εγώ καθαρίζω、εσείς καθαρίζετε。",
+            "ar": "مع εμείς في المجموعة Α نستخدم النهاية -ουμε: καθαρίζω ← καθαρίζουμε. قارن: εγώ καθαρίζω وεσείς καθαρίζετε.",
+            "es": "Con εμείς, el grupo Α usa -ουμε: καθαρίζω → καθαρίζουμε. Compara εγώ καθαρίζω y εσείς καθαρίζετε.",
+            "pt": "Com εμείς, o grupo Α usa -ουμε: καθαρίζω → καθαρίζουμε. Compara εγώ καθαρίζω e εσείς καθαρίζετε."
+          },
+          "cardIds": [
+            "cm07_9001",
+            "g2261021_139",
+            "g2261021_140",
+            "g2261021_141"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Εμείς δουλεύουμε, εσείς καθαρίζετε."
+          ],
+          "pages": []
+        },
+        {
+          "id": "daily_verbs_b1",
+          "title": {
+            "ru": "Глаголы Β1: просыпаюсь, хожу пешком",
+            "en": "Group Β1: wake up, walk",
+            "zh": "Β1 组：醒来、步行",
+            "ar": "المجموعة Β1: الاستيقاظ والمشي",
+            "es": "Grupo Β1: despertarse, caminar",
+            "pt": "Grupo Β1: acordar, caminhar"
+          },
+          "description": {
+            "ru": "Группа Β1: ξυπνάω → ξυπνάτε для εσείς; περπατάω → περπατάνε / περπατούν для они. Сохраняй ударение.",
+            "en": "Group Β1: ξυπνάω → ξυπνάτε for εσείς; περπατάω → περπατάνε / περπατούν for they. Keep the written accent.",
+            "zh": "Β1 组：ξυπνάω 对应 εσείς 的形式是 ξυπνάτε；περπατάω 的第三人称复数是 περπατάνε / περπατούν。注意重音。",
+            "ar": "المجموعة Β1: تصبح ξυπνάω مع εσείς: ξυπνάτε، وتصبح περπατάω مع هم: περπατάνε أو περπατούν. انتبه للنبر.",
+            "es": "Grupo Β1: ξυπνάω → ξυπνάτε con εσείς; περπατάω → περπατάνε / περπατούν para ellos. Conserva el acento.",
+            "pt": "Grupo Β1: ξυπνάω → ξυπνάτε com εσείς; περπατάω → περπατάνε / περπατούν para eles. Mantém o acento."
+          },
+          "cardIds": [
+            "cm07_9002",
+            "cm07_9003",
+            "x06w026",
+            "dlg046"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Ξυπνάμε νωρίς και περπατάμε μέχρι το πάρκο."
+          ],
+          "pages": []
+        },
+        {
+          "id": "daily_verbs_b2",
+          "title": {
+            "ru": "Глаголы Β2: звоню, опаздываю",
+            "en": "Group Β2: phone, be late",
+            "zh": "Β2 组：打电话、迟到",
+            "ar": "المجموعة Β2: الاتصال والتأخر",
+            "es": "Grupo Β2: llamar, llegar tarde",
+            "pt": "Grupo Β2: telefonar, atrasar-se"
+          },
+          "description": {
+            "ru": "В Β2 формы: τηλεφωνώ, τηλεφωνείς, τηλεφωνεί, τηλεφωνούμε, τηλεφωνείτε, τηλεφωνούν. У αργώ та же модель: αργείς, αργούμε.",
+            "en": "Group Β2 uses τηλεφωνώ, τηλεφωνείς, τηλεφωνεί, τηλεφωνούμε, τηλεφωνείτε, τηλεφωνούν. Αργώ follows the same pattern: αργείς, αργούμε.",
+            "zh": "Β2 组形式：τηλεφωνώ、τηλεφωνείς、τηλεφωνεί、τηλεφωνούμε、τηλεφωνείτε、τηλεφωνούν。αργώ 同样变化：αργείς、αργούμε。",
+            "ar": "صيغ المجموعة Β2 هي τηλεφωνώ، τηλεφωνείς، τηλεφωνεί، τηλεφωνούμε، τηλεφωνείτε، τηλεφωνούν. ويتبع αργώ النمط نفسه: αργείς، αργούμε.",
+            "es": "Grupo Β2: τηλεφωνώ, τηλεφωνείς, τηλεφωνεί, τηλεφωνούμε, τηλεφωνείτε, τηλεφωνούν. Αργώ sigue el mismo modelo: αργείς, αργούμε.",
+            "pt": "Grupo Β2: τηλεφωνώ, τηλεφωνείς, τηλεφωνεί, τηλεφωνούμε, τηλεφωνείτε, τηλεφωνούν. Αργώ segue o mesmo modelo: αργείς, αργούμε."
+          },
+          "cardIds": [
+            "g2261021_192",
+            "g2261021_194",
+            "g2261021_204",
+            "g2261021_205",
+            "g2261021_207"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Τηλεφωνούμε το πρωί και δεν αργούμε στη δουλειά."
+          ],
+          "pages": []
+        },
+        {
+          "id": "daily_verbs_ab",
+          "title": {
+            "ru": "Глаголы ΑΒ: слушаю и ем",
+            "en": "Group ΑΒ: listen and eat",
+            "zh": "ΑΒ 组：听与吃",
+            "ar": "المجموعة ΑΒ: الاستماع والأكل",
+            "es": "Grupo ΑΒ: escuchar y comer",
+            "pt": "Grupo ΑΒ: ouvir e comer"
+          },
+          "description": {
+            "ru": "Сопоставляй лицо и особую форму: ακούω → ακούς → ακούμε, τρώω → τρως → τρώμε. Не добавляй обычное -εις к ακούω или τρώω.",
+            "en": "Match the person and special form: ακούω → ακούς → ακούμε, τρώω → τρως → τρώμε. Do not add a regular -εις ending to ακούω or τρώω.",
+            "zh": "按人称使用特殊形式：ακούω → ακούς → ακούμε，τρώω → τρως → τρώμε。不要给 ακούω 或 τρώω 直接加普通的 -εις。",
+            "ar": "طابق الشخص مع الصيغة الخاصة: ακούω ← ακούς ← ακούμε وτρώω ← τρως ← τρώμε. لا تضف النهاية العادية -εις إلى ακούω أو τρώω.",
+            "es": "Adapta la forma especial a la persona: ακούω → ακούς → ακούμε, τρώω → τρως → τρώμε. No añadas la terminación regular -εις a ακούω o τρώω.",
+            "pt": "Adapta a forma especial à pessoa: ακούω → ακούς → ακούμε, τρώω → τρως → τρώμε. Não acrescentes a terminação regular -εις a ακούω ou τρώω."
+          },
+          "cardIds": [
+            "g2261021_384",
+            "g2261021_385",
+            "g2261021_389",
+            "g2261021_391",
+            "g2261021_393"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Τρώμε πρωινό και ακούμε μουσική."
+          ],
+          "pages": []
+        },
+        {
+          "id": "daily_verbs_g1",
+          "title": {
+            "ru": "Глаголы Γ1: встаю и прихожу",
+            "en": "Group Γ1: get up and come",
+            "zh": "Γ1 组：起床与来",
+            "ar": "المجموعة Γ1: النهوض والمجيء",
+            "es": "Grupo Γ1: levantarse y venir",
+            "pt": "Grupo Γ1: levantar-se e vir"
+          },
+          "description": {
+            "ru": "В списке преподавателя указаны σηκώνομαι и έρχομαι. Тренируй σηκώνεσαι/σηκωνόμαστε и έρχεσαι/ερχόμαστε. Карточки Lexi сохраняют прежнюю привязку к главе 9; здесь доступны по программе подготовки.",
+            "en": "The teacher lists σηκώνομαι and έρχομαι. Practise σηκώνεσαι/σηκωνόμαστε and έρχεσαι/ερχόμαστε. Lexi cards retain their existing chapter 9 assignment and are included in this preparation syllabus.",
+            "zh": "教师清单列出 σηκώνομαι 和 έρχομαι。练习 σηκώνεσαι/σηκωνόμαστε 与 έρχεσαι/ερχόμαστε。Lexi 保留这些卡片原来的第9章归属，并将它们纳入本备考计划。",
+            "ar": "يذكر المدرّس σηκώνομαι وέρχομαι. تدرب على σηκώνεσαι/σηκωνόμαστε وέρχεσαι/ερχόμαστε. تحتفظ بطاقات Lexi بموضعها السابق في الفصل 9 وتُتاح هنا ضمن برنامج الاستعداد.",
+            "es": "El profesor incluye σηκώνομαι y έρχομαι. Practica σηκώνεσαι/σηκωνόμαστε y έρχεσαι/ερχόμαστε. Las tarjetas conservan su ubicación previa en el capítulo 9 y se incluyen aquí en la preparación.",
+            "pt": "O professor inclui σηκώνομαι e έρχομαι. Pratica σηκώνεσαι/σηκωνόμαστε e έρχεσαι/ερχόμαστε. Os cartões mantêm a localização anterior no capítulo 9 e são incluídos nesta preparação."
+          },
+          "cardIds": [
+            "cm09_0001",
+            "cm09_0002",
+            "cm09_0004",
+            "cm09_0019",
+            "cm09_0020",
+            "cm09_0022",
+            "cm09_0024"
+          ],
+          "chapters": [
+            9
+          ],
+          "examples": [
+            "Σηκωνόμαστε στις επτά. Ερχόμαστε στο μάθημα στις οκτώ."
+          ],
+          "pages": []
+        },
+        {
+          "id": "daily_frequency",
+          "title": {
+            "ru": "Дни недели и как часто",
+            "en": "Weekdays and frequency",
+            "zh": "星期与频率",
+            "ar": "أيام الأسبوع والتكرار",
+            "es": "Días y frecuencia",
+            "pt": "Dias e frequência"
+          },
+          "description": {
+            "ru": "День: τη Δευτέρα / το Σάββατο. Повторение: κάθε πρωί, μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Отличай «когда» от «как часто».",
+            "en": "Day: τη Δευτέρα / το Σάββατο. Repetition: κάθε πρωί, μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Distinguish when from how often.",
+            "zh": "日期：τη Δευτέρα / το Σάββατο。频率：κάθε πρωί、μία φορά την εβδομάδα、δύο φορές τον μήνα、τρεις φορές τον χρόνο。区分「何时」和「多常」。",
+            "ar": "اليوم: τη Δευτέρα أو το Σάββατο. التكرار: κάθε πρωί وμία φορά την εβδομάδα وδύο φορές τον μήνα وτρεις φορές τον χρόνο. ميّز «متى» عن «كم مرة».",
+            "es": "Día: τη Δευτέρα / το Σάββατο. Repetición: κάθε πρωί, μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Distingue cuándo y con qué frecuencia.",
+            "pt": "Dia: τη Δευτέρα / το Σάββατο. Repetição: κάθε πρωί, μία φορά την εβδομάδα, δύο φορές τον μήνα, τρεις φορές τον χρόνο. Distingue quando e com que frequência."
+          },
+          "cardIds": [
+            "dlg047",
+            "dlg048",
+            "dlg050",
+            "x06p001",
+            "x06p002",
+            "x06p003",
+            "cm07_9015",
+            "cm07_9016"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Κάθε Τετάρτη έχω μάθημα. Κολυμπάω δύο φορές την εβδομάδα."
+          ],
+          "pages": []
+        },
+        {
+          "id": "daily_clock",
+          "title": {
+            "ru": "Часы, четверти и промежутки",
+            "en": "Hours, quarters and intervals",
+            "zh": "钟点、刻与时间段",
+            "ar": "الساعات والأرباع والفترات",
+            "es": "Horas, cuartos e intervalos",
+            "pt": "Horas, quartos e intervalos"
+          },
+          "description": {
+            "ru": "Время: στη μία, но στις δύο/τρεις/τέσσερις. Και μισή — половина часа; παρά τέταρτο — без четверти. В 02:45 говорим στις τρεις παρά τέταρτο.",
+            "en": "Use στη μία for one o'clock but στις δύο/τρεις/τέσσερις for other hours. Και μισή means half past; παρά τέταρτο means quarter to. 02:45 is στις τρεις παρά τέταρτο.",
+            "zh": "一点用 στη μία，其他钟点如 δύο/τρεις/τέσσερις 用 στις。και μισή 表示半点，παρά τέταρτο 表示差一刻。02:45 是 στις τρεις παρά τέταρτο。",
+            "ar": "نقول στη μία للساعة الواحدة، لكن στις δύο/τρεις/τέσσερις للساعات الأخرى. και μισή تعني والنصف، وπαρά τέταρτο تعني إلا ربعاً. 02:45 هي στις τρεις παρά τέταρτο.",
+            "es": "Se dice στη μία, pero στις δύο/τρεις/τέσσερις. Και μισή es «y media»; παρά τέταρτο, «menos cuarto». 02:45 es στις τρεις παρά τέταρτο.",
+            "pt": "Diz-se στη μία, mas στις δύο/τρεις/τέσσερις. Και μισή é «e meia»; παρά τέταρτο, «menos um quarto». 02:45 é στις τρεις παρά τέταρτο."
+          },
+          "cardIds": [
+            "cm07_9006",
+            "cm07_9007",
+            "cm07_9008",
+            "dlg010",
+            "dlg049",
+            "g2261021_336"
+          ],
+          "chapters": [
+            7
+          ],
+          "examples": [
+            "Στη μία · στις πέντε και τέταρτο · στις έξι παρά τέταρτο",
+            "Από τις εννέα μέχρι τις δώδεκα."
+          ],
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "shopping",
+      "title": {
+        "ru": "Покупки, одежда и цвета",
+        "en": "Shopping, clothes and colours",
+        "zh": "购物、服装与颜色",
+        "ar": "التسوق والملابس والألوان",
+        "es": "Compras, ropa y colores",
+        "pt": "Compras, roupa e cores"
+      },
+      "chapters": [
+        8,
+        9
+      ],
+      "pages": [
+        96,
+        99,
+        102,
+        104,
+        109,
+        113,
+        114,
+        115,
+        116
+      ],
+      "objectives": [
+        {
+          "id": "shopping_products",
+          "title": {
+            "ru": "Названия товаров и покупка без артикля",
+            "en": "Products and buying without an article",
+            "zh": "商品名称与不带冠词的购买表达",
+            "ar": "السلع والشراء دون أداة تعريف",
+            "es": "Productos y compra sin artículo",
+            "pt": "Produtos e compra sem artigo"
+          },
+          "description": {
+            "ru": "Когда говорим о товаре вообще, возможно без артикля: αγοράζω ψωμί, έχετε μήλα; Для конкретного предмета артикль может понадобиться. Повтори продукты, товары киоска, одежду и технику.",
+            "en": "For products in general, no article is needed: αγοράζω ψωμί, έχετε μήλα; A specific item may take an article. Revise food, kiosk items, clothes and devices.",
+            "zh": "泛指商品时可不加冠词：αγοράζω ψωμί、έχετε μήλα; 特指物品可能需要冠词。复习食品、报亭商品、服装和电子设备。",
+            "ar": "عند الحديث عن السلعة عموماً يمكن حذف الأداة: αγοράζω ψωμί، έχετε μήλα; أما الشيء المحدد فقد يحتاج أداة. راجع الطعام وسلع الكشك والملابس والأجهزة.",
+            "es": "Al hablar de productos en general puede omitirse el artículo: αγοράζω ψωμί, έχετε μήλα; Un objeto concreto puede llevarlo. Repasa comida, artículos de quiosco, ropa y aparatos.",
+            "pt": "Ao falar de produtos em geral pode omitir-se o artigo: αγοράζω ψωμί, έχετε μήλα; Um objeto específico pode precisar dele. Revê comida, artigos de quiosque, roupa e aparelhos."
+          },
+          "cardIds": [
+            "x08s001",
+            "x08p002",
+            "x08w006",
+            "x08w010",
+            "patk09_001",
+            "patk09_004"
+          ],
+          "chapters": [
+            8,
+            9
+          ],
+          "examples": [
+            "Αγοράζω γάλα και ψωμί. Έχετε πορτοκάλια;"
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_quantity",
+          "title": {
+            "ru": "Сколько: род и число",
+            "en": "How much/many: gender and number",
+            "zh": "多少：性与数",
+            "ar": "الكمية: الجنس والعدد",
+            "es": "Cuánto: género y número",
+            "pt": "Quanto: género e número"
+          },
+          "description": {
+            "ru": "Πόσος согласуется с товаром. В роли дополнения: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; во множественном числе: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+            "en": "Πόσος agrees with the item. As an object use πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; in plural use πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+            "zh": "πόσος 要与商品的性、数和格一致。作宾语时：πόσον/πόσο κιμά、πόση ζάχαρη、πόσο τυρί；复数：πόσους χυμούς、πόσες μπίρες、πόσα πορτοκάλια。",
+            "ar": "تتطابق πόσος مع السلعة في الجنس والعدد والحالة. للمفعول به: πόσον/πόσο κιμά وπόση ζάχαρη وπόσο τυρί؛ وللجمع: πόσους χυμούς وπόσες μπίρες وπόσα πορτοκάλια.",
+            "es": "Πόσος concuerda con el producto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; en plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια.",
+            "pt": "Πόσος concorda com o produto. Como objeto: πόσον/πόσο κιμά, πόση ζάχαρη, πόσο τυρί; no plural: πόσους χυμούς, πόσες μπίρες, πόσα πορτοκάλια."
+          },
+          "cardIds": [
+            "cm08_9001",
+            "cm08_9002",
+            "cm08_9003",
+            "cm08_9004",
+            "cm08_9005",
+            "cm08_9006"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [
+            "Πόση ζάχαρη; Πόσους χυμούς; Πόσα μήλα;"
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_order",
+          "title": {
+            "ru": "Вежливый заказ, числа и вес",
+            "en": "Polite orders, numbers and weight",
+            "zh": "礼貌点单、数字与重量",
+            "ar": "الطلب المهذب والأعداد والوزن",
+            "es": "Pedir con cortesía, números y peso",
+            "pt": "Pedir com cortesia, números e peso"
+          },
+          "description": {
+            "ru": "После Θα ήθελα товар — дополнение: мужской род έναν καφέ, женский μία/μια σοκολάτα, средний ένα παγωτό. Θα ήθελα здесь готовая вежливая формула «я хотел(а) бы».",
+            "en": "After Θα ήθελα the item is the object: masculine έναν καφέ, feminine μία/μια σοκολάτα, neuter ένα παγωτό. Θα ήθελα is the fixed polite expression I would like.",
+            "zh": "Θα ήθελα 后的商品是宾语：阳性 έναν καφέ，阴性 μία/μια σοκολάτα，中性 ένα παγωτό。Θα ήθελα 是「我想要」的固定礼貌表达。",
+            "ar": "بعد Θα ήθελα تكون السلعة مفعولاً به: للمذكر έναν καφέ، وللمؤنث μία/μια σοκολάτα، وللمحايد ένα παγωτό. Θα ήθελα عبارة مهذبة ثابتة بمعنى أودّ.",
+            "es": "Después de Θα ήθελα, el producto es objeto: masculino έναν καφέ, femenino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα es la fórmula cortés fija «me gustaría».",
+            "pt": "Depois de Θα ήθελα, o produto é objeto: masculino έναν καφέ, feminino μία/μια σοκολάτα, neutro ένα παγωτό. Θα ήθελα é a fórmula de cortesia fixa «gostaria de»."
+          },
+          "cardIds": [
+            "cm08_9007",
+            "cm08_9008",
+            "cm08_9009",
+            "cm08_9010",
+            "cm08_9011",
+            "cm08_9012",
+            "x08s002"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [
+            "Θα ήθελα μία σοκολάτα και δύο χυμούς.",
+            "Τρεις καφέδες · τέσσερα παγωτά · μισό κιλό τυρί"
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_prices",
+          "title": {
+            "ru": "Цена одной вещи и нескольких",
+            "en": "Price of one item and several",
+            "zh": "一件与多件商品的价格",
+            "ar": "سعر الشيء الواحد وعدة أشياء",
+            "es": "Precio de uno y de varios",
+            "pt": "Preço de um e de vários"
+          },
+          "description": {
+            "ru": "Согласование зависит от количества предметов: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο спрашивает стоимость; πόσα — количество предметов среднего рода.",
+            "en": "Agreement follows the number of items: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο asks the price; πόσα asks how many neuter items.",
+            "zh": "动词与物品的数一致：ένα κιλό κάνει，δύο κιλά κάνουν。πόσο 问价钱，πόσα 问中性物品的数量。",
+            "ar": "يتبع الفعل عدد الأشياء: ένα κιλό κάνει وδύο κιλά κάνουν. Πόσο للسعر وπόσα لعدد الأشياء المحايدة.",
+            "es": "La concordancia depende del número: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο pregunta el precio; πόσα, cuántos objetos neutros.",
+            "pt": "A concordância depende do número: ένα κιλό κάνει, δύο κιλά κάνουν. Πόσο pergunta o preço; πόσα, quantos objetos neutros."
+          },
+          "cardIds": [
+            "cm08_9013",
+            "x07p001",
+            "x07p002",
+            "x07s001",
+            "dlg052"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [
+            "Το ψωμί κάνει δύο ευρώ. Τα μήλα κάνουν τρία ευρώ."
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_service",
+          "title": {
+            "ru": "Попросить товар и завершить заказ",
+            "en": "Request an item and finish ordering",
+            "zh": "请求商品与完成购买",
+            "ar": "طلب السلعة وإنهاء الطلب",
+            "es": "Pedir un producto y terminar el pedido",
+            "pt": "Pedir um produto e terminar o pedido"
+          },
+          "description": {
+            "ru": "Μου δίνετε / μου βάζετε — вежливая просьба «дайте / положите мне». Μου указывает получателя; окончание -ετε обращено к собеседнику на «вы».",
+            "en": "Μου δίνετε / μου βάζετε are polite requests: give me / put some in for me. Μου marks the recipient; -ετε is the polite you form.",
+            "zh": "μου δίνετε / μου βάζετε 是礼貌请求：请给我／请给我装一些。μου 表示接受者，-ετε 是礼貌的第二人称形式。",
+            "ar": "Μου δίνετε وμου βάζετε طلبان مهذبان بمعنى أعطني أو ضع لي. Μου تحدد المتلقي، و-ετε صيغة المخاطبة المهذبة.",
+            "es": "Μου δίνετε / μου βάζετε son peticiones corteses: deme / póngame. Μου indica el destinatario; -ετε es la forma de trato cortés.",
+            "pt": "Μου δίνετε / μου βάζετε são pedidos de cortesia: dê-me / ponha-me. Μου indica o destinatário; -ετε é a forma de tratamento de cortesia."
+          },
+          "cardIds": [
+            "cm08_9014",
+            "dlg008",
+            "dlg053"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [
+            "Μου δίνετε έναν χυμό, παρακαλώ;",
+            "Κάτι άλλο; Όχι, ευχαριστώ."
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_demonstratives",
+          "title": {
+            "ru": "Этот предмет: выбираю или описываю",
+            "en": "This item: choosing or describing",
+            "zh": "这个物品：选择或描述",
+            "ar": "هذا الشيء: الاختيار أو الوصف",
+            "es": "Este objeto: elegir o describir",
+            "pt": "Este objeto: escolher ou descrever"
+          },
+          "description": {
+            "ru": "Когда выбираем предмет, он дополнение: προτιμώ αυτόν τον υπολογιστή. Когда описываем его, он подлежащее: αυτός ο υπολογιστής είναι ακριβός.",
+            "en": "When choosing an item it is the object: προτιμώ αυτόν τον υπολογιστή. When describing it, it is the subject: αυτός ο υπολογιστής είναι ακριβός.",
+            "zh": "选择物品时，物品是宾语：προτιμώ αυτόν τον υπολογιστή。描述物品时，物品是主语：αυτός ο υπολογιστής είναι ακριβός。",
+            "ar": "عند اختيار الشيء يكون مفعولاً به: προτιμώ αυτόν τον υπολογιστή. وعند وصفه يكون فاعلاً: αυτός ο υπολογιστής είναι ακριβός.",
+            "es": "Al elegir un objeto, va en acusativo: προτιμώ αυτόν τον υπολογιστή. Al describirlo es sujeto: αυτός ο υπολογιστής είναι ακριβός.",
+            "pt": "Ao escolher um objeto, usa-se o acusativo: προτιμώ αυτόν τον υπολογιστή. Ao descrevê-lo, é sujeito: αυτός ο υπολογιστής είναι ακριβός."
+          },
+          "cardIds": [
+            "cm09_9001",
+            "cm09_9002",
+            "patk09_017",
+            "cm09_9011",
+            "cm09_9012",
+            "cm09_9013"
+          ],
+          "chapters": [
+            9
+          ],
+          "examples": [
+            "Αυτός ο υπολογιστής είναι ακριβός. Προτιμώ αυτόν τον υπολογιστή."
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_colors",
+          "title": {
+            "ru": "Одежда, цвета и прилагательные",
+            "en": "Clothes, colours and adjectives",
+            "zh": "服装、颜色与形容词",
+            "ar": "الملابس والألوان والصفات",
+            "es": "Ropa, colores y adjetivos",
+            "pt": "Roupa, cores e adjetivos"
+          },
+          "description": {
+            "ru": "Цвет согласуется с вещью: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. В этой фразе φούστα женского рода.",
+            "en": "The colour agrees with the item: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. Φούστα is feminine here.",
+            "zh": "颜色词要与物品一致：η φούστα → πράσινη，το πουκάμισο → πράσινο，ο σκούφος → πράσινος。这里 φούστα 是阴性。",
+            "ar": "يتطابق اللون مع القطعة: η φούστα ← πράσινη وτο πουκάμισο ← πράσινο وο σκούφος ← πράσινος. φούστα مؤنث هنا.",
+            "es": "El color concuerda con la prenda: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. Φούστα es femenino.",
+            "pt": "A cor concorda com a peça: η φούστα → πράσινη, το πουκάμισο → πράσινο, ο σκούφος → πράσινος. Φούστα é feminino."
+          },
+          "cardIds": [
+            "cm09_9006",
+            "patk09_002",
+            "patk09_003",
+            "patk09_005",
+            "patk09_006",
+            "patk09_007",
+            "patk09_008",
+            "patk09_020",
+            "x08w022",
+            "x08w023",
+            "x08w024",
+            "patk09_018",
+            "patk09_019"
+          ],
+          "chapters": [
+            8,
+            9
+          ],
+          "examples": [
+            "Μία πράσινη φούστα, ένα άσπρο πουκάμισο, κόκκινα παπούτσια."
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_pronouns",
+          "title": {
+            "ru": "Τον / την / το и кому нравится",
+            "en": "Object pronouns and who likes it",
+            "zh": "宾语代词与喜欢的人",
+            "ar": "ضمائر المفعول ومن يعجبه الشيء",
+            "es": "Pronombres de objeto y a quién le gusta",
+            "pt": "Pronomes de objeto e quem gosta"
+          },
+          "description": {
+            "ru": "Τον/την/το перед глаголом заменяют уже названный предмет: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Это дополнение, а не артикль перед существительным.",
+            "en": "Τον/την/το before the verb replace an item already mentioned: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. They are object pronouns here, not articles before nouns.",
+            "zh": "动词前的 τον/την/το 代替前面提过的物品：τον υπολογιστή → τον，την τσάντα → την，το πουκάμισο → το。这里它们是宾语代词，不是名词前的冠词。",
+            "ar": "تحلّ τον/την/το قبل الفعل محل شيء سبق ذكره: τον υπολογιστή ← τον وτην τσάντα ← την وτο πουκάμισο ← το. هي هنا ضمائر مفعول به وليست أدوات تعريف قبل الاسم.",
+            "es": "Τον/την/το delante del verbo sustituyen algo ya mencionado: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aquí son pronombres de objeto, no artículos.",
+            "pt": "Τον/την/το antes do verbo substituem algo já referido: τον υπολογιστή → τον, την τσάντα → την, το πουκάμισο → το. Aqui são pronomes de objeto, não artigos."
+          },
+          "cardIds": [
+            "cm09_9003",
+            "cm09_9004",
+            "cm09_9005",
+            "cm09_9007",
+            "g2261021_224",
+            "g2261021_233"
+          ],
+          "chapters": [
+            7,
+            8,
+            9
+          ],
+          "examples": [
+            "Θέλω την τσάντα. Την θέλω σε κόκκινο χρώμα.",
+            "Μου αρέσει το πουκάμισο. Μου αρέσουν τα παπούτσια."
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_fit",
+          "title": {
+            "ru": "Размер, примерка и «мне идёт»",
+            "en": "Size, trying on and a good fit",
+            "zh": "尺码、试穿与是否合适",
+            "ar": "المقاس والتجربة وما يليق بي",
+            "es": "Talla, prueba y si favorece",
+            "pt": "Tamanho, experimentar e ficar bem"
+          },
+          "description": {
+            "ru": "Μου κάνει — подходит мне по размеру; μου πάει — мне идёт. Глагол согласуется с вещью: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+            "en": "Μου κάνει means it fits me in size; μου πάει means it suits me. The verb agrees with the item: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+            "zh": "μου κάνει 表示尺寸合适，μου πάει 表示穿起来好看。动词与物品一致：το παντελόνι κάνει/πάει，τα παπούτσια κάνουν/πάνε。",
+            "ar": "Μου κάνει تعني يناسبني من حيث المقاس؛ وμου πάει تعني يليق بي. يتطابق الفعل مع القطعة: το παντελόνι κάνει/πάει وτα παπούτσια κάνουν/πάνε.",
+            "es": "Μου κάνει significa que la talla me queda bien; μου πάει, que me favorece. El verbo concuerda: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε.",
+            "pt": "Μου κάνει significa que o tamanho me serve; μου πάει, que me fica bem. O verbo concorda: το παντελόνι κάνει/πάει, τα παπούτσια κάνουν/πάνε."
+          },
+          "cardIds": [
+            "cm09_9008",
+            "cm09_9009",
+            "cm09_9010",
+            "patk09_010"
+          ],
+          "chapters": [
+            9
+          ],
+          "examples": [
+            "Φοράω νούμερο σαράντα. Το παντελόνι μου κάνει.",
+            "Αυτά τα παπούτσια μου πάνε."
+          ],
+          "pages": []
+        },
+        {
+          "id": "shopping_payment",
+          "title": {
+            "ru": "Карта, наличные и чек",
+            "en": "Card, cash and receipt",
+            "zh": "刷卡、现金与收据",
+            "ar": "البطاقة والنقد والإيصال",
+            "es": "Tarjeta, efectivo y recibo",
+            "pt": "Cartão, dinheiro e recibo"
+          },
+          "description": {
+            "ru": "Платить картой — με κάρτα, наличными — με μετρητά. Απόδειξη — чек; η απόδειξή σας — ваш чек, с дополнительным ударением перед σας.",
+            "en": "Pay by card is με κάρτα; pay in cash is με μετρητά. Απόδειξη means receipt; η απόδειξή σας means your receipt, with an extra accent before σας.",
+            "zh": "刷卡付款是 με κάρτα，现金付款是 με μετρητά。απόδειξη 是收据；η απόδειξή σας 是您的收据，在 σας 前要加重音。",
+            "ar": "الدفع بالبطاقة هو με κάρτα، والنقد هو με μετρητά. Απόδειξη تعني إيصالاً؛ وη απόδειξή σας تعني إيصالكم، مع نبرة إضافية قبل σας.",
+            "es": "Pagar con tarjeta es με κάρτα; en efectivo, με μετρητά. Απόδειξη significa recibo; η απόδειξή σας es su recibo, con un acento adicional antes de σας.",
+            "pt": "Pagar com cartão é με κάρτα; em dinheiro, με μετρητά. Απόδειξη significa recibo; η απόδειξή σας é o seu recibo, com um acento adicional antes de σας."
+          },
+          "cardIds": [
+            "cm08_9015",
+            "cm08_9016",
+            "dlg052",
+            "x07w022"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [
+            "Πληρώνω με κάρτα. Ορίστε, η απόδειξή σας."
+          ],
+          "pages": []
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "meeting_someone",
+      "title": {
+        "ru": "Знакомство",
+        "en": "Meeting someone",
+        "zh": "认识他人",
+        "ar": "التعارف",
+        "es": "Conocer a alguien",
+        "pt": "Conhecer alguém"
+      },
+      "description": {
+        "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+        "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+        "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+        "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+        "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+        "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+      },
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pages": [],
+      "objectives": [
+        {
+          "id": "dialogue_meeting",
+          "title": {
+            "ru": "Знакомство",
+            "en": "Meeting someone",
+            "zh": "认识他人",
+            "ar": "التعارف",
+            "es": "Conocer a alguien",
+            "pt": "Conhecer alguém"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "dlg001",
+            "dlg021",
+            "dlg027",
+            "dlg033",
+            "dlg105",
+            "dlg111"
+          ],
+          "chapters": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "examples": [],
+          "pages": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "meeting_class",
+          "title": {
+            "ru": "Перед первым занятием",
+            "en": "Before the first class",
+            "zh": "第一次课之前",
+            "ar": "قبل الدرس الأول",
+            "es": "Antes de la primera clase",
+            "pt": "Antes da primeira aula"
+          },
+          "role": {
+            "ru": "Два однокурсника; поменяйтесь ролями.",
+            "en": "Two classmates; switch roles.",
+            "zh": "两名同学；交换角色。",
+            "ar": "زميلان في الصف؛ تبادلا الأدوار.",
+            "es": "Dos compañeros de clase; intercambiad papeles.",
+            "pt": "Dois colegas de turma; troquem de papéis."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Γεια σου! Με λένε Νεφέλη. Εσένα;"
+            },
+            {
+              "speaker": "B",
+              "text": "Εμένα με λένε Μάρκο. Χαίρω πολύ."
+            },
+            {
+              "speaker": "A",
+              "text": "Κι εγώ! Από πού είσαι;"
+            },
+            {
+              "speaker": "B",
+              "text": "Είμαι από την Ιταλία. Εσύ;"
+            },
+            {
+              "speaker": "A",
+              "text": "Είμαι από την Ελλάδα. Τώρα μένω στην Πάφο. Εσύ πού μένεις;"
+            },
+            {
+              "speaker": "B",
+              "text": "Μένω στη Λευκωσία. Τι δουλειά κάνεις;"
+            },
+            {
+              "speaker": "A",
+              "text": "Είμαι δασκάλα. Εσύ;"
+            },
+            {
+              "speaker": "B",
+              "text": "Είμαι μηχανικός. Μιλάς ιταλικά;"
+            },
+            {
+              "speaker": "A",
+              "text": "Όχι, μιλάω ελληνικά και αγγλικά. Εσύ μιλάς ελληνικά;"
+            },
+            {
+              "speaker": "B",
+              "text": "Λίγο. Μιλάω ιταλικά και αγγλικά."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Поздоровайся и обменяйся именами.",
+              "en": "Greet and exchange names.",
+              "zh": "问候并互报姓名。",
+              "ar": "حيِّ الطرف الآخر وتبادلا الأسماء.",
+              "es": "Saluda e intercambia nombres.",
+              "pt": "Cumprimenta e troca nomes."
+            },
+            {
+              "ru": "Спроси страну, место жительства, работу и языки; ответь на встречные вопросы.",
+              "en": "Ask about country, residence, work and languages; answer the same questions.",
+              "zh": "询问国家、居住地、工作和语言，并回答对方同类问题。",
+              "ar": "اسأل عن البلد والسكن والعمل واللغات وأجب عن الأسئلة نفسها.",
+              "es": "Pregunta por país, residencia, trabajo e idiomas y responde a las mismas preguntas.",
+              "pt": "Pergunta sobre país, residência, trabalho e línguas e responde às mesmas perguntas."
+            },
+            {
+              "ru": "После диалога назови три факта о собеседнике своими словами.",
+              "en": "After the dialogue, recall three facts about the other person in your own words.",
+              "zh": "对话结束后，用自己的话复述对方的三项信息。",
+              "ar": "بعد الحوار اذكر ثلاث معلومات عن الطرف الآخر بأسلوبك.",
+              "es": "Después del diálogo, recuerda tres datos de la otra persona con tus palabras.",
+              "pt": "Depois do diálogo, recorda três informações sobre a outra pessoa por palavras tuas."
+            }
+          ],
+          "cardIds": [
+            "dlg001",
+            "dlg021",
+            "dlg027",
+            "dlg033",
+            "dlg105",
+            "dlg111"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "making_plans",
+      "title": {
+        "ru": "Предложить встречу и договориться",
+        "en": "Suggest and arrange a meeting",
+        "zh": "提出并约定见面",
+        "ar": "اقتراح لقاء وترتيبه",
+        "es": "Proponer y concertar una cita",
+        "pt": "Propor e combinar um encontro"
+      },
+      "description": {
+        "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+        "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+        "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+        "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+        "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+        "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+      },
+      "chapters": [
+        6,
+        7
+      ],
+      "pages": [
+        84
+      ],
+      "objectives": [
+        {
+          "id": "dialogue_plans",
+          "title": {
+            "ru": "Предложить встречу и договориться",
+            "en": "Suggest and arrange a meeting",
+            "zh": "提出并约定见面",
+            "ar": "اقتراح لقاء وترتيبه",
+            "es": "Proponer y concertar una cita",
+            "pt": "Propor e combinar um encontro"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "cm07_9009",
+            "cm07_9010",
+            "cm07_9006",
+            "dlg049",
+            "dlg011"
+          ],
+          "chapters": [
+            6,
+            7
+          ],
+          "examples": [],
+          "pages": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "coffee_reschedule",
+          "title": {
+            "ru": "Кофе в другой день",
+            "en": "Coffee on another day",
+            "zh": "改天喝咖啡",
+            "ar": "قهوة في يوم آخر",
+            "es": "Un café otro día",
+            "pt": "Um café noutro dia"
+          },
+          "role": {
+            "ru": "Друзья: один предлагает, другой занят.",
+            "en": "Friends: one suggests a plan, the other is busy.",
+            "zh": "朋友：一方提出邀约，另一方正忙。",
+            "ar": "صديقان: أحدهما يقترح والآخر مشغول.",
+            "es": "Amigos: uno propone un plan y el otro está ocupado.",
+            "pt": "Amigos: um propõe um plano e o outro está ocupado."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Τι λες, πάμε για καφέ σήμερα στις έξι;"
+            },
+            {
+              "speaker": "B",
+              "text": "Ωραία ιδέα, αλλά δεν μπορώ. Έχω μάθημα."
+            },
+            {
+              "speaker": "A",
+              "text": "Είσαι ελεύθερη αύριο το απόγευμα;"
+            },
+            {
+              "speaker": "B",
+              "text": "Ναι, αλλά δουλεύω μέχρι τις πέντε."
+            },
+            {
+              "speaker": "A",
+              "text": "Ωραία. Πάμε στις έξι και μισή στο καφέ κοντά στην πλατεία;"
+            },
+            {
+              "speaker": "B",
+              "text": "Ναι, γιατί όχι; Πώς πάω εκεί;"
+            },
+            {
+              "speaker": "A",
+              "text": "Παίρνεις το λεωφορείο και κατεβαίνεις στην πλατεία. Μετά πας ευθεία."
+            },
+            {
+              "speaker": "B",
+              "text": "Το καφέ είναι δεξιά ή αριστερά;"
+            },
+            {
+              "speaker": "A",
+              "text": "Δεξιά, δίπλα στον φούρνο. Αύριο στις έξι και μισή, λοιπόν."
+            },
+            {
+              "speaker": "B",
+              "text": "Έγινε! Τα λέμε αύριο."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Предложи занятие и время; согласись или откажись с причиной.",
+              "en": "Suggest an activity and time; accept or decline with a reason.",
+              "zh": "提出活动和时间；同意或说明拒绝理由。",
+              "ar": "اقترح نشاطاً ووقتاً، واقبل أو اعتذر مع ذكر السبب.",
+              "es": "Propón una actividad y una hora; acepta o rechaza con una razón.",
+              "pt": "Propõe uma atividade e uma hora; aceita ou recusa com uma razão."
+            },
+            {
+              "ru": "Предложи другой день/час и договорись о месте.",
+              "en": "Suggest a different day/time and agree on a place.",
+              "zh": "提出另一天或时间，并约定地点。",
+              "ar": "اقترح يوماً أو وقتاً آخر واتفقا على مكان.",
+              "es": "Propón otro día u hora y acuerda un lugar.",
+              "pt": "Propõe outro dia ou hora e combina um local."
+            },
+            {
+              "ru": "Уточни, как добраться, и подтверди договорённость.",
+              "en": "Ask how to get there and confirm the arrangement.",
+              "zh": "询问如何到达，并确认约定。",
+              "ar": "اسأل عن الطريق وأكد الاتفاق.",
+              "es": "Pregunta cómo llegar y confirma lo acordado.",
+              "pt": "Pergunta como chegar e confirma o combinado."
+            }
+          ],
+          "cardIds": [
+            "cm07_9009",
+            "cm07_9010",
+            "cm07_9006",
+            "dlg049",
+            "dlg011"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel_agency",
+      "title": {
+        "ru": "В туристическом агентстве",
+        "en": "At a travel agency",
+        "zh": "在旅行社",
+        "ar": "في مكتب السفر",
+        "es": "En la agencia de viajes",
+        "pt": "Na agência de viagens"
+      },
+      "description": {
+        "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+        "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+        "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+        "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+        "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+        "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+      },
+      "chapters": [
+        6,
+        7
+      ],
+      "pages": [
+        70
+      ],
+      "objectives": [
+        {
+          "id": "dialogue_travel",
+          "title": {
+            "ru": "В туристическом агентстве",
+            "en": "At a travel agency",
+            "zh": "在旅行社",
+            "ar": "في مكتب السفر",
+            "es": "En la agencia de viajes",
+            "pt": "Na agência de viagens"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "cm06_9004",
+            "cm06_9005",
+            "cm07_9005",
+            "dlg012",
+            "g2261021_519"
+          ],
+          "chapters": [
+            6,
+            7
+          ],
+          "examples": [],
+          "pages": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "travel_choice",
+          "title": {
+            "ru": "Выбрать поездку",
+            "en": "Choose a journey",
+            "zh": "选择行程",
+            "ar": "اختيار رحلة",
+            "es": "Elegir un viaje",
+            "pt": "Escolher uma viagem"
+          },
+          "role": {
+            "ru": "Клиент и сотрудник; время и цены вымышлены для упражнения.",
+            "en": "Customer and agent; times and prices are fictional practice details.",
+            "zh": "顾客和工作人员；时间和价格为练习中的虚构信息。",
+            "ar": "عميل وموظف؛ الأوقات والأسعار خيالية لأغراض التدريب.",
+            "es": "Cliente y agente; los horarios y precios son ficticios para practicar.",
+            "pt": "Cliente e funcionário; horários e preços são fictícios para praticar."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Καλημέρα. Θέλω ένα εισιτήριο για την Αθήνα."
+            },
+            {
+              "speaker": "B",
+              "text": "Καλημέρα. Απλό ή με επιστροφή;"
+            },
+            {
+              "speaker": "A",
+              "text": "Με επιστροφή. Πώς πάω εκεί;"
+            },
+            {
+              "speaker": "B",
+              "text": "Με αεροπλάνο. Φεύγετε στις δέκα το πρωί."
+            },
+            {
+              "speaker": "A",
+              "text": "Πόσες ώρες είναι το ταξίδι; Τι ώρα φτάνω;"
+            },
+            {
+              "speaker": "B",
+              "text": "Δύο ώρες. Φτάνετε στις δώδεκα."
+            },
+            {
+              "speaker": "A",
+              "text": "Πόσο κάνει το εισιτήριο;"
+            },
+            {
+              "speaker": "B",
+              "text": "Εκατόν σαράντα ευρώ. Έχουμε και εισιτήρια για τη Ρώμη, εκατό ευρώ."
+            },
+            {
+              "speaker": "A",
+              "text": "Τι έχει εκεί; Τι καιρό κάνει αυτές τις μέρες;"
+            },
+            {
+              "speaker": "B",
+              "text": "Έχει μουσεία και ωραία πάρκα. Τώρα έχει ήλιο."
+            },
+            {
+              "speaker": "A",
+              "text": "Ευχαριστώ. Προτιμώ την Αθήνα αυτή τη φορά."
+            },
+            {
+              "speaker": "B",
+              "text": "Ωραία. Ένα εισιτήριο για την Αθήνα με επιστροφή."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Назови направление и выбери билет в одну сторону или с возвращением.",
+              "en": "Name the destination and choose a single or return ticket.",
+              "zh": "说明目的地，选择单程或往返票。",
+              "ar": "اذكر الوجهة واختر تذكرة ذهاب فقط أو ذهاب وعودة.",
+              "es": "Indica el destino y elige billete de ida o de ida y vuelta.",
+              "pt": "Indica o destino e escolhe bilhete de ida ou de ida e volta."
+            },
+            {
+              "ru": "Уточни транспорт, отправление, длительность, прибытие и цену.",
+              "en": "Ask about transport, departure, duration, arrival and price.",
+              "zh": "询问交通方式、出发时间、时长、到达时间和价格。",
+              "ar": "اسأل عن النقل والمغادرة والمدة والوصول والسعر.",
+              "es": "Pregunta por transporte, salida, duración, llegada y precio.",
+              "pt": "Pergunta sobre transporte, partida, duração, chegada e preço."
+            },
+            {
+              "ru": "Обсуди другой вариант направления и погоду; выбери подходящий вариант.",
+              "en": "Discuss an alternative destination and the weather; choose a suitable option.",
+              "zh": "讨论另一个目的地和天气，再做选择。",
+              "ar": "ناقش وجهة بديلة والطقس واختر الخيار المناسب.",
+              "es": "Comenta otro destino y el tiempo; elige una opción adecuada.",
+              "pt": "Discute outro destino e o tempo; escolhe uma opção adequada."
+            }
+          ],
+          "cardIds": [
+            "cm06_9004",
+            "cm06_9005",
+            "cm07_9005",
+            "dlg012",
+            "g2261021_519"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kiosk_bakery",
+      "title": {
+        "ru": "Киоск и пекарня",
+        "en": "Kiosk and bakery",
+        "zh": "报亭与面包店",
+        "ar": "الكشك والمخبز",
+        "es": "Quiosco y panadería",
+        "pt": "Quiosque e padaria"
+      },
+      "description": {
+        "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+        "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+        "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+        "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+        "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+        "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+      },
+      "chapters": [
+        8
+      ],
+      "pages": [
+        95,
+        98
+      ],
+      "objectives": [
+        {
+          "id": "dialogue_kiosk",
+          "title": {
+            "ru": "В киоске",
+            "en": "At the kiosk",
+            "zh": "在报亭",
+            "ar": "في الكشك",
+            "es": "En el quiosco",
+            "pt": "No quiosque"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "cm08_9008",
+            "cm08_9014",
+            "cm08_9015",
+            "cm08_9016"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [],
+          "pages": []
+        },
+        {
+          "id": "dialogue_bakery",
+          "title": {
+            "ru": "В пекарне",
+            "en": "At the bakery",
+            "zh": "在面包店",
+            "ar": "في المخبز",
+            "es": "En la panadería",
+            "pt": "Na padaria"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "x08p002",
+            "cm08_9007",
+            "cm08_9008",
+            "dlg053",
+            "cm08_9016"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [],
+          "pages": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "kiosk",
+          "title": {
+            "ru": "В киоске",
+            "en": "At the kiosk",
+            "zh": "在报亭",
+            "ar": "في الكشك",
+            "es": "En el quiosco",
+            "pt": "No quiosque"
+          },
+          "role": {
+            "ru": "Покупатель и продавец; поменяйтесь ролями.",
+            "en": "Customer and shopkeeper; switch roles.",
+            "zh": "顾客和店员；交换角色。",
+            "ar": "زبون وبائع؛ تبادلا الأدوار.",
+            "es": "Cliente y vendedor; intercambiad papeles.",
+            "pt": "Cliente e vendedor; troquem de papéis."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Καλημέρα. Έχετε εφημερίδες;"
+            },
+            {
+              "speaker": "B",
+              "text": "Ναι, εδώ είναι. Τι άλλο θέλετε;"
+            },
+            {
+              "speaker": "A",
+              "text": "Μου δίνετε μία σοκολάτα και ένα νερό, παρακαλώ;"
+            },
+            {
+              "speaker": "B",
+              "text": "Βεβαίως. Κάτι άλλο;"
+            },
+            {
+              "speaker": "A",
+              "text": "Όχι, ευχαριστώ. Πόσο κάνουν όλα μαζί;"
+            },
+            {
+              "speaker": "B",
+              "text": "Πέντε ευρώ. Πληρώνετε με κάρτα ή μετρητά;"
+            },
+            {
+              "speaker": "A",
+              "text": "Με κάρτα, παρακαλώ."
+            },
+            {
+              "speaker": "B",
+              "text": "Ορίστε η απόδειξή σας. Καλή σας μέρα."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Узнай, есть ли нужный товар, и назови количество.",
+              "en": "Ask whether the item is available and state the quantity.",
+              "zh": "询问商品是否有货，并说明数量。",
+              "ar": "اسأل عن توفر السلعة وحدد الكمية.",
+              "es": "Pregunta si hay el producto e indica la cantidad.",
+              "pt": "Pergunta se há o produto e indica a quantidade."
+            },
+            {
+              "ru": "Ответь на «что-нибудь ещё», оплати и получи чек.",
+              "en": "Answer anything else, pay and receive a receipt.",
+              "zh": "回答是否还需要别的商品，付款并拿收据。",
+              "ar": "أجب عن سؤال هل تريد شيئاً آخر، وادفع واستلم الإيصال.",
+              "es": "Responde a si deseas algo más, paga y recibe el recibo.",
+              "pt": "Responde se desejas mais alguma coisa, paga e recebe o recibo."
+            }
+          ],
+          "cardIds": [
+            "cm08_9008",
+            "cm08_9014",
+            "cm08_9015",
+            "cm08_9016"
+          ]
+        },
+        {
+          "id": "bakery",
+          "title": {
+            "ru": "В пекарне",
+            "en": "At the bakery",
+            "zh": "在面包店",
+            "ar": "في المخبز",
+            "es": "En la panadería",
+            "pt": "Na padaria"
+          },
+          "role": {
+            "ru": "Покупатель и продавец; поменяйтесь ролями.",
+            "en": "Customer and shopkeeper; switch roles.",
+            "zh": "顾客和店员；交换角色。",
+            "ar": "زبون وبائع؛ تبادلا الأدوار.",
+            "es": "Cliente y vendedor; intercambiad papeles.",
+            "pt": "Cliente e vendedor; troquem de papéis."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Καλησπέρα. Έχετε φρέσκο ψωμί;"
+            },
+            {
+              "speaker": "B",
+              "text": "Ναι. Θέλετε μεγάλο ή μικρό;"
+            },
+            {
+              "speaker": "A",
+              "text": "Ένα μικρό ψωμί και δύο τυρόπιτες, παρακαλώ."
+            },
+            {
+              "speaker": "B",
+              "text": "Κάτι άλλο; Έχουμε και καφέ."
+            },
+            {
+              "speaker": "A",
+              "text": "Θα ήθελα και έναν καφέ. Πόσο κάνουν όλα;"
+            },
+            {
+              "speaker": "B",
+              "text": "Έξι ευρώ."
+            },
+            {
+              "speaker": "A",
+              "text": "Ορίστε δέκα ευρώ."
+            },
+            {
+              "speaker": "B",
+              "text": "Ευχαριστώ. Τα ρέστα σας και η απόδειξή σας."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Узнай, есть ли нужный товар, и назови количество.",
+              "en": "Ask whether the item is available and state the quantity.",
+              "zh": "询问商品是否有货，并说明数量。",
+              "ar": "اسأل عن توفر السلعة وحدد الكمية.",
+              "es": "Pregunta si hay el producto e indica la cantidad.",
+              "pt": "Pergunta se há o produto e indica a quantidade."
+            },
+            {
+              "ru": "Ответь на «что-нибудь ещё», оплати и получи чек.",
+              "en": "Answer anything else, pay and receive a receipt.",
+              "zh": "回答是否还需要别的商品，付款并拿收据。",
+              "ar": "أجب عن سؤال هل تريد شيئاً آخر، وادفع واستلم الإيصال.",
+              "es": "Responde a si deseas algo más, paga y recibe el recibo.",
+              "pt": "Responde se desejas mais alguma coisa, paga e recebe o recibo."
+            }
+          ],
+          "cardIds": [
+            "x08p002",
+            "cm08_9007",
+            "cm08_9008",
+            "dlg053",
+            "cm08_9016"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "market_supermarket",
+      "title": {
+        "ru": "Рынок и супермаркет",
+        "en": "Market and supermarket",
+        "zh": "市场与超市",
+        "ar": "السوق والسوبرماركت",
+        "es": "Mercado y supermercado",
+        "pt": "Mercado e supermercado"
+      },
+      "description": {
+        "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+        "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+        "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+        "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+        "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+        "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+      },
+      "chapters": [
+        8
+      ],
+      "pages": [
+        101,
+        103
+      ],
+      "objectives": [
+        {
+          "id": "dialogue_market",
+          "title": {
+            "ru": "На рынке",
+            "en": "At the market",
+            "zh": "在市场",
+            "ar": "في السوق",
+            "es": "En el mercado",
+            "pt": "No mercado"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "cm08_9006",
+            "cm08_9012",
+            "cm08_9013",
+            "cm08_9014",
+            "dlg008"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [],
+          "pages": []
+        },
+        {
+          "id": "dialogue_supermarket",
+          "title": {
+            "ru": "В супермаркете",
+            "en": "At the supermarket",
+            "zh": "在超市",
+            "ar": "في السوبرماركت",
+            "es": "En el supermercado",
+            "pt": "No supermercado"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "cm08_9002",
+            "cm08_9004",
+            "cm08_9010",
+            "cm08_9015",
+            "x08s001"
+          ],
+          "chapters": [
+            8
+          ],
+          "examples": [],
+          "pages": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "market",
+          "title": {
+            "ru": "На рынке",
+            "en": "At the market",
+            "zh": "在市场",
+            "ar": "في السوق",
+            "es": "En el mercado",
+            "pt": "No mercado"
+          },
+          "role": {
+            "ru": "Покупатель и продавец; поменяйтесь ролями.",
+            "en": "Customer and shopkeeper; switch roles.",
+            "zh": "顾客和店员；交换角色。",
+            "ar": "زبون وبائع؛ تبادلا الأدوار.",
+            "es": "Cliente y vendedor; intercambiad papeles.",
+            "pt": "Cliente e vendedor; troquem de papéis."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Καλημέρα. Πόσο κάνει ένα κιλό αχλάδια;"
+            },
+            {
+              "speaker": "B",
+              "text": "Τρία ευρώ το κιλό."
+            },
+            {
+              "speaker": "A",
+              "text": "Μου βάζετε μισό κιλό αχλάδια και ένα κιλό μήλα, παρακαλώ;"
+            },
+            {
+              "speaker": "B",
+              "text": "Βεβαίως. Θέλετε και πορτοκάλια;"
+            },
+            {
+              "speaker": "A",
+              "text": "Ναι, τέσσερα πορτοκάλια. Πόσο κάνουν όλα;"
+            },
+            {
+              "speaker": "B",
+              "text": "Πέντε ευρώ και πενήντα λεπτά."
+            },
+            {
+              "speaker": "A",
+              "text": "Ορίστε. Τίποτα άλλο, ευχαριστώ."
+            },
+            {
+              "speaker": "B",
+              "text": "Ευχαριστώ. Η απόδειξή σας."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Узнай, есть ли нужный товар, и назови количество.",
+              "en": "Ask whether the item is available and state the quantity.",
+              "zh": "询问商品是否有货，并说明数量。",
+              "ar": "اسأل عن توفر السلعة وحدد الكمية.",
+              "es": "Pregunta si hay el producto e indica la cantidad.",
+              "pt": "Pergunta se há o produto e indica a quantidade."
+            },
+            {
+              "ru": "Попроси продукты по весу и уточни цену.",
+              "en": "Ask for produce by weight and check the price.",
+              "zh": "按重量购买食品并确认价格。",
+              "ar": "اطلب المنتجات بالوزن واستفسر عن السعر.",
+              "es": "Pide productos por peso y comprueba el precio.",
+              "pt": "Pede produtos ao peso e confirma o preço."
+            },
+            {
+              "ru": "Ответь на «что-нибудь ещё», оплати и получи чек.",
+              "en": "Answer anything else, pay and receive a receipt.",
+              "zh": "回答是否还需要别的商品，付款并拿收据。",
+              "ar": "أجب عن سؤال هل تريد شيئاً آخر، وادفع واستلم الإيصال.",
+              "es": "Responde a si deseas algo más, paga y recibe el recibo.",
+              "pt": "Responde se desejas mais alguma coisa, paga e recebe o recibo."
+            }
+          ],
+          "cardIds": [
+            "cm08_9006",
+            "cm08_9012",
+            "cm08_9013",
+            "cm08_9014",
+            "dlg008"
+          ]
+        },
+        {
+          "id": "supermarket",
+          "title": {
+            "ru": "В супермаркете",
+            "en": "At the supermarket",
+            "zh": "在超市",
+            "ar": "في السوبرماركت",
+            "es": "En el supermercado",
+            "pt": "No supermercado"
+          },
+          "role": {
+            "ru": "Покупатель и продавец; поменяйтесь ролями.",
+            "en": "Customer and shopkeeper; switch roles.",
+            "zh": "顾客和店员；交换角色。",
+            "ar": "زبون وبائع؛ تبادلا الأدوار.",
+            "es": "Cliente y vendedor; intercambiad papeles.",
+            "pt": "Cliente e vendedor; troquem de papéis."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Συγγνώμη, πού είναι το ρύζι;"
+            },
+            {
+              "speaker": "B",
+              "text": "Εκεί, δίπλα στο γάλα."
+            },
+            {
+              "speaker": "A",
+              "text": "Ευχαριστώ. Έχετε και χυμούς;"
+            },
+            {
+              "speaker": "B",
+              "text": "Ναι. Πόσους θέλετε;"
+            },
+            {
+              "speaker": "A",
+              "text": "Τρεις χυμούς και δύο γάλατα, παρακαλώ."
+            },
+            {
+              "speaker": "B",
+              "text": "Κάτι άλλο;"
+            },
+            {
+              "speaker": "A",
+              "text": "Όχι, ευχαριστώ. Πόσο κάνουν;"
+            },
+            {
+              "speaker": "B",
+              "text": "Επτά ευρώ. Πληρώνετε με κάρτα;"
+            },
+            {
+              "speaker": "A",
+              "text": "Όχι, με μετρητά. Ορίστε."
+            },
+            {
+              "speaker": "B",
+              "text": "Ευχαριστώ. Ορίστε η απόδειξή σας."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Узнай, есть ли нужный товар, и назови количество.",
+              "en": "Ask whether the item is available and state the quantity.",
+              "zh": "询问商品是否有货，并说明数量。",
+              "ar": "اسأل عن توفر السلعة وحدد الكمية.",
+              "es": "Pregunta si hay el producto e indica la cantidad.",
+              "pt": "Pergunta se há o produto e indica a quantidade."
+            },
+            {
+              "ru": "Ответь на «что-нибудь ещё», оплати и получи чек.",
+              "en": "Answer anything else, pay and receive a receipt.",
+              "zh": "回答是否还需要别的商品，付款并拿收据。",
+              "ar": "أجب عن سؤال هل تريد شيئاً آخر، وادفع واستلم الإيصال.",
+              "es": "Responde a si deseas algo más, paga y recibe el recibo.",
+              "pt": "Responde se desejas mais alguma coisa, paga e recebe o recibo."
+            }
+          ],
+          "cardIds": [
+            "cm08_9002",
+            "cm08_9004",
+            "cm08_9010",
+            "cm08_9015",
+            "x08s001"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clothes_shop",
+      "title": {
+        "ru": "В магазине одежды",
+        "en": "At the clothes shop",
+        "zh": "在服装店",
+        "ar": "في متجر الملابس",
+        "es": "En la tienda de ropa",
+        "pt": "Na loja de roupa"
+      },
+      "description": {
+        "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+        "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+        "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+        "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+        "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+        "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+      },
+      "chapters": [
+        8,
+        9
+      ],
+      "pages": [
+        113,
+        115
+      ],
+      "objectives": [
+        {
+          "id": "dialogue_clothes",
+          "title": {
+            "ru": "В магазине одежды",
+            "en": "At the clothes shop",
+            "zh": "在服装店",
+            "ar": "في متجر الملابس",
+            "es": "En la tienda de ropa",
+            "pt": "Na loja de roupa"
+          },
+          "description": {
+            "ru": "Это образец для самостоятельной устной репетиции. Меняй роли и факты. Практика ниже проверяет отдельные конструкции; она не оценивает автоматически весь устный разговор.",
+            "en": "This is a model for independent oral rehearsal. Switch roles and details. The practice below checks individual constructions; it does not automatically assess the whole spoken conversation.",
+            "zh": "这是自主口语练习示例。交换角色并更换信息。下方练习检查单项表达，不会自动评分整段口头对话。",
+            "ar": "هذا نموذج للتدريب الشفهي الذاتي. بدّل الأدوار والتفاصيل. تختبر التمارين أدناه تراكيب محددة ولا تقيّم المحادثة الشفهية كاملة آلياً.",
+            "es": "Es un modelo para ensayar oralmente por tu cuenta. Cambia roles y datos. La práctica comprueba construcciones concretas; no evalúa automáticamente toda la conversación oral.",
+            "pt": "É um modelo para ensaiar oralmente de forma autónoma. Troca papéis e detalhes. A prática verifica construções específicas; não avalia automaticamente toda a conversa oral."
+          },
+          "cardIds": [
+            "cm09_9004",
+            "cm09_9005",
+            "cm09_9007",
+            "cm09_9008",
+            "cm09_9009",
+            "cm09_9010",
+            "cm08_9015"
+          ],
+          "chapters": [
+            8,
+            9
+          ],
+          "examples": [],
+          "pages": []
+        }
+      ],
+      "variants": [
+        {
+          "id": "clothes_try_on",
+          "title": {
+            "ru": "В магазине одежды",
+            "en": "At the clothes shop",
+            "zh": "在服装店",
+            "ar": "في متجر الملابس",
+            "es": "En la tienda de ropa",
+            "pt": "Na loja de roupa"
+          },
+          "role": {
+            "ru": "Покупатель и продавец; поменяйтесь ролями.",
+            "en": "Customer and shopkeeper; switch roles.",
+            "zh": "顾客和店员；交换角色。",
+            "ar": "زبون وبائع؛ تبادلا الأدوار.",
+            "es": "Cliente y vendedor; intercambiad papeles.",
+            "pt": "Cliente e vendedor; troquem de papéis."
+          },
+          "turns": [
+            {
+              "speaker": "A",
+              "text": "Καλημέρα. Θέλω ένα πουκάμισο για τη δουλειά."
+            },
+            {
+              "speaker": "B",
+              "text": "Καλημέρα. Σε τι χρώμα το θέλετε;"
+            },
+            {
+              "speaker": "A",
+              "text": "Σε μπλε. Τι νούμερα έχετε;"
+            },
+            {
+              "speaker": "B",
+              "text": "Έχουμε όλα τα νούμερα. Εσείς τι νούμερο φοράτε;"
+            },
+            {
+              "speaker": "A",
+              "text": "Σαράντα δύο. Αυτό το μπλε μου αρέσει."
+            },
+            {
+              "speaker": "B",
+              "text": "Δοκιμάζετε αυτό εδώ;"
+            },
+            {
+              "speaker": "A",
+              "text": "Ναι, ευχαριστώ. Μου κάνει και μου πάει. Πόσο κάνει;"
+            },
+            {
+              "speaker": "B",
+              "text": "Τριάντα ευρώ. Θέλετε και παπούτσια;"
+            },
+            {
+              "speaker": "A",
+              "text": "Όχι, ευχαριστώ. Μόνο το πουκάμισο."
+            },
+            {
+              "speaker": "B",
+              "text": "Ωραία. Πληρώνετε με κάρτα ή μετρητά;"
+            },
+            {
+              "speaker": "A",
+              "text": "Με κάρτα."
+            },
+            {
+              "speaker": "B",
+              "text": "Ορίστε η απόδειξή σας."
+            }
+          ],
+          "checklist": [
+            {
+              "ru": "Выбери вещь, цвет и размер; используй τον/την/το для названного предмета.",
+              "en": "Choose an item, colour and size; use τον/την/το for an item already mentioned.",
+              "zh": "选择物品、颜色和尺码；用 τον/την/το 指代已提及的物品。",
+              "ar": "اختر القطعة واللون والمقاس واستخدم τον/την/το للشيء المذكور سابقاً.",
+              "es": "Elige prenda, color y talla; usa τον/την/το para el objeto ya mencionado.",
+              "pt": "Escolhe peça, cor e tamanho; usa τον/την/το para o objeto já referido."
+            },
+            {
+              "ru": "Попроси примерить и скажи, подходит ли размер и идёт ли вещь.",
+              "en": "Ask to try it on and say whether it fits and suits you.",
+              "zh": "请求试穿，并说明是否合身、是否适合自己。",
+              "ar": "اطلب التجربة وقل هل المقاس مناسب وهل القطعة تليق بك.",
+              "es": "Pide probártelo y di si la talla es correcta y si te favorece.",
+              "pt": "Pede para experimentar e diz se o tamanho serve e se te fica bem."
+            },
+            {
+              "ru": "Ответь на «что-нибудь ещё», оплати и получи чек.",
+              "en": "Answer anything else, pay and receive a receipt.",
+              "zh": "回答是否还需要别的商品，付款并拿收据。",
+              "ar": "أجب عن سؤال هل تريد شيئاً آخر، وادفع واستلم الإيصال.",
+              "es": "Responde a si deseas algo más, paga y recibe el recibo.",
+              "pt": "Responde se desejas mais alguma coisa, paga e recebe o recibo."
+            }
+          ],
+          "cardIds": [
+            "cm09_9004",
+            "cm09_9005",
+            "cm09_9007",
+            "cm09_9008",
+            "cm09_9009",
+            "cm09_9010",
+            "cm08_9015"
+          ]
+        }
+      ]
+    }
+  ],
+  "uploadedOn": "2026-12-09"
+}

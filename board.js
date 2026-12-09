@@ -284,6 +284,19 @@ function createLessonController(namespace="board") {
     }finally{finishWork(generation);}
   }
 
+  function preparationBanner(parent){
+    if(practice&&data?.preparation)window.LexiA1Prep?.banner(parent,data.preparation,returnToPreparation);
+  }
+  async function returnToPreparation(){
+    if(!practice||working||pending){status(window.LexiA1Prep?.text("busy")||t("loading"));return;}
+    beginWork();const generation=ownerGeneration;let ready=false;
+    try{
+      data=await request({action:"preparation_end",revision:data.revision,requestId:uuid()});
+      if(generation!==ownerGeneration)return;
+      recommendedRun=null;ready=true;
+    }catch(error){errorStatus(error,returnToPreparation);}finally{finishWork(generation);}
+    if(ready&&generation===ownerGeneration&&visible())window.LexiExam?.openPreparation();
+  }
   function practiceActions(parent){
     if(data.lesson)parent.append(button(t("resume"),startLesson));
     else if(data.remaining)parent.append(button(t(data.lastCompletedLesson?"weakNext":"weakStart"),startLesson));
@@ -296,6 +309,16 @@ function createLessonController(namespace="board") {
   }
   function renderPracticeList(){
     const main=$("board-map");main.replaceChildren();
+    if(data.preparation){
+      preparationBanner(main);
+      main.append(node("h1",data.preparation.title,"lesson-title"));
+      const start=node("section",undefined,"lesson-resume");
+      start.append(node("p",t(data.exhausted?"weakExhausted":data.poolSize?"weakPool":"weakEmpty",{remaining:data.remaining,total:data.poolSize,cycle:data.cycle}),"lesson-muted"));
+      const actions=node("div",undefined,"lesson-summary-actions");practiceActions(actions);start.append(actions);main.append(start);
+      if(data.lastCompletedLesson)main.append(button(t("weakResult"),()=>renderPracticeSummary(data.lastCompletedLesson),"text-button"));
+      if(pending)status(t("unknown"),true,recoverPending);
+      return;
+    }
     main.append(node("h1",t("weakPoints"),"lesson-title"),node("p",t("weakIntro"),"lesson-muted"));
     if(data.focus){
       main.append(node("p",window.LexiInsights.text("focused",{title:data.focusTitle||data.focus}),"notice"));
@@ -340,11 +363,12 @@ function createLessonController(namespace="board") {
   function renderPracticeSummary(lesson,speech=false){
     currentSummary=lesson;stopAudio();setView("summary");feedbackVisible=false;
     const main=$("board-play");main.replaceChildren();const panel=node("article",undefined,"lesson-summary"),heading=node("h1",t(speech?"weak_speech":"weakResult"));
+    preparationBanner(panel);
     panel.append(heading,node("p",t("weakIndependent"),"lesson-muted"));
     if(!speech){statsBox(panel,{...lesson,accuracy:lesson.attempts?Math.round(100*lesson.correct/lesson.attempts):null});
       if(data.exhausted)panel.append(node("p",t("weakExhausted")));}
     if(speech)practiceAI(panel,lesson);
-    else recommendations(panel);
+    else if(!data.preparation)recommendations(panel);
     const actions=node("div",undefined,"lesson-summary-actions");if(!speech)practiceActions(actions);
     actions.append(button(t("weakBack"),renderList,"secondary"));panel.append(actions);main.append(panel);focusHeading(heading);
   }
@@ -435,6 +459,7 @@ function createLessonController(namespace="board") {
     const lesson=lessonOverride||data?.lesson,q=questionOverride||lesson?.question;
     if(!lesson||!q){renderList();return;}
     stopAudio();feedbackVisible=false;currentQuestion=q;currentLesson=lesson;setView("lesson");const holder=$("board-play");holder.replaceChildren();
+    preparationBanner(holder);
     const bar=node("div",undefined,"lesson-play-top");bar.append(button("← "+t("toLessons"),pauseLesson,"text-button"));
     bar.append(node("span",practice?t("weakPoints")+" · "+(lesson.selectedChapters||data.selectedChapters).join(", "):chapterLabel(lesson.chapter)+" · "+t("lesson")+" "+(lesson.index%8+1)+"/8","lesson-play-context"));holder.append(bar);
     const wrap=node("article",undefined,"lesson-question");wrap.append(node("span",practice?familyName(q.practiceSkill||lesson.family):lesson.name||familyName(lesson.family),"lesson-kicker"));
@@ -624,7 +649,7 @@ function createLessonController(namespace="board") {
   function syncControls(){
     $("board-map").querySelectorAll(".chapter-picker").forEach(p=>p.setDisabled?.(working||Boolean(pending)));
     if(practice)$("board-map").querySelectorAll('.weak-skills input,.weak-speech-toggle').forEach(el=>el.disabled=working||Boolean(pending));
-    $("board-view").querySelectorAll("[data-recommendation-start]").forEach(el=>el.disabled=working||Boolean(pending));
+    $("board-view").querySelectorAll("[data-recommendation-start],[data-prep=return]").forEach(el=>el.disabled=working||Boolean(pending));
   }
   function beginWork(){working=true;syncControls();}
   function finishWork(generation){
@@ -700,6 +725,20 @@ function createLessonController(namespace="board") {
         if(generation!==ownerGeneration||owner!==window.LexiApp?.accountKey())throw Error("account_changed");
         const result=await request({action:"recommendation_start",recommendationId:plan.recommendationId,
           chapters:plan.chapters,revision:snapshot.revision,requestId:uuid()},false,owner);
+        if(generation!==ownerGeneration)throw Error("account_changed");
+        data=result;recommendedRun=data.lesson?.runId||null;
+        return data;
+      }finally{finishWork(generation);}
+    },
+    applyPreparation:async plan=>{
+      if(!practice||working)throw Error("practice_busy");
+      restorePending();if(pending)throw Error("practice_busy");
+      beginWork();const generation=ownerGeneration,owner=window.LexiApp?.accountKey();
+      try{
+        const snapshot=await request();
+        if(generation!==ownerGeneration||owner!==window.LexiApp?.accountKey())throw Error("account_changed");
+        const result=await request({action:"preparation_start",objectiveId:plan.objectiveId,
+          revision:snapshot.revision,requestId:uuid()},false,owner);
         if(generation!==ownerGeneration)throw Error("account_changed");
         data=result;recommendedRun=data.lesson?.runId||null;
         return data;
